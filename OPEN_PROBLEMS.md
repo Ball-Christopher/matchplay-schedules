@@ -8,7 +8,7 @@ Each problem below can be read on its own. The common setting:
 - A round is **lane-exact** if every bowler is on every lane pair ⌊*r/n*⌋ or ⌈*r/n*⌉ times. The literature calls a lane-exact round a *generalized balanced tournament design* (GBTD).
 - A set of weeks is **clash-free** if no couple meets twice within it. It is then a resolvable packing.
 
-Status as of 25 November 2026. The evidence for each claim is in [METHODS.md](METHODS.md); section numbers below refer to it. A literature check (section 12) found none of these problems addressed. Results from Astra (four batches, 24–25 November 2026) were checked independently; see [contrib/astra-2026-11-24](contrib/astra-2026-11-24/README.md), [contrib/astra-2026-11-24b](contrib/astra-2026-11-24b/README.md), [contrib/astra-2026-11-24c](contrib/astra-2026-11-24c/README.md) and [contrib/astra-2026-11-25](contrib/astra-2026-11-25/README.md).
+Status as of 1 December 2026. The evidence for each claim is in [METHODS.md](METHODS.md); section numbers below refer to it. A literature check (section 12) found none of these problems addressed. Results from Astra (five batches, 24 November – 1 December 2026) were checked independently; see [contrib/astra-2026-11-24](contrib/astra-2026-11-24/README.md), [contrib/astra-2026-11-24b](contrib/astra-2026-11-24b/README.md), [contrib/astra-2026-11-24c](contrib/astra-2026-11-24c/README.md), [contrib/astra-2026-11-25](contrib/astra-2026-11-25/README.md) and [contrib/astra-2026-12-01](contrib/astra-2026-12-01/README.md).
 
 ---
 
@@ -51,6 +51,7 @@ Status as of 25 November 2026. The evidence for each claim is in [METHODS.md](ME
   - This gives **28·4^j and 40·4^j for every j ≥ 0**.
   - Verified witnesses: **112, 160, 448 and 640**. Each has every couple once and every bowler on every lane pair once or twice.
   - A separate 16-fold inflation gives the same 448 and 640.
+  - Applying `tools/positions.py` to the 16-fold witnesses balances each bowler's four playing positions after every prefix of the round. Each bowler plays each position 37 or 38 times over [149 weeks at 448](contrib/balanced-positions/index1_448.json), and 53 or 54 times over [213 weeks at 640](contrib/balanced-positions/index1_640.json).
 - **52, 64, 76, 100, 124, 136 and 148 exist** (Astra's second batch, checked here). Each witness has every couple once, every bowler on every lane pair once or twice, and balanced positions.
   - 52, 76, 100, 124, 148: four layers of Z_q (q = 13, 19, 25, 31, 37), one developed base week plus slope weeks *h* + *s_j a*.
   - 64: four copies of GF(16), 16 transversal weeks plus the affine plane AG(2,4) in each layer, with one week's lanes permuted to repair the lane counts.
@@ -151,7 +152,11 @@ Status as of 25 November 2026. The evidence for each claim is in [METHODS.md](ME
   - 3×3 at B = 3 needs 2 follows: two bowlers share all three pairs and must repeat a follow direction.
 - **3×4 at B = 11 is now optimal on all ten fields** (Astra, third batch): 4 meetings, every ordered follow exactly once.
 - **5×3 at B = 6 needs 2 meetings** (Astra, fourth batch; rechecked here by an independent exhaustive search, [contrib/astra-2026-11-25](contrib/astra-2026-11-25/README.md)). A one-meeting draw would be 15 lane words of length 6, each with one lane twice, agreeing in at most one place and filling every block's lanes with 3 bowlers. There are none. The published draw (2 meetings, 1 follow) is optimal on both.
-- **Open:** the cases outside Astra's tables.
+- **7×3 at B = 8** now reaches all ten lower bounds. Each bowler meets 16 different opponents and visits every lane pair. See the [eight-block draw](qualifying/README.md#eight-block-draw-for-21-bowlers).
+- **8×3 at B = 9** reaches all ten lower bounds. Each bowler meets 18 different opponents and plays each position exactly three times. See the [nine-block draw](qualifying/README.md#nine-block-draw-for-24-bowlers).
+- **10×3 at B = 11** reaches all ten lower bounds. Each bowler visits every lane pair and meets 22 different opponents. See the [eleven-block draw](qualifying/README.md#eleven-block-draw-for-30-bowlers).
+- **Qualifying results, 1 December 2026.** Another 14 cases attain the lower bounds on maximum meetings and ordered follows. For 30 bowlers in trios, all draws up to twelve blocks now avoid repeat opponents. For 25 bowlers on five lane pairs, every draw from nine through twelve blocks attains all ten bounds. The [draw tables](qualifying/qualifying-draws-2026-12-01.md) list each result.
+- **Open:** the remaining cases marked `?` in the qualifying tables.
 - **Library:** the new draws are in `qualifying/schemes.json` wherever they score better (`qualifying/results/astra/`).
 
 ---

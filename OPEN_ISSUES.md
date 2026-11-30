@@ -2,7 +2,7 @@
 
 The work still to do, as a checklist. Each item says what's best so far, what would close it, and where to pick it up. The mathematical background is in [OPEN_PROBLEMS.md](OPEN_PROBLEMS.md), and how things were built is in [METHODS.md](METHODS.md).
 
-Status as of 25 November 2026. Contributions are welcome: open a GitHub issue or pull request, with the weeks in the repository's JSON format so they can be checked (`python3 verify.py`, `python3 hybrid/verify.py`, `python3 qualifying/verify.py`).
+Status as of 1 December 2026. Contributions are welcome: open a GitHub issue or pull request, with the weeks in the repository's JSON format so they can be checked (`python3 verify.py`, `python3 hybrid/verify.py`, `python3 qualifying/verify.py`).
 
 ## Matchplay library (3-way and 4-way, 11–40 bowlers)
 
@@ -25,7 +25,6 @@ All other sizes are optimal, including 3-way 36 oil (5 patterns, Astra's third b
 ## Lane-exact one-meeting fours (λ = 1)
 
 - **88 bowlers:** open. It is the only open size below 160. Astra's Z_21 × 4 + 4 search found nothing. Everything else from 28 to 148 is solved (OPEN_PROBLEMS 2).
-- **Positions at 448 and 640:** these witnesses have exact lanes but unbalanced positions. A de Werra recolouring (METHODS 7) should fix them.
 
 ## Hybrid seasons (format changes so every couple meets once)
 
@@ -45,7 +44,20 @@ Full results and proofs: [hybrid/README.md](hybrid/README.md).
 
 | Issue | Best so far | Start from |
 |---|---|---|
+| 12 bowlers on three lane pairs, ten blocks | Maximum three meetings and two ordered follows. One ordered follow remains open. The published grouping and 55 one-block deletions from the archived schedules all force a repeated follow. | [Exact check and search result](qualifying/qualifying-draws-2026-12-01.md#remaining-12-bowler-case) |
 | Other entries marked `?` | Listed under "Open" in [qualifying/README.md](qualifying/README.md), mostly B = 7–12 with 1 meeting not ruled out | `qualifying/exact.py`, `qualifying/anneal.c` |
+
+## Settled on 1 December 2026
+
+- Qualifying draws for 20, 24, 25, 30 and 40 bowlers. All 14 cases now have optimal maximum meetings and ordered follows. The [case summary and playing orders](qualifying/qualifying-draws-2026-12-01.md) give the bounds reached by each draw.
+
+## Settled on 30 November 2026
+
+- Qualifying, 30 bowlers on ten lane pairs for eleven blocks. The [playable draw](qualifying/README.md#eleven-block-draw-for-30-bowlers) has no repeat opponents and reaches all ten score bounds.
+- Qualifying, 24 bowlers on eight lane pairs for nine blocks. The [playable draw](qualifying/README.md#nine-block-draw-for-24-bowlers) has no repeat opponents and reaches all ten score bounds.
+- Qualifying, 21 bowlers on seven lane pairs for eight blocks. The [playable draw](qualifying/README.md#eight-block-draw-for-21-bowlers) has no repeat opponents and reaches all ten score bounds.
+
+- Playing positions are balanced after every week in the [448-bowler round](contrib/balanced-positions/index1_448.json) and the [640-bowler round](contrib/balanced-positions/index1_640.json). Both keep every foursome on its original lane pair.
 
 ## Settled in the fourth batch (25 November 2026)
 

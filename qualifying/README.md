@@ -248,6 +248,63 @@ counting, social golfer, z3). All entries are lane-pair balanced.
   (B(K−1) ≥ MK−1) they can be found with everyone meeting (`min_meet` ≥ 1),
   which no rule can do.
 
+### Eight-block draw for 21 bowlers
+
+Number bowlers 1–21 in first-block seating order. Each cell lists the three bowlers on that lane pair in playing order.
+
+| Block | Pair 1 | Pair 2 | Pair 3 | Pair 4 | Pair 5 | Pair 6 | Pair 7 |
+|---|---|---|---|---|---|---|---|
+| 1 | 1 2 3 | 4 5 6 | 7 8 9 | 10 11 12 | 13 14 15 | 16 17 18 | 19 20 21 |
+| 2 | 18 12 5 | 20 9 11 | 14 21 7 | 15 19 2 | 6 1 17 | 8 13 10 | 3 4 16 |
+| 3 | 9 3 14 | 21 16 1 | 12 6 19 | 2 18 13 | 5 10 20 | 11 7 4 | 17 15 8 |
+| 4 | 15 10 4 | 19 13 9 | 3 18 11 | 1 5 7 | 16 20 8 | 17 21 12 | 14 2 6 |
+| 5 | 13 7 20 | 10 14 17 | 5 8 19 | 6 9 16 | 2 11 21 | 12 3 15 | 18 4 1 |
+| 6 | 11 16 14 | 8 12 2 | 4 17 13 | 21 15 5 | 7 19 3 | 20 6 18 | 9 1 10 |
+| 7 | 17 19 11 | 3 13 6 | 1 20 15 | 8 4 14 | 18 10 21 | 9 5 2 | 12 16 7 |
+| 8 | 21 6 8 | 15 7 18 | 10 2 16 | 20 17 3 | 4 12 9 | 14 1 19 | 13 11 5 |
+
+Each bowler meets 16 distinct opponents, visits six lane pairs once and the seventh twice, and plays each position two or three times. The draw attains the lower bounds on all ten score fields.
+
+### Nine-block draw for 24 bowlers
+
+Number bowlers 1–24 in first-block seating order. Each cell lists the three bowlers on that lane pair in playing order.
+
+| Block | Pair 1 | Pair 2 | Pair 3 | Pair 4 | Pair 5 | Pair 6 | Pair 7 | Pair 8 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 1 2 3 | 4 5 6 | 7 8 9 | 10 11 12 | 13 14 15 | 16 17 18 | 19 20 21 | 22 23 24 |
+| 2 | 12 1 19 | 24 9 17 | 11 18 14 | 20 13 16 | 2 22 10 | 3 6 7 | 5 15 23 | 8 21 4 |
+| 3 | 18 4 13 | 17 10 8 | 23 16 1 | 15 7 22 | 21 3 5 | 9 12 2 | 14 24 20 | 6 19 11 |
+| 4 | 8 22 14 | 18 15 3 | 2 23 13 | 19 5 17 | 12 6 20 | 4 11 24 | 9 10 16 | 21 7 1 |
+| 5 | 17 20 4 | 13 12 7 | 6 24 15 | 3 19 9 | 11 8 23 | 10 14 21 | 1 18 22 | 16 2 5 |
+| 6 | 5 9 11 | 23 21 18 | 20 3 10 | 14 1 6 | 24 16 8 | 22 13 19 | 7 4 2 | 15 17 12 |
+| 7 | 23 10 6 | 22 16 11 | 4 19 15 | 2 21 24 | 7 17 14 | 1 5 13 | 3 8 12 | 18 9 20 |
+| 8 | 16 15 21 | 19 14 2 | 5 12 22 | 8 6 18 | 9 1 4 | 20 23 7 | 17 11 3 | 13 24 10 |
+| 9 | 24 7 5 | 11 20 1 | 21 22 17 | 12 4 23 | 10 18 19 | 15 2 8 | 6 13 9 | 14 3 16 |
+
+Each bowler meets 18 distinct opponents, visits seven lane pairs once and one twice, and plays each of the three positions exactly three times. The draw attains the lower bounds on all ten score fields.
+
+### Eleven-block draw for 30 bowlers
+
+Number bowlers 1–30 in first-block seating order. Each cell lists the three bowlers on that lane pair in playing order.
+
+| Block | Pair 1 | Pair 2 | Pair 3 | Pair 4 | Pair 5 | Pair 6 | Pair 7 | Pair 8 | Pair 9 | Pair 10 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 1 2 3 | 4 5 6 | 7 8 9 | 10 11 12 | 13 14 15 | 16 17 18 | 19 20 21 | 22 23 24 | 25 26 27 | 28 29 30 |
+| 2 | 9 22 11 | 2 27 13 | 17 10 29 | 14 4 25 | 24 18 19 | 15 21 28 | 5 7 26 | 12 30 8 | 3 16 20 | 23 6 1 |
+| 3 | 29 13 16 | 20 24 14 | 27 15 23 | 11 19 5 | 21 1 17 | 30 3 7 | 8 28 22 | 6 25 10 | 18 9 4 | 26 12 2 |
+| 4 | 6 27 18 | 26 15 11 | 12 21 3 | 23 28 16 | 10 30 24 | 8 13 5 | 2 25 9 | 22 20 4 | 19 1 29 | 14 17 7 |
+| 5 | 25 5 21 | 7 29 23 | 24 6 28 | 18 8 2 | 16 22 26 | 3 9 19 | 15 4 10 | 27 14 1 | 17 12 20 | 13 11 30 |
+| 6 | 9 24 15 | 1 10 8 | 11 16 25 | 29 3 22 | 4 7 27 | 20 26 6 | 30 2 14 | 28 19 17 | 21 23 13 | 5 18 12 |
+| 7 | 7 18 10 | 3 28 14 | 13 19 4 | 1 26 24 | 11 20 2 | 23 17 25 | 12 29 6 | 21 9 27 | 30 22 5 | 16 8 15 |
+| 8 | 26 4 28 | 19 25 7 | 22 2 21 | 15 30 17 | 6 3 13 | 27 24 12 | 5 16 1 | 29 11 18 | 8 14 23 | 9 10 20 |
+| 9 | 14 12 19 | 17 6 22 | 25 1 30 | 20 27 8 | 28 5 9 | 2 15 29 | 18 23 3 | 10 13 26 | 24 7 11 | 4 21 16 |
+| 10 | 26 8 17 | 21 30 18 | 5 29 20 | 1 9 13 | 12 23 4 | 22 10 14 | 27 11 28 | 2 7 16 | 6 15 19 | 24 3 25 |
+| 11 | 30 20 23 | 16 12 9 | 14 18 26 | 7 21 6 | 8 25 29 | 4 1 11 | 17 13 24 | 15 5 3 | 10 28 2 | 19 22 27 |
+
+Each bowler meets 22 distinct opponents, visits nine lane pairs once and one twice, and plays each position three or four times. The draw attains the lower bounds on all ten score fields.
+
+The [1 December draw tables](qualifying-draws-2026-12-01.md) give playing orders for 14 more cases between 20 and 40 bowlers. All reach the bounds on meetings and ordered follows, and 9 reach all ten scoring bounds.
+
 ### Best achievable mixing (max meetings / max ordered follows per couple)
 
 | M×K | B=1 | B=2 | B=3 | B=4 | B=5 | B=6 | B=7 | B=8 | B=9 | B=10 | B=11 | B=12 |
@@ -264,21 +321,21 @@ counting, social golfer, z3). All entries are lane-pair balanced.
 | 4×3 | 1/1 R | 1/1 r | 1/1 D | 1/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 3/2 D |
 | 5×3 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D |
 | 6×3 | 1/1 R | 1/1 r | 1/1 R | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D |
-| 7×3 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 2/1 D? | 1/1 D | 1/1 D | 2/1 D | 2/1 D |
-| 8×3 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 2/1 D? | 1/1 D | 1/1 D | 2/1 D |
+| 7×3 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 1/1 D | 1/1 D | 1/1 D | 2/1 D | 2/1 D |
+| 8×3 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 2/1 D |
 | 9×3 | 1/1 R | 1/1 r | 1/1 r | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D |
-| 10×3 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 1/1 D | 1/1 D | 1/1 D | 2/1 D? | 2/1 D? | 2/1 D? | 2/1 D? |
+| 10×3 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D |
 | 3×4 | 1/1 R | 2/1 r | 3/1 r | 2/1 D | 2/1 D | 2/1 D | 3/1 D | 3/1 D | 3/1 D | 3/2 D? | 4/1 D | 4/2 D |
 | 4×4 | 1/1 R | 2/1 r | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 3/1 D | 3/1 D |
-| 5×4 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 3/1 D? | 3/1 D? |
-| 6×4 | 1/1 R | 1/1 r | 1/1 R | 1/1 D | 1/1 D | 2/1 D | 2/1 D? | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 3/1 D? |
+| 5×4 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 3/1 D? |
+| 6×4 | 1/1 R | 1/1 r | 1/1 R | 1/1 D | 1/1 D | 2/1 D | 2/1 D? | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D |
 | 7×4 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 1/1 D | 1/1 D | 2/1 D | 2/1 D | 2/1 D |
 | 8×4 | 1/1 R | 1/1 r | 1/1 r | 1/1 R | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 2/1 D? | 2/1 D | 2/1 D |
 | 9×4 | 1/1 R | 1/1 r | 1/1 r | 1/1 R | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 2/1 D? | 2/1 D? | 2/1 D |
-| 10×4 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 1/1 D | 1/1 D | 2/1 D? | 2/1 D? | 2/1 D? | 2/1 D? | 1/1 D |
+| 10×4 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 2/1 D? | 2/1 D? | 1/1 D |
 | 3×5 | 1/1 R | 2/1 r | 3/1 r | 3/1 D | 2/1 R | 2/1 D | 3/1 D | 3/1 D | 3/1 D | 4/1 D? | 4/1 D | 4/1 D |
-| 4×5 | 1/1 R | 2/1 r | 2/1 r | 2/1 r | 2/1 D | 2/1 D | 3/1 D? | 3/1 D? | 3/1 D? | 3/1 D | 3/1 D | 4/1 D? |
-| 5×5 | 1/1 R | 2/1 r | 2/1 r | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 3/1 D? | 3/1 D? | 3/1 D? | 3/1 D? |
+| 4×5 | 1/1 R | 2/1 r | 2/1 r | 2/1 r | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 3/1 D? | 3/1 D | 3/1 D | 3/1 D |
+| 5×5 | 1/1 R | 2/1 r | 2/1 r | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D |
 | 6×5 | 1/1 R | 1/1 r | 1/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D? | 2/1 D | 2/1 D | 2/1 D | 3/1 D? | 3/1 D? |
 | 7×5 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 2/1 D? | 2/1 D | 2/1 D | 2/1 D | 2/1 D |
 | 8×5 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 R | 1/1 D | 1/1 D | 1/1 D | 2/1 D? | 2/1 D | 2/1 D | 2/1 D |
@@ -304,7 +361,7 @@ counting, social golfer, z3). All entries are lane-pair balanced.
 | 7×3 | 1 | 7 | 10 | 10 / 10 |
 | 8×3 | 1 | 4 | 11 | 11 / 11 |
 | 9×3 | 1 | 3 | 12 | 13 / 13 |
-| 10×3 | 1 | 5 | 8 | 14 / 14 |
+| 10×3 | 1 | 5 | 12 | 14 / 14 |
 | 3×4 | 1 | 1 | 1 | 1 / 1 |
 | 4×4 | 1 | 1 | 1 | 5 / 5 |
 | 5×4 | 1 | 5 | 5 | 5 / 5 |
@@ -441,13 +498,7 @@ Mixing tuple = (max meet, max follow, repeats, follow repeats, max unordered fol
 - 4×3 B=12: balanced [3, 2, 78, 14, 3, 78, -2] vs unconstrained [3, 2, 78, 13, 3, 78, -2]
 - 5×3 B=6: balanced [2, 1, 1, 0, 2, 1, 0] vs unconstrained [1, 1, 0, 0, 1, 0, 0]
 - 5×3 B=7: balanced [2, 1, 5, 0, 2, 5, 0] vs unconstrained [1, 1, 0, 0, 1, 0, -1]
-- 7×3 B=8: balanced [2, 1, 1, 0, 2, 1, 0] vs unconstrained [1, 1, 0, 0, 1, 0, 0]
 - 7×3 B=12: balanced [2, 1, 43, 0, 2, 43, 0] vs unconstrained [2, 1, 42, 0, 2, 42, -1]
-- 8×3 B=9: balanced [2, 1, 1, 0, 2, 1, 0] vs unconstrained [1, 1, 0, 0, 1, 0, 0]
-- 10×3 B=9: balanced [2, 1, 2, 0, 2, 2, 0] vs unconstrained [1, 1, 0, 0, 1, 0, 0]
-- 10×3 B=10: balanced [2, 1, 11, 0, 2, 11, 0] vs unconstrained [1, 1, 0, 0, 1, 0, 0]
-- 10×3 B=11: balanced [2, 1, 2, 0, 2, 2, 0] vs unconstrained [1, 1, 0, 0, 1, 0, 0]
-- 10×3 B=12: balanced [2, 1, 4, 0, 2, 4, 0] vs unconstrained [1, 1, 0, 0, 1, 0, 0]
 - 3×4 B=2: balanced [2, 1, 6, 0, 1, 0, 0] vs unconstrained [2, 1, 3, 0, 1, 0, 0]
 - 3×4 B=3: balanced [3, 1, 12, 0, 1, 0, 0] vs unconstrained [2, 1, 9, 0, 1, 0, 0]
 - 3×4 B=4: balanced [2, 1, 24, 0, 2, 2, 0] vs unconstrained [2, 1, 18, 0, 2, 2, 0]
@@ -469,14 +520,14 @@ Mixing tuple = (max meet, max follow, repeats, follow repeats, max unordered fol
 - 5×4 B=8: balanced [2, 1, 52, 0, 2, 2, 0] vs unconstrained [2, 1, 50, 0, 2, 2, -1]
 - 5×4 B=9: balanced [2, 1, 83, 0, 2, 10, 0] vs unconstrained [2, 1, 80, 0, 2, 8, -1]
 - 5×4 B=10: balanced [2, 1, 110, 0, 2, 33, -1] vs unconstrained [2, 1, 110, 0, 2, 17, -1]
-- 5×4 B=11: balanced [3, 1, 140, 0, 2, 33, -1] vs unconstrained [2, 1, 140, 0, 2, 32, -1]
+- 5×4 B=11: balanced [2, 1, 140, 0, 2, 37, -1] vs unconstrained [2, 1, 140, 0, 2, 32, -1]
 - 6×4 B=6: balanced [2, 1, 17, 0, 1, 0, 0] vs unconstrained [2, 1, 1, 0, 1, 0, 0]
 - 6×4 B=7: balanced [2, 1, 19, 0, 1, 0, 0] vs unconstrained [2, 1, 8, 0, 1, 0, 0]
 - 6×4 B=8: balanced [2, 1, 34, 0, 1, 0, 0] vs unconstrained [2, 1, 24, 0, 1, 0, 0]
 - 6×4 B=9: balanced [2, 1, 57, 0, 1, 0, 0] vs unconstrained [2, 1, 49, 0, 1, 0, 0]
 - 6×4 B=10: balanced [2, 1, 91, 0, 2, 4, 0] vs unconstrained [2, 1, 84, 0, 2, 3, -1]
 - 6×4 B=11: balanced [2, 1, 126, 0, 2, 17, 0] vs unconstrained [2, 1, 120, 0, 2, 13, -1]
-- 6×4 B=12: balanced [3, 1, 156, 0, 2, 36, -1] vs unconstrained [2, 1, 156, 0, 2, 26, -1]
+- 6×4 B=12: balanced [2, 1, 160, 0, 2, 25, 0] vs unconstrained [2, 1, 156, 0, 2, 26, -1]
 - 7×4 B=10: balanced [2, 1, 59, 0, 2, 2, 0] vs unconstrained [2, 1, 50, 0, 1, 0, 0]
 - 7×4 B=11: balanced [2, 1, 91, 0, 2, 3, 0] vs unconstrained [2, 1, 84, 0, 1, 0, -1]
 - 7×4 B=12: balanced [2, 1, 134, 0, 2, 11, 0] vs unconstrained [2, 1, 126, 0, 2, 5, -1]
@@ -486,8 +537,6 @@ Mixing tuple = (max meet, max follow, repeats, follow repeats, max unordered fol
 - 9×4 B=10: balanced [2, 1, 41, 0, 1, 0, 0] vs unconstrained [2, 1, 9, 0, 1, 0, 0]
 - 9×4 B=11: balanced [2, 1, 47, 0, 1, 0, 0] vs unconstrained [2, 1, 23, 0, 1, 0, 0]
 - 9×4 B=12: balanced [2, 1, 59, 0, 1, 0, 0] vs unconstrained [2, 1, 46, 0, 1, 0, 0]
-- 10×4 B=8: balanced [2, 1, 7, 0, 1, 0, 0] vs unconstrained [1, 1, 0, 0, 1, 0, 0]
-- 10×4 B=9: balanced [2, 1, 32, 0, 1, 0, 0] vs unconstrained [1, 1, 0, 0, 1, 0, 0]
 - 10×4 B=10: balanced [2, 1, 56, 0, 1, 0, 0] vs unconstrained [2, 1, 1, 0, 1, 0, 0]
 - 10×4 B=11: balanced [2, 1, 56, 0, 1, 0, 0] vs unconstrained [2, 1, 9, 0, 1, 0, 0]
 - 3×5 B=2: balanced [2, 1, 12, 0, 1, 0, 0] vs unconstrained [2, 1, 6, 0, 1, 0, 0]
@@ -500,10 +549,9 @@ Mixing tuple = (max meet, max follow, repeats, follow repeats, max unordered fol
 - 4×5 B=4: balanced [2, 1, 48, 0, 1, 0, 0] vs unconstrained [2, 1, 24, 0, 1, 0, 0]
 - 4×5 B=5: balanced [2, 1, 60, 0, 1, 0, 0] vs unconstrained [2, 1, 40, 0, 1, 0, 0]
 - 4×5 B=6: balanced [2, 1, 80, 0, 1, 0, 0] vs unconstrained [2, 1, 60, 0, 1, 0, 0]
-- 4×5 B=7: balanced [3, 1, 95, 0, 1, 0, 0] vs unconstrained [2, 1, 91, 0, 1, 0, 0]
-- 4×5 B=8: balanced [3, 1, 131, 0, 1, 0, 0] vs unconstrained [3, 1, 130, 0, 1, 0, -1]
+- 4×5 B=7: balanced [2, 1, 120, 0, 1, 0, 0] vs unconstrained [2, 1, 91, 0, 1, 0, 0]
 - 4×5 B=9: balanced [3, 1, 170, 0, 2, 3, -1] vs unconstrained [3, 1, 170, 0, 2, 1, -1]
-- 4×5 B=12: balanced [4, 1, 290, 0, 2, 50, -1] vs unconstrained [3, 1, 290, 0, 2, 50, -1]
+- 4×5 B=12: balanced [3, 1, 294, 0, 2, 54, 0] vs unconstrained [3, 1, 290, 0, 2, 50, -1]
 - 5×5 B=2: balanced [2, 1, 5, 0, 1, 0, 0] vs unconstrained [1, 1, 0, 0, 1, 0, 0]
 - 5×5 B=3: balanced [2, 1, 15, 0, 1, 0, 0] vs unconstrained [1, 1, 0, 0, 1, 0, 0]
 - 5×5 B=4: balanced [2, 1, 30, 0, 1, 0, 0] vs unconstrained [1, 1, 0, 0, 1, 0, 0]
@@ -511,8 +559,6 @@ Mixing tuple = (max meet, max follow, repeats, follow repeats, max unordered fol
 - 5×5 B=6: balanced [2, 1, 52, 0, 1, 0, 0] vs unconstrained [1, 1, 0, 0, 1, 0, -1]
 - 5×5 B=7: balanced [2, 1, 73, 0, 1, 0, 0] vs unconstrained [2, 1, 50, 0, 1, 0, -1]
 - 5×5 B=8: balanced [2, 1, 111, 0, 1, 0, 0] vs unconstrained [2, 1, 101, 0, 1, 0, 0]
-- 5×5 B=9: balanced [3, 1, 151, 0, 1, 0, 0] vs unconstrained [2, 1, 151, 0, 1, 0, 0]
-- 5×5 B=10: balanced [3, 1, 203, 0, 1, 0, 0] vs unconstrained [3, 1, 201, 0, 1, 0, 0]
 - 6×5 B=4: balanced [2, 1, 6, 0, 1, 0, 0] vs unconstrained [1, 1, 0, 0, 1, 0, 0]
 - 6×5 B=5: balanced [2, 1, 22, 0, 1, 0, 0] vs unconstrained [1, 1, 0, 0, 1, 0, 0]
 - 6×5 B=6: balanced [2, 1, 41, 0, 1, 0, 0] vs unconstrained [2, 1, 6, 0, 1, 0, 0]
@@ -543,33 +589,16 @@ Mixing tuple = (max meet, max follow, repeats, follow repeats, max unordered fol
 
 Tuple = (pair_spread, max_meet, max_follow, repeats, follow_repeats, max_ufollow, ufollow_repeats, -min_meet); bound = simple counting bound, or z3 where run.
 
-- 7×3 B=8: best [1, 2, 1, 1, 0, 2, 1, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
-- 8×3 B=9: best [1, 2, 1, 1, 0, 2, 1, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
-- 10×3 B=9: best [1, 2, 1, 2, 0, 2, 2, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
-- 10×3 B=10: best [0, 2, 1, 11, 0, 2, 11, 0] vs bound [0, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
-- 10×3 B=11: best [1, 2, 1, 2, 0, 2, 2, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
-- 10×3 B=12: best [1, 2, 1, 4, 0, 2, 4, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
 - 3×4 B=10: best [1, 3, 2, 114, 5, 3, 55, -2] vs bound [1, 3, 1, 114, 0, 2, 54, -2] (first gap: max_follow)
-- 5×4 B=11: best [1, 3, 1, 140, 0, 2, 33, -1] vs bound [1, 2, 1, 140, 0, 2, 30, -1] (first gap: max_meet)
 - 5×4 B=12: best [1, 3, 1, 170, 0, 2, 50, -1] vs bound [1, 2, 1, 170, 0, 2, 50, -1] (first gap: max_meet)
 - 6×4 B=7: best [1, 2, 1, 19, 0, 1, 0, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
-- 6×4 B=12: best [0, 3, 1, 156, 0, 2, 36, -1] vs bound [0, 2, 1, 156, 0, 2, 12, -1] (first gap: max_meet)
 - 8×4 B=10: best [1, 2, 1, 49, 0, 1, 0, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
 - 9×4 B=10: best [1, 2, 1, 41, 0, 1, 0, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
 - 9×4 B=11: best [1, 2, 1, 47, 0, 1, 0, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
-- 10×4 B=8: best [1, 2, 1, 7, 0, 1, 0, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
-- 10×4 B=9: best [1, 2, 1, 32, 0, 1, 0, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
 - 10×4 B=10: best [0, 2, 1, 56, 0, 1, 0, 0] vs bound [0, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
 - 10×4 B=11: best [1, 2, 1, 56, 0, 1, 0, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
 - 3×5 B=10: best [1, 4, 1, 195, 0, 2, 45, -2] vs bound [1, 3, 1, 195, 0, 2, 45, -2] (first gap: max_meet)
-- 4×5 B=7: best [1, 3, 1, 95, 0, 1, 0, 0] vs bound [1, 2, 1, 90, 0, 1, 0, -1] (first gap: max_meet)
-- 4×5 B=8: best [0, 3, 1, 131, 0, 1, 0, 0] vs bound [0, 2, 1, 130, 0, 1, 0, -1] (first gap: max_meet)
 - 4×5 B=9: best [1, 3, 1, 170, 0, 2, 3, -1] vs bound [1, 2, 1, 170, 0, 1, 0, -1] (first gap: max_meet)
-- 4×5 B=12: best [0, 4, 1, 290, 0, 2, 50, -1] vs bound [0, 3, 1, 290, 0, 2, 50, -2] (first gap: max_meet)
-- 5×5 B=9: best [1, 3, 1, 151, 0, 1, 0, 0] vs bound [1, 2, 1, 150, 0, 1, 0, -1] (first gap: max_meet)
-- 5×5 B=10: best [0, 3, 1, 203, 0, 1, 0, 0] vs bound [0, 2, 1, 200, 0, 1, 0, -1] (first gap: max_meet)
-- 5×5 B=11: best [1, 3, 1, 250, 0, 2, 3, -1] vs bound [1, 2, 1, 250, 0, 1, 0, -1] (first gap: max_meet)
-- 5×5 B=12: best [1, 3, 1, 300, 0, 2, 9, -1] vs bound [1, 2, 1, 300, 0, 1, 0, -2] (first gap: max_meet)
 - 6×5 B=7: best [1, 2, 1, 51, 0, 1, 0, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
 - 6×5 B=11: best [1, 3, 1, 228, 0, 1, 0, 0] vs bound [1, 2, 1, 225, 0, 1, 0, -1] (first gap: max_meet)
 - 6×5 B=12: best [0, 3, 1, 289, 0, 1, 0, 0] vs bound [0, 2, 1, 285, 0, 1, 0, -1] (first gap: max_meet)
