@@ -25,8 +25,8 @@
 | 7×4 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 1/1 D | 1/1 D | 2/1 D | 2/1 D | 2/1 D |
 | 8×4 | 1/1 R | 1/1 r | 1/1 r | 1/1 R | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 2/1 D? | 2/1 D | 2/1 D |
 | 9×4 | 1/1 R | 1/1 r | 1/1 r | 1/1 R | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 2/1 D? | 2/1 D? | 2/1 D |
-| 10×4 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 2/1 D? | 2/1 D? | 1/1 D |
-| 3×5 | 1/1 R | 2/1 r | 3/1 r | 3/1 D | 2/1 R | 2/1 D | 3/1 D | 3/1 D | 3/1 D | 4/1 D? | 4/1 D | 4/1 D |
+| 10×4 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 2/1 D? | 1/1 D |
+| 3×5 | 1/1 R | 2/1 r | 3/1 r | 3/1 D | 2/1 R | 2/1 D | 3/1 D | 3/1 D | 3/1 D | 4/1 D | 4/1 D | 4/1 D |
 | 4×5 | 1/1 R | 2/1 r | 2/1 r | 2/1 r | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 3/1 D? | 3/1 D | 3/1 D | 3/1 D |
 | 5×5 | 1/1 R | 2/1 r | 2/1 r | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D |
 | 6×5 | 1/1 R | 1/1 r | 1/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D? | 2/1 D | 2/1 D | 2/1 D | 3/1 D? | 3/1 D? |
@@ -230,8 +230,7 @@ Mixing tuple = (max meet, max follow, repeats, follow repeats, max unordered fol
 - 9×4 B=10: balanced [2, 1, 41, 0, 1, 0, 0] vs unconstrained [2, 1, 9, 0, 1, 0, 0]
 - 9×4 B=11: balanced [2, 1, 47, 0, 1, 0, 0] vs unconstrained [2, 1, 23, 0, 1, 0, 0]
 - 9×4 B=12: balanced [2, 1, 59, 0, 1, 0, 0] vs unconstrained [2, 1, 46, 0, 1, 0, 0]
-- 10×4 B=10: balanced [2, 1, 56, 0, 1, 0, 0] vs unconstrained [2, 1, 1, 0, 1, 0, 0]
-- 10×4 B=11: balanced [2, 1, 56, 0, 1, 0, 0] vs unconstrained [2, 1, 9, 0, 1, 0, 0]
+- 10×4 B=11: balanced [2, 1, 10, 0, 1, 0, 0] vs unconstrained [2, 1, 9, 0, 1, 0, 0]
 - 3×5 B=2: balanced [2, 1, 12, 0, 1, 0, 0] vs unconstrained [2, 1, 6, 0, 1, 0, 0]
 - 3×5 B=3: balanced [3, 1, 24, 0, 1, 0, 0] vs unconstrained [2, 1, 18, 0, 1, 0, 0]
 - 3×5 B=4: balanced [3, 1, 34, 0, 1, 0, 0] vs unconstrained [2, 1, 36, 0, 1, 0, 0]
@@ -288,9 +287,7 @@ Tuple = (pair_spread, max_meet, max_follow, repeats, follow_repeats, max_ufollow
 - 8×4 B=10: best [1, 2, 1, 49, 0, 1, 0, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
 - 9×4 B=10: best [1, 2, 1, 41, 0, 1, 0, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
 - 9×4 B=11: best [1, 2, 1, 47, 0, 1, 0, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
-- 10×4 B=10: best [0, 2, 1, 56, 0, 1, 0, 0] vs bound [0, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
-- 10×4 B=11: best [1, 2, 1, 56, 0, 1, 0, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
-- 3×5 B=10: best [1, 4, 1, 195, 0, 2, 45, -2] vs bound [1, 3, 1, 195, 0, 2, 45, -2] (first gap: max_meet)
+- 10×4 B=11: best [1, 2, 1, 10, 0, 1, 0, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
 - 4×5 B=9: best [1, 3, 1, 170, 0, 2, 3, -1] vs bound [1, 2, 1, 170, 0, 1, 0, -1] (first gap: max_meet)
 - 6×5 B=7: best [1, 2, 1, 51, 0, 1, 0, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
 - 6×5 B=11: best [1, 3, 1, 228, 0, 1, 0, 0] vs bound [1, 2, 1, 225, 0, 1, 0, -1] (first gap: max_meet)

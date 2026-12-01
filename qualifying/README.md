@@ -99,6 +99,13 @@ B > M the block-level balance leaves at most one extra game on a pair.
   maxima come from Miller, Valkov & Abel, *Combinatorial solutions to the Social
   Golfer Problem…*, [arXiv:2507.23376](https://arxiv.org/abs/2507.23376),
   Tables B4–B7 (Warwick Harvey's results page is the older source).
+* **15 bowlers on three lane pairs for ten blocks require four meetings.**
+  Record each bowler's lane pair in each block as a ten-letter word over three
+  symbols. If every couple met at most three times, any two words would differ
+  in at least seven places. The largest such set has 14 words. A draw needs
+  15, so some couple meets at least four times, even with unrestricted lane
+  visits. The library draw attains four with balanced visits and no repeated
+  ordered follow. [Letourneau and Houghten, *Optimal Ternary (10, 7) Error-Correcting Codes* (2002)](https://brocku.ca/mathematics-science/computer-science/wp-content/uploads/sites/109/cs0210.pdf)
 * Following (K ≥ 3): each bowler follows B bowlers out of MK−1, so
   `max_follow` ≥ ⌈B/(MK−1)⌉.
 * Pair, side and position spreads: 0 if the average is a whole number, else 1.
@@ -305,6 +312,49 @@ Each bowler meets 22 distinct opponents, visits nine lane pairs once and one twi
 
 The [1 December draw tables](qualifying-draws-2026-12-01.md) give playing orders for 14 more cases between 20 and 40 bowlers. All reach the bounds on meetings and ordered follows, and 9 reach all ten scoring bounds.
 
+### Ten-block draw for 40 bowlers
+
+Every bowler visits all ten lane pairs once, meets 30 distinct opponents, starts five times on each side, and plays each position two or three times. This draw reaches all ten scoring bounds. The groups come from Leonard Soicher’s ten-by-ten array. Each row gives one block and each column one lane pair. Each bowler occurs once per row and column, and any two share at most one cell. [Soicher’s original SOMA(4,10)](https://webspace.maths.qmul.ac.uk/l.h.soicher/soma/#SOMA(4,10))
+
+Number the bowlers by their seats in the first block. Each cell lists playing order.
+
+| Block | Pair 1 | Pair 2 | Pair 3 | Pair 4 | Pair 5 | Pair 6 | Pair 7 | Pair 8 | Pair 9 | Pair 10 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 1 2 3 4 | 5 6 7 8 | 9 10 11 12 | 13 14 15 16 | 17 18 19 20 | 21 22 23 24 | 25 26 27 28 | 29 30 31 32 | 33 34 35 36 | 37 38 39 40 |
+| 2 | 30 39 28 33 | 20 29 40 35 | 14 19 6 21 | 10 25 34 37 | 24 1 16 9 | 18 3 26 5 | 38 11 8 23 | 36 7 2 27 | 22 13 12 31 | 4 15 32 17 |
+| 3 | 31 24 25 38 | 15 28 36 22 | 32 33 5 13 | 8 9 21 26 | 39 27 4 10 | 11 37 29 1 | 6 35 18 2 | 23 17 14 34 | 19 40 30 7 | 12 16 20 3 |
+| 4 | 26 32 22 19 | 27 31 17 11 | 16 36 38 30 | 28 12 24 6 | 2 8 37 14 | 7 20 10 15 | 34 4 13 29 | 40 21 33 18 | 3 23 9 39 | 35 5 1 25 |
+| 5 | 15 37 23 35 | 26 2 12 38 | 34 7 31 3 | 22 1 17 30 | 25 11 21 36 | 4 40 9 14 | 19 10 5 16 | 13 24 20 39 | 18 32 8 28 | 6 33 29 27 |
+| 6 | 36 18 14 12 | 16 23 33 4 | 2 25 40 17 | 35 19 39 31 | 3 22 38 29 | 27 34 30 8 | 32 20 37 9 | 1 6 10 26 | 24 15 11 5 | 7 13 28 21 |
+| 7 | 11 16 6 34 | 9 30 18 25 | 23 28 1 20 | 40 3 27 32 | 31 26 15 33 | 17 38 35 13 | 14 39 7 22 | 5 12 4 37 | 21 29 2 10 | 8 36 24 19 |
+| 8 | 10 8 13 40 | 39 21 34 1 | 37 27 22 18 | 29 5 36 23 | 12 35 32 7 | 28 31 16 2 | 33 17 3 24 | 38 9 19 15 | 20 4 25 6 | 30 14 26 11 |
+| 9 | 5 27 20 21 | 32 24 14 10 | 15 29 8 39 | 7 4 18 38 | 6 13 30 23 | 19 12 25 33 | 1 40 31 36 | 11 3 35 28 | 26 16 37 17 | 34 2 9 22 |
+| 10 | 29 7 17 9 | 13 19 3 37 | 24 26 4 35 | 2 11 33 20 | 40 34 28 5 | 39 32 36 6 | 12 15 21 30 | 16 25 22 8 | 27 1 38 14 | 10 31 23 18 |
+
+### Eleven-block draw for 40 bowlers
+
+The first ten blocks use the same groups and lane assignments as the ten-block draw, with playing positions chosen for the longer event. The eleventh block has ten repeated meetings, one per foursome. Twenty bowlers meet 32 distinct opponents and the other twenty meet 33. Everyone visits nine lane pairs once and one twice, starts on each side five or six times, and plays each position two or three times. Nobody follows the same opponent twice in either direction.
+
+Number bowlers by their seats in block 1 of this table. Each cell lists playing order.
+
+| Block | Pair 1 | Pair 2 | Pair 3 | Pair 4 | Pair 5 | Pair 6 | Pair 7 | Pair 8 | Pair 9 | Pair 10 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 1 2 3 4 | 5 6 7 8 | 9 10 11 12 | 13 14 15 16 | 17 18 19 20 | 21 22 23 24 | 25 26 27 28 | 29 30 31 32 | 33 34 35 36 | 37 38 39 40 |
+| 2 | 30 35 26 40 | 33 18 31 39 | 13 7 22 20 | 10 37 36 28 | 9 16 24 3 | 17 5 1 25 | 38 23 6 11 | 34 4 8 27 | 29 21 12 15 | 2 19 14 32 |
+| 3 | 38 24 29 28 | 26 34 21 14 | 32 35 5 15 | 22 6 25 9 | 40 10 27 2 | 37 31 3 11 | 33 17 4 7 | 23 13 36 19 | 30 39 20 8 | 18 16 12 1 |
+| 4 | 21 32 20 25 | 19 29 11 27 | 34 30 38 16 | 7 26 12 24 | 6 37 4 13 | 18 10 8 14 | 2 36 15 31 | 35 17 22 39 | 23 40 1 9 | 5 28 33 3 |
+| 5 | 37 23 33 14 | 38 12 25 4 | 1 8 29 36 | 19 30 21 3 | 22 28 34 11 | 39 13 2 9 | 20 16 10 5 | 40 15 24 18 | 6 17 26 32 | 7 27 35 31 |
+| 6 | 13 34 17 12 | 35 23 16 2 | 39 4 28 19 | 20 33 29 40 | 31 1 38 21 | 6 27 30 36 | 32 9 37 18 | 25 3 10 7 | 5 11 14 24 | 22 8 15 26 |
+| 7 | 36 11 16 7 | 28 9 17 30 | 18 3 23 26 | 27 32 39 1 | 25 14 35 29 | 19 15 33 38 | 40 8 21 13 | 2 12 37 5 | 31 22 10 4 | 20 24 34 6 |
+| 8 | 39 15 6 10 | 36 3 40 22 | 27 21 37 17 | 31 5 23 34 | 8 12 32 33 | 26 4 16 29 | 24 1 19 35 | 14 9 20 38 | 28 2 7 18 | 11 25 13 30 |
+| 9 | 27 5 18 22 | 24 32 13 10 | 14 31 40 6 | 8 2 38 17 | 15 7 30 23 | 12 20 28 35 | 3 39 34 29 | 11 1 26 33 | 16 25 19 37 | 4 36 9 21 |
+| 10 | 8 31 9 19 | 15 20 1 37 | 24 25 2 33 | 4 11 18 35 | 36 39 5 26 | 32 40 7 34 | 12 14 22 30 | 16 28 6 21 | 3 27 13 38 | 10 29 17 23 |
+| 11 | 3 35 8 6 | 12 20 27 23 | 11 21 39 2 | 15 18 25 34 | 4 19 40 5 | 7 29 9 37 | 28 26 31 13 | 14 24 36 17 | 16 38 32 22 | 1 33 30 10 |
+
+Ten repeats is optimal for this opening. After the first ten blocks, every possible foursome contains at least one pair that has already met, and the last block needs ten foursomes. A repeat-free eleven-block draw would need to change at least three of the ten original blocks. For each of the 45 ways to retain eight, enumerating all partitions into previously unmet foursomes yields no three partitions that can coexist without a repeat. [Extension checker](check_soma40.py)
+
+A separate search ruled out deleting one block from the published twelve-block qualifying groups, even with arbitrary lane reassignment. It also ruled out all eleven-block subsets of the 176 archived thirteen-block schedules from PG(3,3). For each subset, the checker enumerates every choice of one foursome per block that puts all 40 bowlers on one lane pair over the season. It then asks whether ten such choices can use every foursome exactly once. A simultaneous rotation reduces the 13,728 geometry cases to 3,168 representatives. The unrestricted eleven-block problem remains open. [Lane checker](check_lanes40.py)
+
 ### Best achievable mixing (max meetings / max ordered follows per couple)
 
 | M×K | B=1 | B=2 | B=3 | B=4 | B=5 | B=6 | B=7 | B=8 | B=9 | B=10 | B=11 | B=12 |
@@ -332,8 +382,8 @@ The [1 December draw tables](qualifying-draws-2026-12-01.md) give playing orders
 | 7×4 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 1/1 D | 1/1 D | 2/1 D | 2/1 D | 2/1 D |
 | 8×4 | 1/1 R | 1/1 r | 1/1 r | 1/1 R | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 2/1 D? | 2/1 D | 2/1 D |
 | 9×4 | 1/1 R | 1/1 r | 1/1 r | 1/1 R | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 2/1 D? | 2/1 D? | 2/1 D |
-| 10×4 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 2/1 D? | 2/1 D? | 1/1 D |
-| 3×5 | 1/1 R | 2/1 r | 3/1 r | 3/1 D | 2/1 R | 2/1 D | 3/1 D | 3/1 D | 3/1 D | 4/1 D? | 4/1 D | 4/1 D |
+| 10×4 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 2/1 D? | 1/1 D |
+| 3×5 | 1/1 R | 2/1 r | 3/1 r | 3/1 D | 2/1 R | 2/1 D | 3/1 D | 3/1 D | 3/1 D | 4/1 D | 4/1 D | 4/1 D |
 | 4×5 | 1/1 R | 2/1 r | 2/1 r | 2/1 r | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 3/1 D? | 3/1 D | 3/1 D | 3/1 D |
 | 5×5 | 1/1 R | 2/1 r | 2/1 r | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D |
 | 6×5 | 1/1 R | 1/1 r | 1/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D? | 2/1 D | 2/1 D | 2/1 D | 3/1 D? | 3/1 D? |
@@ -537,8 +587,7 @@ Mixing tuple = (max meet, max follow, repeats, follow repeats, max unordered fol
 - 9×4 B=10: balanced [2, 1, 41, 0, 1, 0, 0] vs unconstrained [2, 1, 9, 0, 1, 0, 0]
 - 9×4 B=11: balanced [2, 1, 47, 0, 1, 0, 0] vs unconstrained [2, 1, 23, 0, 1, 0, 0]
 - 9×4 B=12: balanced [2, 1, 59, 0, 1, 0, 0] vs unconstrained [2, 1, 46, 0, 1, 0, 0]
-- 10×4 B=10: balanced [2, 1, 56, 0, 1, 0, 0] vs unconstrained [2, 1, 1, 0, 1, 0, 0]
-- 10×4 B=11: balanced [2, 1, 56, 0, 1, 0, 0] vs unconstrained [2, 1, 9, 0, 1, 0, 0]
+- 10×4 B=11: balanced [2, 1, 10, 0, 1, 0, 0] vs unconstrained [2, 1, 9, 0, 1, 0, 0]
 - 3×5 B=2: balanced [2, 1, 12, 0, 1, 0, 0] vs unconstrained [2, 1, 6, 0, 1, 0, 0]
 - 3×5 B=3: balanced [3, 1, 24, 0, 1, 0, 0] vs unconstrained [2, 1, 18, 0, 1, 0, 0]
 - 3×5 B=4: balanced [3, 1, 34, 0, 1, 0, 0] vs unconstrained [2, 1, 36, 0, 1, 0, 0]
@@ -595,9 +644,7 @@ Tuple = (pair_spread, max_meet, max_follow, repeats, follow_repeats, max_ufollow
 - 8×4 B=10: best [1, 2, 1, 49, 0, 1, 0, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
 - 9×4 B=10: best [1, 2, 1, 41, 0, 1, 0, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
 - 9×4 B=11: best [1, 2, 1, 47, 0, 1, 0, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
-- 10×4 B=10: best [0, 2, 1, 56, 0, 1, 0, 0] vs bound [0, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
-- 10×4 B=11: best [1, 2, 1, 56, 0, 1, 0, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
-- 3×5 B=10: best [1, 4, 1, 195, 0, 2, 45, -2] vs bound [1, 3, 1, 195, 0, 2, 45, -2] (first gap: max_meet)
+- 10×4 B=11: best [1, 2, 1, 10, 0, 1, 0, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
 - 4×5 B=9: best [1, 3, 1, 170, 0, 2, 3, -1] vs bound [1, 2, 1, 170, 0, 1, 0, -1] (first gap: max_meet)
 - 6×5 B=7: best [1, 2, 1, 51, 0, 1, 0, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
 - 6×5 B=11: best [1, 3, 1, 228, 0, 1, 0, 0] vs bound [1, 2, 1, 225, 0, 1, 0, -1] (first gap: max_meet)

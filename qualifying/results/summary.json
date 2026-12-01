@@ -28754,9 +28754,9 @@
 "type": "draw",
 "score": {
 "pair_spread": 0,
-"max_meet": 2,
+"max_meet": 1,
 "max_follow": 1,
-"repeats": 56,
+"repeats": 0,
 "follow_repeats": 0,
 "max_ufollow": 1,
 "ufollow_repeats": 0,
@@ -28766,7 +28766,7 @@
 },
 "extra": {
 "min_meet": 0,
-"never_met": 236,
+"never_met": 180,
 "min_distinct_followed": 10,
 "min_distinct_followers": 10
 },
@@ -28782,9 +28782,9 @@
 0,
 1
 ],
-"proven_fields": 1,
-"optimal": false,
-"mixing_optimal": false,
+"proven_fields": 10,
+"optimal": true,
+"mixing_optimal": true,
 "sgp_rounds_known": 13,
 "sgp_rounds_max": 13,
 "rule": null,
@@ -28831,15 +28831,15 @@
 10
 ],
 "unconstrained_mixing": [
-2,
 1,
 1,
+0,
 0,
 1,
 0,
 0
 ],
-"balance_costs_mixing": true
+"balance_costs_mixing": false
 },
 {
 "id": "M10_K4_B11",
@@ -28856,7 +28856,7 @@
 "pair_spread": 1,
 "max_meet": 2,
 "max_follow": 1,
-"repeats": 56,
+"repeats": 10,
 "follow_repeats": 0,
 "max_ufollow": 1,
 "ufollow_repeats": 0,
@@ -28866,7 +28866,7 @@
 },
 "extra": {
 "min_meet": 0,
-"never_met": 176,
+"never_met": 130,
 "min_distinct_followed": 11,
 "min_distinct_followers": 11
 },
@@ -30034,8 +30034,8 @@
 "max_ufollow": 2,
 "ufollow_repeats": 45,
 "neg_min_meet": -2,
-"side_spread": 4,
-"pos_spread": 3
+"side_spread": 0,
+"pos_spread": 2
 },
 "extra": {
 "min_meet": 2,
@@ -30045,7 +30045,7 @@
 },
 "lower_bound": [
 1,
-3,
+4,
 1,
 195,
 0,
@@ -30055,9 +30055,9 @@
 0,
 0
 ],
-"proven_fields": 1,
+"proven_fields": 9,
 "optimal": false,
-"mixing_optimal": false,
+"mixing_optimal": true,
 "sgp_rounds_known": 1,
 "sgp_rounds_max": 1,
 "rule": null,

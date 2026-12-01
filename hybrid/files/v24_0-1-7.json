@@ -1,4 +1,4 @@
-{"players": 24, "lane_pairs": 8, "method": "4-RGDD of type 3^8: points Z_7 x 3 rows + 3 fixed, groups {(x,0),(x,1),(x,2)} and {inf0,inf1,inf2} form the 3-way week, one base 4-way class developed mod 7 (cyclic.py, base class from seed 7 of the convsearch.gen template); lane pairs by z3 with at most K bowlers off (lanes017k.py), positions by de Werra colouring (tools/positions.py). Exact lanes are impossible (a lane pair gets 3 + 4x visits, never 24), so at least 2 bowlers are off",
+{"players": 24, "lane_pairs": 8, "method": "4-RGDD of type 3^8: points Z_7 x 3 rows + 3 fixed, groups {(x,0),(x,1),(x,2)} and {inf0,inf1,inf2} form the 3-way week, one base 4-way class developed mod 7 (cyclic.py, base class from seed 7 of the convsearch.gen template); lane pairs by z3 with at most K bowlers off (lanes017k.py), positions by de Werra colouring (tools/positions.py). Exact lanes are impossible (a lane pair gets 3 + 4x visits, never 24), so at least one bowler is off",
  "weeks": [
   [[3,1,7,20],[24,17,2,14],[4,8,13,12],[16,22,11,5],[15,9,6,23],[19,18,21,10],null,null],
   [[17,6,12,22],[7,23,10,16],null,[8,3,24,18],[2,21,1,4],null,[13,5,14,9],[20,19,15,11]],

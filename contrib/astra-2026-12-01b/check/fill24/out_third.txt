@@ -1,0 +1,4 @@
+type 12     complement cycles: 12  third weeks = 32004978  (4.05s)
+type 8+4    complement cycles: 8 4  third weeks = 32198264  (4.01s)
+type 6+6    complement cycles: 6 6  third weeks = 31963284  (3.98s)
+type 4+4+4  complement cycles: 4 4 4  third weeks = 32610560  (3.94s)

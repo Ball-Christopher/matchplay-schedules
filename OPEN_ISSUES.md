@@ -32,10 +32,10 @@ All other sizes are optimal, including 3-way 36 oil (5 patterns, Astra's third b
 |---|---|---|
 | **37 bowlers** | No schedule within 16 weeks. 0/6/8 (14 weeks), 0/12/4 (16) and 6/3/8 (17) were not found. Many symmetry groups are ruled out. | `hybrid/tools/mixed/` (`gsat.py`, `ggsat.py`, `sanneal.c`); logs in `logs/g/` |
 | 24 bowlers, 2×2-way + 7×4-way | Not found; also open in the published literature (URD({2,4}; 24) with r2 = 2) | `hybrid/tools/uniform/symsat.py`, `labeled_sat.py` |
-| 24 bowlers, 1×2-way + 2×3-way + 6×4-way | Not found | as above |
+| 24 bowlers, 1×2-way + 2×3-way + 6×4-way | Still open. Neither uniform mix can retain three fours weeks from any one archived 24-bowler schedule. | [Fixed-week checks](hybrid/README.md#which-24-bowler-fours-weeks-can-be-reused) |
 | 25 in 10 weeks (0/6/4); 31 in 11 or 13 (0/3/8, 0/9/4) | Not found; Z_6 templates gave no answer in an hour | `hybrid/tools/mixed/gtemplates.py` |
-| Better lanes | 24 in 8 weeks is 12 off (bound 1); 36 in 12 weeks is 19 off (bound 1); 36 in 14 weeks is 7 off; other 36 files 1–11 off | `hybrid/tools/uniform/lanes.c` |
-| Mixed sizes not found | 21 0/4/4, 26 1/0/8 and 7/0/6, 33 4/2/8, 34 3/3/8 and 3/0/10, 38 1/3/10; other mixes for 39 | `hybrid/tools/mixed/` |
+| Better lanes | 24 in 8 weeks is 12 off, optimal across all sevenfold groups (bound 1 across unrestricted designs); 36 in 12 weeks is 19 off (bound 1); 36 in 14 weeks is 7 off; other 36 files 1–11 off | `hybrid/tools/uniform/lanes.c` |
+| Mixed sizes not found | 26 1/0/8 and 7/0/6, 33 4/2/8, 34 3/3/8 and 3/0/10, 38 1/3/10; other mixes for 39 | `hybrid/tools/mixed/` |
 | Citations | Some entries in `hybrid/LITERATURE.md` came from search snippets and are marked as such; they need confirming against the papers | `hybrid/LITERATURE.md` |
 
 Full results and proofs: [hybrid/README.md](hybrid/README.md).
@@ -45,9 +45,15 @@ Full results and proofs: [hybrid/README.md](hybrid/README.md).
 | Issue | Best so far | Start from |
 |---|---|---|
 | 12 bowlers on three lane pairs, ten blocks | Maximum three meetings and two ordered follows. One ordered follow remains open. The published grouping and 55 one-block deletions from the archived schedules all force a repeated follow. | [Exact check and search result](qualifying/qualifying-draws-2026-12-01.md#remaining-12-bowler-case) |
+| 40 bowlers on ten lane pairs, eleven blocks | Ten repeated meetings, optimal for the published ten-block opening. Zero remains open. At least three opening blocks would have to change. | [Playing order and fixed-group checks](qualifying/README.md#eleven-block-draw-for-40-bowlers) |
 | Other entries marked `?` | Listed under "Open" in [qualifying/README.md](qualifying/README.md), mostly B = 7–12 with 1 meeting not ruled out | `qualifying/exact.py`, `qualifying/anneal.c` |
 
 ## Settled on 1 December 2026
+
+- Qualifying, 40 bowlers on ten lane pairs for ten blocks. The [playing order](qualifying/README.md#ten-block-draw-for-40-bowlers) reaches all ten scoring bounds.
+- Qualifying, 15 bowlers on three lane pairs for ten blocks. Four meetings and one ordered follow are optimal. [Coding bound](qualifying/README.md#lower-bounds-used-for-proven-optimal)
+- [21 bowlers, four trios and four foursomes each](hybrid/README.md#eight-week-draw-for-21-bowlers). Eight weeks and seven lane pairs are both minimal, with exact lanes and balanced positions.
+- [24 bowlers in eight weeks](hybrid/README.md#lane-balance-for-the-published-24-bowler-groups). Improving on 12 off requires a different grouping.
 
 - Qualifying draws for 20, 24, 25, 30 and 40 bowlers. All 14 cases now have optimal maximum meetings and ordered follows. The [case summary and playing orders](qualifying/qualifying-draws-2026-12-01.md) give the bounds reached by each draw.
 

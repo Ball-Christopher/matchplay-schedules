@@ -352,6 +352,8 @@ A hybrid round changes the format during the season so that **every couple meets
   - These are the only option for odd sizes not divisible by 3.
   - Two cases were proved impossible by z3 after hand-normalising: 19 in 7 weeks (3×3-way + 4×4-way) and 14 in 5 weeks (1×2-way + 4×4-way). Symmetric searches (Z_6, Z_3, S_3) for 37 with no 2-way weeks gave no answer within an hour per case.
 - **Lanes and positions:** solved afterwards with z3 or annealing. Where a week has fewer groups than lane pairs, the empty lane pairs rotate. Where it helped, two 2-way matches share a lane pair ("wrapped").
+- **21 in eight weeks.** Deleting one entire trio from a 24-bowler one-trio, seven-fours design gives each remaining bowler four trios and four foursomes. The library witness has exact lanes and balanced positions.
+- **24 in eight weeks.** Both sevenfold designs have the same lane optimum: 12 bowlers can visit all eight lane pairs. An improvement requires groups without sevenfold symmetry. See the [classification and lane checks](hybrid/README.md#all-sevenfold-groupings).
 - **The 2019 schedule:** reassigning the lanes for the same weeks makes it lane-exact. The original had 22 bowlers off.
 
 Results, proofs of the shortest possible seasons, and open cases are in [hybrid/README.md](https://github.com/Ball-Christopher/matchplay-schedules/blob/main/hybrid/README.md). The checker is `hybrid/verify.py`.

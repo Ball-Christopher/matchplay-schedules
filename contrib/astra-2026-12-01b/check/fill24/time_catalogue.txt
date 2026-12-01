@@ -1,0 +1,1 @@
+( for p in part_??; do; ./fill < $p > out_$p.txt &; done; wait; )  187.49s user 0.41s system 647% cpu 29.007 total

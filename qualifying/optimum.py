@@ -41,6 +41,11 @@ def bounds(M, K, B):
     per = (K - 1) * B
     known, proven = SGP[(M, K)]
     mm = max(1, -(-per // (n - 1)))
+    # A bowler's lane word has length ten. A cap of three meetings would
+    # give 15 ternary words at mutual distance >= 7, but A_3(10,7) = 14.
+    # Letourneau and Houghten (2002), linked in the qualifying README.
+    if (M, K, B) == (3, 5, 10):
+        mm = 4
     if B > proven:
         mm = max(mm, 2)
     rep = (n * max(0, per - (n - 1)) + 1) // 2

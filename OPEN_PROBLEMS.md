@@ -8,7 +8,7 @@ Each problem below can be read on its own. The common setting:
 - A round is **lane-exact** if every bowler is on every lane pair ⌊*r/n*⌋ or ⌈*r/n*⌉ times. The literature calls a lane-exact round a *generalized balanced tournament design* (GBTD).
 - A set of weeks is **clash-free** if no couple meets twice within it. It is then a resolvable packing.
 
-Status as of 1 December 2026. The evidence for each claim is in [METHODS.md](METHODS.md); section numbers below refer to it. A literature check (section 12) found none of these problems addressed. Results from Astra (five batches, 24 November – 1 December 2026) were checked independently; see [contrib/astra-2026-11-24](contrib/astra-2026-11-24/README.md), [contrib/astra-2026-11-24b](contrib/astra-2026-11-24b/README.md), [contrib/astra-2026-11-24c](contrib/astra-2026-11-24c/README.md), [contrib/astra-2026-11-25](contrib/astra-2026-11-25/README.md) and [contrib/astra-2026-12-01](contrib/astra-2026-12-01/README.md).
+Status as of 1 December 2026. The evidence for each claim is in [METHODS.md](METHODS.md); section numbers below refer to it. A literature check (section 12) found none of these problems addressed. Results from Astra (six batches, 24 November – 1 December 2026) were checked independently; see [contrib/astra-2026-11-24](contrib/astra-2026-11-24/README.md), [contrib/astra-2026-11-24b](contrib/astra-2026-11-24b/README.md), [contrib/astra-2026-11-24c](contrib/astra-2026-11-24c/README.md), [contrib/astra-2026-11-25](contrib/astra-2026-11-25/README.md), [contrib/astra-2026-12-01](contrib/astra-2026-12-01/README.md) and [contrib/astra-2026-12-01b](contrib/astra-2026-12-01b/README.md).
 
 ---
 
@@ -76,7 +76,7 @@ Status as of 1 December 2026. The evidence for each claim is in [METHODS.md](MET
   - after week 7, each bowler has exactly two opponents left to meet;
   - week 8 must contain both of them, so inside each week-8 foursome the unmet couples form a 4-cycle.
   - So spread 1 needs a 7-week clash-free packing whose unmet couples form six disjoint 4-cycles. Astra also gives a 6×6-board construction that turns three such packings into a spread-1 round, ignoring lanes.
-  - The packing has not been found.
+  - The packing has not been found. None of the 413 triples of clash-free fours weeks occurring together in a single archived 24-bowler schedule extends to a seven-week packing with an even-cycle leave, which a spread-1 opening requires. An order-seven symmetry would force three fixed bowlers to remain mutually unmet, giving a triangle in the leave. [Catalogue check and symmetry proofs](hybrid/README.md#which-24-bowler-fours-weeks-can-be-reused)
 - **Lane-exact 4-way 36 reaches spread 2** (Astra's four-pattern round, problem 6).
 - **The main 4-way 20, 24 and 36 files can't reach spread 2 by reordering** (Astra, checked here with a direct z3 model): every order of their weeks has a prefix where one couple has met 3 times and another 0. New weekly groups would be needed; the oil files of the same sizes already reach 2.
   - Astra's cyclic search on the six 4-cycle components found no spread-1 packing for 4-way 24.
@@ -156,6 +156,8 @@ Status as of 1 December 2026. The evidence for each claim is in [METHODS.md](MET
 - **8×3 at B = 9** reaches all ten lower bounds. Each bowler meets 18 different opponents and plays each position exactly three times. See the [nine-block draw](qualifying/README.md#nine-block-draw-for-24-bowlers).
 - **10×3 at B = 11** reaches all ten lower bounds. Each bowler visits every lane pair and meets 22 different opponents. See the [eleven-block draw](qualifying/README.md#eleven-block-draw-for-30-bowlers).
 - **Qualifying results, 1 December 2026.** Another 14 cases attain the lower bounds on maximum meetings and ordered follows. For 30 bowlers in trios, all draws up to twelve blocks now avoid repeat opponents. For 25 bowlers on five lane pairs, every draw from nine through twelve blocks attains all ten bounds. The [draw tables](qualifying/qualifying-draws-2026-12-01.md) list each result.
+- **3×5 at B = 10 needs four meetings.** Fifteen lane words with at most three agreements per pair would form a ternary code larger than the proven maximum of 14 at length ten and distance seven. The balanced draw has four meetings and one ordered follow. [Proof and reference](qualifying/README.md#lower-bounds-used-for-proven-optimal)
+- **10×4 at B = 10 reaches all ten bounds.** Soicher’s SOMA(4,10) gives exact lanes and 30 distinct opponents per bowler. [Playable draw and extension check](qualifying/README.md#ten-block-draw-for-40-bowlers)
 - **Open:** the remaining cases marked `?` in the qualifying tables.
 - **Library:** the new draws are in `qualifying/schemes.json` wherever they score better (`qualifying/results/astra/`).
 
