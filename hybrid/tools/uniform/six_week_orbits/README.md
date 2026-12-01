@@ -21,3 +21,11 @@ Neither hybrid can have a group of order six acting transitively on six of its f
 3. In a starting quartet, every opponent pair must have six distinct images and its orbit must differ from those of the other five pairs. Otherwise some pair repeats. To get a full starting week, cover the 24 players with six such quartets, using each pair orbit at most once. Exhaustive search finds no cover in any of the eight actions. For the four-layer regular actions, a positive control finds five disjoint quartets and independently recounts all 180 meetings across the six shifts.
 
 Run `python3 hybrid/tools/uniform/six_week_orbits/check.py` from the repository root with Python 3 and a C++20 compiler. Actions of order six with the fours weeks split into smaller orbits remain possible search cases.
+
+## Regular actions on all 24 bowlers
+
+Neither hybrid admits a group of symmetries acting regularly on the players (one group element carries each player to each specified player). The checker covers all 15 groups of order 24 and allows every permutation of weeks that preserves their sizes. It recovers full one-trio, seven-fours seasons for two of the groups and recounts the 276 couples directly. Run `python3 hybrid/tools/uniform/six_week_orbits/regular24.py`.
+
+To see why the group list suffices, the number of Sylow 3-subgroups is one or four. A normal Sylow 3-subgroup has a Sylow 2-subgroup as a complement. Otherwise conjugation acts transitively on four Sylow 3-subgroups. The image in S4 has order 4, 8, 12 or 24. An image of order 4 or 8 would put all four Sylow 3-subgroups in a kernel of order at most 6, which is too small. An image of order 24 gives S4 itself. For order 12 the image is A4, and the inverse image of its normal Klein four-group is a normal Sylow 2-subgroup with a Sylow 3-complement. The checker constructs both kinds of semidirect products from the five groups of order eight and adds S4.
+
+For each possible week stabilizer, the checker builds a starting week from its orbits of disjoint groups. It develops the week under all player translations and excludes repeated meetings. In any developed set of weeks, the opponents of the identity player determine all meetings by translation. The last step chooses week orbits whose sizes give the required mix and whose opponent sets partition the other 23 players.

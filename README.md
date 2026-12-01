@@ -11,8 +11,9 @@ and of the bowling positions. Each schedule is a JSON file and a ready-to-paste 
   (source [METHODS.md](METHODS.md)).
 - **Open problems, stated on their own:** [OPEN_PROBLEMS.md](OPEN_PROBLEMS.md).
 - **Open issues, as a to-do list with where to start:** [OPEN_ISSUES.md](OPEN_ISSUES.md).
-- **Outside results, checked here:** Astra's four batches, [contrib/astra-2026-11-24](contrib/astra-2026-11-24/README.md), [-24b](contrib/astra-2026-11-24b/README.md), [-24c](contrib/astra-2026-11-24c/README.md) and [-25](contrib/astra-2026-11-25/README.md).
+- **Outside results, checked here:** Astra's batches and the asymmetric checks ([contrib/asymmetric-2026-12-02](contrib/asymmetric-2026-12-02/README.md)); [contrib/astra-2026-11-24](contrib/astra-2026-11-24/README.md), [-24b](contrib/astra-2026-11-24b/README.md), [-24c](contrib/astra-2026-11-24c/README.md) and [-25](contrib/astra-2026-11-25/README.md).
 - **Hybrid seasons** (the format changes between 2-, 3- and 4-way so every couple meets exactly once): [hybrid/README.md](hybrid/README.md). They're also on the web page under "Hybrid".
+- **Asymmetric seasons** (the usual lane groups, but only some head-to-heads count on some nights, so every couple is scored once in fewer weeks): [hybrid/asymmetric/README.md](hybrid/asymmetric/README.md). They're on the web page under "Asymmetric".
 - **Qualifying lane movements** (M pairs, K per pair, B blocks: mixing, following and lane-pair balance): [qualifying/README.md](qualifying/README.md).
 
 ## Reading a schedule
@@ -254,6 +255,20 @@ A `-vacant` schedule is for N−1 bowlers. The table is written by `tools/build_
 | `hy36-1-17-0` | 36 | 18 | 1× | exact | 17 weeks 3-way, 1 week 2-way | [hybrid/files/v36_1-17-0.json](hybrid/files/v36_1-17-0.json) |
 | `hy39-0-1-12` | 39 | 13 | 1× | exact | 1 week 3-way, 12 weeks 4-way | [hybrid/files/v39_0-1-12_mixed.json](hybrid/files/v39_0-1-12_mixed.json) |
 | `hy40-3-0-12` | 40 | 15 | 1× | exact | 12 weeks 4-way, 3 weeks 2-way | [hybrid/files/v40_3-0-12.json](hybrid/files/v40_3-0-12.json) |
+| `as20-0-2-5` | 20 | 7 | 1× | 4 bowler(s) off | asymmetric: 5 nights scoring 3 opponents, 2 nights scoring 2 opponents | [hybrid/asymmetric/draws/v20_7w_0-2-5.json](hybrid/asymmetric/draws/v20_7w_0-2-5.json) |
+| `as20-1-0-6` | 20 | 7 | 1× | exact | asymmetric: 6 nights scoring 3 opponents, 1 night scoring 1 opponent | [hybrid/asymmetric/draws/v20_7w_1-0-6.json](hybrid/asymmetric/draws/v20_7w_1-0-6.json) |
+| `as22-0-3-5` | 22 | 8 | 1× | exact | asymmetric: 5 nights scoring 3 opponents, 3 nights scoring 2 opponents | [hybrid/asymmetric/draws/v22_8w_0-3-5.json](hybrid/asymmetric/draws/v22_8w_0-3-5.json) |
+| `as24-0-1-7` | 24 | 8 | 1× | 4 bowler(s) off | asymmetric: 7 nights scoring 3 opponents, 1 night scoring 2 opponents | [hybrid/asymmetric/draws/v24_8w_0-1-7.json](hybrid/asymmetric/draws/v24_8w_0-1-7.json) |
+| `as24-1-2-6` | 24 | 9 | 1× | exact | asymmetric: 6 nights scoring 3 opponents, 2 nights scoring 2 opponents, 1 night scoring 1 opponent | [hybrid/asymmetric/draws/v24_9w_1-2-6.json](hybrid/asymmetric/draws/v24_9w_1-2-6.json) |
+| `as24-2-0-7` | 24 | 9 | 1× | exact | asymmetric: 7 nights scoring 3 opponents, 2 nights scoring 1 opponent | [hybrid/asymmetric/draws/v24_9w_2-0-7.json](hybrid/asymmetric/draws/v24_9w_2-0-7.json) |
+| `as25-1-4-5` | 25 | 10 | 1× | exact | asymmetric: 5 nights scoring 3 opponents, 4 nights scoring 2 opponents, 1 night scoring 1 opponent | [hybrid/asymmetric/draws/v25_10w_1-4-5.json](hybrid/asymmetric/draws/v25_10w_1-4-5.json) |
+| `as26-1-3-6` | 26 | 10 | 1× | exact | asymmetric: 6 nights scoring 3 opponents, 3 nights scoring 2 opponents, 1 night scoring 1 opponent | [hybrid/asymmetric/draws/v26_10w_1-3-6.json](hybrid/asymmetric/draws/v26_10w_1-3-6.json) |
+| `as26-1-6-4` | 26 | 11 | 1× | exact | asymmetric: 4 nights scoring 3 opponents, 6 nights scoring 2 opponents, 1 night scoring 1 opponent | [hybrid/asymmetric/draws/v26_11w_1-6-4.json](hybrid/asymmetric/draws/v26_11w_1-6-4.json) |
+| `as26-2-4-5` | 26 | 11 | 1× | exact | asymmetric: 5 nights scoring 3 opponents, 4 nights scoring 2 opponents, 2 nights scoring 1 opponent | [hybrid/asymmetric/draws/v26_11w_2-4-5.json](hybrid/asymmetric/draws/v26_11w_2-4-5.json) |
+| `as31-0-6-6` | 31 | 12 | 1× | exact | asymmetric: 6 nights scoring 3 opponents, 6 nights scoring 2 opponents | [hybrid/asymmetric/draws/v31_12w_0-6-6.json](hybrid/asymmetric/draws/v31_12w_0-6-6.json) |
+| `as31-1-4-7` | 31 | 12 | 1× | exact | asymmetric: 7 nights scoring 3 opponents, 4 nights scoring 2 opponents, 1 night scoring 1 opponent | [hybrid/asymmetric/draws/v31_12w_1-4-7.json](hybrid/asymmetric/draws/v31_12w_1-4-7.json) |
+| `as37-1-4-9` | 37 | 14 | 1× | exact | asymmetric: 9 nights scoring 3 opponents, 4 nights scoring 2 opponents, 1 night scoring 1 opponent | [hybrid/asymmetric/draws/v37_14w_1-4-9.json](hybrid/asymmetric/draws/v37_14w_1-4-9.json) |
+| `as37-1-7-7` | 37 | 15 | 1× | exact | asymmetric: 7 nights scoring 3 opponents, 7 nights scoring 2 opponents, 1 night scoring 1 opponent | [hybrid/asymmetric/draws/v37_15w_1-7-7.json](hybrid/asymmetric/draws/v37_15w_1-7-7.json) |
 <!-- catalogue:end -->
 
 ## How they were made

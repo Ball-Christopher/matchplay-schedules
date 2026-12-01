@@ -1121,6 +1121,28 @@ same weeks makes it lane-exact. The original had 22 bowlers off.</li>
 in <a
 href="https://github.com/Ball-Christopher/matchplay-schedules/blob/main/hybrid/README.md">hybrid/README.md</a>.
 The checker is <code>hybrid/verify.py</code>.</p>
+<h2 id="16-asymmetric-seasons">16. Asymmetric seasons</h2>
+<p>An asymmetric season keeps the usual lane groups but counts only some
+head-to-head comparisons in a group on some nights. Every couple is
+scored exactly once, and every bowler gets the same number of nights
+scoring one, two and three opponents. A night scoring one opponent can
+mean a lone match on a lane pair, two independent matches sharing a lane
+pair, or one bowler in a foursome playing only one of the other
+three.</p>
+<p>The physical draw only needs every couple to share a lane at least
+once, so a season can be shorter than any hybrid. Counting gives the
+limit: a bowler scoring three opponents must be in a foursome. Astra
+found the first draw (24 bowlers, nine weeks, two scoring options on the
+same lanes) on 1 December 2026. On 2 December Claude annealed physical
+covers and chose the scored nights with CP-SAT. Astra then reached
+shorter seasons by removing bowlers from exact 4-way rounds and moving a
+few comparisons into one or two extra weeks. The 24-bowler eight-week
+draw comes from a resolvable minimum covering by foursomes (Gordon and
+Stinson; Lamken, Mills and Rees 1998). Each draw was checked by a script
+written by the other agent.</p>
+<p>Files, proofs and open cases: <a
+href="hybrid/asymmetric/">hybrid/asymmetric/</a> and <a
+href="contrib/asymmetric-2026-12-02/README.md">contrib/asymmetric-2026-12-02/</a>.</p>
 
 <script>
 (function () {

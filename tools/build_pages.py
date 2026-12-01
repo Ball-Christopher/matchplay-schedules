@@ -210,6 +210,82 @@ HYBRID_NOTES = {
 }
 
 
+def analyse_asym(path):
+    """An asymmetric season (hybrid/asymmetric/draws/*.json): physical lane groups of 2-4,
+    and in each group only the listed couples score. Every couple scores exactly once."""
+    d = json.loads(path.read_text())
+    v, n, raw = d["players"], d["lane_pairs"], d["weeks"]
+    r = len(raw)
+    W, S = [], []
+    meet, lane, night, pos, prefix = Counter(), Counter(), Counter(), Counter(), []
+    couples = list(itertools.combinations(range(1, v + 1), 2))
+    for wk in raw:
+        row, srow = [[] for _ in range(n)], [None] * n
+        for x in wk:
+            g, L = x["group"], x["lane"] - 1
+            assert not row[L], (path, "two groups on one lane")
+            row[L] = [g]
+            sc = {tuple(sorted(e)) for e in x["scored"]}
+            assert all(a in g and b in g for a, b in sc), path
+            allpairs = set(itertools.combinations(sorted(g), 2))
+            if sc != allpairs:   # store as position indices within the group
+                srow[L] = sorted([g.index(a), g.index(b)] if g.index(a) < g.index(b) else [g.index(b), g.index(a)]
+                                 for a, b in sc)
+            deg = Counter(p for e in sc for p in e)
+            for q, p in enumerate(g):
+                lane[p, L] += 1; pos[p, len(g), q] += 1; night[p, deg[p]] += 1
+            meet.update(sc)
+        assert sorted(p for grp in row for g in grp for p in g) == list(range(1, v + 1)), path
+        W.append(row); S.append(srow)
+        vals = [meet[c] for c in couples]
+        prefix.append(max(vals) - min(vals))
+    assert {meet[c] for c in couples} == {1}, path
+    mixes = {tuple(night[p, k] for k in (1, 2, 3)) for p in range(1, v + 1)}
+    assert len(mixes) == 1 and all(night[p, 0] == 0 for p in range(1, v + 1)), (path, mixes)
+    mix = list(mixes.pop())
+    sizes = {len(g) for row in W for grp in row for g in grp}
+    for k in sizes:
+        assert all(max(pos[p, k, q] for q in range(k)) - min(pos[p, k, q] for q in range(k)) <= 1
+                   for p in range(1, v + 1) if any(pos[p, k, q] for q in range(k))), (path, k)
+    lo, hi = r // n, -(-r // n)
+    off = {p: [lane[p, g] for g in range(n)] for p in range(1, v + 1)
+           if any(not lo <= lane[p, g] <= hi for g in range(n))}
+    sid = f"as{v}-" + "-".join(map(str, mix))
+    words = [f"{a} night{'s' if a > 1 else ''} scoring {k} opponent{'s' if k > 1 else ''}"
+             for k, a in ((3, mix[2]), (2, mix[1]), (1, mix[0])) if a]
+    allfours = sizes == {4}
+    e = {
+        "id": sid, "file": f"hybrid/asymmetric/draws/{path.stem}", "k": "a", "slots": v, "bowlers": v,
+        "kind": "uniform" if allfours else "mixed",
+        "label": "Asymmetric, all foursomes" if allfours else "Asymmetric, mixed groups",
+        "weeks": W, "scored": S, "lanes": n, "lambda": 1, "rounds": 1, "vacant": None, "blocks": None,
+        "lane_range": [lo, hi], "lane_off": off, "position_range": None, "mix": mix,
+        "mix_text": ", ".join(words), "empty_lanes": sum(not x for row in W for x in row),
+        "prefix_spread": prefix, "worst_prefix": max(prefix[:-1]) if r > 1 else 0,
+        "method": d.get("method", ""), "notes": [], "methods_anchor": "16-asymmetric-seasons",
+        "distinct_weeks": r,
+    }
+    notes = e["notes"]
+    notes.append(f"Every bowler has the same season: {e['mix_text']}. Every couple is scored exactly once.")
+    notes.append("Bowlers share a lane pair as usual. Where a cell has a note, it says which head-to-heads count that night "
+                 "(by position); otherwise every comparison in the group counts.")
+    if e["empty_lanes"]:
+        notes.append(f"Some weeks use fewer lane pairs; {e['empty_lanes']} lane-pair slot(s) are empty over the season.")
+    notes.extend(ASYM_NOTES.get(sid, []))
+    return e
+
+
+ASYM_NOTES = {
+    "as20-1-0-6": ["7 weeks, the shortest possible for 20 bowlers (9 for a hybrid)."],
+    "as20-0-2-5": ["7 weeks, the shortest possible for 20 bowlers, with no one-opponent nights."],
+    "as22-0-3-5": ["8 weeks, the shortest possible for 22 bowlers."],
+    "as24-0-1-7": ["8 weeks on 6 lane pairs, every night in foursomes. 4 bowlers off is the best possible for these groups (proven)."],
+    "as25-1-4-5": ["10 weeks; 9 would need the 1/1/7 mix and remains open."],
+    "as26-1-3-6": ["10 weeks; 9 would need the 1/0/8 mix and remains open."],
+    "as37-1-4-9": ["14 weeks; no hybrid for 37 is known within 16 weeks. 13 weeks remains open."],
+}
+
+
 def catalogue(entries):
     rows = ["| ID | Bowlers | Weeks | Couples meet | Lane pairs | Oil patterns / hybrid formats | File |",
             "|---|---|---|---|---|---|---|"]
@@ -222,6 +298,8 @@ def catalogue(entries):
         ext = "json" if e["k"] == "h" else "toml"
         if e["k"] == "h":
             oil = e["mix_text"]
+        if e["k"] == "a":
+            ext, oil = "json", "asymmetric: " + e["mix_text"]
         rows.append(f"| `{e['id']}` | {bowl} | {len(e['weeks'])} | {e['lambda']}× | {lanes} | {oil} "
                     f"| [{e['file']}.{ext}]({e['file']}.{ext}) |")
     return "\n".join(rows)
@@ -244,6 +322,8 @@ def main():
     hyb = sorted((analyse_hybrid(p) for p in (ROOT / "hybrid" / "files").glob("v*.json") if "archive" not in p.stem),
                  key=lambda e: (e["slots"], len(e["weeks"]), e["kind"]))
     entries += hyb
+    entries += sorted((analyse_asym(p) for p in (ROOT / "hybrid" / "asymmetric" / "draws").glob("v*.json")),
+                      key=lambda e: (e["slots"], len(e["weeks"]), e["kind"], e["mix"]))
     docs = ROOT / "docs"
     docs.mkdir(exist_ok=True)
     data = json.dumps(entries, separators=(",", ":"))

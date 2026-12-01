@@ -4,6 +4,8 @@ These schedules let the matchplay format change during the season (2-way, 3-way 
 
 Status: checked by `verify.py` and listed on the website under **Hybrid** (bowling.collapse.nz/schedules). Last search: 1 Dec 2026.
 
+For leagues scoring individual head-to-head comparisons within a foursome, the [24-bowler asymmetric draw](asymmetric/v24.md) gives both the 1/2/6 and 2/0/7 mixes in nine weeks on six lane pairs. Both scoring options cover all 276 couples and balance lane visits and physical bowling positions. The uniform-format versions of these two mixes remain open.
+
 ## What "balanced" means here
 
 - **One round:** every couple meets exactly once.
@@ -167,6 +169,33 @@ For a search beyond the catalogue, two retained weeks have just four types up to
 Further relabellings can identify many of these third weeks. For the 12-cycle alone the two starting weeks have at most 24 symmetries, since each symmetry acts on the cycle and the players are determined by its two group labels. This leaves at least 1,333,541 inequivalent third weeks with that starting pair distinguished.
 
 Two independent symmetry restrictions also narrow the search. Neither hybrid can have a symmetry of prime order five or greater, or a group of order six acting transitively on six fours weeks. The seven-week packing needed for spread 1 also excludes orders five and seven. [Proofs and six-week checker](tools/uniform/six_week_orbits/README.md)
+
+### A nine-week 1/2/6 draw with four repeated couples
+
+The draw covers **272 of 276 couples** on eight lane pairs. Sixteen bowlers meet all 23 opponents and the other eight meet 22. The four repeated couples are 3–7, 4–8, 15–17 and 16–18. The four missed couples are 3–8, 4–7, 15–18 and 16–17. Positions are balanced within each format, and 20 bowlers visit every lane pair once or twice. The file lists the groups in playing order by lane pair. [Nine-week draw](tools/uniform/check017/v24_1-2-6_four_repeats.json)
+
+Four repeats are optimal **with this draw’s first seven weeks fixed**. The six fours weeks and the first trio week have no repeats. Of the remaining opponent pairs, only 12 bowlers belong to any triangle, so at most four of the eight trios in week eight can avoid a repeat. The draw attains that bound and adds no repeats in the doubles week. The minimum over all nine-week draws remains open.
+
+### Opponent graphs for three or four fours weeks
+
+In either open 24-bowler mix, **every choice of three fours weeks and every choice of four fours weeks must have a non-vertex-transitive opponent graph**. Connect bowlers who meet in the chosen weeks and forget the week labels. Vertex-transitivity means the graph has a relabelling taking any chosen bowler to any other while preserving all its edges. The remaining weeks can use arbitrary groups.
+
+| Fours weeks chosen | Opponents per bowler | Graphs in census | Graphs that split into the chosen weeks | Extend to 1/2/6 | Extend to 2/0/7 | Extend to known 0/1/7 |
+|---|---:|---:|---:|---:|---:|---:|
+| 3 | 9 | 1,473 | 8 | 0 | 0 | 2 |
+| 4 | 12 | 2,064 | 11 | 0 | 0 | 2 |
+
+The census contains one representative of every vertex-transitive graph up to relabelling at each degree. The checker partitions each candidate into weeks of six disjoint foursomes, using each edge once. Once it finds one partition, it searches the complement for the remaining weeks. Every partition of that graph leaves exactly the same opponents available. For the positive control it independently recounts all 276 couples in each completed season. [Holt–Royle census](https://doi.org/10.5281/zenodo.4010122) · [Completion checker](tools/uniform/check017/completions.cpp)
+
+This narrows searches that assume all bowlers are equivalent under relabelling. The symmetry group of such a schedule must permute six fours weeks transitively in either mix. Otherwise its orbits on the fours weeks would include a union of size three or four. Orbit lengths five and seven are already excluded by the prime-order argument above. An invariant union of three or four weeks would have a vertex-transitive opponent graph, which the table rules out.
+
+To reproduce the table from the repository root, download `alltrans24.tar` from the linked census (SHA-256 `f9cf9ac079a11636e94ba19cae7c90d53ef46f5781dc7cca2aa9e24f4697ea4c`) and run:
+
+```sh
+c++ -O3 -std=c++20 hybrid/tools/uniform/check017/completions.cpp -o /tmp/completions24
+tar -xOf alltrans24.tar alltrans24_k=09.gz | gzip -dc | /tmp/completions24 --transitive 3
+tar -xOf alltrans24.tar alltrans24_k=12.gz | gzip -dc | /tmp/completions24 --transitive 4
+```
 
 ## Proven limits
 

@@ -1,4 +1,6 @@
 """Check the lane optimum and hybrid completions of the published 24-bowler groups."""
+from collections import Counter
+from itertools import combinations
 import json
 import subprocess
 import tempfile
@@ -9,8 +11,36 @@ def mask(group):
     return sum(1 << (p - 1) for p in group)
 
 
+def check_four_repeats(path):
+    draw = json.loads(path.read_text())
+    players = range(1, 25)
+    couples = set(combinations(players, 2))
+    counts = Counter()
+    sizes = [4] * 6 + [3, 3, 2]
+    assert len(draw['weeks']) == len(sizes)
+    for week, (size, row) in enumerate(zip(sizes, draw['weeks']), 1):
+        groups = [g for entry in row if entry
+                  for g in (entry['wrapped'] if isinstance(entry, dict) else [entry])]
+        assert sorted(p for g in groups for p in g) == list(players)
+        assert all(len(g) == size for g in groups)
+        if week == 8:
+            assert len(counts) == 240
+            unmet = couples - counts.keys()
+            triangles = [t for t in combinations(players, 3)
+                         if all(e in unmet for e in combinations(t, 2))]
+            assert len({p for t in triangles for p in t}) == 12
+        counts.update(pair for group in groups for pair in combinations(sorted(group), 2))
+    misses = sorted(couples - counts.keys())
+    repeats = sorted(pair for pair, n in counts.items() if n == 2)
+    assert len(misses) == len(repeats) == 4 and max(counts.values()) == 2
+    assert misses == list(map(tuple, draw['missing_couples']))
+    assert repeats == list(map(tuple, draw['repeated_couples']))
+    print('1/2/6 draw covers 272 couples; four repeats are optimal for its first seven weeks.')
+
+
 def main():
     here = Path(__file__).resolve().parent
+    check_four_repeats(here / 'v24_1-2-6_four_repeats.json')
     weeks = json.loads((here.parents[2] / 'files/v24_0-1-7.json').read_text())['weeks']
     groups = [[frozenset(g) for g in week if g] for week in weeks]
     trios, = [w for w in groups if all(len(g) == 3 for g in w)]
