@@ -258,6 +258,8 @@ A `-vacant` schedule is for N−1 bowlers. The table is written by `tools/build_
 | `as20-0-2-5` | 20 | 7 | 1× | 4 bowler(s) off | asymmetric: 5 nights scoring 3 opponents, 2 nights scoring 2 opponents | [hybrid/asymmetric/draws/v20_7w_0-2-5.json](hybrid/asymmetric/draws/v20_7w_0-2-5.json) |
 | `as20-1-0-6` | 20 | 7 | 1× | exact | asymmetric: 6 nights scoring 3 opponents, 1 night scoring 1 opponent | [hybrid/asymmetric/draws/v20_7w_1-0-6.json](hybrid/asymmetric/draws/v20_7w_1-0-6.json) |
 | `as22-0-3-5` | 22 | 8 | 1× | exact | asymmetric: 5 nights scoring 3 opponents, 3 nights scoring 2 opponents | [hybrid/asymmetric/draws/v22_8w_0-3-5.json](hybrid/asymmetric/draws/v22_8w_0-3-5.json) |
+| `as23-0-2-6` | 23 | 8 | 1× | 3 bowler(s) off | asymmetric: 6 nights scoring 3 opponents, 2 nights scoring 2 opponents | [hybrid/asymmetric/draws/v23_8w_0-2-6.json](hybrid/asymmetric/draws/v23_8w_0-2-6.json) |
+| `as23-1-3-5` | 23 | 9 | 1× | exact | asymmetric: 5 nights scoring 3 opponents, 3 nights scoring 2 opponents, 1 night scoring 1 opponent | [hybrid/asymmetric/draws/v23_9w_1-3-5.json](hybrid/asymmetric/draws/v23_9w_1-3-5.json) |
 | `as24-0-1-7` | 24 | 8 | 1× | 4 bowler(s) off | asymmetric: 7 nights scoring 3 opponents, 1 night scoring 2 opponents | [hybrid/asymmetric/draws/v24_8w_0-1-7.json](hybrid/asymmetric/draws/v24_8w_0-1-7.json) |
 | `as24-1-2-6` | 24 | 9 | 1× | exact | asymmetric: 6 nights scoring 3 opponents, 2 nights scoring 2 opponents, 1 night scoring 1 opponent | [hybrid/asymmetric/draws/v24_9w_1-2-6.json](hybrid/asymmetric/draws/v24_9w_1-2-6.json) |
 | `as24-2-0-7` | 24 | 9 | 1× | exact | asymmetric: 7 nights scoring 3 opponents, 2 nights scoring 1 opponent | [hybrid/asymmetric/draws/v24_9w_2-0-7.json](hybrid/asymmetric/draws/v24_9w_2-0-7.json) |
@@ -265,10 +267,17 @@ A `-vacant` schedule is for N−1 bowlers. The table is written by `tools/build_
 | `as26-1-3-6` | 26 | 10 | 1× | exact | asymmetric: 6 nights scoring 3 opponents, 3 nights scoring 2 opponents, 1 night scoring 1 opponent | [hybrid/asymmetric/draws/v26_10w_1-3-6.json](hybrid/asymmetric/draws/v26_10w_1-3-6.json) |
 | `as26-1-6-4` | 26 | 11 | 1× | exact | asymmetric: 4 nights scoring 3 opponents, 6 nights scoring 2 opponents, 1 night scoring 1 opponent | [hybrid/asymmetric/draws/v26_11w_1-6-4.json](hybrid/asymmetric/draws/v26_11w_1-6-4.json) |
 | `as26-2-4-5` | 26 | 11 | 1× | exact | asymmetric: 5 nights scoring 3 opponents, 4 nights scoring 2 opponents, 2 nights scoring 1 opponent | [hybrid/asymmetric/draws/v26_11w_2-4-5.json](hybrid/asymmetric/draws/v26_11w_2-4-5.json) |
+| `as29-1-3-7` | 29 | 11 | 1× | exact | asymmetric: 7 nights scoring 3 opponents, 3 nights scoring 2 opponents, 1 night scoring 1 opponent | [hybrid/asymmetric/draws/v29_11w_1-3-7.json](hybrid/asymmetric/draws/v29_11w_1-3-7.json) |
+| `as30-1-2-8` | 30 | 11 | 1× | exact | asymmetric: 8 nights scoring 3 opponents, 2 nights scoring 2 opponents, 1 night scoring 1 opponent | [hybrid/asymmetric/draws/v30_11w_1-2-8.json](hybrid/asymmetric/draws/v30_11w_1-2-8.json) |
 | `as31-0-6-6` | 31 | 12 | 1× | exact | asymmetric: 6 nights scoring 3 opponents, 6 nights scoring 2 opponents | [hybrid/asymmetric/draws/v31_12w_0-6-6.json](hybrid/asymmetric/draws/v31_12w_0-6-6.json) |
 | `as31-1-4-7` | 31 | 12 | 1× | exact | asymmetric: 7 nights scoring 3 opponents, 4 nights scoring 2 opponents, 1 night scoring 1 opponent | [hybrid/asymmetric/draws/v31_12w_1-4-7.json](hybrid/asymmetric/draws/v31_12w_1-4-7.json) |
+| `as33-3-4-7` | 33 | 14 | 1× | exact | asymmetric: 7 nights scoring 3 opponents, 4 nights scoring 2 opponents, 3 nights scoring 1 opponent | [hybrid/asymmetric/draws/v33_14w_3-4-7.json](hybrid/asymmetric/draws/v33_14w_3-4-7.json) |
+| `as34-3-3-8` | 34 | 14 | 1× | exact | asymmetric: 8 nights scoring 3 opponents, 3 nights scoring 2 opponents, 3 nights scoring 1 opponent | [hybrid/asymmetric/draws/v34_14w_3-3-8.json](hybrid/asymmetric/draws/v34_14w_3-3-8.json) |
+| `as35-2-4-8` | 35 | 14 | 1× | exact | asymmetric: 8 nights scoring 3 opponents, 4 nights scoring 2 opponents, 2 nights scoring 1 opponent | [hybrid/asymmetric/draws/v35_14w_2-4-8.json](hybrid/asymmetric/draws/v35_14w_2-4-8.json) |
+| `as36-0-1-11` | 36 | 12 | 1× | exact | asymmetric: 11 nights scoring 3 opponents, 1 night scoring 2 opponents | [hybrid/asymmetric/draws/v36_12w_0-1-11.json](hybrid/asymmetric/draws/v36_12w_0-1-11.json) |
 | `as37-1-4-9` | 37 | 14 | 1× | exact | asymmetric: 9 nights scoring 3 opponents, 4 nights scoring 2 opponents, 1 night scoring 1 opponent | [hybrid/asymmetric/draws/v37_14w_1-4-9.json](hybrid/asymmetric/draws/v37_14w_1-4-9.json) |
 | `as37-1-7-7` | 37 | 15 | 1× | exact | asymmetric: 7 nights scoring 3 opponents, 7 nights scoring 2 opponents, 1 night scoring 1 opponent | [hybrid/asymmetric/draws/v37_15w_1-7-7.json](hybrid/asymmetric/draws/v37_15w_1-7-7.json) |
+| `as38-1-3-10` | 38 | 14 | 1× | exact | asymmetric: 10 nights scoring 3 opponents, 3 nights scoring 2 opponents, 1 night scoring 1 opponent | [hybrid/asymmetric/draws/v38_14w_1-3-10.json](hybrid/asymmetric/draws/v38_14w_1-3-10.json) |
 <!-- catalogue:end -->
 
 ## How they were made
