@@ -78,3 +78,19 @@ The first lane search, with a 10-minute limit, gave 7 off. `lanes_fixed.py` with
 ## The paper's 24-bowler covering
 
 `lmr24.py` builds the paper's RC(24, 4) (Z₃ × Z₈) and checks that it covers all 276 couples with a perfect matching of repeats. Its best lanes are 4 off (`lanes_fixed.py`, optimal in 119 s), the same as the Gordon–Stinson groups in `v24_8w_0-1-7`. So it is not added to the library. The scored draw is `a24_8_017_lmr.json`.
+
+## Astra's 4 December batch
+
+All were checked with `check_asym.py` (asymmetric) and `hybrid/verify.py` (hybrid). All pass.
+
+| File | Weeks | Mix | Lane pairs | Off | Where |
+|---|---:|---|---:|---:|---|
+| `v33_0-4-8_mixed` | 12 (shortest) | 0/4/8 hybrid | 11 | 11 | `hybrid/files` |
+| `v33_4-2-8_mixed` | 14 | 4/2/8 hybrid (was "not found") | 9 | 0 | `hybrid/files` |
+| `v33_13w_2-3-8` | 13 | 2/3/8 | 9 | 0 | `hybrid/asymmetric/draws` |
+| `v34_12w_0-3-9` | 12 (shortest) | 0/3/9 | 11 | 11 | `hybrid/asymmetric/draws` |
+| `v34_13w_1-4-8` | 13 | 1/4/8 | 9 | 0 | `hybrid/asymmetric/draws` |
+
+- `check_lmr36_deletions.py` reports that all 630 two-bowler and all 7,140 three-bowler deletions from the 36-in-12 covering fail. This agrees with `minus36.py` and the argument above.
+- The 12-week draws for 33 and 34 come instead from the 36-bowler hybrid `v36_0-1-11` (12 lane pairs). Its all-trio week is why they need 11 lane pairs.
+- **Duplicates.** Astra also put `v33_12w_0-4-8` and `v33_14w_4-2-8` in the asymmetric folder. They score the same groups each week as the two hybrid files. The first scores every couple in every group. The second writes two-match lanes as a foursome scoring two couples. They are kept in `hybrid-duplicates/` so each schedule appears on the site once, under Hybrid.

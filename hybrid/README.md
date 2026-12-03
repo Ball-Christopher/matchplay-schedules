@@ -98,6 +98,8 @@ For leagues scoring individual head-to-head comparisons within a foursome, the [
 | 31 | 6 / 6 / 4 | 16 | 10 | exact | 27 | mixed |  | `v31_6-6-4_mixed` |
 | 32 | 1 / 0 / 10 | 11 | 8 | exact | 8 | uniform | shortest for 32 | `v32_1-0-10` |
 | 32 | 4 / 0 / 9 | 13 | 8 | exact | 32 | uniform | RTD(4,8) | `v32_4-0-9` |
+| 33 | 0 / 4 / 8 | 12 | 11 | 11 off |  | mixed | shortest possible; 36-bowler hybrid minus a final-week trio (Astra) | `v33_0-4-8_mixed` |
+| 33 | 4 / 2 / 8 | 14 | 9 | exact | 28 | mixed | 36-bowler hybrid minus 3, regrouped (Astra) | `v33_4-2-8_mixed` |
 | 35 | 4 / 3 / 8 | 15 | 11 | exact | 24 | mixed |  | `v35_4-3-8_mixed` |
 | 36 | 0 / 1 / 11 | 12 | 12 | **19 off** |  | uniform | exact impossible; ≥ 1 off | `v36_0-1-11` |
 | 36 | 0 / 4 / 9 | 13 | 12 | exact |  | uniform | RTD(4,9) + KTS(9) | `v36_0-4-9` |
@@ -214,7 +216,7 @@ tar -xOf alltrans24.tar alltrans24_k=12.gz | gzip -dc | /tmp/completions24 --tra
 - **Uniform:** 24 with 2×2-way + 7×4-way (also open in the literature), and 24 with 1×2-way + 2×3-way + 6×4-way. Better lanes for 24 in 8 weeks (1–12 off across designs; improvement requires groups without sevenfold symmetry) and the 36 files that are not exact.
 - **37: no schedule yet within 16 weeks.** Not found: 0/6/8 in 14 weeks, 0/12/4 in 16, or 6/3/8 in 17. Many symmetry groups are ruled out (Z_9, Z_12, Z_18, Z_36, A_4, and Z_2×Z_2 for 0/6/8); Z_6 templates gave no answer in an hour each.
 - **Mixed, only 3-way and 4-way groups:** 25 in 10 weeks (0/6/4), and 31 in 11 or 13 (0/3/8, 0/9/4).
-- **Other mixed options not found:** 26 1/0/8 and 7/0/6, 33 4/2/8, 34 3/3/8 and 3/0/10, 38 1/3/10. (27 0/1/8 and 39 0/1/12 were found by Astra: delete one bowler from the 28- or 40-bowler one-meeting fours round. The same trick gives a hybrid for v − 1 whenever a one-meeting fours round on v exists; these are the library's `4way/v{v}_vacant` files seen as hybrids, and `v15_0-1-4_mixed` is the same idea for 16.)
+- **Other mixed options not found:** 26 1/0/8 and 7/0/6, 34 3/3/8 and 3/0/10, 38 1/3/10. (27 0/1/8 and 39 0/1/12 were found by Astra: delete one bowler from the 28- or 40-bowler one-meeting fours round. The same trick gives a hybrid for v − 1 whenever a one-meeting fours round on v exists; these are the library's `4way/v{v}_vacant` files seen as hybrids, and `v15_0-1-4_mixed` is the same idea for 16.)
 
 ## Practical caveats
 
