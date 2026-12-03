@@ -24,6 +24,7 @@ They're on the web page under **Asymmetric** (bowling.collapse.nz/schedules). Th
 | 31 | 12 | 1/4/7 | 8 | exact | [v31_12w_1-4-7](draws/v31_12w_1-4-7.json) | |
 | 33 | 14 | 3/4/7 | 10 | exact | [v33_14w_3-4-7](draws/v33_14w_3-4-7.json) | 40-bowler round minus 7 (Astra) |
 | 34 | 14 | 3/3/8 | 10 | exact | [v34_14w_3-3-8](draws/v34_14w_3-3-8.json) | 40-bowler round minus 6 (Astra) |
+| 35 | 12 | 0/2/10 | 9 | exact | [v35_12w_0-2-10](draws/v35_12w_0-2-10.json) | shortest possible; 36 in 12 minus 1 (Claude) |
 | 35 | 14 | 2/4/8 | 10 | exact | [v35_14w_2-4-8](draws/v35_14w_2-4-8.json) | 40-bowler round minus 5 (Astra) |
 | 36 | 12 | 0/1/11 | 9 | exact | [v36_12w_0-1-11](draws/v36_12w_0-1-11.json) | shortest possible; all foursomes, Lamken–Mills–Rees covering (Claude) |
 | 37 | 14 | 1/4/9 | 10 | exact | [v37_14w_1-4-9](draws/v37_14w_1-4-9.json) | 40-bowler round minus 3 (Astra) |

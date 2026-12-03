@@ -44,8 +44,8 @@ The two open 24-bowler mixes above require uniform weeks. Allowing individual sc
 
 | Issue | Status | Start from |
 |---|---|---|
-| Shortest seasons | Reached for 20 (7 weeks), 22–24 (8), 29 and 30 (11) and 36 (12, all foursomes, exact lanes, from the Lamken–Mills–Rees covering). 25 and 26 have 10 weeks (9 needs mix 1/1/7 or 1/0/8; the 26 case must use only full foursomes and independent pairs). 37 has 14 (13 needs a one-opponent night). | [hybrid/asymmetric/README.md](hybrid/asymmetric/README.md) |
-| Shorter seasons for 33–35 and 38 | All four have 14 weeks with exact lanes. Counting allows 12 weeks for 33–35. At 38, thirteen weeks requires 1/0/12 and either zero or four scored stars. | [Draws and counting check](hybrid/asymmetric/brief-2026-12-03.md#results-from-3-december) |
+| Shortest seasons | Reached for 20 (7 weeks), 22–24 (8), 29 and 30 (11), and 35 and 36 (12, exact lanes; 36 is the Lamken–Mills–Rees covering and 35 is it minus one bowler). 25 and 26 have 10 weeks (9 needs mix 1/1/7 or 1/0/8; the 26 case must use only full foursomes and independent pairs). 37 has 14 (13 needs a one-opponent night). | [hybrid/asymmetric/README.md](hybrid/asymmetric/README.md) |
+| Shorter seasons for 33, 34 and 38 | All three have 14 weeks with exact lanes. Counting allows 12 for 33 and 34; removing bowlers from the 36-in-12 covering does not work for them. At 38, thirteen weeks requires 1/0/12 and either zero or four scored stars. | [Brief and checks](hybrid/asymmetric/brief-2026-12-03.md#open-problems-after-3-december) |
 | Lanes | 20 0/2/5 is 4 off; 23 in 8 is 3 off; 24 in 8 is 4 off (optimal for its groups) | `contrib/asymmetric-2026-12-02/lanes_fixed.py` |
 
 Full results and proofs: [hybrid/README.md](hybrid/README.md).

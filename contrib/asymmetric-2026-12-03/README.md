@@ -62,3 +62,19 @@ python3 ../asymmetric-2026-12-02/check_asym.py a36_12_0111.json
 ```
 
 The first lane search, with a 10-minute limit, gave 7 off. `lanes_fixed.py` with 30 minutes proved the optimum is 0 (1,464 s). `relane.py` then found an exact assignment with the same groups and scoring in 757 s. The draw is in the library as [`hybrid/asymmetric/draws/v36_12w_0-1-11.json`](../../hybrid/asymmetric/draws/v36_12w_0-1-11.json). It replaces the 36-in-12 hybrid (12 lane pairs, 19 off) for anyone who accepts one two-opponent night per bowler.
+
+## 35 bowlers in 12 weeks, and why 33 and 34 don't follow
+
+- **35 in 12 weeks** (`make35.py`): the 36-in-12 draw without bowler 36.
+  - Groups and lanes are unchanged, so every survivor keeps exact lane balance.
+  - CP-SAT re-chooses the scoring nights for mix 0/2/10.
+  - Each survivor lost one slot. The removed bowler's repeated partner lost two, on two nights, which absorbs their repeated couple.
+  - Counting allows no fewer than 12 weeks, so this is the shortest possible. It is in the library as [`v35_12w_0-2-10`](../../hybrid/asymmetric/draws/v35_12w_0-2-10.json).
+- **34 from 36** (`minus36.py 2`): neither 0/3/9 nor 1/1/10 can be scored, for every removal tried (including a repeated couple). The reason is structural:
+  - Removing x and y, the partner of x loses x on two nights and y on a third. That gives three two-opponent nights, which forces 0/3/9.
+  - But x and y share a group at least once, which leaves a pair with a one-opponent night.
+- **33 from 36** (`minus36.py 3`): none of the mixes 2/0/10, 1/2/9 and 0/4/8 can be scored, for 5 random removals. Removing three from one group leaves a bowler alone.
+
+## The paper's 24-bowler covering
+
+`lmr24.py` builds the paper's RC(24, 4) (Z₃ × Z₈) and checks that it covers all 276 couples with a perfect matching of repeats. Its best lanes are 4 off (`lanes_fixed.py`, optimal in 119 s), the same as the Gordon–Stinson groups in `v24_8w_0-1-7`. So it is not added to the library. The scored draw is `a24_8_017_lmr.json`.
