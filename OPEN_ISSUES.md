@@ -44,7 +44,7 @@ The two open 24-bowler mixes above require uniform weeks. Allowing individual sc
 
 | Issue | Status | Start from |
 |---|---|---|
-| Shortest seasons | Reached for 20 (7 weeks), 22–24 (8), 29 and 30 (11), 33 and 34 (12; 33 as a hybrid), and 35 and 36 (12, exact lanes; 36 is the Lamken–Mills–Rees covering and 35 is it minus one bowler). 25 and 26 have 10 weeks (9 needs mix 1/1/7 or 1/0/8; the 26 case must use only full foursomes and independent pairs, and simultaneous partner-swap symmetry is ruled out by Astra's census check, which needs [`13_4_2.gz` from the 2-design library](https://zenodo.org/records/8262681) and has not yet been rerun independently). 37 has 14 (13 needs a one-opponent night). | [hybrid/asymmetric/README.md](hybrid/asymmetric/README.md) |
+| Shortest seasons | Reached for 20 (7 weeks), 22–24 (8), 29 and 30 (11), 33 and 34 (12; 33 as a hybrid), and 35 and 36 (12, exact lanes; 36 is the Lamken–Mills–Rees covering and 35 is it minus one bowler). 25 and 26 have 10 weeks (9 needs mix 1/1/7 or 1/0/8; the 26 case must use only full foursomes and independent pairs, and simultaneous partner-swap symmetry is ruled out by Astra's census check, which needs [`13_4_2.gz` from the 2-design library](https://zenodo.org/records/8262681) and was rerun with an independent check on 4 December). 37 has 14 (13 needs a one-opponent night). | [hybrid/asymmetric/README.md](hybrid/asymmetric/README.md) |
 | 38 in 13 weeks | 14 weeks with exact lanes. Thirteen requires mix 1/0/12 with zero or four scored stars. The zero-star case requires breaking simultaneous partner-swap symmetry. | [Brief](hybrid/asymmetric/brief-2026-12-03.md#open-problems-after-3-december) |
 | Fewer lane pairs at 33 and 34 in 12 weeks | Both fit on 10 lane pairs (33 as a hybrid, 5 off; 34 asymmetric, 6 off). Ten is optimal for a regular 33-bowler hybrid in 12 weeks. Nine remains open with asymmetric scoring for both sizes. At 33, mix 0/4/8 requires changing a surviving full foursome for every final-trio deletion from the 36-bowler hybrid. [Exhaustive check](hybrid/asymmetric/brief-2026-12-03.md#nine-lane-pairs-for-33-in-12-weeks). Both have exact lanes on 9 lane pairs in 13 weeks. | [Construction and lane bound](hybrid/asymmetric/brief-2026-12-03.md#ten-lane-pairs-for-33-and-34-in-12-weeks) |
 | Lanes | 20 0/2/5 is 4 off; 23 in 8 is 3 off; 24 in 8 is 4 off (optimal for its groups) | `contrib/asymmetric-2026-12-02/lanes_fixed.py` |
@@ -64,6 +64,7 @@ Full results and proofs: [hybrid/README.md](hybrid/README.md).
 - Asymmetric shortest seasons: 23 in 8 weeks (3 off, minimal) and in 9 (exact); 29 and 30 in 11 (exact; 10 is impossible); 35 and 36 in 12 (exact lanes on 9 lane pairs; 36 is the Lamken–Mills–Rees covering).
 - 33 and 34 in 12 weeks, the shortest possible, now on 10 lane pairs (5 and 6 off). Ten is optimal for a regular 33-bowler hybrid in 12 weeks, and a regular 34-bowler hybrid can't be done in 12.
 - Hybrid 33 mix 4/2/8 in 14 weeks, exact lanes on 9 lane pairs (previously not found).
+- 26 in 9 weeks with simultaneous partner-swap symmetry is impossible: of 2,461 2-(13,4,2) designs, 155 have block intersections of at most two and none splits into the required weeks. Astra's checker and an independent rewrite agree.
 - No 2- or 3-bowler deletion from the 36-in-12 covering scores, so 33 and 34 can't come from it.
 
 ## Settled on 1 December 2026
