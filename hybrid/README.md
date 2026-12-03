@@ -98,7 +98,7 @@ For leagues scoring individual head-to-head comparisons within a foursome, the [
 | 31 | 6 / 6 / 4 | 16 | 10 | exact | 27 | mixed |  | `v31_6-6-4_mixed` |
 | 32 | 1 / 0 / 10 | 11 | 8 | exact | 8 | uniform | shortest for 32 | `v32_1-0-10` |
 | 32 | 4 / 0 / 9 | 13 | 8 | exact | 32 | uniform | RTD(4,8) | `v32_4-0-9` |
-| 33 | 0 / 4 / 8 | 12 | 11 | 11 off |  | mixed | shortest possible; 36-bowler hybrid minus a final-week trio (Astra) | `v33_0-4-8_mixed` |
+| 33 | 0 / 4 / 8 | 12 | 10 | 5 off |  | mixed | shortest season and minimum lanes for a regular hybrid in 12 weeks | `v33_0-4-8_mixed` |
 | 33 | 4 / 2 / 8 | 14 | 9 | exact | 28 | mixed | 36-bowler hybrid minus 3, regrouped (Astra) | `v33_4-2-8_mixed` |
 | 35 | 4 / 3 / 8 | 15 | 11 | exact | 24 | mixed |  | `v35_4-3-8_mixed` |
 | 36 | 0 / 1 / 11 | 12 | 12 | **19 off** |  | uniform | exact impossible; ≥ 1 off | `v36_0-1-11` |

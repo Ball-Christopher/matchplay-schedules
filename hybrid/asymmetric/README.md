@@ -24,7 +24,7 @@ They're on the web page under **Asymmetric** (bowling.collapse.nz/schedules). Th
 | 31 | 12 | 1/4/7 | 8 | exact | [v31_12w_1-4-7](draws/v31_12w_1-4-7.json) | |
 | 33 | 13 | 2/3/8 | 9 | exact | [v33_13w_2-3-8](draws/v33_13w_2-3-8.json) | 36 in 12 minus 3, plus a transfer week (Astra) |
 | 33 | 14 | 3/4/7 | 10 | exact | [v33_14w_3-4-7](draws/v33_14w_3-4-7.json) | 40-bowler round minus 7 (Astra) |
-| 34 | 12 | 0/3/9 | 11 | 11 off | [v34_12w_0-3-9](draws/v34_12w_0-3-9.json) | shortest possible; 36-bowler hybrid cut to 34 (Astra) |
+| 34 | 12 | 0/3/9 | 10 | 6 off | [v34_12w_0-3-9](draws/v34_12w_0-3-9.json) | shortest possible; add bowler 34 to the ten-lane 33-bowler hybrid |
 | 34 | 13 | 1/4/8 | 9 | exact | [v34_13w_1-4-8](draws/v34_13w_1-4-8.json) | 36 in 12 minus 2, plus a transfer week (Astra) |
 | 34 | 14 | 3/3/8 | 10 | exact | [v34_14w_3-3-8](draws/v34_14w_3-3-8.json) | 40-bowler round minus 6 (Astra) |
 | 35 | 12 | 0/2/10 | 9 | exact | [v35_12w_0-2-10](draws/v35_12w_0-2-10.json) | shortest possible; 36 in 12 minus 1 (Claude) |
@@ -34,7 +34,7 @@ They're on the web page under **Asymmetric** (bowling.collapse.nz/schedules). Th
 | 37 | 15 | 1/7/7 | 10 | exact | [v37_15w_1-7-7](draws/v37_15w_1-7-7.json) | |
 | 38 | 14 | 1/3/10 | 10 | exact | [v38_14w_1-3-10](draws/v38_14w_1-3-10.json) | 40-bowler round minus 2 (Astra) |
 
-For 33 bowlers in 12 weeks see the regular hybrid `v33_0-4-8_mixed` (every couple in a group is scored).
+For 33 bowlers in 12 weeks the [regular hybrid](../files/v33_0-4-8_mixed.json) uses ten lane pairs, with five bowlers off lane balance.
 
 Each file lists, per week, the groups with their lane pair (`lane`), bowling order (`group`) and the couples that score (`scored`). Each file's `method` field says how it was made.
 
