@@ -1,0 +1,3 @@
+runs/r1210_11.json 11 off 7 n=25 149s
+runs/r1210_11.json 11 off 5 n=29 210s
+runs/r1210_11.json 11 done 5 {7: 15, 8: 6, 5: 1, 6: 4}

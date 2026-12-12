@@ -1,0 +1,35 @@
+  off 24 0s
+  off 22 0s
+  off 9 0s
+  off 8 0s
+  off 13 0s
+  off 12 0s
+  off 9 0s
+  off 7 0s
+  off 8 0s
+  off 7 0s
+  off 6 0s
+  off 6 0s
+  off 5 0s
+  off 5 0s
+  off 24 0s
+  off 23 0s
+  off 13 0s
+  off 12 0s
+  off 11 0s
+  off 9 0s
+  off 8 0s
+  off 7 0s
+  off 6 0s
+  off 5 0s
+  off 4 0s
+  off 3 0s
+  off 4 1s
+  off 4 1s
+  off 3 1s
+runs/A20.json G 5 OPTIMAL 6s bound 4.0
+wrote runs/JA20.json off 4
+runs/A24l.json G 6 OPTIMAL 84s bound 3.0
+wrote runs/JA24l.json off 3
+runs/A24.json G 6 OPTIMAL 127s bound 3.0
+wrote runs/JA24.json off 3

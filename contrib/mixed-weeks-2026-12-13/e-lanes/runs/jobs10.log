@@ -1,0 +1,10 @@
+runs/J24a.json 7 off 9 n=1 13s
+runs/j4.json 7 off 9 n=1 13s
+runs/r0111.json 10 off 8 n=1 30s
+runs/J24a.json 7 off 8 n=3 43s
+runs/j4.json 7 off 8 n=4 55s
+runs/r0111.json 10 off 7 n=4 118s
+runs/j4.json 7 done 8 {9: 35, 8: 11}
+runs/r0111.json 10 done 7 {8: 7, 9: 10, 7: 3, 10: 1}
+runs/r239.json 11 done 99 {}
+runs/J24a.json 7 done 8 {9: 35, 8: 11}

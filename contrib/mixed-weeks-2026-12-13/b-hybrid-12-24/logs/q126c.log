@@ -1,0 +1,9 @@
+  |G| 6 options 8202 items 92 norm 35 classes 14 root 2
+  branch 1/2 ((0, 1, 6, 7), 6): UNSAT nodes 173275517 sols 0 cpu 198.0
+  branch 2/2 ((0, 1), 6): UNSAT nodes 4 sols 0 cpu 0.1
+24 1 2 6 S3 0,0,0,0 0,1 400 1 UNSAT
+  |G| 6 options 6822 items 92 norm 53 classes 12 root 2
+  branch 1/2 ((0, 1, 6, 7), 6): TIMEOUT nodes 279707648 sols 0 cpu 400.1
+  branch 2/2 ((0, 1), 6): UNSAT nodes 1 sols 0 cpu 0.1
+24 1 2 6 S3 0,0,0,0 0,3,3,3 400 1 OPEN
+  |G| 6 options 8334 items 92 norm 35 classes 8 root 2

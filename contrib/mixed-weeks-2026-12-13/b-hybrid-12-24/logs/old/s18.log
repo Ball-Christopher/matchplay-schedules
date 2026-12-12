@@ -1,0 +1,464 @@
+TIMEOUT nodes 10701824 sols 0 cpu 60.0
+18 (1, 2, 4) [3, 3, 3, 3, 3, 3] [3, 3, 1] TIMEOUT 8232
+UNSAT nodes 4 sols 0 cpu 0.0
+18 (1, 2, 4) [5, 5, 5, 1, 1, 1] [5, 1, 1] UNSAT 2163
+UNSAT nodes 6 sols 0 cpu 0.0
+18 (1, 2, 4) [5, 5, 1, 1, 1, 1, 1, 1, 1, 1] [5, 1, 1] UNSAT 793
+SCAN DONE 18 1 2 4 5 60
+SCAN DONE 18 1 2 4 7 60
+UNSAT nodes 2673754 sols 0 cpu 4.8
+18 (1, 2, 4) [4, 4, 4, 4, 2] [4, 2, 1] UNSAT 3757
+UNSAT nodes 6939820 sols 0 cpu 10.4
+18 (1, 2, 4) [4, 4, 4, 4, 2] [4, 1, 1, 1] UNSAT 3279
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 4, 4, 2] [2, 2, 2, 1] UNSAT 2701
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 4, 4, 2] [2, 2, 1, 1, 1] UNSAT 2223
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 4, 4, 2] [2, 1, 1, 1, 1, 1] UNSAT 1745
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 4, 4, 2] [1, 1, 1, 1, 1, 1, 1] UNSAT 1267
+UNSAT nodes 1642714 sols 0 cpu 2.7
+18 (1, 2, 4) [4, 4, 4, 4, 1, 1] [4, 2, 1] UNSAT 3333
+UNSAT nodes 2 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 4, 4, 1, 1] [4, 1, 1, 1] UNSAT 2839
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 4, 4, 1, 1] [2, 2, 2, 1] UNSAT 2693
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 4, 4, 1, 1] [2, 2, 1, 1, 1] UNSAT 2199
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 4, 4, 1, 1] [2, 1, 1, 1, 1, 1] UNSAT 1705
+UNSAT nodes 25 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 4, 2, 2, 2] [4, 2, 1] UNSAT 2266
+UNSAT nodes 1705 sols 0 cpu 0.1
+18 (1, 2, 4) [4, 4, 4, 2, 2, 2] [4, 1, 1, 1] UNSAT 2134
+UNSAT nodes 39 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 4, 2, 2, 2] [2, 2, 2, 1] UNSAT 1166
+UNSAT nodes 379 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 4, 2, 2, 2] [2, 2, 1, 1, 1] UNSAT 1034
+UNSAT nodes 1831 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 4, 2, 2, 2] [2, 1, 1, 1, 1, 1] UNSAT 902
+UNSAT nodes 8 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 4, 2, 2, 2] [1, 1, 1, 1, 1, 1, 1] UNSAT 770
+UNSAT nodes 23 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 4, 2, 2, 1, 1] [4, 2, 1] UNSAT 2016
+UNSAT nodes 8 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 4, 2, 2, 1, 1] [4, 1, 1, 1] UNSAT 1816
+UNSAT nodes 37 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 4, 2, 2, 1, 1] [2, 2, 2, 1] UNSAT 1132
+UNSAT nodes 12 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 4, 2, 2, 1, 1] [2, 2, 1, 1, 1] UNSAT 932
+UNSAT nodes 12 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 4, 2, 2, 1, 1] [2, 1, 1, 1, 1, 1] UNSAT 732
+UNSAT nodes 6 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 4, 2, 1, 1, 1, 1] [4, 2, 1] UNSAT 1756
+UNSAT nodes 30 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 4, 2, 1, 1, 1, 1] [4, 1, 1, 1] UNSAT 1576
+UNSAT nodes 6 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 4, 2, 1, 1, 1, 1] [2, 2, 2, 1] UNSAT 1016
+UNSAT nodes 30 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 4, 2, 1, 1, 1, 1] [2, 2, 1, 1, 1] UNSAT 836
+UNSAT nodes 7 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 4, 2, 1, 1, 1, 1] [2, 1, 1, 1, 1, 1] UNSAT 656
+UNSAT nodes 7 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 4, 1, 1, 1, 1, 1, 1] [4, 2, 1] UNSAT 1506
+UNSAT nodes 4855 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 4, 1, 1, 1, 1, 1, 1] [4, 1, 1, 1] UNSAT 1426
+UNSAT nodes 6 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 4, 1, 1, 1, 1, 1, 1] [2, 2, 2, 1] UNSAT 870
+UNSAT nodes 5 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 4, 1, 1, 1, 1, 1, 1] [2, 2, 1, 1, 1] UNSAT 790
+UNSAT nodes 3 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 4, 1, 1, 1, 1, 1, 1] [2, 1, 1, 1, 1, 1] UNSAT 710
+UNSAT nodes 1337 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 2, 2, 2, 2, 2] [4, 2, 1] UNSAT 1357
+UNSAT nodes 21901 sols 0 cpu 0.2
+18 (1, 2, 4) [4, 4, 2, 2, 2, 2, 2] [4, 1, 1, 1] UNSAT 1371
+UNSAT nodes 955 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 2, 2, 2, 2, 2] [2, 2, 2, 1] UNSAT 1533
+UNSAT nodes 14023 sols 0 cpu 0.2
+18 (1, 2, 4) [4, 4, 2, 2, 2, 2, 2] [2, 2, 1, 1, 1] UNSAT 1547
+UNSAT nodes 54 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 2, 2, 2, 2, 2] [2, 1, 1, 1, 1, 1] UNSAT 1561
+UNSAT nodes 8 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 2, 2, 2, 2, 2] [1, 1, 1, 1, 1, 1, 1] UNSAT 1575
+UNSAT nodes 6 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 2, 2, 2, 2, 1, 1] [4, 2, 1] UNSAT 1185
+UNSAT nodes 7 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 2, 2, 2, 2, 1, 1] [4, 1, 1, 1] UNSAT 1015
+UNSAT nodes 251 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 2, 2, 2, 2, 1, 1] [2, 2, 2, 1] UNSAT 1441
+UNSAT nodes 8162 sols 0 cpu 0.1
+18 (1, 2, 4) [4, 4, 2, 2, 2, 2, 1, 1] [2, 2, 1, 1, 1] UNSAT 1271
+UNSAT nodes 194 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 2, 2, 2, 2, 1, 1] [2, 1, 1, 1, 1, 1] UNSAT 1101
+UNSAT nodes 8 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 2, 2, 2, 1, 1, 1, 1] [4, 2, 1] UNSAT 983
+UNSAT nodes 13 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 2, 2, 2, 1, 1, 1, 1] [4, 1, 1, 1] UNSAT 845
+UNSAT nodes 8 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 2, 2, 2, 1, 1, 1, 1] [2, 2, 2, 1] UNSAT 1135
+UNSAT nodes 794 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 2, 2, 2, 1, 1, 1, 1] [2, 2, 1, 1, 1] UNSAT 997
+UNSAT nodes 15 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 2, 2, 2, 1, 1, 1, 1] [2, 1, 1, 1, 1, 1] UNSAT 859
+UNSAT nodes 14 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 2, 2, 1, 1, 1, 1, 1, 1] [4, 2, 1] UNSAT 819
+UNSAT nodes 17 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 2, 2, 1, 1, 1, 1, 1, 1] [4, 1, 1, 1] UNSAT 825
+UNSAT nodes 14 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 2, 2, 1, 1, 1, 1, 1, 1] [2, 2, 2, 1] UNSAT 843
+UNSAT nodes 57 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 2, 2, 1, 1, 1, 1, 1, 1] [2, 2, 1, 1, 1] UNSAT 849
+UNSAT nodes 11 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 2, 2, 1, 1, 1, 1, 1, 1] [2, 1, 1, 1, 1, 1] UNSAT 855
+UNSAT nodes 11 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 2, 1, 1, 1, 1, 1, 1, 1, 1] [4, 2, 1] UNSAT 737
+UNSAT nodes 11 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 2, 1, 1, 1, 1, 1, 1, 1, 1] [4, 1, 1, 1] UNSAT 991
+UNSAT nodes 63 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 2, 1, 1, 1, 1, 1, 1, 1, 1] [2, 2, 2, 1] UNSAT 673
+UNSAT nodes 39 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 2, 1, 1, 1, 1, 1, 1, 1, 1] [2, 2, 1, 1, 1] UNSAT 927
+UNSAT nodes 7 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 2, 1, 1, 1, 1, 1, 1, 1, 1] [2, 1, 1, 1, 1, 1] UNSAT 1181
+UNSAT nodes 5 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] [4, 2, 1] UNSAT 757
+UNSAT nodes 9 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] [4, 1, 1, 1] UNSAT 1451
+UNSAT nodes 5 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] [2, 2, 2, 1] UNSAT 613
+UNSAT nodes 5 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] [2, 2, 1, 1, 1] UNSAT 1307
+UNSAT nodes 3 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 4, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] [2, 1, 1, 1, 1, 1] UNSAT 2001
+UNSAT nodes 36 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 2, 2, 2, 2, 2, 2, 2] [4, 2, 1] UNSAT 1830
+UNSAT nodes 5 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 2, 2, 2, 2, 2, 2, 2] [4, 1, 1, 1] UNSAT 1886
+UNSAT nodes 2 sols 0 cpu 0.1
+18 (1, 2, 4) [4, 2, 2, 2, 2, 2, 2, 2] [2, 2, 2, 1] UNSAT 3962
+UNSAT nodes 4 sols 0 cpu 0.1
+18 (1, 2, 4) [4, 2, 2, 2, 2, 2, 2, 2] [2, 2, 1, 1, 1] UNSAT 4018
+UNSAT nodes 6 sols 0 cpu 0.1
+18 (1, 2, 4) [4, 2, 2, 2, 2, 2, 2, 2] [2, 1, 1, 1, 1, 1] UNSAT 4074
+UNSAT nodes 8 sols 0 cpu 0.1
+18 (1, 2, 4) [4, 2, 2, 2, 2, 2, 2, 2] [1, 1, 1, 1, 1, 1, 1] UNSAT 4130
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 2, 2, 2, 2, 2, 2, 1, 1] [4, 2, 1] UNSAT 1576
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 2, 2, 2, 2, 2, 2, 1, 1] [4, 1, 1, 1] UNSAT 1140
+UNSAT nodes 2 sols 0 cpu 0.1
+18 (1, 2, 4) [4, 2, 2, 2, 2, 2, 2, 1, 1] [2, 2, 2, 1] UNSAT 3716
+UNSAT nodes 4 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 2, 2, 2, 2, 2, 2, 1, 1] [2, 2, 1, 1, 1] UNSAT 3280
+UNSAT nodes 6 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 2, 2, 2, 2, 2, 2, 1, 1] [2, 1, 1, 1, 1, 1] UNSAT 2844
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 2, 2, 2, 2, 2, 1, 1, 1, 1] [4, 2, 1] UNSAT 1240
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 2, 2, 2, 2, 2, 1, 1, 1, 1] [4, 1, 1, 1] UNSAT 784
+UNSAT nodes 2 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 2, 2, 2, 2, 2, 1, 1, 1, 1] [2, 2, 2, 1] UNSAT 2964
+UNSAT nodes 4 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 2, 2, 2, 2, 2, 1, 1, 1, 1] [2, 2, 1, 1, 1] UNSAT 2508
+UNSAT nodes 6 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 2, 2, 2, 2, 2, 1, 1, 1, 1] [2, 1, 1, 1, 1, 1] UNSAT 2052
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1] [4, 2, 1] UNSAT 938
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1] [4, 1, 1, 1] UNSAT 734
+UNSAT nodes 2 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1] [2, 2, 2, 1] UNSAT 2110
+UNSAT nodes 4 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1] [2, 2, 1, 1, 1] UNSAT 1906
+UNSAT nodes 6 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1] [2, 1, 1, 1, 1, 1] UNSAT 1702
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1] [4, 2, 1] UNSAT 762
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1] [4, 1, 1, 1] UNSAT 978
+UNSAT nodes 2 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1] [2, 2, 2, 1] UNSAT 1438
+UNSAT nodes 4 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1] [2, 2, 1, 1, 1] UNSAT 1654
+UNSAT nodes 6 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1] [2, 1, 1, 1, 1, 1] UNSAT 1870
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] [4, 2, 1] UNSAT 780
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] [4, 1, 1, 1] UNSAT 1576
+UNSAT nodes 2 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] [2, 2, 2, 1] UNSAT 1112
+UNSAT nodes 4 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] [2, 2, 1, 1, 1] UNSAT 1908
+UNSAT nodes 6 sols 0 cpu 0.0
+18 (1, 2, 4) [4, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] [2, 1, 1, 1, 1, 1] UNSAT 2704
+SCAN DONE 18 1 2 4 4 30
+UNSAT nodes 15175 sols 0 cpu 0.1
+18 (1, 2, 4) [6, 6, 6] [6, 1] UNSAT 2373
+UNSAT nodes 583553 sols 0 cpu 1.1
+18 (1, 2, 4) [6, 6, 6] [3, 3, 1] UNSAT 2445
+UNSAT nodes 323869 sols 0 cpu 0.3
+18 (1, 2, 4) [6, 6, 6] [3, 2, 2] UNSAT 2004
+UNSAT nodes 301407 sols 0 cpu 0.3
+18 (1, 2, 4) [6, 6, 6] [3, 2, 1, 1] UNSAT 1734
+UNSAT nodes 47405 sols 0 cpu 0.2
+18 (1, 2, 4) [6, 6, 6] [3, 1, 1, 1, 1] UNSAT 1464
+UNSAT nodes 121046 sols 0 cpu 0.2
+18 (1, 2, 4) [6, 6, 6] [2, 2, 2, 1] UNSAT 1293
+UNSAT nodes 154777 sols 0 cpu 0.2
+18 (1, 2, 4) [6, 6, 6] [2, 2, 1, 1, 1] UNSAT 1023
+UNSAT nodes 18203 sols 0 cpu 0.1
+18 (1, 2, 4) [6, 6, 6] [2, 1, 1, 1, 1, 1] UNSAT 753
+UNSAT nodes 2 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 6, 3, 3] [6, 1] UNSAT 1620
+UNSAT nodes 769 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 6, 3, 3] [3, 3, 1] UNSAT 672
+UNSAT nodes 136 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 6, 3, 3] [3, 2, 2] UNSAT 928
+UNSAT nodes 13790 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 6, 3, 3] [3, 2, 1, 1] UNSAT 716
+UNSAT nodes 571 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 6, 3, 3] [3, 1, 1, 1, 1] UNSAT 504
+UNSAT nodes 2 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 6, 3, 3] [2, 2, 2, 1] UNSAT 972
+UNSAT nodes 6379 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 6, 3, 3] [2, 2, 1, 1, 1] UNSAT 760
+UNSAT nodes 15936 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 6, 3, 3] [2, 1, 1, 1, 1, 1] UNSAT 548
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 6, 3, 2, 1] [6, 1] UNSAT 1629
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 6, 3, 1, 1, 1] [6, 1] UNSAT 1095
+UNSAT nodes 3 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 6, 3, 1, 1, 1] [3, 3, 1] UNSAT 573
+UNSAT nodes 5 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 6, 3, 1, 1, 1] [3, 2, 1, 1] UNSAT 515
+UNSAT nodes 5 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 6, 3, 1, 1, 1] [3, 1, 1, 1, 1] UNSAT 381
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 6, 3, 1, 1, 1] [2, 2, 2, 1] UNSAT 591
+UNSAT nodes 4 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 6, 3, 1, 1, 1] [2, 2, 1, 1, 1] UNSAT 457
+UNSAT nodes 3 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 6, 3, 1, 1, 1] [2, 1, 1, 1, 1, 1] UNSAT 323
+UNSAT nodes 4 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 6, 2, 2, 2] [6, 1] UNSAT 1109
+UNSAT nodes 4 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 6, 2, 2, 2] [3, 3, 1] UNSAT 1139
+UNSAT nodes 59 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 6, 2, 2, 2] [3, 2, 1, 1] UNSAT 719
+UNSAT nodes 37 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 6, 2, 2, 2] [3, 1, 1, 1, 1] UNSAT 713
+UNSAT nodes 36 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 6, 2, 2, 2] [2, 2, 2, 1] UNSAT 305
+UNSAT nodes 8 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 6, 2, 2, 2] [2, 2, 1, 1, 1] UNSAT 299
+UNSAT nodes 8 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 6, 2, 2, 2] [2, 1, 1, 1, 1, 1] UNSAT 293
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 6, 2, 2, 1, 1] [6, 1] UNSAT 933
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 6, 2, 2, 1, 1] [3, 3, 1] UNSAT 891
+UNSAT nodes 3 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 6, 2, 2, 1, 1] [3, 2, 1, 1] UNSAT 583
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 6, 2, 2, 1, 1] [3, 1, 1, 1, 1] UNSAT 561
+UNSAT nodes 36 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 6, 2, 2, 1, 1] [2, 2, 2, 1] UNSAT 297
+UNSAT nodes 5 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 6, 2, 2, 1, 1] [2, 2, 1, 1, 1] UNSAT 275
+UNSAT nodes 3 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 6, 2, 2, 1, 1] [2, 1, 1, 1, 1, 1] UNSAT 253
+UNSAT nodes 5 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 6, 2, 1, 1, 1, 1] [6, 1] UNSAT 771
+UNSAT nodes 4 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 6, 2, 1, 1, 1, 1] [3, 3, 1] UNSAT 657
+UNSAT nodes 3 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 6, 2, 1, 1, 1, 1] [3, 2, 1, 1] UNSAT 463
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 6, 2, 1, 1, 1, 1] [3, 1, 1, 1, 1] UNSAT 465
+UNSAT nodes 10 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 6, 2, 1, 1, 1, 1] [2, 2, 2, 1] UNSAT 267
+UNSAT nodes 5 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 6, 2, 1, 1, 1, 1] [2, 2, 1, 1, 1] UNSAT 269
+UNSAT nodes 3 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 6, 2, 1, 1, 1, 1] [2, 1, 1, 1, 1, 1] UNSAT 271
+UNSAT nodes 5 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 6, 1, 1, 1, 1, 1, 1] [6, 1] UNSAT 627
+UNSAT nodes 6 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 6, 1, 1, 1, 1, 1, 1] [3, 3, 1] UNSAT 441
+UNSAT nodes 5 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 6, 1, 1, 1, 1, 1, 1] [3, 2, 1, 1] UNSAT 383
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 6, 1, 1, 1, 1, 1, 1] [3, 1, 1, 1, 1] UNSAT 441
+UNSAT nodes 22 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 6, 1, 1, 1, 1, 1, 1] [2, 2, 2, 1] UNSAT 267
+UNSAT nodes 5 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 6, 1, 1, 1, 1, 1, 1] [2, 2, 1, 1, 1] UNSAT 325
+UNSAT nodes 3 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 6, 1, 1, 1, 1, 1, 1] [2, 1, 1, 1, 1, 1] UNSAT 383
+UNSAT nodes 2 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 3, 3, 3, 3] [6, 1] UNSAT 381
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 3, 3, 3, 3] [3, 3, 1] UNSAT 2013
+UNSAT nodes 5 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 3, 3, 3, 3] [3, 2, 2] UNSAT 1034
+UNSAT nodes 5 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 3, 3, 3, 3] [3, 2, 1, 1] UNSAT 1288
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 3, 3, 3, 3] [3, 1, 1, 1, 1] UNSAT 1542
+UNSAT nodes 2 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 3, 3, 3, 3] [2, 2, 2, 1] UNSAT 309
+UNSAT nodes 4 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 3, 3, 3, 3] [2, 2, 1, 1, 1] UNSAT 563
+UNSAT nodes 6 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 3, 3, 3, 3] [2, 1, 1, 1, 1, 1] UNSAT 817
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 3, 3, 3, 2, 1] [6, 1] UNSAT 504
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 3, 3, 3, 1, 1, 1] [6, 1] UNSAT 264
+UNSAT nodes 3 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 3, 3, 3, 1, 1, 1] [3, 3, 1] UNSAT 1314
+UNSAT nodes 3 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 3, 3, 3, 1, 1, 1] [3, 2, 1, 1] UNSAT 811
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 3, 3, 3, 1, 1, 1] [3, 1, 1, 1, 1] UNSAT 909
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 3, 3, 3, 1, 1, 1] [2, 2, 2, 1] UNSAT 210
+UNSAT nodes 3 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 3, 3, 3, 1, 1, 1] [2, 2, 1, 1, 1] UNSAT 308
+UNSAT nodes 3 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 3, 3, 3, 1, 1, 1] [2, 1, 1, 1, 1, 1] UNSAT 406
+UNSAT nodes 2 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 3, 3, 2, 2, 2] [6, 1] UNSAT 704
+UNSAT nodes 2 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 3, 3, 2, 2, 1, 1] [6, 1] UNSAT 534
+UNSAT nodes 2 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 3, 3, 2, 1, 1, 1, 1] [6, 1] UNSAT 378
+UNSAT nodes 2 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 3, 3, 1, 1, 1, 1, 1, 1] [6, 1] UNSAT 240
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 3, 3, 1, 1, 1, 1, 1, 1] [3, 3, 1] UNSAT 726
+UNSAT nodes 3 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 3, 3, 1, 1, 1, 1, 1, 1] [3, 2, 1, 1] UNSAT 529
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 3, 3, 1, 1, 1, 1, 1, 1] [3, 1, 1, 1, 1] UNSAT 657
+UNSAT nodes 2 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 3, 3, 1, 1, 1, 1, 1, 1] [2, 2, 2, 1] UNSAT 204
+UNSAT nodes 3 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 3, 3, 1, 1, 1, 1, 1, 1] [2, 2, 1, 1, 1] UNSAT 332
+UNSAT nodes 3 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 3, 3, 1, 1, 1, 1, 1, 1] [2, 1, 1, 1, 1, 1] UNSAT 460
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 3, 2, 2, 2, 2, 1] [6, 1] UNSAT 545
+UNSAT nodes 2 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 3, 2, 2, 2, 1, 1, 1] [6, 1] UNSAT 443
+UNSAT nodes 2 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 3, 2, 2, 1, 1, 1, 1, 1] [6, 1] UNSAT 375
+UNSAT nodes 2 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 3, 2, 1, 1, 1, 1, 1, 1, 1] [6, 1] UNSAT 345
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 3, 1, 1, 1, 1, 1, 1, 1, 1, 1] [6, 1] UNSAT 381
+UNSAT nodes 6 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 3, 1, 1, 1, 1, 1, 1, 1, 1, 1] [3, 3, 1] UNSAT 591
+UNSAT nodes 3 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 3, 1, 1, 1, 1, 1, 1, 1, 1, 1] [3, 2, 1, 1] UNSAT 721
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 3, 1, 1, 1, 1, 1, 1, 1, 1, 1] [3, 1, 1, 1, 1] UNSAT 1209
+UNSAT nodes 2 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 3, 1, 1, 1, 1, 1, 1, 1, 1, 1] [2, 2, 2, 1] UNSAT 363
+UNSAT nodes 3 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 3, 1, 1, 1, 1, 1, 1, 1, 1, 1] [2, 2, 1, 1, 1] UNSAT 851
+UNSAT nodes 3 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 3, 1, 1, 1, 1, 1, 1, 1, 1, 1] [2, 1, 1, 1, 1, 1] UNSAT 1339
+UNSAT nodes 2 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 2, 2, 2, 2, 2, 2] [6, 1] UNSAT 421
+UNSAT nodes 7 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 2, 2, 2, 2, 2, 2] [3, 3, 1] UNSAT 427
+UNSAT nodes 6 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 2, 2, 2, 2, 2, 2] [3, 2, 1, 1] UNSAT 1099
+UNSAT nodes 8 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 2, 2, 2, 2, 2, 2] [3, 1, 1, 1, 1] UNSAT 1141
+UNSAT nodes 2 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 2, 2, 2, 2, 2, 2] [2, 2, 2, 1] UNSAT 1729
+UNSAT nodes 4 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 2, 2, 2, 2, 2, 2] [2, 2, 1, 1, 1] UNSAT 1771
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 2, 2, 2, 2, 2, 2] [2, 1, 1, 1, 1, 1] UNSAT 1813
+UNSAT nodes 2 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 2, 2, 2, 2, 2, 1, 1] [6, 1] UNSAT 287
+UNSAT nodes 2 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 2, 2, 2, 2, 2, 1, 1] [3, 3, 1] UNSAT 293
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 2, 2, 2, 2, 2, 1, 1] [3, 2, 1, 1] UNSAT 849
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 2, 2, 2, 2, 2, 1, 1] [3, 1, 1, 1, 1] UNSAT 647
+UNSAT nodes 2 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 2, 2, 2, 2, 2, 1, 1] [2, 2, 2, 1] UNSAT 1607
+UNSAT nodes 4 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 2, 2, 2, 2, 2, 1, 1] [2, 2, 1, 1, 1] UNSAT 1405
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 2, 2, 2, 2, 2, 1, 1] [2, 1, 1, 1, 1, 1] UNSAT 1203
+UNSAT nodes 2 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 2, 2, 2, 2, 1, 1, 1, 1] [6, 1] UNSAT 239
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 2, 2, 2, 2, 1, 1, 1, 1] [3, 3, 1] UNSAT 245
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 2, 2, 2, 2, 1, 1, 1, 1] [3, 2, 1, 1] UNSAT 639
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 2, 2, 2, 2, 1, 1, 1, 1] [3, 1, 1, 1, 1] UNSAT 497
+UNSAT nodes 2 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 2, 2, 2, 2, 1, 1, 1, 1] [2, 2, 2, 1] UNSAT 1175
+UNSAT nodes 4 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 2, 2, 2, 2, 1, 1, 1, 1] [2, 2, 1, 1, 1] UNSAT 1033
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 2, 2, 2, 2, 1, 1, 1, 1] [2, 1, 1, 1, 1, 1] UNSAT 891
+UNSAT nodes 2 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 2, 2, 2, 1, 1, 1, 1, 1, 1] [6, 1] UNSAT 257
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 2, 2, 2, 1, 1, 1, 1, 1, 1] [3, 3, 1] UNSAT 263
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 2, 2, 2, 1, 1, 1, 1, 1, 1] [3, 2, 1, 1] UNSAT 541
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 2, 2, 2, 1, 1, 1, 1, 1, 1] [3, 1, 1, 1, 1] UNSAT 611
+UNSAT nodes 2 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 2, 2, 2, 1, 1, 1, 1, 1, 1] [2, 2, 2, 1] UNSAT 749
+UNSAT nodes 4 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 2, 2, 2, 1, 1, 1, 1, 1, 1] [2, 2, 1, 1, 1] UNSAT 819
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 2, 2, 2, 1, 1, 1, 1, 1, 1] [2, 1, 1, 1, 1, 1] UNSAT 889
+UNSAT nodes 2 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1] [6, 1] UNSAT 345
+UNSAT nodes 3 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1] [3, 3, 1] UNSAT 351
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1] [3, 2, 1, 1] UNSAT 627
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1] [3, 1, 1, 1, 1] UNSAT 1005
+UNSAT nodes 2 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1] [2, 2, 2, 1] UNSAT 525
+UNSAT nodes 4 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1] [2, 2, 1, 1, 1] UNSAT 903
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1] [2, 1, 1, 1, 1, 1] UNSAT 1281
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] [6, 1] UNSAT 531
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] [3, 3, 1] UNSAT 537
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] [3, 2, 1, 1] UNSAT 969
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] [3, 1, 1, 1, 1] UNSAT 1791
+UNSAT nodes 2 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] [2, 2, 2, 1] UNSAT 579
+UNSAT nodes 4 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] [2, 2, 1, 1, 1] UNSAT 1401
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [6, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] [2, 1, 1, 1, 1, 1] UNSAT 2223
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [3, 3, 3, 3, 2, 2, 2] [6, 1] UNSAT 173
+UNSAT nodes 1 sols 0 cpu 0.0
+18 (1, 2, 4) [3, 3, 2, 2, 2, 2, 2, 2] [6, 1] UNSAT 328
+SCAN DONE 18 1 2 4 6 30

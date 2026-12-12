@@ -1,0 +1,14 @@
+  off 24 0s
+  off 17 0s
+  off 16 0s
+  off 15 0s
+  off 14 0s
+  off 13 0s
+  off 12 0s
+  off 11 1s
+  off 10 1s
+  off 9 11s
+  off 8 15s
+  off 7 16s
+runs/j4.json G 7 FEASIBLE 160s bound 2.0
+wrote runs/J24b.json off 7

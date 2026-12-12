@@ -68,3 +68,14 @@ __pycache__/
 /4way/tools/oil_search/v24_4block_v3/lanes_eq
 /4way/tools/oil_search/v24_4block_v3/out/
 /4way/tools/oil_search/v24_4block_v3/__pycache__/
+
+.ruff_cache/
+# 24-bowler check: compiled programs and output that the code regenerates
+/contrib/packing24-check-2026-12-13/extend
+/contrib/packing24-check-2026-12-13/classify
+/contrib/packing24-check-2026-12-13/family
+/contrib/packing24-check-2026-12-13/triples
+/contrib/packing24-check-2026-12-13/out/triples.txt
+/contrib/packing24-check-2026-12-13/out/*.res
+/contrib/packing24-check-2026-12-13/out/*.p6
+*.pkl

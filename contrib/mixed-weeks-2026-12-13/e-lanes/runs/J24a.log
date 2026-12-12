@@ -1,0 +1,12 @@
+  off 23 0s
+  off 15 0s
+  off 14 0s
+  off 13 0s
+  off 12 0s
+  off 11 0s
+  off 10 1s
+  off 9 2s
+  off 8 21s
+  off 7 46s
+../../../hybrid/files/v24_0-1-7.json G 7 FEASIBLE 160s bound 1.0
+wrote runs/J24a.json off 7
