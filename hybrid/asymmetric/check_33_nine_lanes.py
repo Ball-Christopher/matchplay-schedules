@@ -1,6 +1,6 @@
 """Try nine lanes for mix 0/4/8 after deleting a trio from the 36-bowler hybrid.
 
-Keep all surviving foursomes fully scored, then release one for the saved roster.
+Keep all surviving foursomes fully scored, then release one for each roster.
 Allow any new weeks and lanes.
 Requires Python 3 and python-sat. Run from any directory.
 """
@@ -25,12 +25,16 @@ def cycles(points, remaining):
         edges = frozenset(combinations(group, 2))
         if edges <= remaining:
             yield group, edges
-    for group in combinations(points, 4):
-        a, b, c, d = group
-        for path in [(a, b, c, d), (a, b, d, c), (a, c, b, d)]:
-            edges = frozenset(edge(x, y) for x, y in zip(path, path[1:] + path[:1]))
-            if edges <= remaining:
-                yield group, edges
+    neighbours = {a: set() for a in points}
+    for a, b in remaining:
+        neighbours[a].add(b)
+        neighbours[b].add(a)
+    for a, c in combinations(points, 2):
+        # Use the diagonal containing the smallest vertex to visit each cycle once.
+        common = sorted(x for x in neighbours[a] & neighbours[c] if x > a)
+        for b, d in combinations(common, 2):
+            group = tuple(sorted((a, b, c, d)))
+            yield group, frozenset((edge(a, b), edge(b, c), edge(c, d), edge(d, a)))
 
 
 def decompositions(points, remaining, released=()):
@@ -110,13 +114,22 @@ def main():
         tested, survivors = check(points, fours, remaining)
         totals.update(decompositions=tested, survivors=survivors)
         print(removed, tested, survivors)
-        if removed == [34, 35, 36]:
-            released_counts = Counter()
-            for block in fours:
-                tested, survivors = check(points, [g for g in fours if g != block],
-                                          remaining | set(combinations(block, 2)), block)
-                released_counts.update(decompositions=tested, survivors=survivors)
-            print('Release one original foursome:', dict(released_counts))
+        released_counts = Counter()
+        # The parent construction rotates every roster triple simultaneously.
+        # Check the symmetry on these actual blocks before using one representative.
+        def rotate(block):
+            return tuple(sorted(3 * ((a - 1) // 3) + a % 3 + 1 for a in block))
+        assert {rotate(block) for block in fours} == set(fours)
+        unseen = set(fours)
+        while unseen:
+            block = min(unseen)
+            orbit = {block, rotate(block), rotate(rotate(block))}
+            unseen.difference_update(orbit)
+            tested, survivors = check(points, [g for g in fours if g != block],
+                                      remaining | set(combinations(block, 2)), block)
+            released_counts.update(decompositions=len(orbit) * tested,
+                                   survivors=len(orbit) * survivors)
+        print('Release one original foursome:', dict(released_counts))
     print(dict(totals))
 
 

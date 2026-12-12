@@ -26267,9 +26267,9 @@
 "type": "draw",
 "score": {
 "pair_spread": 1,
-"max_meet": 2,
+"max_meet": 1,
 "max_follow": 1,
-"repeats": 49,
+"repeats": 0,
 "follow_repeats": 0,
 "max_ufollow": 1,
 "ufollow_repeats": 0,
@@ -26279,7 +26279,7 @@
 },
 "extra": {
 "min_meet": 0,
-"never_met": 65,
+"never_met": 16,
 "min_distinct_followed": 10,
 "min_distinct_followers": 10
 },
@@ -26295,9 +26295,9 @@
 0,
 1
 ],
-"proven_fields": 1,
-"optimal": false,
-"mixing_optimal": false,
+"proven_fields": 10,
+"optimal": true,
+"mixing_optimal": true,
 "sgp_rounds_known": 10,
 "sgp_rounds_max": 10,
 "rule": null,
@@ -26344,15 +26344,15 @@
 10
 ],
 "unconstrained_mixing": [
-2,
 1,
-24,
+1,
+0,
 0,
 1,
 0,
 0
 ],
-"balance_costs_mixing": true
+"balance_costs_mixing": false
 },
 {
 "id": "M8_K4_B11",
@@ -26369,17 +26369,17 @@
 "pair_spread": 1,
 "max_meet": 2,
 "max_follow": 1,
-"repeats": 65,
+"repeats": 32,
 "follow_repeats": 0,
 "max_ufollow": 1,
 "ufollow_repeats": 0,
-"neg_min_meet": 0,
+"neg_min_meet": -1,
 "side_spread": 1,
 "pos_spread": 1
 },
 "extra": {
-"min_meet": 0,
-"never_met": 33,
+"min_meet": 1,
+"never_met": 0,
 "min_distinct_followed": 11,
 "min_distinct_followers": 11
 },
@@ -26395,9 +26395,9 @@
 1,
 1
 ],
-"proven_fields": 3,
-"optimal": false,
-"mixing_optimal": false,
+"proven_fields": 10,
+"optimal": true,
+"mixing_optimal": true,
 "sgp_rounds_known": 10,
 "sgp_rounds_max": 10,
 "rule": null,
@@ -26446,13 +26446,13 @@
 "unconstrained_mixing": [
 2,
 1,
-48,
+32,
 0,
 1,
 0,
-0
+-1
 ],
-"balance_costs_mixing": true
+"balance_costs_mixing": false
 },
 {
 "id": "M8_K4_B12",
@@ -26469,17 +26469,17 @@
 "pair_spread": 1,
 "max_meet": 2,
 "max_follow": 1,
-"repeats": 100,
+"repeats": 80,
 "follow_repeats": 0,
 "max_ufollow": 1,
 "ufollow_repeats": 0,
-"neg_min_meet": 0,
-"side_spread": 2,
-"pos_spread": 4
+"neg_min_meet": -1,
+"side_spread": 0,
+"pos_spread": 0
 },
 "extra": {
-"min_meet": 0,
-"never_met": 20,
+"min_meet": 1,
+"never_met": 0,
 "min_distinct_followed": 12,
 "min_distinct_followers": 12
 },
@@ -26495,9 +26495,9 @@
 0,
 0
 ],
-"proven_fields": 3,
-"optimal": false,
-"mixing_optimal": false,
+"proven_fields": 10,
+"optimal": true,
+"mixing_optimal": true,
 "sgp_rounds_known": 10,
 "sgp_rounds_max": 10,
 "rule": null,
@@ -26546,13 +26546,13 @@
 "unconstrained_mixing": [
 2,
 1,
-84,
+80,
 0,
 1,
 0,
-0
+-1
 ],
-"balance_costs_mixing": true
+"balance_costs_mixing": false
 },
 {
 "id": "M8_K4_universal",
@@ -27518,9 +27518,9 @@
 "type": "draw",
 "score": {
 "pair_spread": 1,
-"max_meet": 2,
+"max_meet": 1,
 "max_follow": 1,
-"repeats": 41,
+"repeats": 0,
 "follow_repeats": 0,
 "max_ufollow": 1,
 "ufollow_repeats": 0,
@@ -27530,7 +27530,7 @@
 },
 "extra": {
 "min_meet": 0,
-"never_met": 131,
+"never_met": 90,
 "min_distinct_followed": 10,
 "min_distinct_followers": 10
 },
@@ -27546,9 +27546,9 @@
 0,
 1
 ],
-"proven_fields": 1,
-"optimal": false,
-"mixing_optimal": false,
+"proven_fields": 10,
+"optimal": true,
+"mixing_optimal": true,
 "sgp_rounds_known": 11,
 "sgp_rounds_max": 11,
 "rule": null,
@@ -27595,15 +27595,15 @@
 10
 ],
 "unconstrained_mixing": [
-2,
 1,
-9,
+1,
+0,
 0,
 1,
 0,
 0
 ],
-"balance_costs_mixing": true
+"balance_costs_mixing": false
 },
 {
 "id": "M9_K4_B11",
@@ -38620,9 +38620,9 @@
 "type": "draw",
 "score": {
 "pair_spread": 1,
-"max_meet": 2,
+"max_meet": 1,
 "max_follow": 1,
-"repeats": 7,
+"repeats": 0,
 "follow_repeats": 0,
 "max_ufollow": 1,
 "ufollow_repeats": 0,
@@ -38632,7 +38632,7 @@
 },
 "extra": {
 "min_meet": 0,
-"never_met": 532,
+"never_met": 525,
 "min_distinct_followed": 7,
 "min_distinct_followers": 7
 },
@@ -38648,9 +38648,9 @@
 1,
 1
 ],
-"proven_fields": 1,
-"optimal": false,
-"mixing_optimal": false,
+"proven_fields": 10,
+"optimal": true,
+"mixing_optimal": true,
 "sgp_rounds_known": 9,
 "sgp_rounds_max": 12,
 "rule": null,
@@ -38707,7 +38707,7 @@
 0,
 0
 ],
-"balance_costs_mixing": true
+"balance_costs_mixing": false
 },
 {
 "id": "M10_K5_B8",
@@ -38722,9 +38722,9 @@
 "type": "draw",
 "score": {
 "pair_spread": 1,
-"max_meet": 2,
+"max_meet": 1,
 "max_follow": 1,
-"repeats": 33,
+"repeats": 0,
 "follow_repeats": 0,
 "max_ufollow": 1,
 "ufollow_repeats": 0,
@@ -38734,7 +38734,7 @@
 },
 "extra": {
 "min_meet": 0,
-"never_met": 458,
+"never_met": 425,
 "min_distinct_followed": 8,
 "min_distinct_followers": 8
 },
@@ -38750,9 +38750,9 @@
 1,
 1
 ],
-"proven_fields": 1,
-"optimal": false,
-"mixing_optimal": false,
+"proven_fields": 10,
+"optimal": true,
+"mixing_optimal": true,
 "sgp_rounds_known": 9,
 "sgp_rounds_max": 12,
 "rule": null,
@@ -38801,15 +38801,15 @@
 8
 ],
 "unconstrained_mixing": [
-2,
 1,
 1,
+0,
 0,
 1,
 0,
 0
 ],
-"balance_costs_mixing": true
+"balance_costs_mixing": false
 },
 {
 "id": "M10_K5_B9",

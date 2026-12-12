@@ -246,6 +246,7 @@ int transitive(int keep) {
     return total == expected && control > 0 ? 0 : 1;
 }
 
+#ifndef COMPLETIONS_NO_MAIN
 int main(int argc, char **argv) {
     if (argc == 3 && string_view(argv[1]) == "--transitive") return transitive(stoi(argv[2]));
     if (argc == 2 && string_view(argv[1]) == "--catalogue") return catalogue();
@@ -269,3 +270,4 @@ int main(int argc, char **argv) {
     cout << "35 retained triples, " << packings << " six-week packings counted across them, "
          << first_trio_factors << " choices of first trio week, no disjoint second trio week.\n";
 }
+#endif

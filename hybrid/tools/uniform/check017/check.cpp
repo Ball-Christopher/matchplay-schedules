@@ -93,6 +93,16 @@ Players shift(Players set) {
     return result;
 }
 
+void prepare_lanes() {
+    lane_visitors(0, 0, 0);
+    // Downward closure: possible[target] lists lanes that can cover every
+    // target player exactly once, irrespective of visits by other players.
+    for (size_t bit = 1; bit < possible.size(); bit *= 2)
+        for (size_t base = 0; base < possible.size(); base += 2 * bit)
+            for (size_t i = base; i < base + bit; ++i) possible[i] |= possible[i + bit];
+}
+
+#ifndef CHECK017_NO_MAIN
 int main() {
     for (auto &week : weeks)
         for (auto &group : week) cin >> group;
@@ -100,13 +110,7 @@ int main() {
     Players control;
     if (!(cin >> control)) return 1;
 
-    lane_visitors(0, 0, 0);
-    // Downward closure: possible[target] lists lanes that can cover every
-    // target player exactly once, irrespective of visits by other players.
-    for (size_t bit = 1; bit < possible.size(); bit *= 2)
-        for (size_t base = 0; base < possible.size(); base += 2 * bit)
-            for (size_t i = base; i < base + bit; ++i) possible[i] |= possible[i + bit];
-
+    prepare_lanes();
     if (!feasible(control)) {
         cerr << "Positive control failed\n";
         return 1;
@@ -126,3 +130,4 @@ int main() {
     cout << popcount(control) << " exact feasible; 13 exact impossible (" << checked
          << " surviving target sets up to translation).\n";
 }
+#endif

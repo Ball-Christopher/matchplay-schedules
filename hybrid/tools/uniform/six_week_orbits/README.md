@@ -1,4 +1,4 @@
-# Symmetries of the two open 24-bowler hybrid mixes
+# Symmetries of two 24-bowler hybrid mixes
 
 The targets are two doubles weeks and seven fours weeks, or one doubles week, two trio weeks and six fours weeks. Every couple meets once. All arguments concern the weekly groups and allow arbitrary lane assignments.
 
@@ -20,7 +20,7 @@ Neither hybrid can have a group of order six acting transitively on six of its f
 2. Enumerate all actions on 24 players satisfying that bound. A transitive player orbit is a coset space of a subgroup. Each of C6 and S3 has one type of transitive action of each size 1, 2, 3 and 6, since subgroups of each possible index are conjugate. There are two admissible combinations of player orbit sizes for C6 and six for S3.
 3. In a starting quartet, every opponent pair must have six distinct images and its orbit must differ from those of the other five pairs. Otherwise some pair repeats. To get a full starting week, cover the 24 players with six such quartets, using each pair orbit at most once. Exhaustive search finds no cover in any of the eight actions. For the four-layer regular actions, a positive control finds five disjoint quartets and independently recounts all 180 meetings across the six shifts.
 
-Run `python3 hybrid/tools/uniform/six_week_orbits/check.py` from the repository root with Python 3 and a C++20 compiler. Actions of order six with the fours weeks split into smaller orbits remain possible search cases.
+Run `python3 hybrid/tools/uniform/six_week_orbits/check.py` from the repository root with Python 3 and a C++20 compiler. The [subsequent check of prime orders two and three](../check017/packing24/symmetry.md) also rules out actions of order six with the fours weeks split into smaller orbits.
 
 ## Regular actions on all 24 bowlers
 

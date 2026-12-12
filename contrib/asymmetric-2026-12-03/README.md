@@ -94,3 +94,19 @@ All were checked with `check_asym.py` (asymmetric) and `hybrid/verify.py` (hybri
 - `check_lmr36_deletions.py` reports that all 630 two-bowler and all 7,140 three-bowler deletions from the 36-in-12 covering fail. This agrees with `minus36.py` and the argument above.
 - The 12-week draws for 33 and 34 come instead from the 36-bowler hybrid `v36_0-1-11` (12 lane pairs). Its all-trio week is why they need 11 lane pairs.
 - **Duplicates.** Astra also put `v33_12w_0-4-8` and `v33_14w_4-2-8` in the asymmetric folder. They score the same groups each week as the two hybrid files. The first scores every couple in every group. The second writes two-match lanes as a foursome scoring two couples. They are kept in `hybrid-duplicates/` so each schedule appears on the site once, under Hybrid.
+
+## Eight-week starting draw for 26 in nine
+
+[v26_8w_prefix.json](v26_8w_prefix.json) contains eight playable weeks on seven lane pairs with 288 distinct matches. Its separate trial ninth week brings the total to 313 of 325, the maximum with these eight weeks fixed. Run `python3 check_26_prefix.py` from this directory to verify both results. The [brief](../../hybrid/asymmetric/brief-2026-12-03.md#eight-verified-weeks-for-26-bowlers) explains the bound.
+
+## 34 bowlers in twelve weeks on nine lane pairs
+
+The [research draw](v34_12w_9lanes_trial.json) covers 557 of 561 opponent pairs and preserves the 0/3/9 mix for every bowler. Run `python3 check_34_trial.py` to list the four missing and four repeated matches. [Construction and limit on one-week repairs](../../hybrid/asymmetric/brief-2026-12-03.md#34-in-twelve-weeks-on-nine-lane-pairs-5-december)
+
+## 33 bowlers in twelve weeks on nine lane pairs
+
+Two schedules preserve different parts of the target. The [common-mix draw](v33_12w_9lanes_trial.json) covers 522 of 528 pairs and gives everyone 0/4/8. The [all-pairs draw](v33_12w_9lanes_parent_individual.json) covers all 528 once, with 28 bowlers on 0/4/8 and five on other mixes. Run `python3 check_33_trials.py` to verify these and the [two direct transfers from 34](../../hybrid/asymmetric/brief-2026-12-03.md#transferring-the-34-bowler-trial-to-33-on-nine-lane-pairs).
+
+Two further nine-lane schedules cover 524 pairs with 32 scored opponents per bowler, counting repeats. [One has 30 bowlers on 0/4/8](v33_12w_9lanes_trade_3off.json). [The other gives all four exceptions just one one-opponent night](v33_12w_9lanes_trade_4off.json). Both are included in `check_33_trials.py`. [Bounds for repairing the all-pairs draw](../../hybrid/asymmetric/brief-2026-12-03.md#regrouping-the-28-on-mix-draw-for-33)
+
+The [526-pair draw](v33_12w_9lanes_mobile_4off.json) gives 29 bowlers 0/4/8 and four bowlers 1/2/9. All bowlers score 32 matches, with two missing opponent pairs and two repeated pairs in the season. [Construction and repair bounds](../../hybrid/asymmetric/brief-2026-12-03.md#a-526-pair-draw-for-33-and-a-five-week-repair-bound)
