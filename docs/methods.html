@@ -989,9 +989,11 @@ from greedy cutting of the fixed round 1.</li>
 <li>Main-round continuations are optimal for 3-way 18 (6) and 4-way 20
 (19).</li>
 </ul></li>
-<li><strong>24 in fours, spread 1.</strong> This needs a 7-week
-clash-free packing whose unmet couples form six disjoint 4-cycles. None
-has been found yet.</li>
+<li><strong>24 in fours, spread 1.</strong> This needs seven clash-free
+weeks whose unmet couples form six disjoint 4-cycles. The <a
+href="hybrid/tools/uniform/check017/packing24/README.md">subsequent
+packing enumeration</a> proves every such seven-week packing leaves
+eight triangles, so spread 2 is optimal.</li>
 </ul>
 <p>The vacancy result is now used for the library's vacancy files
 (section 5). The other witnesses are not library files. See
@@ -1091,11 +1093,19 @@ third as many points then each point split into 2 or 3 bowlers, and
 splitting a 4-way week into three 2-way weeks or re-resolving weeks by
 exact cover.</li>
 </ul></li>
-<li><strong>Mixed weeks:</strong> no published results were found.
+<li><strong>Mixed weeks:</strong> no published results were found. On 13
+December 2026 a wider search added mixed weeks for even sizes too. It
+gives the shortest possible hybrids for 14 (7 weeks), 18 and 20 (8), 34
+(13) and 37 (14). See <a
+href="https://github.com/Ball-Christopher/matchplay-schedules/blob/main/contrib/mixed-weeks-2026-12-13/README.md">the
+searches</a>.
 <ul>
 <li>Designs were built by annealing, mostly over Z_m × classes plus
 fixed points, with base weeks developed mod m and invariant weeks.</li>
-<li>These are the only option for odd sizes not divisible by 3.</li>
+<li>These are the only option for odd sizes not divisible by 3. For 24
+bowlers they also allow 2/0/7, which is impossible with one format a
+week (<a
+href="https://github.com/Ball-Christopher/packing24">proof</a>).</li>
 <li>Two cases were proved impossible by z3 after hand-normalising: 19 in
 7 weeks (3×3-way + 4×4-way) and 14 in 5 weeks (1×2-way + 4×4-way).
 Symmetric searches (Z_6, Z_3, S_3) for 37 with no 2-way weeks gave no
@@ -1109,11 +1119,18 @@ pairs rotate. Where it helped, two 2-way matches share a lane pair
 24-bowler one-trio, seven-fours design gives each remaining bowler four
 trios and four foursomes. The library witness has exact lanes and
 balanced positions.</li>
-<li><strong>24 in eight weeks.</strong> Both sevenfold designs have the
-same lane optimum: 12 bowlers can visit all eight lane pairs. An
-improvement requires groups without sevenfold symmetry. See the <a
-href="hybrid/README.md#all-sevenfold-groupings">classification and lane
-checks</a>.</li>
+<li><strong>24 in eight weeks.</strong> The two sevenfold designs have a
+lane optimum of 12 bowlers visiting all eight lane pairs. The <a
+href="hybrid/tools/uniform/check017/packing24/README.md#all-seven-week-packings-and-the-lane-optimum">third
+and last packing</a> permits 13. No packing permits 14.</li>
+<li><strong>24 in nine uniform weeks.</strong> Colour pairs of fours
+weeks by whether the holes in their incidence board are connected. Every
+six weeks include three with all pairs the same colour. Starting from
+the 216,336 possible such triples up to relabelling, the <a
+href="hybrid/tools/uniform/check017/packing24/README.md">exhaustive
+check</a> rules out both 1/2/6 and 2/0/7. The 2/0/7 result has <a
+href="https://github.com/Ball-Christopher/packing24">its own paper</a>.
+The library has the remaining mix, 0/4/5.</li>
 <li><strong>The 2019 schedule:</strong> reassigning the lanes for the
 same weeks makes it lane-exact. The original had 22 bowlers off.</li>
 </ul>
@@ -1143,6 +1160,29 @@ written by the other agent.</p>
 <p>Files, proofs and open cases: <a
 href="hybrid/asymmetric/">hybrid/asymmetric/</a> and <a
 href="contrib/asymmetric-2026-12-02/README.md">contrib/asymmetric-2026-12-02/</a>.</p>
+<h2 id="17-two--and-three-meeting-seasons">17. Two- and three-meeting
+seasons</h2>
+<p>A round in which every couple meets once can run on a single oil
+pattern. So two such rounds give two meetings on two patterns, and three
+give three on three, which is the fewest possible. These seasons join
+one-meeting rounds (sections 15 and 16, and the library's own) and then
+balance lane pairs and positions over the whole season.</p>
+<ul>
+<li><strong>Two meetings.</strong> For 24 bowlers this takes 16 weeks on
+2 patterns (17 with exact lanes), against 23 weeks on 3 patterns in
+threes. The weeks are mostly foursomes.</li>
+<li><strong>Three meetings.</strong> The rounds in fours already take
+the fewest weeks. The joined seasons usually take one to four weeks
+more, sometimes many more, and use 3 patterns instead of 4.</li>
+<li><strong>Method.</strong> Each round uses the same lane layout under
+a relabelling of the bowlers and lane pairs. Annealing finds the layout,
+and de Werra colouring sets the positions. A few seasons were annealed
+over both rounds together.</li>
+</ul>
+<p>Files: <a
+href="https://github.com/Ball-Christopher/matchplay-schedules/tree/main/hybrid/seasons">hybrid/seasons/</a>.
+Searches and a comparison for every size: <a
+href="https://github.com/Ball-Christopher/matchplay-schedules/blob/main/contrib/mixed-weeks-2026-12-13/f-multi-round/README.md">contrib/mixed-weeks-2026-12-13/f-multi-round/</a>.</p>
 
 <script>
 (function () {

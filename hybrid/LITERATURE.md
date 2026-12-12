@@ -15,8 +15,9 @@ Notation: r_k = number of classes of block size k. At each point, sum of (k-1)*r
 
 **URD({2,4}), Dinitz-Ling-Danziger 2009 and Schuster (proved except where listed).** Exists with r2, r4 > 0 iff v = 0 (mod 4) and r2 = v-1-3*r4 (r2 >= 1).
 - Exceptions: (v, r2) = (8, 1) and (20, 1).
-- Open for v <= 40: only (v, r2) = (24, 2), i.e. r4 = 7. The other open cases in the list are all v >= 68.
+- The cited theorem leaves only (v, r2) = (24, 2), with r4 = 7, open for v <= 40. The other open cases in its list are all v >= 68. The [local computer-assisted proof](tools/uniform/check017/packing24/README.md) rules out (24, 2).
 - Statement as quoted in Schuster 2013, Thm 1.8.
+- **Update:** H. Wei and G. Ge, "Some more uniformly resolvable designs with block sizes 2 and 4", Discrete Math. (2017), doi:10.1016/j.disc.2017.04.021 (read), cut the open cases from 1338 to 16. The (12n, 2) cases still open there are n in {2, 9, 10, 11, 13, 14, 17}. n = 2 is v = 24 with r4 = 7, now [ruled out by computer](tools/uniform/check017/packing24/README.md).
 - J.H. Dinitz, A.C.H. Ling, P. Danziger, "Maximum uniformly resolvable designs with block sizes 2 and 4", Discrete Math. 309 (2009) 4716-4721, doi:10.1016/j.disc.2008.05.040.
 - The r2 = 1 cases are 4-RGDDs of type 2^(v/2), from Ge-Ling, J. Combin. Des. 13 (2005) 222-237.
 
@@ -39,7 +40,7 @@ Notation: r_k = number of classes of block size k. At each point, sum of (k-1)*r
 
 ## 2. Mixed-class resolvable PBDs (classes may contain several block sizes)
 
-- **Class-uniformly resolvable designs (CURDs).** Each class has the same multiset of block sizes. Introduced by Lamken, Rees and Vanstone, "Class-uniformly resolvable pairwise balanced designs with block sizes two and three", Discrete Math. 92 (1991) (memory). Danziger and Stevens, "Class-uniformly resolvable designs" and "Class-uniformly resolvable group divisible designs I, II", Electron. J. Combin. 11(1) (2004) R23, R24, build infinite families for sizes {2,3} and {3,4}. The existence theory is sparse and mostly asymptotic or extremal.
+- **Class-uniformly resolvable designs (CURDs).** Each class has the same multiset of block sizes. Introduced by Lamken, Rees and Vanstone, "Class-uniformly resolvable pairwise balanced designs with block sizes two and three", Discrete Math. 92 (1991) (memory). Danziger and Stevens, "Class-uniformly resolvable designs", J. Combin. Des. 9 (2001) 79-99, and "Class-uniformly resolvable group divisible structures I, II", Electron. J. Combin. 11(1) (2004) R23, R24, build infinite families for sizes {2,3} and {3,4}. The existence theory is sparse and mostly asymptotic or extremal.
 - Dinitz and Ling proved extremal families for sizes {2,3}.
 - **Resolvable PBD with block sizes {3,4} or {2,3,4}, mixed classes: found no existence theorem.**
 - Non-resolvable background: Colbourn, Rosa and Stinson, "Pairwise balanced designs with block sizes three and four", Canad. J. Math. 43 (1991): necessary conditions sufficient for large v (snippet: v > 96). Not directly relevant, since they are not resolvable.

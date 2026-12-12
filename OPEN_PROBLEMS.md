@@ -1,5 +1,7 @@
 # Open problems
 
+See the [12 December tractability ranking](TRACTABILITY.md) for a suggested research order.
+
 Each problem below can be read on its own. The common setting:
 
 - *v* bowlers bowl in groups of *k* (3 or 4), one group per lane pair, so there are *n = v/k* lane pairs.
@@ -71,17 +73,11 @@ Status as of 1 December 2026. The evidence for each claim is in [METHODS.md](MET
 - 3-way *v* ≡ 0 (mod 6) needs spread 2, by a structural argument. For 3-way 12 that is optimal, proven by z3.
 - 4-way 12 needs spread 2 at weeks 3–4 (z3).
 - 4-way 20 cannot go beyond 5 weeks clash-free (social golfer 5-4-6 is infeasible), so it needs spread 2. The lane-exact oil designs for 4-way 20, 24 and 32 achieve **2**, but the lane-exact main designs of 20, 24 and 36 sit at 3.
-- **4-way 24: 1 or 2.** Astra's necessary condition for spread 1:
-  - weeks 1–7 must be clash-free;
-  - after week 7, each bowler has exactly two opponents left to meet;
-  - week 8 must contain both of them, so inside each week-8 foursome the unmet couples form a 4-cycle.
-  - So spread 1 needs a 7-week clash-free packing whose unmet couples form six disjoint 4-cycles. Astra also gives a 6×6-board construction that turns three such packings into a spread-1 round, ignoring lanes.
-  - The packing has not been found. None of the 413 triples of clash-free fours weeks occurring together in a single archived 24-bowler schedule extends to a seven-week packing with an even-cycle leave, which a spread-1 opening requires. An order-seven symmetry would force three fixed bowlers to remain mutually unmet, giving a triangle in the leave. [Catalogue check and symmetry proofs](hybrid/README.md#which-24-bowler-fours-weeks-can-be-reused)
+- **4-way 24 has minimum spread 2.** After seven weeks there have been 252 meetings for 276 couples, so spread 1 requires no repeats. By week eight there have been 288 meetings, so all couples must have met. As [Astra observed](contrib/astra-2026-11-24/README.md), both remaining opponents of every bowler must share their week-eight quartet. This would require six disjoint 4-cycles of unmet couples. The [exhaustive packing check](hybrid/tools/uniform/check017/packing24/README.md) proves every seven-week packing leaves eight triangles instead. The [lane-exact oil round](4way/v24_oil.json) attains 2.
+- **4-way 20, joint order and lane search.** A [revised standalone round](contrib/prefix-2026-12-12/README.md) keeps opponent spread at most 2 and lane gap at most 3, with exact final lanes. It reduces bowler-weeks at gap 3 from 39 to 25. Exhausting all 100 exact lane assignments for the oil groups and 137 for the revised groups rules out both limits of 2 for either set of foursomes. Other group sets remain open.
 - **Lane-exact 4-way 36 reaches spread 2** (Astra's four-pattern round, problem 6).
-- **The main 4-way 20, 24 and 36 files can't reach spread 2 by reordering** (Astra, checked here with a direct z3 model): every order of their weeks has a prefix where one couple has met 3 times and another 0. New weekly groups would be needed; the oil files of the same sizes already reach 2.
-  - Astra's cyclic search on the six 4-cycle components found no spread-1 packing for 4-way 24.
-  - Local trades from the published packing don't help (Astra, fourth batch; rechecked here). The 7 fours weeks of `hybrid/files/v24_0-1-7.json` leave 8 disjoint unmet triangles. Keeping any 3 of the weeks and refilling the other 4 in every possible way gives exactly 7 other packings, and each is a relabelling of the original. So any chain of trades that change at most 4 weeks at a time keeps the 8 triangles. A spread-1 search has to start from a different packing or change at least 5 weeks at once.
-- **Open:** spread 1 for 4-way 24, and a general rule for the least possible spread.
+- **The main 4-way 20, 24 and 36 files can't reach spread 2 by reordering** (Astra, checked here with a direct z3 model): every order of their weeks has a prefix where one couple has met 3 times and another 0. The [new standalone rounds for 24 and 36](contrib/prefix-2026-12-13/README.md) use different groups and reach 2 with exact lanes and all 138 and 315 foursomes distinct respectively. The 24-bowler round also keeps lane gaps at most 2 throughout. The 36-bowler round uses four clash-free blocks.
+- **Open.** Find a general rule for the least possible spread.
 
 ## 4. Oil patterns over two rounds
 
@@ -158,6 +154,9 @@ Status as of 1 December 2026. The evidence for each claim is in [METHODS.md](MET
 - **Qualifying results, 1 December 2026.** Another 14 cases attain the lower bounds on maximum meetings and ordered follows. For 30 bowlers in trios, all draws up to twelve blocks now avoid repeat opponents. For 25 bowlers on five lane pairs, every draw from nine through twelve blocks attains all ten bounds. The [draw tables](qualifying/qualifying-draws-2026-12-01.md) list each result.
 - **3×5 at B = 10 needs four meetings.** Fifteen lane words with at most three agreements per pair would form a ternary code larger than the proven maximum of 14 at length ten and distance seven. The balanced draw has four meetings and one ordered follow. [Proof and reference](qualifying/README.md#lower-bounds-used-for-proven-optimal)
 - **10×4 at B = 10 reaches all ten bounds.** Soicher’s SOMA(4,10) gives exact lanes and 30 distinct opponents per bowler. [Playable draw and extension check](qualifying/README.md#ten-block-draw-for-40-bowlers)
+- **8×4 at B = 10 reaches all ten bounds.** Everyone meets 30 different opponents. The same draw reaches all ten bounds at 11 and 12 blocks with 32 and 80 repeated meetings respectively. [Draw and construction](qualifying/README.md#ten-block-draw-for-32-bowlers)
+- **9×4 at B = 10 reaches all ten lower bounds.** Each bowler meets 30 distinct opponents and visits all nine lane pairs. A repeat-free eleven-block draw could retain at most eight of these blocks. [Draw and extension check](qualifying/README.md#ten-block-draw-for-36-bowlers)
+- **10×5 at B = 7 and 8 reaches all ten lower bounds.** The same draw gives 28 or 32 distinct opponents per bowler. Nine blocks remain open outside the cyclic offset construction. [Draw and checks](qualifying/README.md#seven-and-eight-blocks-for-50-bowlers)
 - **Open:** the remaining cases marked `?` in the qualifying tables.
 - **Library:** the new draws are in `qualifying/schemes.json` wherever they score better (`qualifying/results/astra/`).
 
@@ -165,6 +164,7 @@ Status as of 1 December 2026. The evidence for each claim is in [METHODS.md](MET
 
 ## Settled since the library was built
 
+- **24 in fours has minimum spread 2** (problem 3). The [same packing proof](hybrid/tools/uniform/check017/packing24/README.md) rules out uniform 1/2/6 and 2/0/7 hybrids.
 - **Fewest repeats for 12 in fours: 27 (4 blocks), 40 (3 blocks)** (problem 1).
 - **Rotating vacancy: possible exactly when a lane-exact full round exists** (problem 5).
 - **Lane-exact one-meeting fours at 28·4^j and 40·4^j**, including 112, 160, 448 and 640 (problem 2).

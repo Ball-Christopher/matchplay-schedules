@@ -90,5 +90,5 @@ From the schedules repository root, the first command checks all eleven fixtures
 ```sh
 for f in hybrid/asymmetric/draws/*.json; do python3 contrib/asymmetric-2026-12-02/check_asym.py "$f" || exit 1; done
 python3 hybrid/asymmetric/lane_bound.py contrib/asymmetric-2026-12-02/a26_11_164.json
-python3 hybrid/asymmetric/lane_bound.py hybrid/asymmetric/draws/v24_8w_0-1-7.json --off 3
+python3 hybrid/asymmetric/lane_bound.py hybrid/asymmetric/draws/archive/v24_8w_0-1-7.json --off 3
 ```

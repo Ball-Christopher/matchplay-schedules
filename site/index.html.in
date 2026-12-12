@@ -65,10 +65,10 @@
   .controls { display: grid; gap: 1.2rem 2rem; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); margin-top: 1.6rem; }
   fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
   legend, .label { font-size: 0.8rem; font-weight: 600; color: var(--muted); margin-bottom: 0.4em; padding: 0; }
-  .seg { display: inline-flex; border: 1px solid var(--rule); border-radius: 8px; overflow: hidden; }
+  .seg { display: inline-flex; max-width: 100%; border: 1px solid var(--rule); border-radius: 8px; overflow: hidden; }
   .seg label { cursor: pointer; }
   .seg input { position: absolute; opacity: 0; pointer-events: none; }
-  .seg span { display: block; padding: 0.4em 1em; }
+  .seg span { display: block; padding: 0.4em clamp(0.4em, 1vw, 1em); white-space: nowrap; font-size: 0.95rem; }
   .seg input:checked + span { background: var(--pick); color: var(--pick-ink); }
   .seg input:focus-visible + span { outline: 2px solid var(--link); outline-offset: -2px; }
   select, input[type=number], textarea {
@@ -77,12 +77,14 @@
   }
   input[type=number] { width: 5.5em; }
   .hint { font-size: 0.8rem; color: var(--muted); margin: 0.4em 0 0; }
-  .choices { display: grid; gap: 0.5rem; }
+  .choices { display: grid; gap: 0.5rem; max-height: 36rem; overflow-y: auto; position: relative; }
   .choice {
     display: grid; grid-template-columns: auto 1fr; gap: 0.1em 0.6em; align-items: baseline;
     border: 1px solid var(--rule); border-radius: 8px; padding: 0.55em 0.8em; cursor: pointer; background: var(--card);
   }
   .choice:has(input:checked) { border-color: var(--pick); box-shadow: inset 0 0 0 1px var(--pick); }
+  .meets { margin: 0.5rem 0 0; font-size: 0.85rem; font-weight: 600; color: var(--muted); }
+  .meets:first-child { margin-top: 0; }
   .choice .t { font-weight: 600; }
   .choice .d { grid-column: 2; font-size: 0.85rem; color: var(--muted); }
   .choice code { font-size: 0.8rem; color: var(--muted); font-weight: 400; margin-left: 0.4em; }
@@ -146,7 +148,7 @@
 <body>
 <button class="theme-switch" type="button" id="theme" aria-label="Colour theme"></button>
 <h1>Matchplay schedules</h1>
-<p class="lede">Balanced schedules for 3-way and 4-way matchplay leagues of 11 to 40 bowlers, plus hybrid seasons that switch between 2-, 3- and 4-way so every couple meets exactly once, and asymmetric seasons that count only some head-to-heads in a group. In every schedule each couple of bowlers meets equally often, and every bowler gets an even share of the lane pairs and of the bowling positions. Pick a league size, add names if you like, and export the result.</p>
+<p class="lede">Balanced schedules for 3-way and 4-way matchplay leagues of 11 to 40 bowlers, plus hybrid seasons that switch between 2-, 3- and 4-way so every couple meets once, twice or three times, and asymmetric seasons that count only some head-to-heads in a group. In every schedule each couple of bowlers meets equally often, and every bowler gets an even share of the lane pairs and of the bowling positions. Pick a league size, add names if you like, and export the result.</p>
 <nav class="top"><a href="methods.html">How they were made, and the limits</a><a href="schedules.json" download>All schedules (JSON)</a></nav>
 
 <div class="controls">
@@ -220,7 +222,9 @@ const POS = { 2: ["L", "R"], 3: ["L1", "R1", "L2"], 4: ["L1", "R1", "L2", "R2"] 
 const POS_TEXT = { 3: "L1 left lane first · R1 right lane first · L2 left lane second", 4: "L1 left lane first · R1 right lane first · L2 left lane second · R2 right lane second",
   h: "Groups of 2, 3 or 4 · L / R left or right lane in 2-way · L1 left lane first · R1 right lane first · L2 left lane second · R2 right lane second · — empty lane pair",
   a: "Groups of 2, 3 or 4 · L1 left lane first · R1 right lane first · L2 left lane second · R2 right lane second · “scores” lists the only head-to-heads that count that night; otherwise all count · — empty lane pair" };
-const KIND_ORDER = { single: 0, vacant: 1, x2: 2, oil: 3, oilx2: 4, uniform: 5, mixed: 6 };
+// hybrid and asymmetric entries keep the builder's order: meetings per couple, then weeks
+const KIND_ORDER = { single: 0, even: 1, vacant: 2, x2: 3, oil: 4, oilx2: 5, uniform: 6, mixed: 6, season2: 7, season3: 8 };
+const TIMES = { 1: "once", 2: "twice", 3: "three times" };
 // the groups on lane pair g in week w (hybrid entries store them directly; a wrapped pair holds two 2-way groups)
 const isH = k => k === "h" || k === "a";
 const groupsAt = (e, w, g) => isH(e.k) ? w[g] : [w.slice(g * e.k, g * e.k + e.k)];
@@ -233,10 +237,9 @@ function scoreText(sc, m) {
 }
 // asymmetric: scored couples in week i, lane g, as [a, b] roster numbers (all couples when not listed)
 function scoredAt(e, i, g) {
-  const grp = (e.weeks[i][g] || [])[0]; if (!grp) return [];
-  const sc = e.scored[i][g];
-  if (sc) return sc.map(([x, y]) => [grp[x], grp[y]]);
-  const out = []; for (let x = 0; x < grp.length; x++) for (let y = x + 1; y < grp.length; y++) out.push([grp[x], grp[y]]); return out;
+  const gs = e.weeks[i][g] || [], sc = e.scored[i][g];
+  if (sc) return sc.map(([x, y]) => [gs[0][x], gs[0][y]]);
+  const out = []; for (const grp of gs) for (let x = 0; x < grp.length; x++) for (let y = x + 1; y < grp.length; y++) out.push([grp[x], grp[y]]); return out;
 }
 const $ = s => document.querySelector(s);
 const store = { get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
@@ -263,7 +266,7 @@ function entriesFor(k, n) {
 function laneText(e) { const off = Object.keys(e.lane_off).length; return off ? `lane pairs ${off} bowler${off > 1 ? "s" : ""} off` : "lane pairs exact"; }
 function blockText(e) { return e.blocks ? `${e.blocks.length} oil patterns (${e.blocks.join("+")})` : ""; }
 function describe(e) {
-  const bits = [`${e.weeks.length} weeks`, e.k === "a" ? "couples scored once" : `couples meet ${e.lambda}×`, laneText(e)];
+  const bits = [`${e.weeks.length} weeks`, e.k === "a" ? `couples scored ${TIMES[e.lambda]}` : `couples meet ${e.lambda}×`, laneText(e)];
   if (isH(e.k)) bits.splice(1, 0, e.mix_text);
   if (e.blocks) bits.push(blockText(e));
   return bits.join(" · ");
@@ -276,8 +279,8 @@ function fillSizes(k, want) {
   sel.value = n;
   const missing = []; for (let i = 11; i <= 40; i++) if (!all.includes(i)) missing.push(i);
   $("#nhint").textContent = k === "h"
-    ? `Hybrid schedules exist for ${all.join(", ")}. Every couple meets exactly once; the format changes between (or within) weeks.`
-    : k === "a" ? `Asymmetric schedules exist for ${all.join(", ")}. Every couple is scored exactly once, often in fewer weeks than a hybrid.`
+    ? `Hybrid schedules exist for ${all.join(", ")}. Every couple meets once, twice or three times; the format changes between (or within) weeks.`
+    : k === "a" ? `Asymmetric schedules exist for ${all.join(", ")}. Every couple is scored once, twice or three times, often in fewer weeks than a hybrid.`
     : `${k}-way schedules exist for ${all.join(", ")}. A size one below a multiple of ${k} uses the bigger schedule with an empty slot.`;
   $("#khint").textContent = k === "h"
     ? "Hybrid: each week is 2-way, 3-way or 4-way (or a mix), and every bowler gets the same number of each over the season."
@@ -287,10 +290,14 @@ function fillSizes(k, want) {
 }
 function fillChoices(k, n, wantId) {
   const list = entriesFor(k, n), box = $("#choices");
-  box.innerHTML = list.map(e => `<label class="choice"><input type="radio" name="s" value="${e.id}">
+  const groups = new Set(list.map(e => e.lambda)).size > 1 && isH(k);
+  box.innerHTML = list.map((e, i) => (groups && (!i || list[i - 1].lambda !== e.lambda)
+    ? `<p class="meets">Every couple ${k === "a" ? "scored" : "meets"} ${TIMES[e.lambda]}</p>` : "") + `<label class="choice"><input type="radio" name="s" value="${e.id}">
     <span class="t">${e.label}<code>${e.id}</code></span><span class="d">${describe(e)}</span></label>`).join("");
   const pick = list.find(e => e.id === wantId) || list.find(e => !Object.keys(e.lane_off).length) || list[0];
   box.querySelector(`input[value="${pick.id}"]`).checked = true;
+  const row = box.querySelector("label:has(input:checked)");   // the list scrolls: show the picked one
+  box.scrollTop = Math.max(0, row.offsetTop - 40);
   box.onchange = ev => select(ev.target.value);
   return pick.id;
 }
@@ -331,10 +338,10 @@ function stats() {
   for (let p = 1; p <= e.slots; p++) { lanes[p] = Array(n).fill(0); pos[p] = Array(h ? 3 : e.k).fill(0); meet[p] = {}; }
   if (e.k === "a") {   // count scored couples, and nights scoring 1, 2, 3 opponents
     e.weeks.forEach((w, i) => { for (let g = 0; g < n; g++) {
-      const grp = (w[g] || [])[0]; if (!grp) continue; const deg = {};
+      const gs = w[g] || [], deg = {};
       for (const [a, b] of scoredAt(e, i, g)) { deg[a] = (deg[a] || 0) + 1; deg[b] = (deg[b] || 0) + 1;
         meet[a][b] = (meet[a][b] || 0) + 1; meet[b][a] = (meet[b][a] || 0) + 1; }
-      for (const p of grp) { lanes[p][g]++; pos[p][(deg[p] || 1) - 1]++; } } });
+      for (const p of gs.flat()) { lanes[p][g]++; pos[p][(deg[p] || 1) - 1]++; } } });
     return { lanes, pos, meet };
   }
   for (const w of e.weeks) for (let g = 0; g < n; g++) for (const grp of groupsAt(e, w, g)) {
@@ -349,7 +356,7 @@ function render() {
   $("#title").textContent = `${e.id}: ${e.label.toLowerCase()}, ${e.bowlers} bowlers, ${r} weeks`;
   const off = Object.keys(e.lane_off).length;
   const tiles = [
-    ["Couples", e.k === "a" ? "each scored once" : `each meets ${e.lambda}×`, false],
+    ["Couples", e.k === "a" ? `each scored ${TIMES[e.lambda]}` : `each meets ${e.lambda}×`, false],
     ["Lane pairs", off ? `${off} bowler${off > 1 ? "s" : ""} off by 1+` : `exact (${e.lane_range[0] === e.lane_range[1] ? e.lane_range[0] : e.lane_range.join("–")} each)`, off > 0],
     isH(e.k) ? [e.k === "a" ? "Scoring" : "Formats", `each bowler: ${e.mix_text}`, false]
       : ["Positions", `exact (${e.position_range[0] === e.position_range[1] ? e.position_range[0] : e.position_range.join("–")} each)`, false],
@@ -368,8 +375,8 @@ function render() {
     notes.push(`If the season stops early, the most uneven point is after week ${w}: some couples will have met ${e.worst_prefix} more times than others. By the last week every couple has met ${e.lambda}×.`);
   }
   if (k === 4) notes.push("In a 4-way group every pairing is a match, so a night has 6 matches per group.");
-  if (k === "h") notes.push(`See <a href="https://github.com/Ball-Christopher/matchplay-schedules/tree/main/hybrid">the hybrid notes</a> for what's proven and what's still open.`);
-  if (k === "a") notes.push(`See <a href="https://github.com/Ball-Christopher/matchplay-schedules/tree/main/hybrid/asymmetric">the asymmetric notes</a> for how these were made and what's still open.`);
+  if (k === "h") notes.push(`See <a href="https://github.com/Ball-Christopher/matchplay-schedules/tree/main/hybrid${e.rounds > 1 ? "/seasons" : ""}">the ${e.rounds > 1 ? "season" : "hybrid"} notes</a> for what's proven and what's still open.`);
+  if (k === "a") notes.push(`See <a href="https://github.com/Ball-Christopher/matchplay-schedules/tree/main/hybrid/${e.rounds > 1 ? "seasons" : "asymmetric"}">the ${e.rounds > 1 ? "season" : "asymmetric"} notes</a> for how these were made and what's still open.`);
   $("#notes").innerHTML = notes.map(t => `<li>${t}</li>`).join("");
   $("#method").textContent = e.method || "See the full methods.";
   $("#mlink").href = `methods.html#${e.methods_anchor}`;
@@ -431,7 +438,7 @@ function toml() {
   const e = cur, nm = slotNames(), r = e.weeks.length, w2 = String(e.slots).length, tq = s => JSON.stringify(s);
   const out = [`# Matchplay schedule ${e.id}: ${e.label.toLowerCase()}, ${e.bowlers} bowlers, ${r} weeks.`,
     `# ${describe(e)}.`, `# From https://bowling.collapse.nz/schedules/#${e.id}`,
-    e.k === "a" ? `# Asymmetric: each week lists its lane pairs in order, and each lane pair its group ([] = empty). 'scored' lists, per week and lane pair, the couples (roster numbers) whose head-to-head counts. first_lane = ${lane()}, weeks = ${r}. The league software's fixed 'pattern' setting does not apply.`
+    e.k === "a" ? `# Asymmetric: each week lists its lane pairs in order, and each lane pair its group ([] = empty; two 2-way groups = shared lane pair). 'scored' lists, per week and lane pair, the couples (roster numbers) whose head-to-head counts. first_lane = ${lane()}, weeks = ${r}. The league software's fixed 'pattern' setting does not apply.`
     : e.k === "h" ? `# Hybrid: each week lists its lane pairs in order, and each lane pair its groups (2, 3 or 4 bowlers; two 2-way groups = shared lane pair; [] = empty). first_lane = ${lane()}, weeks = ${r}. The league software's fixed 'pattern' setting does not apply.`
       : `# In [league] set: pattern = ${e.k}, first_lane = ${lane()}, weeks = ${r}`];
   if (e.vacant) out.push(`# Roster number ${e.vacant} is the empty slot: its group bowls one short.`);
