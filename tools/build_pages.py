@@ -18,8 +18,8 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-KINDS = {"": "single", "_even": "even", "_vacant": "vacant", "_x2": "x2", "_oil": "oil", "_oil_x2": "oilx2"}
-SUFFIX = {"single": "", "even": "-even", "vacant": "-vacant", "x2": "-x2", "oil": "-oil", "oilx2": "-oil-x2"}
+KINDS = {"": "single", "_even": "even", "_vacant": "vacant", "_x2": "x2", "_oil": "oil", "_oil_x2": "oilx2", "_oil_lanes": "oillanes"}
+SUFFIX = {"single": "", "even": "-even", "vacant": "-vacant", "x2": "-x2", "oil": "-oil", "oilx2": "-oil-x2", "oillanes": "-oil-lanes"}
 LABEL = {
     "single": "One round",
     "even": "One round, opponents kept even all season",
@@ -27,6 +27,7 @@ LABEL = {
     "x2": "Two rounds",
     "oil": "One round in oil-pattern blocks",
     "oilx2": "Two rounds in oil-pattern blocks",
+    "oillanes": "One round in oil-pattern blocks, lanes evener within each pattern, season lanes up to one off",
 }
 
 # Hand-written context the figures alone can't give.  Keyed by schedule ID.
@@ -41,6 +42,11 @@ NOTES = {
     "4w20-oil": ["No couple is ever more than 2 meetings ahead of another (3 in 4w20), which is the fewest possible, and no foursome repeats. "
                  "At most one of the 5-week patterns could ever give every bowler each lane pair once (proof in contrib/pattern-lanes-2026-12-13/fours). "
                  "Replaces both the earlier 4w20-oil and 4w20-even (13 Dec 2026; see archive/2026-12-13)."],
+    "4w20": ["Since 13 Dec 2026 the same weeks as 4w20-oil, which beat the earlier main round on every measure (spread 2 instead of 3, fewer same-lane weeks and consecutive-week meetings). The oil patterns can be ignored."],
+    "4w36": ["Since 13 Dec 2026 the same weeks as 4w36-oil, which beat the earlier main round on every measure (spread 2 instead of 3, fewer same-lane weeks and consecutive-week meetings). The oil patterns can be ignored."],
+    "4w20-x2": ["Since 13 Dec 2026 the same as 4w20-oil-x2: round 1 is 4w20 (the 4w20-oil weeks), and round 2 renames its bowlers so no group repeats. 8 patterns over two rounds, the fewest possible."],
+    "4w36-x2": ["Since 13 Dec 2026 the same as 4w36-oil-x2: round 1 is 4w36 (the 4w36-oil weeks), and round 2 renames its bowlers so no group repeats. 8 patterns over two rounds, against a lower bound of 7."],
+    "4w20-oil-x2": ["Round 1 is 4w20-oil unchanged; round 2 renames its bowlers so no group repeats. 8 patterns over two rounds, the fewest possible."],
     "4w24-even": ["No couple is ever more than 2 meetings ahead of another (3 in 4w24), which is the fewest possible, and nobody's lane pairs get more than 2 visits apart (Astra)."],
     "4w12-oil": ["With 12 bowlers in fours, any two weeks share a couple, so some couples must meet "
                  "twice on one pattern. 27 extra meetings is the minimum for 4 patterns (40 for 3), "
@@ -48,7 +54,7 @@ NOTES = {
     "4w24-oil": ["4 patterns, the fewest possible; every couple meets on 3 different patterns."],
     "4w36-oil": ["4 patterns, the fewest possible (a clash-free run has at most 11 weeks); no foursome repeats, and no couple is ever more than 2 meetings ahead of another. "
                  "Astra's GF(9) design, formerly 4w36-even; it replaced the earlier 4w36-oil, which repeated 72 foursomes, on 13 Dec 2026 (see archive/2026-12-13)."],
-    "4w36-oil-x2": ["Round 1 is 4w36-oil unchanged; 8 patterns over two rounds, against a lower bound of 7."],
+    "4w36-oil-x2": ["Round 1 is 4w36-oil unchanged; round 2 renames its bowlers so no group repeats. 8 patterns over two rounds, against a lower bound of 7."],
     "3w30-oil-x2": ["Round 1 is 3w30-oil unchanged; 5 patterns over two rounds is the fewest possible (Astra)."],
     "4w24-oil-x2": ["Round 1 is 4w24-oil unchanged; 8 patterns over two rounds is the fewest possible (Astra)."],
     "4w32-oil-x2": ["Round 1 is 4w32-oil unchanged; 8 patterns over two rounds is the fewest possible (Astra)."],
@@ -57,7 +63,7 @@ NOTES = {
     "3w24-x2": ["Round 1 is 3w24 unchanged; 18 patterns over two rounds is the fewest possible for this round 1 (Astra)."],
     "4w40": ["The first known 40-bowler schedule in fours with exact lane balance (built from the geometry PG(3,3))."],
     "3w18-oil-x2": ["Round 1 is the one-round oil schedule 3w18-oil unchanged; 5 patterns over the two rounds is the fewest possible."],
-    "3w12": ["The oil-pattern split (4, 3 and 4 weeks) is built in, and 3 patterns is the fewest possible."],
+    "3w12": ["The oil-pattern split (4, 4 and 3 weeks) is built in, and 3 patterns is the fewest possible."],
 }
 ANCHOR = {  # which METHODS.md section explains the hard part of each schedule
     "single": "2-pair-balance-constructing-the-designs",
@@ -66,6 +72,7 @@ ANCHOR = {  # which METHODS.md section explains the hard part of each schedule
     "x2": "6-two-round-files",
     "oil": "10-oil-pattern-blocks",
     "oilx2": "10-oil-pattern-blocks",
+    "oillanes": "18-lanes-from-week-to-week-and-within-each-pattern-13-december-2026",
 }
 
 
@@ -475,7 +482,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--site", type=Path)
     a = ap.parse_args()
-    order = {"single": 0, "even": 1, "vacant": 2, "x2": 3, "oil": 4, "oilx2": 5}
+    order = {"single": 0, "even": 1, "vacant": 2, "x2": 3, "oil": 4, "oillanes": 4.5, "oilx2": 5}
     entries = sorted((analyse(p) for f in ("3way", "4way") for p in (ROOT / f).glob("v*.json")),
                      key=lambda e: (e["k"], e["slots"], order[e["kind"]]))
     seasons = [analyse_season(p) for p in (ROOT / "hybrid" / "seasons").glob("v*.json")]
@@ -485,6 +492,19 @@ def main():
         entries += sorted(single + [e for e in seasons if e["k"] == k],
                           key=lambda e: (e["slots"], e["lambda"], len(e["weeks"]), e["kind"] != "uniform", e["id"]))
     entries = [lane_quality(e) for e in entries]
+    byid = {e["id"]: e for e in entries}
+    for e in entries:   # the two lane trade-offs, side by side
+        if e["kind"] != "oillanes":
+            continue
+        x = byid[e["id"].replace("-lanes", "")] if e["id"].replace("-lanes", "") in byid else byid[e["id"].replace("-oil-lanes", "")]
+        off = len(e["lane_off"])
+        e["notes"].append(f"Trade-off against {x['id']}: lanes within each oil pattern are {e['pattern_lane_excess']} visits off even "
+                          f"(against {x['pattern_lane_excess']}), but over the season {off} of {e['bowlers']} bowlers are one visit "
+                          f"off even on some lane pair ({x['id']} is exact). Same lane pair next week: {e['same_lane']} (against {x['same_lane']}). "
+                          "Everything else is the same: groups, weeks, patterns, positions and spread.")
+        x["notes"].append(f"{e['id']} has the same groups and weeks with lanes evener within each oil pattern "
+                          f"({e['pattern_lane_excess']} visits off even against {x['pattern_lane_excess']}), at the cost of "
+                          f"{off} bowlers ending the season one visit off even on a lane pair.")
     ids = Counter(e["id"] for e in entries)
     assert max(ids.values()) == 1, [i for i, c in ids.items() if c > 1]
     docs = ROOT / "docs"

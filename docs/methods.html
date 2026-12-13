@@ -748,8 +748,9 @@ lanes.</p></li>
 round.</del> Settled: impossible, by a published result (section
 12).</li>
 <li>Prefix-optimal ordering searched jointly with lane exactness. At
-present prefix order is tuned only after lanes are fixed, and 4-way 20
-and 24 sit at 3.</li>
+present prefix order is tuned only after lanes are fixed, and the main
+4-way 24 sits at 3 (the main 20 and 36 now use spread-2 oil weeks,
+section 18).</li>
 <li><del>Oil-pattern blocks: 4 blocks for 4-way 36, a proof of the best
 possible for 4-way 12, two-round oil versions of the λ &gt; 1
 sizes.</del> 4-way 36 and 4-way 12 are settled (section 14). Two-round
@@ -1064,8 +1065,8 @@ fours round on 28 or 40 with one bowler removed. Both are the shortest
 possible.</li>
 <li><strong>Proofs:</strong>
 <ul>
-<li>No reordering of the main 4-way 20, 24 or 36 files reaches spread 2
-(rechecked here with a direct z3 model over week orders).</li>
+<li>No reordering of the earlier main 4-way 20, 24 or 36 files reaches
+spread 2 (rechecked here with a direct z3 model over week orders).</li>
 <li>The 8-week class of the 4-pattern 36 round can't follow the main
 round's last block under any relabelling (rechecked structurally).</li>
 <li>A one-meeting 5×3 draw at 6 blocks would have to have no symmetry
@@ -1259,16 +1260,40 @@ are infeasible with exact season lanes.</li>
 perfect.</li>
 </ul>
 <p>Both READMEs list what is open.</p></li>
+<li><p><strong>Season lanes one off, evener within patterns</strong>
+(<code>_oil_lanes</code> files). Allowing each bowler's season count on
+a lane pair to be one away from even, CP-SAT re-lanes the published
+groups (<code>contrib/pattern-lanes-2026-12-13/season-one-off</code>).
+The gain is large for trios (36: 200 → 69, 30: 80 → 40, 18: 53 → 8) and
+for 24 and 32 in fours (306 → 152, 539 → 350). The cost is that most
+bowlers end one visit off even on some lane pair; the exceptions are 12
+trios (2 bowlers), 18 trios (9) and 20 in fours (6). Both versions are
+published, because league lanes rarely stay as drawn (breakdowns,
+absences), so neither rule always wins.</p></li>
 <li><p><strong>Repeated groups across rounds:</strong> see section
 6.</p></li>
-<li><p><strong>What got worse:</strong> in four main two-round files the
-fewest oil patterns went up (<code>3w18-x2</code> 10 → 12,
-<code>3w30-x2</code> 18 → 21, <code>4w20-x2</code> 30 → 31,
-<code>4w24-x2</code> 16 → 22), because re-laying round 1 moves where its
-clash-free runs end. In <code>3w12-x2</code>, <code>4w12-x2</code>,
-<code>4w20-x2</code> and <code>4w32-x2</code> positions now stay within
-two of even during the season rather than one. The replaced files and a
-per-file account are in <a
+<li><p><strong>Main 20 and 36 in fours take the oil weeks.</strong>
+After the re-lay, <code>4way/v20_oil</code> and
+<code>4way/v36_oil</code> beat the main rounds on every measure: spread
+2 instead of 3, same lane next week 21 against 25 and 5 against 23,
+couples meeting in consecutive weeks 11 against 43 and 9 against 74,
+with exact lanes and no repeated foursome in both. So
+<code>4way/v20</code> and <code>4way/v36</code> now have the oil weeks.
+Their <code>_vacant</code> files were rebuilt with
+<code>tools/rotate_vacancy.py</code>. <code>4way/v36_x2</code> is now
+the same as <code>v36_oil_x2</code>. <code>4way/v20_x2</code> and the
+new <code>v20_oil_x2</code> are round 1 plus a renamed copy of it
+(<code>tools/polish</code>, RELABEL=1), with 8 patterns (the fewest
+possible), exact lanes, no group repeated and positions by
+CP-SAT.</p></li>
+<li><p><strong>What got worse:</strong> in three main two-round files
+the fewest oil patterns went up (<code>3w18-x2</code> 10 → 12,
+<code>3w30-x2</code> 18 → 21, <code>4w24-x2</code> 16 → 22), because
+re-laying round 1 moves where its clash-free runs end. In
+<code>3w12-x2</code>, <code>4w12-x2</code>, <code>4w20-x2</code> and
+<code>4w32-x2</code> positions now stay within two of even during the
+season rather than one. The replaced files and a per-file account are in
+<a
 href="https://github.com/Ball-Christopher/matchplay-schedules/blob/main/archive/2026-12-13/README.md">archive/2026-12-13</a>.</p></li>
 <li><p><strong>Qualifying draws</strong> were re-laid the same day for
 walking distance, counted without wrap-around (pair 1 to pair 10 is nine

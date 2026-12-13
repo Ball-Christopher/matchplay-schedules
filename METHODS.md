@@ -236,7 +236,7 @@ The search code is in `3way/tools/oil_search/` and `4way/tools/oil_search/`.
 ## 11. Still open
 
 - ~~A proof for exact lane balance in the 4-way 12 single round.~~ Settled: impossible, by a published result (section 12).
-- Prefix-optimal ordering searched jointly with lane exactness. At present prefix order is tuned only after lanes are fixed, and 4-way 20 and 24 sit at 3.
+- Prefix-optimal ordering searched jointly with lane exactness. At present prefix order is tuned only after lanes are fixed, and the main 4-way 24 sits at 3 (the main 20 and 36 now use spread-2 oil weeks, section 18).
 - ~~Oil-pattern blocks: 4 blocks for 4-way 36, a proof of the best possible for 4-way 12, two-round oil versions of the λ > 1 sizes.~~ 4-way 36 and 4-way 12 are settled (section 14). Two-round oil files now exist for every λ > 1 size; the gaps left are in OPEN_PROBLEMS.md problem 4.
 
 ## 12. What the literature says
@@ -331,7 +331,7 @@ Checked in [contrib/astra-2026-11-24c](contrib/astra-2026-11-24c/README.md), aga
 - **Qualifying 3×4 at 11 blocks:** a draw optimal on all ten score fields, found with an order-3 symmetry.
 - **Hybrids 27 (0/1/8) and 39 (0/1/12):** a one-meeting fours round on 28 or 40 with one bowler removed. Both are the shortest possible.
 - **Proofs:**
-  - No reordering of the main 4-way 20, 24 or 36 files reaches spread 2 (rechecked here with a direct z3 model over week orders).
+  - No reordering of the earlier main 4-way 20, 24 or 36 files reaches spread 2 (rechecked here with a direct z3 model over week orders).
   - The 8-week class of the 4-pattern 36 round can't follow the main round's last block under any relabelling (rechecked structurally).
   - A one-meeting 5×3 draw at 6 blocks would have to have no symmetry (19 prime-order cases searched).
 
@@ -394,7 +394,9 @@ Lane balance over the season says nothing about order: a bowler could sit on the
   - Several symmetric families for 24, 32 and 36 in fours cannot be perfect.
   
   Both READMEs list what is open.
+- **Season lanes one off, evener within patterns** (`_oil_lanes` files). Allowing each bowler's season count on a lane pair to be one away from even, CP-SAT re-lanes the published groups (`contrib/pattern-lanes-2026-12-13/season-one-off`). The gain is large for trios (36: 200 → 69, 30: 80 → 40, 18: 53 → 8) and for 24 and 32 in fours (306 → 152, 539 → 350). The cost is that most bowlers end one visit off even on some lane pair; the exceptions are 12 trios (2 bowlers), 18 trios (9) and 20 in fours (6). Both versions are published, because league lanes rarely stay as drawn (breakdowns, absences), so neither rule always wins.
 - **Repeated groups across rounds:** see section 6.
-- **What got worse:** in four main two-round files the fewest oil patterns went up (`3w18-x2` 10 → 12, `3w30-x2` 18 → 21, `4w20-x2` 30 → 31, `4w24-x2` 16 → 22), because re-laying round 1 moves where its clash-free runs end. In `3w12-x2`, `4w12-x2`, `4w20-x2` and `4w32-x2` positions now stay within two of even during the season rather than one. The replaced files and a per-file account are in [archive/2026-12-13](https://github.com/Ball-Christopher/matchplay-schedules/blob/main/archive/2026-12-13/README.md).
+- **Main 20 and 36 in fours take the oil weeks.** After the re-lay, `4way/v20_oil` and `4way/v36_oil` beat the main rounds on every measure: spread 2 instead of 3, same lane next week 21 against 25 and 5 against 23, couples meeting in consecutive weeks 11 against 43 and 9 against 74, with exact lanes and no repeated foursome in both. So `4way/v20` and `4way/v36` now have the oil weeks. Their `_vacant` files were rebuilt with `tools/rotate_vacancy.py`. `4way/v36_x2` is now the same as `v36_oil_x2`. `4way/v20_x2` and the new `v20_oil_x2` are round 1 plus a renamed copy of it (`tools/polish`, RELABEL=1), with 8 patterns (the fewest possible), exact lanes, no group repeated and positions by CP-SAT.
+- **What got worse:** in three main two-round files the fewest oil patterns went up (`3w18-x2` 10 → 12, `3w30-x2` 18 → 21, `4w24-x2` 16 → 22), because re-laying round 1 moves where its clash-free runs end. In `3w12-x2`, `4w12-x2`, `4w20-x2` and `4w32-x2` positions now stay within two of even during the season rather than one. The replaced files and a per-file account are in [archive/2026-12-13](https://github.com/Ball-Christopher/matchplay-schedules/blob/main/archive/2026-12-13/README.md).
 - **Qualifying draws** were re-laid the same day for walking distance, counted without wrap-around (pair 1 to pair 10 is nine pairs): see [qualifying/README.md](https://github.com/Ball-Christopher/matchplay-schedules/blob/main/qualifying/README.md).
 

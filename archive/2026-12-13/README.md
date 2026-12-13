@@ -61,11 +61,12 @@ Qualifying draws have their own archive: [qualifying/archive](../../qualifying/a
 | `4w12` | [4way/v12](4way/v12.toml) | [4way/v12](../../4way/v12.toml) | same lane next week 30 → 27 |
 | `4w12-vacant` | [4way/v12_vacant](4way/v12_vacant.toml) | [4way/v12_vacant](../../4way/v12_vacant.toml) | same lane next week 30 → 30 |
 | `4w12-x2` | [4way/v12_x2](4way/v12_x2.toml) | [4way/v12_x2](../../4way/v12_x2.toml) | same lane next week 66 → 57; repeated groups 2 → 0 |
-| `4w20` | [4way/v20](4way/v20.toml) | [4way/v20](../../4way/v20.toml) | same lane next week 58 → 25 |
+| `4w20` | [4way/v20](4way/v20.toml) | [4way/v20](../../4way/v20.toml) | now the `4w20-oil` weeks: same lane next week 58 → 21; spread 3 → 2; couples meeting in consecutive weeks 43 → 11 |
 | `4w20-even` | [4way/v20_even](4way/v20_even.toml) | [4way/v20_oil](../../4way/v20_oil.toml) | same lane next week 66 → 21; lane excess per pattern 120 (oil version) |
 | `4w20-oil` | [4way/v20_oil](4way/v20_oil.toml) | [4way/v20_oil](../../4way/v20_oil.toml) | same lane next week 75 → 21; lane excess per pattern 220 → 120 |
-| `4w20-vacant` | [4way/v20_vacant](4way/v20_vacant.toml) | [4way/v20_vacant](../../4way/v20_vacant.toml) | same lane next week 56 → 21 |
-| `4w20-x2` | [4way/v20_x2](4way/v20_x2.toml) | [4way/v20_x2](../../4way/v20_x2.toml) | same lane next week 120 → 77 |
+| `4w20-oil-x2` | (new) | [4way/v20_oil_x2](../../4way/v20_oil_x2.toml) | new on 13 December: two rounds, 8 patterns (optimal), no group repeated from round 1 |
+| `4w20-vacant` | [4way/v20_vacant](4way/v20_vacant.toml) | [4way/v20_vacant](../../4way/v20_vacant.toml) | rebuilt from the new `4w20`: same lane next week 56 → 21; spread 3 → 2 |
+| `4w20-x2` | [4way/v20_x2](4way/v20_x2.toml) | [4way/v20_x2](../../4way/v20_x2.toml) | round 1 the new `4w20`, round 2 renamed: same lane next week 120 → 36; spread 3 → 2; oil patterns over two rounds 30 → 8 (optimal); same as the new `4w20-oil-x2` |
 | `4w24` | [4way/v24](4way/v24.toml) | [4way/v24](../../4way/v24.toml) | same lane next week 80 → 14 |
 | `4w24-even` | [4way/v24_even](4way/v24_even.toml) | [4way/v24_even](../../4way/v24_even.toml) | same lane next week 32 → 10 |
 | `4w24-oil` | [4way/v24_oil](4way/v24_oil.toml) | [4way/v24_oil](../../4way/v24_oil.toml) | same lane next week 70 → 32 |
@@ -79,12 +80,12 @@ Qualifying draws have their own archive: [qualifying/archive](../../qualifying/a
 | `4w32-oil-x2` | [4way/v32_oil_x2](4way/v32_oil_x2.toml) | [4way/v32_oil_x2](../../4way/v32_oil_x2.toml) | same lane next week 218 → 120; lane excess per pattern 1078 → 1054 |
 | `4w32-vacant` | [4way/v32_vacant](4way/v32_vacant.toml) | [4way/v32_vacant](../../4way/v32_vacant.toml) | same lane next week 111 → 58 |
 | `4w32-x2` | [4way/v32_x2](4way/v32_x2.toml) | [4way/v32_x2](../../4way/v32_x2.toml) | same lane next week 230 → 114 |
-| `4w36` | [4way/v36](4way/v36.toml) | [4way/v36](../../4way/v36.toml) | same lane next week 104 → 23 |
+| `4w36` | [4way/v36](4way/v36.toml) | [4way/v36](../../4way/v36.toml) | now the `4w36-oil` weeks: same lane next week 104 → 5; spread 3 → 2; couples meeting in consecutive weeks 74 → 9 |
 | `4w36-even` | [4way/v36_even](4way/v36_even.toml) | [4way/v36_oil](../../4way/v36_oil.toml) | same lane next week 21 → 5; lane excess per pattern 216 (oil version) |
 | `4w36-oil` | [4way/v36_oil](4way/v36_oil.toml) | [4way/v36_oil](../../4way/v36_oil.toml) | same lane next week 126 → 5; lane excess per pattern 684 → 216; repeated groups 72 → 0 |
 | `4w36-oil-x2` | [4way/v36_oil_x2](4way/v36_oil_x2.toml) | [4way/v36_oil_x2](../../4way/v36_oil_x2.toml) | same lane next week 256 → 10; lane excess per pattern 1368 → 432; repeated groups 144 → 0 |
-| `4w36-vacant` | [4way/v36_vacant](4way/v36_vacant.toml) | [4way/v36_vacant](../../4way/v36_vacant.toml) | same lane next week 99 → 22 |
-| `4w36-x2` | [4way/v36_x2](4way/v36_x2.toml) | [4way/v36_x2](../../4way/v36_x2.toml) | same lane next week 233 → 77; lane excess per pattern 725 → 593 |
+| `4w36-vacant` | [4way/v36_vacant](4way/v36_vacant.toml) | [4way/v36_vacant](../../4way/v36_vacant.toml) | rebuilt from the new `4w36`: same lane next week 99 → 5; spread 3 → 2 |
+| `4w36-x2` | [4way/v36_x2](4way/v36_x2.toml) | [4way/v36_x2](../../4way/v36_x2.toml) | now the same as `4w36-oil-x2`: same lane next week 233 → 10; spread 3 → 2; oil patterns over two rounds 30 → 8; repeated foursomes 72 → 0 |
 | `4w40` | [4way/v40](4way/v40.toml) | [4way/v40](../../4way/v40.toml) | same lane next week 13 → 0 |
 | `4w40-vacant` | [4way/v40_vacant](4way/v40_vacant.toml) | [4way/v40_vacant](../../4way/v40_vacant.toml) | same lane next week 13 → 0 |
 | `hy11-4-3-0` | [hybrid/files/v11_4-3-0_mixed](hybrid/files/v11_4-3-0_mixed.json) | [hybrid/files/v11_4-3-0_mixed](../../hybrid/files/v11_4-3-0_mixed.json) | same lane next week 8 → 0 |

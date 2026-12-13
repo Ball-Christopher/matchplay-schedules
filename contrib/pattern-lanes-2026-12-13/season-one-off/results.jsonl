@@ -1,0 +1,21 @@
+{"file": "3way/v12.json", "status": "OPTIMAL", "pattern_excess": 24, "season_excess": 4, "bowlers_off": 2, "stay": 9, "bound": 24129.0}
+{"file": "3way/v18_oil.json", "status": "FEASIBLE", "pattern_excess": 8, "season_excess": 13, "bowlers_off": 9, "stay": 17, "bound": 8090.0}
+{"file": "3way/v24_oil.json", "status": "FEASIBLE", "pattern_excess": 18, "season_excess": 32, "bowlers_off": 23, "stay": 6, "bound": 2000.0}
+{"file": "3way/v30_oil.json", "status": "FEASIBLE", "pattern_excess": 40, "season_excess": 49, "bowlers_off": 26, "stay": 20, "bound": 1000.0}
+{"file": "3way/v36_oil.json", "status": "FEASIBLE", "pattern_excess": 69, "season_excess": 80, "bowlers_off": 35, "stay": 25, "bound": 0.0}
+{"file": "4way/v20_oil.json", "status": "FEASIBLE", "pattern_excess": 96, "season_excess": 12, "bowlers_off": 9, "stay": 14, "bound": 75000.0}
+{"file": "4way/v24_oil.json", "status": "FEASIBLE", "pattern_excess": 144, "season_excess": 37, "bowlers_off": 21, "stay": 39, "bound": 98000.0}
+{"file": "4way/v32_oil.json", "status": "FEASIBLE", "pattern_excess": 351, "season_excess": 96, "bowlers_off": 32, "stay": 72, "bound": 87000.0}
+{"file": "4way/v36_oil.json", "status": "FEASIBLE", "pattern_excess": 224, "season_excess": 5, "bowlers_off": 5, "stay": 4, "bound": 4000.0}
+{"file": "4way/v12_oil.json", "status": "OPTIMAL", "pattern_excess": 55, "season_excess": 4, "bowlers_off": 4, "stay": 31, "bound": 55151.0}
+{"file": "4way/v24_oil.json", "status": "FEASIBLE", "pattern_excess": 152, "season_excess": 32, "bowlers_off": 21, "stay": 39, "bound": 129000.0}
+{"file": "4way/v24_oil.json", "status": "UNKNOWN"}
+{"file": "4way/v32_oil.json", "status": "FEASIBLE", "pattern": 351, "off": 31, "season": 89, "stay": 72}
+{"file": "4way/v20_oil.json", "status": "FEASIBLE", "pattern": 96, "off": 6, "season": 12, "stay": 14}
+{"file": "4way/v12_oil.json", "status": "OPTIMAL", "pattern": 55, "off": 4, "season": 4, "stay": 31}
+{"file": "3way/v12.json", "status": "FEASIBLE", "pattern": 24, "off": 2, "season": 4, "stay": 9}
+{"file": "4way/v36_oil.json", "status": "FEASIBLE", "pattern_excess": 224, "season_excess": 5, "bowlers_off": 5, "stay": 4, "bound": 10000.0}
+{"file": "3way/v36_oil.json", "status": "FEASIBLE", "pattern": 69, "off": 34, "season": 79, "stay": 25}
+{"file": "3way/v30_oil.json", "status": "UNKNOWN"}
+{"file": "3way/v24_oil.json", "status": "UNKNOWN"}
+{"file": "3way/v18_oil.json", "status": "FEASIBLE", "pattern": 8, "off": 9, "season": 13, "stay": 17}

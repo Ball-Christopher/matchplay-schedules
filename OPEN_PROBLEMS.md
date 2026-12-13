@@ -76,7 +76,7 @@ Status as of 1 December 2026. The evidence for each claim is in [METHODS.md](MET
 - **4-way 24 has minimum spread 2.** After seven weeks there have been 252 meetings for 276 couples, so spread 1 requires no repeats. By week eight there have been 288 meetings, so all couples must have met. As [Astra observed](contrib/astra-2026-11-24/README.md), both remaining opponents of every bowler must share their week-eight quartet. This would require six disjoint 4-cycles of unmet couples. The [exhaustive packing check](hybrid/tools/uniform/check017/packing24/README.md) proves every seven-week packing leaves eight triangles instead. The [lane-exact oil round](4way/v24_oil.json) attains 2.
 - **4-way 20, joint order and lane search.** A [revised standalone round](contrib/prefix-2026-12-12/README.md) keeps opponent spread at most 2 and lane gap at most 3, with exact final lanes. It reduces bowler-weeks at gap 3 from 39 to 25. Exhausting all 100 exact lane assignments for the oil groups and 137 for the revised groups rules out both limits of 2 for either set of foursomes. Other group sets remain open.
 - **Lane-exact 4-way 36 reaches spread 2** (Astra's four-pattern round, problem 6).
-- **The main 4-way 20, 24 and 36 files can't reach spread 2 by reordering** (Astra, checked here with a direct z3 model): every order of their weeks has a prefix where one couple has met 3 times and another 0. The [new standalone rounds for 24 and 36](contrib/prefix-2026-12-13/README.md) use different groups and reach 2 with exact lanes and all 138 and 315 foursomes distinct respectively. The 24-bowler round also keeps lane gaps at most 2 throughout. The 36-bowler round uses four clash-free blocks.
+- **The earlier main 4-way 20, 24 and 36 files can't reach spread 2 by reordering** (Astra, checked here with a direct z3 model): every order of their weeks has a prefix where one couple has met 3 times and another 0. The [new standalone rounds for 24 and 36](contrib/prefix-2026-12-13/README.md) use different groups and reach 2 with exact lanes and all 138 and 315 foursomes distinct respectively. The 24-bowler round also keeps lane gaps at most 2 throughout. The 36-bowler round uses four clash-free blocks. Since 13 December 2026 the main 20 and 36 files use the spread-2 oil weeks, so only the main 24 is still at 3.
 - **Open.** Find a general rule for the least possible spread.
 
 ## 4. Oil patterns over two rounds
@@ -102,13 +102,15 @@ Status as of 1 December 2026. The evidence for each claim is in [METHODS.md](MET
 | 4-way 32 | **8**, optimal | **8**, optimal |
 | 4-way 36 | 7–8 (with the new 4-pattern oil round) | 29–30 |
 
+The main-round column is for the main rounds as they were before 13 December 2026. The main 20 and 36 files now use their oil rounds, so their two-round files reach 8.
+
 - **Proofs beyond the simple bound.**
   - 4-way 24 main: the groups that avoid every couple in round 1's last block (5 weeks) contain no complete week, so that block can't be extended at all. That forces 12 + ⌈23/7⌉ = 16.
   - 4-way 32 (either round 1): only 7 groups avoid round 1's last 8-week block, and a week needs 8, so the cut is forced. That gives 4 + ⌈31/10⌉ = 8.
 - **3-way 36 oil (Astra, third batch):** round 2 is three 12-bowler layers plus two transversal systems, and its first 3 weeks join round 1's 9-week tail, giving 16+10+12+16+16.
 - **4-way 36 main:** 29 would need Astra's 4-pattern round to put its 8-week class straight after round 1's last 3-week block. That is impossible for any relabelling (checked here: the couples that class leaves free form 4 disjoint K9s plus 9 disjoint K4s, and no 3 clash-free weeks fit inside them). A different round 2 could still reach 29.
 - **3-way 24 (Astra, fourth batch):** round 2 is three clash-free parts of 2, 10 and 11 weeks. The 11 weeks are a nearly Kirkman triple system, made by doubling a 12-point design. The 10 weeks have an order-3 symmetry, and the 2 opening weeks are rebuilt from their unmet couples. Those 2 weeks join round 1's tail, giving 11+6+8+10+11 after the oil round and 4, fourteen single weeks, 7, 10, 11 after the main round. Both meet the bound.
-- Open: 4-way 36 only (7–8 oil, 29–30 main).
+- Open: 4-way 36 only (7–8 oil; 29–30 for the earlier main round).
 
 ## 5. Rotating the short group in vacancy schedules — settled
 
@@ -169,7 +171,7 @@ A round of b weeks on n lane pairs is split into oil patterns. Can every bowler 
   - For 20 in fours at most one 5-week pattern can be perfect: a perfect pattern is the affine plane of order 5.
   - Several symmetric families for 24, 32 and 36 in fours are ruled out.
 - **Best so far:** in the library's "Lane balance per pattern" counts; see [OPEN_ISSUES](OPEN_ISSUES.md).
-- **Open:** 18, 24, 30 and 36 trios; 32 and 36 fours.
+- **Open:** 18, 24, 30 and 36 trios; 32 and 36 fours. Also, how often a bowler must stay on the same lane pair two weeks running when there are only 3 or 4 lane pairs (no lower bounds yet).
 
 ---
 
