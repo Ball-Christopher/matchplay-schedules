@@ -94,6 +94,7 @@ This was found by a Fable agent and then reused for every hard case. Instead of 
 - The slot then visits each lane pair ⌊r/n⌋ or ⌈r/n⌉ times.
 - The real bowlers keep the main round's exact lanes, positions and pair counts.
 - This is possible exactly when a lane-exact full round exists (section 14).
+- Since 13 December 2026 the main and vacancy files have been re-laid separately (section 18), so a vacancy file is no longer its main round with one slot emptied. Its real bowlers still have exact lanes, balanced positions and the same pair counts.
 
 The earlier versions are described below. In them, the ∞ point was the empty slot, so every real bowler was lane-balanced (section 3.1).
 - **3-way 12, 18 and 24, and 4-way 20 and 24 (replaced):** the 1-rotational design with base group j on lane pair j. The short group was always on the same lane pair.
@@ -116,7 +117,9 @@ Round 2 keeps every couple's count right under any relabelling of the bowlers, s
 - **3-way 24, fourth batch (25 November 2026, section 14):** Astra's new round 2 replaced `v24_x2` (19 blocks, now 18) and `v24_oil_x2` (6, now 5). Both are optimal. Imported by `tools/import_astra_b4.py`.
 - **4-way 36 oil, two rounds** (`tools/import_astra_b2.py`): Method 2 with positions added to the matching, on the new 4-pattern round. 8 blocks; the lower bound is 7.
 
-**Left as is:** a few groups recur across the rounds in 3-way 12 (1), 3-way 18 (3) and 4-way 12 (2). These designs have every couple meeting at least twice per round, which leaves little room. Astra's optimal 3-way 24 files repeat more: 22 of round 2's 184 trios in `v24_x2` and 23 in `v24_oil_x2` also occur in round 1 (the files they replaced had 9 and 8). That is the price of the fewer oil-pattern blocks so far; a relabelling search that keeps the blocks might lower it.
+**Rebuilt 13 December 2026 (section 18):** every two-round file now has the current one-round file as round 1, unchanged. Round 2 is the earlier round 2 with its bowlers renamed and its lanes and week order re-laid, weeks moving only within their clash-free parts. No main two-round file now repeats a round-1 group. The 3-way oil files repeat 3 (18), 13 (24, was 23), 12 (30, was 15) and 22 (36). For `4way/v36_oil_x2`, round 2 is a renamed copy of the new round 1, so there are no repeats at all. The exception is `3way/v36_oil_x2`, which keeps the earlier `v36_oil` as round 1, because no exact-lane round 2 was found for the current one.
+
+**Before 13 December 2026:** a few groups recur across the rounds in 3-way 12 (1), 3-way 18 (3) and 4-way 12 (2). These designs have every couple meeting at least twice per round, which leaves little room. Astra's optimal 3-way 24 files repeat more: 22 of round 2's 184 trios in `v24_x2` and 23 in `v24_oil_x2` also occur in round 1 (the files they replaced had 9 and 8). That is the price of the fewer oil-pattern blocks so far; a relabelling search that keeps the blocks might lower it.
 
 ## 7. Positions
 
@@ -184,7 +187,7 @@ Lane-rotating symmetric designs, good for lanes, are poor for blocks because the
 
 **Results**
 
-- **3-way 12:** already optimal. Weeks 1–4, 5–7 and 8–11 as ordered give 0 repeats, found by exhaustive search over 4/4/3 splits.
+- **3-way 12:** already optimal (3 patterns). Since 13 December 2026 the patterns run 4 + 4 + 3 with lanes re-laid (section 18); the design has exactly one clash-free 3-split.
 - **3-way 18: [8, 5, 4], exact lanes.**
   - Block 1 is an NKTS(18) missing a 1-factor F.
   - Blocks 2 and 3 form a resolvable 9-week covering whose doubled pairs are exactly F, split 5/4 so each F pair falls once on each side.
@@ -201,7 +204,8 @@ Lane-rotating symmetric designs, good for lanes, are poor for blocks because the
   - A cyclic design over Z_23 ∪ {∞} with base week {0,6,21} {1,13,∞} {2,7,15} {3,12,17} {4,14,20} {5,9,16} {8,10,11} {18,19,22}. Every repeat falls 8–15 weeks apart, so weeks 0–7, 8–15 and 16–22 are clash-free.
   - Annealing stalls at 4 lane violations, and z3 timed out after 15 minutes.
   - A Z_8 lane-rotating 3-block design was tried (8 configurations, 7 minutes each in z3) with no answer. That's the most promising route to exact lanes.
-- **4-way 20: [5, 4, 5, 5], exact lanes, prefix spread 2.**
+- **4-way 20: [5, 5, 4, 5], exact lanes, prefix spread 2, no repeated foursomes** (13 December 2026, section 18): another Z_5 × 4 design, the best of its family for lane balance within each pattern. It replaced the [5, 4, 5, 5] design described next, and `v20_even`.
+- **4-way 20, earlier: [5, 4, 5, 5], exact lanes, prefix spread 2.**
   - A new Z_5 × 4 design in which each base week's Z_5 orbit is a clash-free 5-week block, and the 4 invariant weeks form the fourth block.
   - Found by annealing on difference types with a within-block penalty, then the exhaustive rotating-lane search.
   - This design is also better for short seasons than the main v20 (worst prefix spread 2 against 3).
@@ -225,7 +229,7 @@ Lane-rotating symmetric designs, good for lanes, are poor for blocks because the
   - z3 didn't settle ≤ 26 (4 blocks) or ≤ 40 (3 blocks) in about 20 minutes.
   - In the file, 42 couples meet on 3 patterns, 21 on 2 and 3 on 1.
 
-- **4-way 36: [9, 9, 9, 8], exact lanes, prefix spread 2** (Astra, section 14). Four layers of GF(9); each Hamilton cycle of K_4 on the layers gives a 9-week pattern, and 8 transversal weeks finish the round. It replaced the 11-block Z_9 × 4 file.
+- **4-way 36: [9, 9, 9, 8], exact lanes, prefix spread 2** (Astra, section 14). Four layers of GF(9); each Hamilton cycle of K_4 on the layers gives a 9-week pattern, and 8 transversal weeks finish the round. It replaced the 11-block Z_9 × 4 file. On 13 December 2026 `v36_oil` took the weeks of `v36_even` instead: the same 9 + 9 + 9 + 8 patterns with no repeated foursomes (the earlier file repeated 72) and better lanes.
 
 The search code is in `3way/tools/oil_search/` and `4way/tools/oil_search/`.
 
@@ -335,7 +339,7 @@ Checked in [contrib/astra-2026-11-24c](contrib/astra-2026-11-24c/README.md), aga
 
 Checked in [contrib/astra-2026-11-25](contrib/astra-2026-11-25/README.md), against revision `054c531`.
 
-- **3-way 24, two rounds: 5 patterns with the oil round first (11+6+8+10+11), 18 with the main round first.** Both meet the lower bound. Round 2 is built as clash-free parts of 2, 10 and 11 weeks. The 11 weeks are a nearly Kirkman triple system, made by doubling an order-3 invariant 12-point design. The 10 weeks have an order-3 symmetry, and the 2 opening weeks are rebuilt from the 10 weeks' unmet couples. Lanes come from a symmetric search, with positions by bipartite flows. Now `3way/v24_oil_x2` and `3way/v24_x2`.
+- **3-way 24, two rounds: 5 patterns with the oil round first (11+6+8+10+11), 18 with the main round first.** Both meet the lower bound. Round 2 is built as clash-free parts of 2, 10 and 11 weeks. The 11 weeks are a nearly Kirkman triple system, made by doubling an order-3 invariant 12-point design. The 10 weeks have an order-3 symmetry, and the 2 opening weeks are rebuilt from the 10 weeks' unmet couples. Lanes come from a symmetric search, with positions by bipartite flows. Now `3way/v24_oil_x2` and `3way/v24_x2`. The bound of 18 was for round 1 in its old week order. With round 1 re-laid on 13 December 2026 and round 2's clash-free parts kept, `v24_x2` needs 15.
 - **Qualifying 5×3 at 6 blocks needs 2 meetings.** Astra split the search into 41 cases by how often bowlers repeat a lane within 4 blocks. It was rechecked here by a single exact-cover search over lane words, with one word fixed as 001234 by relabelling blocks and lanes. That search takes 1.4 s and visits 11.2 million nodes. It finds draws at once when 2 meetings are allowed.
 - **4-way 24, trades from the published 7-week packing:** keeping any 3 weeks and refilling the other 4 gives 7 other packings, all relabellings of the original. So trades of up to 4 weeks at a time never remove the 8 unmet triangles.
 
@@ -376,3 +380,21 @@ A round in which every couple meets once can run on a single oil pattern. So two
 - **Method.** Each round uses the same lane layout under a relabelling of the bowlers and lane pairs. Annealing finds the layout, and de Werra colouring sets the positions. A few seasons were annealed over both rounds together.
 
 Files: [hybrid/seasons/](https://github.com/Ball-Christopher/matchplay-schedules/tree/main/hybrid/seasons). Searches and a comparison for every size: [contrib/mixed-weeks-2026-12-13/f-multi-round/](https://github.com/Ball-Christopher/matchplay-schedules/blob/main/contrib/mixed-weeks-2026-12-13/f-multi-round/README.md).
+
+## 18. Lanes from week to week and within each pattern (13 December 2026)
+
+Lane balance over the season says nothing about order: a bowler could sit on the same lane pair for weeks on end, or see one lane pair five times in one oil pattern and another never. Three measures were added and every schedule re-laid against them. Season lanes, positions, couple counts, prefix spreads, the groups within each oil pattern and the patterns themselves were all kept no worse.
+
+- **Same lane pair two weeks running** (the web page's "Same lane pair next week"). `tools/polish/polish.cpp` anneals each schedule's lanes and week order. Weeks swap only within an oil pattern, or within a clash-free part of a two-round file's round 2, and only with a week of the same format. Lane pairs swap within a week. In round 2 of a two-round file the bowlers may also be renamed. The score weights season lane balance first, then repeats within a pattern, repeated groups, same-lane repeats, lanes within each pattern, the same opponent two weeks running, and walking last (league nights are a week apart). Results go through `tools/polish/apply.py` (one-round files) and `tools/polish/x2write.py` (two-round files; round 2 positions by CP-SAT, round 1 untouched). Across the library the count fell from 11,145 to 4,229.
+- **Lane balance within each pattern** ("Lane balance per pattern"): visits above ⌈b/n⌉ or below ⌊b/n⌋, summed over bowlers, lane pairs and patterns of b weeks. With the season kept exact, re-laying alone gets nowhere for the fours, because the season totals fix almost every bowler's count per lane pair. New lanes for the published trios patterns (`contrib/pattern-lanes-2026-12-13/trios`) cut it at 12 (66 → 40), 24 (85 → 24), 30 (245 → 80) and 36 (304 → 200). A new 20-bowler design cut it from 220 to 120 (`contrib/pattern-lanes-2026-12-13/fours`). Without the season rule it could go much lower (36 trios: 44), which shows how strongly the two pull against each other.
+- **Proved along the way:**
+  - 12 trios can never reach 0, for any groups. A perfect 4-week pattern is the 4 × 4 array of three orthogonal Latin squares of order 4, which cannot be completed to a 4 + 4 + 3 round. The best possible is somewhere between 8 and the 40 found.
+  - 20 in fours can have at most one perfect 5-week pattern. A perfect pattern is the affine plane of order 5, and two of them would share a couple who never meet.
+  - For the published groups of 18 trios, the per-pattern minima (0/6/2) are infeasible with exact season lanes.
+  - Several symmetric families for 24, 32 and 36 in fours cannot be perfect.
+  
+  Both READMEs list what is open.
+- **Repeated groups across rounds:** see section 6.
+- **What got worse:** in four main two-round files the fewest oil patterns went up (`3w18-x2` 10 → 12, `3w30-x2` 18 → 21, `4w20-x2` 30 → 31, `4w24-x2` 16 → 22), because re-laying round 1 moves where its clash-free runs end. In `3w12-x2`, `4w12-x2`, `4w20-x2` and `4w32-x2` positions now stay within two of even during the season rather than one. The replaced files and a per-file account are in [archive/2026-12-13](https://github.com/Ball-Christopher/matchplay-schedules/blob/main/archive/2026-12-13/README.md).
+- **Qualifying draws** were re-laid the same day for walking distance, counted without wrap-around (pair 1 to pair 10 is nine pairs): see [qualifying/README.md](https://github.com/Ball-Christopher/matchplay-schedules/blob/main/qualifying/README.md).
+

@@ -38,14 +38,16 @@ NOTES = {
     "4w16": ["Exact lane balance is impossible for 16 bowlers in fours over 5 weeks (the affine-plane "
              "argument in the methods). The two-round schedule 4w16-x2 is exact."],
     "4w16-vacant": ["Exact lane balance is impossible here too; 3 bowlers off is the best possible."],
-    "4w20-even": ["No couple is ever more than 2 meetings ahead of another (3 in 4w20), which is the fewest possible. Weeks 1–5, 6–10, 11–14 and 15–19 also work as four oil patterns with no repeats (Astra)."],
+    "4w20-oil": ["No couple is ever more than 2 meetings ahead of another (3 in 4w20), which is the fewest possible, and no foursome repeats. "
+                 "At most one of the 5-week patterns could ever give every bowler each lane pair once (proof in contrib/pattern-lanes-2026-12-13/fours). "
+                 "Replaces both the earlier 4w20-oil and 4w20-even (13 Dec 2026; see archive/2026-12-13)."],
     "4w24-even": ["No couple is ever more than 2 meetings ahead of another (3 in 4w24), which is the fewest possible, and nobody's lane pairs get more than 2 visits apart (Astra)."],
-    "4w36-even": ["No couple is ever more than 2 meetings ahead of another (3 in 4w36). Weeks 1–9, 10–18, 19–27 and 28–35 also work as four oil patterns with no repeats (Astra)."],
     "4w12-oil": ["With 12 bowlers in fours, any two weeks share a couple, so some couples must meet "
                  "twice on one pattern. 27 extra meetings is the minimum for 4 patterns (40 for 3), "
                  "proven by checking all five possible designs."],
     "4w24-oil": ["4 patterns, the fewest possible; every couple meets on 3 different patterns."],
-    "4w36-oil": ["4 patterns, the fewest possible (a clash-free run has at most 11 weeks); found by Astra, another AI agent."],
+    "4w36-oil": ["4 patterns, the fewest possible (a clash-free run has at most 11 weeks); no foursome repeats, and no couple is ever more than 2 meetings ahead of another. "
+                 "Astra's GF(9) design, formerly 4w36-even; it replaced the earlier 4w36-oil, which repeated 72 foursomes, on 13 Dec 2026 (see archive/2026-12-13)."],
     "4w36-oil-x2": ["Round 1 is 4w36-oil unchanged; 8 patterns over two rounds, against a lower bound of 7."],
     "3w30-oil-x2": ["Round 1 is 3w30-oil unchanged; 5 patterns over two rounds is the fewest possible (Astra)."],
     "4w24-oil-x2": ["Round 1 is 4w24-oil unchanged; 8 patterns over two rounds is the fewest possible (Astra)."],
@@ -443,6 +445,32 @@ def methods_html():
     return tpl.replace("<!--BODY-->", body)
 
 
+
+def lane_quality(e):
+    """Same lane pair in consecutive weeks (summed over bowlers), and lane excess within oil patterns:
+    visits above ceil(b/n) or below floor(b/n) for each bowler, lane pair and pattern of b weeks."""
+    W = []
+    for w in e["weeks"]:
+        if isinstance(w[0], int):
+            k = e["k"]; W.append([[w[i:i + k]] for i in range(0, len(w), k)])
+        else:
+            W.append(w)
+    vac = e.get("vacant")
+    at = [{x: l for l, c in enumerate(w) for g in c for x in (g["group"] if isinstance(g, dict) else g) if x != vac} for w in W]
+    e["same_lane"] = sum(at[t].get(x) == at[t - 1].get(x) and x in at[t] for t in range(1, len(W)) for x in at[t - 1])
+    e["moves"] = sum(x in at[t] for t in range(1, len(W)) for x in at[t - 1])
+    if e.get("blocks") and len(e["blocks"]) > 1:
+        n, a, exc = e["lanes"], 0, 0
+        for b in e["blocks"]:
+            lo, hi = b // n, -(-b // n)
+            for x in set().union(*at[a:a + b]):
+                c = Counter(q[x] for q in at[a:a + b] if x in q)
+                exc += sum(max(0, c[l] - hi) + max(0, lo - c[l]) for l in range(n))
+            a += b
+        e["pattern_lane_excess"] = exc
+    return e
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--site", type=Path)
@@ -456,6 +484,7 @@ def main():
     for k, single in (("h", hyb), ("a", asym)):
         entries += sorted(single + [e for e in seasons if e["k"] == k],
                           key=lambda e: (e["slots"], e["lambda"], len(e["weeks"]), e["kind"] != "uniform", e["id"]))
+    entries = [lane_quality(e) for e in entries]
     ids = Counter(e["id"] for e in entries)
     assert max(ids.values()) == 1, [i for i, c in ids.items() if c > 1]
     docs = ROOT / "docs"

@@ -2,6 +2,8 @@
 
 Bowlers share a lane pair as usual, but only some head-to-head comparisons in a group count on some nights. Every couple is scored exactly once over the season, and every bowler gets the same mix of nights scoring one, two and three opponents (a1/a2/a3 in the file names). Because the lanes only need every couple to share a group at least once, these seasons can be shorter than any hybrid.
 
+Lanes and week order in most of these files were re-laid on 13 December 2026, so fewer bowlers stay on the same lane pair two weeks running. Groups, couple counts, season lanes and positions are unchanged or better. The earlier versions are in [archive/2026-12-13](../../archive/2026-12-13/README.md).
+
 They're on the web page under **Asymmetric** (bowling.collapse.nz/schedules). The site build checks every file: couples scored once, identical mixes, scored couples sharing a group, and positions even within each group size.
 
 | Bowlers | Weeks | Mix 1/2/3 | Lane pairs | Lanes | File | Notes |
@@ -58,6 +60,7 @@ Each file lists, per week, the groups with their lane pair (`lane`), bowling ord
 - The general method, counting limits, questions and Astra's answers: [follow-ups-2026-12-02.md](follow-ups-2026-12-02.md).
 - Independent checks of all files and the lane-optimality claims: [contrib/asymmetric-2026-12-02](../../contrib/asymmetric-2026-12-02/README.md) (`check_asym.py`) and [contrib/asymmetric-2026-12-03](../../contrib/asymmetric-2026-12-03/README.md).
 - Open problems and Astra's 3 December answers, including the counting bounds for 23, 29, 30 and 38: [brief-2026-12-03.md](brief-2026-12-03.md).
+- [Nine-week trials and exclusions for 25 and 26, plus bounds at 37 and 38](../../contrib/asymmetric-2026-12-13/README.md). The trials still miss nine and eight pairs respectively. At 25 an exact nine-week draw must [break every nonidentity symmetry of the scored weeks](../../contrib/asymmetric-2026-12-13/involution.md). A [symmetry of the groups alone](../../contrib/asymmetric-2026-12-13/unordered.md) must fix exactly three players and swap eleven pairs.
 - Fixed-group lane bound: `python3 hybrid/asymmetric/lane_bound.py <draw> --off K`.
 
 ## Lane limits for the 20- and 23-bowler groups

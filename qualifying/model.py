@@ -32,6 +32,10 @@ SCORE_FIELDS = ("pair_spread", "max_meet", "max_follow", "repeats", "follow_repe
                 "side_spread", "pos_spread")
 MIXING_FIELDS = SCORE_FIELDS[1:8]
 
+# Walking, scored after the ten fields above and kept apart from them. Lane pairs
+# stand in a line, so a move from pair p to pair q is |p - q| pairs (no wrap-around).
+WALK_FIELDS = ("worst_walk", "longest_move", "total_walk")
+
 
 def lane_cycle(K):
     return list(range(1, K + 1, 2)) + list(range(2, K + 1, 2))
@@ -94,7 +98,35 @@ def evaluate(draw):
     r["pos_spread"] = max(max(c) - min(c) for c in posc)
     r["score"] = tuple(-r["min_meet"] if f == "neg_min_meet" else r[f]
                        for f in SCORE_FIELDS)
+    r["walk"] = walk(draw)
     return r
+
+
+def walk(draw):
+    """Walking between blocks, pairs numbered along the line (never wrapping).
+
+    worst_walk:    most pairs any one bowler walks in the whole draw
+    longest_move:  longest single move between consecutive blocks
+    total_walk:    pairs walked by all bowlers together
+    stays:         bowler-blocks on the same pair as the block before
+    quick_returns: bowler-blocks back on the pair of two blocks before
+    """
+    pair = [{x: p for p, pr in enumerate(blk) for x in pr} for blk in draw]
+    steps = {x: [abs(pair[b][x] - pair[b - 1][x]) for b in range(1, len(draw))] for x in pair[0]}
+    return dict(worst_walk=max((sum(s) for s in steps.values()), default=0),
+                longest_move=max((max(s, default=0) for s in steps.values()), default=0),
+                total_walk=sum(sum(s) for s in steps.values()),
+                stays=sum(s.count(0) for s in steps.values()),
+                quick_returns=sum(pair[b][x] == pair[b - 2][x] for b in range(2, len(draw)) for x in pair[0]))
+
+
+def walk_key(w):
+    """How draws with equal scores compare on walking (smaller is better).
+
+    worst_walk comes first, but one pair off it may not cost more than one pair
+    on longest_move: draws compare on worst_walk + longest_move, then worst_walk,
+    then total_walk."""
+    return (w["worst_walk"] + w["longest_move"], w["worst_walk"], w["total_walk"])
 
 
 def rule_draw(M, K, B, d, pi):

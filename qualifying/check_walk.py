@@ -1,0 +1,144 @@
+"""Independent check of the library against the archived one (does not import model.py).
+
+    python3 check_walk.py
+
+For every scheme, from the explicit draws alone:
+  * every block seats each bowler once, M pairs of K;
+  * the ten score fields, recomputed here, equal the stored ones and none is
+    worse than in archive/schemes-2026-12-13.json;
+  * lane-pair balance: every bowler on every pair floor(B/M) or ceil(B/M) times;
+  * walking along the line (|p - q|, no wrap) equals the stored fields, is no
+    worse than the archived draw under (worst + longest, worst, total), and no
+    bowler stays on a pair, or comes straight back to it, more often in total
+    than in the archived draw;
+  * a listed rule's own draw follows the rule and scores the same;
+  * the documented nested draws: 32 bowlers (10, 11, 12 blocks share blocks;
+    blocks 1-5 and 6-10 each visit five pairs; nobody back on a pair within two
+    blocks; one start on each side in blocks 1-2, 3-4, ...), 40 bowlers (eleven
+    blocks start with the ten-block draw), 50 bowlers (seven blocks are the
+    first seven of eight).
+"""
+import json
+from itertools import combinations
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+
+
+def cycle(K):
+    c = list(range(0, K, 2)) + list(range(1, K, 2))    # 0-based positions in lane order
+    return {c[i]: c[i - 1] for i in range(K)}           # position -> position it bowls after
+
+
+def score(draw):
+    M, K = len(draw[0]), len(draw[0][0])
+    n = M * K
+    before = cycle(K)
+    meet, fol = {}, {}
+    visits = [[0] * M for _ in range(n)]
+    pos = [[0] * K for _ in range(n)]
+    left = [0] * n
+    for blk in draw:
+        assert len(blk) == M and sorted(x for g in blk for x in g) == list(range(1, n + 1))
+        for p, g in enumerate(blk):
+            assert len(g) == K
+            for a, b in combinations(sorted(g), 2):
+                meet[a, b] = meet.get((a, b), 0) + 1
+            for t, a in enumerate(g):
+                visits[a - 1][p] += 1
+                pos[a - 1][t] += 1
+                left[a - 1] += t % 2 == 0
+                b = g[before[t]]
+                if b != a:
+                    fol[a, b] = fol.get((a, b), 0) + 1
+    m = [meet.get(c, 0) for c in combinations(range(1, n + 1), 2)]
+    f = [fol.get((a, b), 0) for a in range(1, n + 1) for b in range(1, n + 1) if a != b]
+    u = [fol.get((a, b), 0) + fol.get((b, a), 0) for a, b in combinations(range(1, n + 1), 2)]
+    over = lambda v: sum(max(0, x - 1) for x in v)
+    return dict(pair_spread=max(max(v) - min(v) for v in visits), max_meet=max(m), max_follow=max(f),
+                repeats=over(m), follow_repeats=over(f), max_ufollow=max(u), ufollow_repeats=over(u),
+                neg_min_meet=-min(m), side_spread=max(left) - min(left),
+                pos_spread=max(max(v) - min(v) for v in pos)), visits
+
+
+def pairs(draw):
+    return [{x: p for p, g in enumerate(blk) for x in g} for blk in draw]
+
+
+def walking(draw):
+    P = pairs(draw)
+    moves = {x: [abs(P[b][x] - P[b - 1][x]) for b in range(1, len(P))] for x in P[0]}
+    return dict(worst_walk=max(sum(v) for v in moves.values()),
+                longest_move=max(max(v, default=0) for v in moves.values()),
+                total_walk=sum(sum(v) for v in moves.values()),
+                stays=sum(v.count(0) for v in moves.values()),
+                quick_returns=sum(P[b][x] == P[b - 2][x] for b in range(2, len(P)) for x in P[0]))
+
+
+def key(w):
+    return w["worst_walk"] + w["longest_move"], w["worst_walk"], w["total_walk"]
+
+
+def rule(M, K, B, d, pi):
+    seat = {p * K + t + 1: (p, t) for p in range(M) for t in range(K)}
+    out = []
+    for _ in range(B):
+        blk = [[0] * K for _ in range(M)]
+        for a, (p, t) in seat.items():
+            blk[p][t] = a
+        out.append(blk)
+        seat = {a: ((p + d[t]) % M, pi[t]) for a, (p, t) in seat.items()}
+    return out
+
+
+def words(draw):
+    """Each bowler's pairs, block by block. Two draws with the same words have the
+    same groups on the same pairs (bowlers with equal words would always meet)."""
+    P = pairs(draw)
+    return sorted(tuple(r[x] for r in P) for x in P[0])
+
+
+def main():
+    new = {s["id"]: s for s in json.loads((HERE / "schemes.json").read_text())["schemes"]}
+    old = {s["id"]: s for s in json.loads((HERE / "archive/schemes-2026-12-13.json").read_text())["schemes"]}
+    assert new.keys() == old.keys()
+    better = 0
+    for id, s in new.items():
+        M, K, B = s["M"], s["K"], s["B"]
+        sc, visits = score(s["draw"])
+        assert sc == s["score"], id
+        assert all(sc[f] <= old[id]["score"][f] for f in sc), id
+        assert all(min(v) >= B // M and max(v) <= -(-B // M) for v in visits), id
+        w, wo = walking(s["draw"]), walking(old[id]["draw"])
+        assert w == s["walk"], id
+        assert key(w) <= key(wo), id
+        assert w["stays"] <= wo["stays"] and w["quick_returns"] <= wo["quick_returns"], id
+        better += key(w) < key(wo)
+        r = s["rule"]
+        if r:
+            own = r.get("draw", s["draw"])
+            assert own == rule(M, K, B, r["d"], r["pi"]), id
+            assert score(own)[0] == sc, id
+            if "draw" in r:
+                assert walking(own) == r["walk"] and key(w) <= key(walking(own)), id
+
+    d = {b: new[f"M8_K4_B{b}"]["draw"] for b in (10, 11, 12)}
+    assert d[12][:11] == d[11] and d[12][:10] == d[10]
+    P = pairs(d[12])
+    for half in (P[:5], P[5:10]):
+        assert all(len({h[x] for h in half}) == 5 for x in half[0])
+    assert all(P[b][x] not in (P[b - 1][x], P[b - 2][x]) for b in range(2, 12) for x in P[0])
+    for b in range(0, 10, 2):
+        lefts = [{x for g in d[12][i] for x in g[::2]} for i in (b, b + 1)]
+        assert lefts[0].isdisjoint(lefts[1]) and len(lefts[0] | lefts[1]) == 32
+    for half in (d[10][:5], d[10][5:]):
+        sc, _ = score(half)
+        assert sc["max_meet"] == 1 and sc["pos_spread"] <= 1 and sc["side_spread"] <= 1
+    assert words(new["M10_K4_B11"]["draw"][:10]) == words(new["M10_K4_B10"]["draw"])
+    assert new["M10_K5_B8"]["draw"][:7] == new["M10_K5_B7"]["draw"]
+    print(f"{len(new)} schemes: scores, balance and walking verified; {better} walk less than the archived draws;"
+          " nested 32-, 40- and 50-bowler draws verified")
+
+
+if __name__ == "__main__":
+    main()

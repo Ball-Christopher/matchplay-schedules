@@ -12,6 +12,12 @@ in blocks of g games; bowlers move pair between blocks, so there are
 are by B. With g = 2 (usual in NZ), B = 3, 4, 5, 6 means N = 5–6, 7–8, 9–10,
 11–12 games; with g = 1, N = B.
 
+The lane pairs stand in a **line**, and the change between blocks is short, so
+walking matters too. A move from pair p to pair q is |p − q| pairs; it never
+wraps round (lanes 1–2 to lanes 19–20 is 9 pairs, not 1). Walking is scored
+after the mixing and balance fields, so it never costs any of them (see
+[Walking](#walking)).
+
 ### Bowling order and the follow relation
 
 On a pair the bowlers are in bowling order 1..K and start alternately on the
@@ -46,10 +52,9 @@ on every pair: the bowler in (pair p, position t) moves to
 (pair p + d_t mod M, position π(t)). Pairs are in a line, but movement
 **wraps round**: moving left from pair 1 goes to pair M. Real centres do this.
 The Illinois (IESA) state-finals sheet, for example, moves a bowler from lane 3
-"left" to lane 13 at the other end of the block. Wrap-around only matters for
-saying a rule as "move d pairs". An explicit draw table can use any order of
-pairs. See [Without wrap-around](#without-wrap-around) for what happens
-without it.
+"left" to lane 13 at the other end of the block. That is a long walk. A rule is
+easy to run from memory, but an explicit table can put the pairs in any order
+and walks much less. See [Without wrap-around](#without-wrap-around).
 
 ## Scoring
 
@@ -69,7 +74,7 @@ lexicographic: earlier fields matter more, and smaller is better.
 | 8 | `side_spread` | spread across bowlers of blocks started on the left lane |
 | 9 | `pos_spread` | for each bowler, most blocks in one bowling position minus the fewest |
 
-Simplicity (a rule rather than a table) only breaks ties. Among rules, the
+Walking comes next (see [Walking](#walking)). Simplicity (a rule rather than a table) only breaks exact ties. Among rules, the
 search also prefers fewer **structurally excluded couples**: couples who can
 never share a pair however long the rule runs.
 
@@ -88,6 +93,42 @@ Short last block (odd N with g = 2): when B ≤ M every bowler has distinct
 pairs, so per-pair game counts are 2 or 1 or 0, as even as the block structure
 allows. The 1-game block can be put on any pair without breaking balance. For
 B > M the block-level balance leaves at most one extra game on a pair.
+
+### Walking
+
+Walking is scored after the ten fields, as three separate fields (`walk` in
+`schemes.json`, `model.walk`). They never decide anything the ten fields
+already decide.
+
+| field | meaning |
+|---|---|
+| `worst_walk` | most pairs any one bowler walks over the whole draw |
+| `longest_move` | longest single move between two blocks (sets how long the change takes) |
+| `total_walk` | pairs walked by all bowlers together |
+
+Draws with the same ten fields compare on **worst_walk + longest_move**, then
+worst_walk, then total_walk (`model.walk_key`). So the worst bowler's walk
+comes first, but taking one pair off it may not add more than one pair to the
+longest move. A pure order (worst walk, then longest move) would accept a
+change that saves a single pair over a whole session for a move several pairs
+longer every time; the sum rejects that.
+
+Two more counts are kept: `stays` (bowler-blocks on the same pair as the block
+before) and `quick_returns` (back on the pair of two blocks before). With
+B ≤ M lane-pair balance rules both out. With B > M neither may be higher than in
+the draw being improved, so less walking never comes from bowling the same pair
+again sooner.
+
+**Bounds.** `walk_bounds.py` looks at one change of blocks at a time: how many
+bowlers go from each pair to each other pair. Every pair sends and receives K.
+With B ≤ M nobody stays. Bowlers making the same move meet in both blocks, which
+uses up repeated meetings, so the count of such couples is limited by the
+draw's `repeats`. The cheapest such change, times B − 1, bounds `total_walk`.
+The shortest longest move for which such a change exists bounds
+`longest_move`, and total / MK bounds `worst_walk`. Combining them over every
+possible longest move gives a bound on the comparison above; a draw that meets
+it is marked `walk_optimal`. The bounds treat each change on its own and ignore
+who met in earlier blocks, so they are far from tight for longer draws.
 
 ### Lower bounds used for "proven optimal"
 
@@ -219,15 +260,30 @@ If the pairs are a line with no wrap, a bowler who would step off an end has
 to stay on the end pair. In practice they cross to its other lane and reverse
 direction. Either way, they bowl the end pair two blocks running, so lane-pair
 balance fails as soon as anyone reaches an end (`nz_line` in
-`results/baselines.json`: `pair_spread` = 2 from B = 2 or 3). On a line, a rule
-of the form "move d pairs" cannot keep every bowler on distinct pairs. A
-centre that does not want bowlers walking from one end of the block to the
-other must use an explicit draw table. A draw can put the pairs in any order,
-but a bowler will still sometimes have to cross the block.
+`results/baselines.json`: `pair_spread` = 2 from B = 2 or 3). So a rule of the
+form "move d pairs" needs wrap-around, and then someone walks from one end of
+the centre to the other.
+
+The library's tables walk less. Since 13 December 2026 every draw with two or
+more blocks was searched for less walking once the ten score fields were
+settled (see [Walking](#walking)); the pairs, the block order and, where
+nobody meets twice, the groups themselves were searched. Where a movement rule
+scores the same as the table on all ten fields, `schemes.json` still lists it
+(`rule`, with its own draw `rule.draw`), but the recommended draw is the table.
+
+**When to prefer the rule.** A rule is one line that every bowler can follow
+from memory, with no sheet to post or read. Use it when that matters more than
+the walk. With three pairs the walk across is only two pairs, and for 3×3
+with 2 blocks and 3×5 with 5 blocks the rule is still the recommended draw. With
+more pairs the rule's wrap-around costs a full crossing (for example 9×4 with 4
+blocks: longest move 8 and worst bowler 17 pairs by the rule, against 4 and 8
+by the table), so use the table.
 
 ## Results
 
-Legend for the first table: **R** = a movement rule achieves it; **r** = a
+Legend for the first table: **R** = a movement rule scores the same as the
+recommended draw on all ten fields (the draw in `schemes.json` is the
+low-walking table; the rule is listed beside it); **r** = a
 rule matches the best on the mixing fields, but an explicit draw has better
 side or position balance (the draw is recommended); **D** = an explicit draw is
 needed; **?** = max meetings or max follows not proven optimal (bounds:
@@ -246,6 +302,14 @@ counting, social golfer, z3). All entries are lane-pair balanced.
   `max_meet` = `max_follow` = B. For 6 pairs of 4 bowling 12 games, that is 6/6
   with 132 repeated meetings, against 2/1 with 17 for the best balanced draw
   (and 1/1/0 up to 10 games).
+* **Walking** (13 December 2026): choosing the lane pairs, the block order
+  and, where nobody meets twice, the groups, with no score field worse, cuts
+  the worst bowler's walk by 29% and total walking by 13% over the 352 draws
+  with two or more blocks. Before, somebody crossed the whole centre in every
+  one; now in 222, mostly on three to six pairs, where the full width is short.
+  On ten pairs of four for six blocks (12 games of two), the worst bowler walks
+  16 pairs instead of 30 and the average move is 2.6 pairs instead of 3.8.
+  Details per draw: [archive/README.md](archive/README.md).
 * **Following** is never the binding problem in good designs: `max_follow` = 1
   wherever couples meet at most once. Once repeats are forced, ordered follows
   can still almost always be kept at 1.
@@ -255,6 +319,15 @@ counting, social golfer, z3). All entries are lane-pair balanced.
   (B(K−1) ≥ MK−1) they can be found with everyone meeting (`min_meet` ≥ 1),
   which no rule can do.
 
+### Printed draws
+
+The draws printed below, and in the [1 December tables](qualifying-draws-2026-12-01.md),
+are the low-walking versions of 13 December 2026. Their lane pairs and block
+order were chosen again, with no score field worse. Where a construction below
+describes lanes (shifts, offsets, columns of an array), it describes how the
+groups were found; the lanes now differ. The earlier tables are in
+[archive/schemes-2026-12-13.json](archive/schemes-2026-12-13.json).
+
 ### Eight-block draw for 21 bowlers
 
 Number bowlers 1–21 in first-block seating order. Each cell lists the three bowlers on that lane pair in playing order.
@@ -262,13 +335,13 @@ Number bowlers 1–21 in first-block seating order. Each cell lists the three bo
 | Block | Pair 1 | Pair 2 | Pair 3 | Pair 4 | Pair 5 | Pair 6 | Pair 7 |
 |---|---|---|---|---|---|---|---|
 | 1 | 1 2 3 | 4 5 6 | 7 8 9 | 10 11 12 | 13 14 15 | 16 17 18 | 19 20 21 |
-| 2 | 18 12 5 | 20 9 11 | 14 21 7 | 15 19 2 | 6 1 17 | 8 13 10 | 3 4 16 |
-| 3 | 9 3 14 | 21 16 1 | 12 6 19 | 2 18 13 | 5 10 20 | 11 7 4 | 17 15 8 |
-| 4 | 15 10 4 | 19 13 9 | 3 18 11 | 1 5 7 | 16 20 8 | 17 21 12 | 14 2 6 |
-| 5 | 13 7 20 | 10 14 17 | 5 8 19 | 6 9 16 | 2 11 21 | 12 3 15 | 18 4 1 |
-| 6 | 11 16 14 | 8 12 2 | 4 17 13 | 21 15 5 | 7 19 3 | 20 6 18 | 9 1 10 |
-| 7 | 17 19 11 | 3 13 6 | 1 20 15 | 8 4 14 | 18 10 21 | 9 5 2 | 12 16 7 |
-| 8 | 21 6 8 | 15 7 18 | 10 2 16 | 20 17 3 | 4 12 9 | 14 1 19 | 13 11 5 |
+| 2 | 7 19 6 | 17 13 2 | 10 14 1 | 8 18 5 | 20 12 15 | 21 3 11 | 9 4 16 |
+| 3 | 5 17 21 | 1 7 20 | 11 8 19 | 16 2 14 | 18 6 3 | 12 9 13 | 15 10 4 |
+| 4 | 15 16 21 | 14 19 17 | 4 20 3 | 6 1 12 | 9 11 5 | 8 10 2 | 18 13 7 |
+| 5 | 12 4 14 | 15 18 11 | 2 21 7 | 20 9 17 | 8 1 16 | 3 19 5 | 6 10 13 |
+| 6 | 11 16 20 | 9 6 2 | 18 12 19 | 21 13 4 | 17 7 10 | 5 15 1 | 14 3 8 |
+| 7 | 13 20 8 | 3 16 10 | 6 15 17 | 19 1 9 | 14 21 18 | 4 11 7 | 2 5 12 |
+| 8 | 10 18 9 | 21 12 8 | 16 5 13 | 3 7 15 | 2 4 19 | 20 14 6 | 1 17 11 |
 
 Each bowler meets 16 distinct opponents, visits six lane pairs once and the seventh twice, and plays each position two or three times. The draw attains the lower bounds on all ten score fields.
 
@@ -279,14 +352,14 @@ Number bowlers 1–24 in first-block seating order. Each cell lists the three bo
 | Block | Pair 1 | Pair 2 | Pair 3 | Pair 4 | Pair 5 | Pair 6 | Pair 7 | Pair 8 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 1 2 3 | 4 5 6 | 7 8 9 | 10 11 12 | 13 14 15 | 16 17 18 | 19 20 21 | 22 23 24 |
-| 2 | 12 1 19 | 24 9 17 | 11 18 14 | 20 13 16 | 2 22 10 | 3 6 7 | 5 15 23 | 8 21 4 |
-| 3 | 18 4 13 | 17 10 8 | 23 16 1 | 15 7 22 | 21 3 5 | 9 12 2 | 14 24 20 | 6 19 11 |
-| 4 | 8 22 14 | 18 15 3 | 2 23 13 | 19 5 17 | 12 6 20 | 4 11 24 | 9 10 16 | 21 7 1 |
-| 5 | 17 20 4 | 13 12 7 | 6 24 15 | 3 19 9 | 11 8 23 | 10 14 21 | 1 18 22 | 16 2 5 |
-| 6 | 5 9 11 | 23 21 18 | 20 3 10 | 14 1 6 | 24 16 8 | 22 13 19 | 7 4 2 | 15 17 12 |
-| 7 | 23 10 6 | 22 16 11 | 4 19 15 | 2 21 24 | 7 17 14 | 1 5 13 | 3 8 12 | 18 9 20 |
-| 8 | 16 15 21 | 19 14 2 | 5 12 22 | 8 6 18 | 9 1 4 | 20 23 7 | 17 11 3 | 13 24 10 |
-| 9 | 24 7 5 | 11 20 1 | 21 22 17 | 12 4 23 | 10 18 19 | 15 2 8 | 6 13 9 | 14 3 16 |
+| 2 | 3 12 22 | 14 1 8 | 17 10 5 | 9 19 2 | 21 4 16 | 15 7 23 | 18 24 11 | 6 13 20 |
+| 3 | 8 17 20 | 16 2 22 | 14 19 23 | 18 5 3 | 6 7 1 | 10 4 24 | 9 15 12 | 11 21 13 |
+| 4 | 16 14 10 | 12 19 17 | 15 2 20 | 6 8 21 | 9 22 18 | 23 11 3 | 7 4 13 | 1 24 5 |
+| 5 | 10 6 19 | 13 16 24 | 21 18 12 | 14 7 22 | 5 23 8 | 20 1 9 | 11 17 2 | 4 3 15 |
+| 6 | 24 21 7 | 18 15 6 | 3 20 16 | 2 13 23 | 19 5 11 | 8 12 4 | 22 10 1 | 17 9 14 |
+| 7 | 4 23 18 | 7 20 11 | 24 9 6 | 1 16 15 | 17 3 21 | 22 13 19 | 5 12 14 | 2 8 10 |
+| 8 | 5 9 13 | 23 21 1 | 11 22 4 | 24 15 17 | 20 18 10 | 2 6 14 | 8 3 19 | 12 16 7 |
+| 9 | 15 11 8 | 3 10 9 | 13 1 17 | 20 14 4 | 12 24 2 | 21 22 5 | 23 6 16 | 19 18 7 |
 
 Each bowler meets 18 distinct opponents, visits seven lane pairs once and one twice, and plays each of the three positions exactly three times. The draw attains the lower bounds on all ten score fields.
 
@@ -297,16 +370,16 @@ Number bowlers 1–30 in first-block seating order. Each cell lists the three bo
 | Block | Pair 1 | Pair 2 | Pair 3 | Pair 4 | Pair 5 | Pair 6 | Pair 7 | Pair 8 | Pair 9 | Pair 10 |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1 | 1 2 3 | 4 5 6 | 7 8 9 | 10 11 12 | 13 14 15 | 16 17 18 | 19 20 21 | 22 23 24 | 25 26 27 | 28 29 30 |
-| 2 | 9 22 11 | 2 27 13 | 17 10 29 | 14 4 25 | 24 18 19 | 15 21 28 | 5 7 26 | 12 30 8 | 3 16 20 | 23 6 1 |
-| 3 | 29 13 16 | 20 24 14 | 27 15 23 | 11 19 5 | 21 1 17 | 30 3 7 | 8 28 22 | 6 25 10 | 18 9 4 | 26 12 2 |
-| 4 | 6 27 18 | 26 15 11 | 12 21 3 | 23 28 16 | 10 30 24 | 8 13 5 | 2 25 9 | 22 20 4 | 19 1 29 | 14 17 7 |
-| 5 | 25 5 21 | 7 29 23 | 24 6 28 | 18 8 2 | 16 22 26 | 3 9 19 | 15 4 10 | 27 14 1 | 17 12 20 | 13 11 30 |
-| 6 | 9 24 15 | 1 10 8 | 11 16 25 | 29 3 22 | 4 7 27 | 20 26 6 | 30 2 14 | 28 19 17 | 21 23 13 | 5 18 12 |
-| 7 | 7 18 10 | 3 28 14 | 13 19 4 | 1 26 24 | 11 20 2 | 23 17 25 | 12 29 6 | 21 9 27 | 30 22 5 | 16 8 15 |
-| 8 | 26 4 28 | 19 25 7 | 22 2 21 | 15 30 17 | 6 3 13 | 27 24 12 | 5 16 1 | 29 11 18 | 8 14 23 | 9 10 20 |
-| 9 | 14 12 19 | 17 6 22 | 25 1 30 | 20 27 8 | 28 5 9 | 2 15 29 | 18 23 3 | 10 13 26 | 24 7 11 | 4 21 16 |
-| 10 | 26 8 17 | 21 30 18 | 5 29 20 | 1 9 13 | 12 23 4 | 22 10 14 | 27 11 28 | 2 7 16 | 6 15 19 | 24 3 25 |
-| 11 | 30 20 23 | 16 12 9 | 14 18 26 | 7 21 6 | 8 25 29 | 4 1 11 | 17 13 24 | 15 5 3 | 10 28 2 | 19 22 27 |
+| 2 | 30 25 10 | 9 19 26 | 3 4 17 | 8 24 29 | 20 6 7 | 15 1 23 | 14 16 2 | 11 27 5 | 12 28 13 | 21 18 22 |
+| 3 | 17 22 28 | 29 3 25 | 24 10 1 | 18 13 19 | 5 30 16 | 6 9 11 | 23 7 4 | 2 21 8 | 27 15 20 | 26 12 14 |
+| 4 | 12 9 18 | 7 28 21 | 19 14 29 | 16 22 3 | 1 25 4 | 24 27 13 | 20 26 10 | 11 17 30 | 23 8 5 | 2 6 15 |
+| 5 | 21 29 27 | 14 20 23 | 13 16 1 | 26 5 7 | 18 3 11 | 22 12 25 | 6 24 17 | 15 10 9 | 30 2 19 | 8 4 28 |
+| 6 | 8 14 22 | 2 26 24 | 30 20 18 | 28 6 16 | 23 10 27 | 3 5 21 | 15 29 11 | 19 4 12 | 1 7 17 | 9 13 25 |
+| 7 | 6 13 23 | 1 22 30 | 27 2 12 | 15 4 21 | 17 26 8 | 28 10 19 | 25 5 18 | 7 29 16 | 3 9 14 | 20 11 24 |
+| 8 | 30 15 7 | 11 21 13 | 26 6 22 | 2 23 25 | 5 12 29 | 8 20 3 | 9 28 1 | 14 18 10 | 16 24 4 | 19 17 27 |
+| 9 | 4 11 26 | 16 8 10 | 17 21 23 | 27 9 30 | 22 15 19 | 7 2 13 | 24 12 3 | 20 25 28 | 29 18 6 | 14 1 5 |
+| 10 | 12 16 20 | 18 27 4 | 5 28 15 | 25 17 14 | 21 24 9 | 26 23 29 | 13 30 8 | 6 19 1 | 11 22 2 | 10 3 7 |
+| 11 | 5 19 24 | 17 15 12 | 25 11 8 | 29 1 20 | 28 18 2 | 4 30 14 | 27 7 22 | 3 13 26 | 10 21 6 | 9 23 16 |
 
 Each bowler meets 22 distinct opponents, visits nine lane pairs once and one twice, and plays each position three or four times. The draw attains the lower bounds on all ten score fields.
 
@@ -321,28 +394,28 @@ Number bowlers 1–32 by their seats in block 1. Each cell lists the playing ord
 | Block | Pair 1 | Pair 2 | Pair 3 | Pair 4 | Pair 5 | Pair 6 | Pair 7 | Pair 8 |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 1 2 3 4 | 5 6 7 8 | 9 10 11 12 | 13 14 15 16 | 17 18 19 20 | 21 22 23 24 | 25 26 27 28 | 29 30 31 32 |
-| 2 | 28 5 32 17 | 2 25 24 29 | 4 27 8 15 | 12 3 6 31 | 14 1 22 11 | 20 13 10 7 | 18 9 30 23 | 16 21 26 19 |
-| 3 | 30 11 16 25 | 26 32 9 13 | 23 17 2 6 | 19 24 4 5 | 15 31 28 10 | 27 29 12 14 | 8 20 21 1 | 3 7 18 22 |
-| 4 | 24 12 13 18 | 11 15 17 21 | 32 16 20 3 | 22 8 25 9 | 7 4 29 26 | 6 28 1 30 | 31 19 14 2 | 10 23 5 27 |
-| 5 | 15 22 29 19 | 23 20 12 28 | 25 1 18 31 | 27 21 32 7 | 5 30 3 13 | 2 26 11 8 | 17 10 16 4 | 6 14 24 9 |
-| 6 | 20 27 9 2 | 31 16 22 5 | 13 29 21 6 | 28 11 4 18 | 8 23 14 32 | 10 3 19 25 | 30 24 7 15 | 1 12 26 17 |
-| 7 | 14 21 28 3 | 18 10 29 8 | 22 17 30 27 | 24 26 31 20 | 12 7 2 16 | 9 1 5 15 | 11 19 6 32 | 13 4 23 25 |
-| 8 | 26 6 10 22 | 4 30 20 14 | 7 28 19 9 | 16 23 1 29 | 27 24 3 11 | 8 31 17 13 | 21 5 25 12 | 15 18 32 2 |
-| 9 | 30 12 8 19 | 3 15 26 23 | 1 32 24 10 | 17 25 14 7 | 31 9 4 21 | 6 16 27 18 | 2 13 22 28 | 20 29 11 5 |
-| 10 | 23 11 7 31 | 19 27 13 1 | 5 14 18 26 | 10 2 21 30 | 25 20 15 6 | 32 22 12 4 | 29 3 9 17 | 28 8 16 24 |
+| 2 | 30 17 12 13 | 26 29 14 3 | 4 5 28 21 | 20 9 22 7 | 10 23 16 27 | 32 25 8 11 | 6 1 18 31 | 24 19 2 15 |
+| 3 | 31 7 10 26 | 11 24 13 28 | 23 20 1 14 | 2 32 5 17 | 15 30 4 25 | 18 16 9 29 | 12 8 21 19 | 3 27 6 22 |
+| 4 | 20 11 29 5 | 27 15 32 9 | 22 13 26 2 | 8 3 24 18 | 28 31 14 12 | 19 10 30 6 | 7 4 17 23 | 16 21 25 1 |
+| 5 | 22 28 16 32 | 23 18 2 25 | 29 6 17 24 | 27 31 19 11 | 21 7 3 13 | 1 12 26 15 | 14 9 5 30 | 4 8 20 10 |
+| 6 | 9 19 25 3 | 28 17 10 1 | 30 21 18 27 | 12 16 6 4 | 32 26 24 20 | 11 14 7 2 | 8 29 15 22 | 13 5 31 23 |
+| 7 | 1 24 5 27 | 4 22 14 19 | 2 31 16 8 | 21 26 17 9 | 15 11 23 6 | 20 3 28 30 | 18 32 13 10 | 7 12 25 29 |
+| 8 | 32 14 6 21 | 24 16 30 7 | 3 15 10 5 | 29 28 19 23 | 8 13 9 1 | 22 25 31 17 | 27 20 12 2 | 26 4 11 18 |
+| 9 | 28 18 7 15 | 12 23 32 3 | 25 6 20 13 | 11 1 30 22 | 10 2 29 21 | 5 19 26 16 | 31 4 9 24 | 17 8 27 14 |
+| 10 | 23 30 8 26 | 15 20 21 31 | 19 7 1 32 | 14 10 24 25 | 18 5 22 12 | 13 27 4 29 | 16 17 3 11 | 6 9 2 28 |
 
 **Optional blocks 11 and 12** use the same bowler numbers and leave the first ten blocks unchanged. Block 11 brings together all 16 couples who have yet to meet. No two bowlers share a lane pair in both extra blocks. Across all twelve blocks, no couple repeats a follow, even with the direction reversed. Everyone plays each position exactly three times.
 
 | Block | Pair 1 | Pair 2 | Pair 3 | Pair 4 | Pair 5 | Pair 6 | Pair 7 | Pair 8 |
 |---|---|---|---|---|---|---|---|---|
-| 11 | 14 18 10 21 | 32 9 25 16 | 22 13 20 11 | 3 28 8 29 | 26 5 2 30 | 19 17 23 24 | 12 7 15 1 | 4 31 6 27 |
-| 12 | 29 25 1 20 | 7 6 28 14 | 24 4 30 12 | 18 19 27 26 | 21 32 17 22 | 11 15 5 3 | 16 8 31 23 | 9 2 13 10 |
+| 11 | 24 13 12 19 | 10 25 22 5 | 14 23 18 9 | 6 32 4 26 | 7 28 27 8 | 17 3 15 31 | 2 29 1 30 | 16 11 21 20 |
+| 12 | 25 21 29 6 | 26 12 8 16 | 31 22 28 4 | 5 27 13 18 | 3 1 11 14 | 9 2 32 10 | 19 15 20 7 | 30 24 23 17 |
 
 All three lengths reach all ten scoring bounds. Ten blocks give 480 meetings, all distinct. Eleven and twelve give 528 and 576 meetings among only 496 possible couples, so at least 32 and 80 repeats respectively are unavoidable. The draw attains both counts, with no couple meeting more than twice.
 
 **Construction.** Before renumbering by seat, arrange the bowlers in four rows of eight. Number the columns 0–7. The [checker](check_draw32.py) lists ten starting foursomes. Translate each through all eight column shifts. For each pair of different rows, the starters use every column difference once. Within each row they use the three circular distances 1, 2 and 3 once each. The translated groups therefore cover every couple once except the 16 at distance 4 in the same row.
 
-The search partitioned these 80 groups into ten blocks, then chose eight disjoint lists of groups for the lane pairs. Each list takes one group per block and contains each bowler once or twice. Ordering the blocks spaces out return visits. For the optional finish, positions 1 and 2 never follow one another, and neither do 3 and 4. Each repeated couple occupies one of these two position pairs in at least one of its meetings.
+The search partitioned these 80 groups into ten blocks, then chose eight disjoint lists of groups for the lane pairs. Each list takes one group per block and contains each bowler once or twice. On 13 December 2026 the block order and lane pairs were chosen again to cut walking, keeping both sessions, the two-block gap before a return and the side pattern, and the playing orders were chosen again to keep the position, side and follow properties above.
 
 Run `python3 qualifying/check_draw32.py` to verify the construction, both five-block sessions and all three published draws.
 
@@ -355,15 +428,15 @@ Number bowlers 1–36 in first-block seating order. Each cell gives the playing 
 | Block | Pair 1 | Pair 2 | Pair 3 | Pair 4 | Pair 5 | Pair 6 | Pair 7 | Pair 8 | Pair 9 |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | 1 2 3 4 | 5 6 7 8 | 9 10 11 12 | 13 14 15 16 | 17 18 19 20 | 21 22 23 24 | 25 26 27 28 | 29 30 31 32 | 33 34 35 36 |
-| 2 | 34 17 7 24 | 11 23 15 26 | 35 29 1 5 | 12 30 18 21 | 22 33 27 4 | 28 2 14 31 | 19 36 8 9 | 6 16 3 10 | 25 13 32 20 |
-| 3 | 8 25 11 35 | 36 28 1 21 | 7 18 27 16 | 10 23 33 32 | 24 13 2 12 | 30 19 3 26 | 6 22 20 31 | 14 9 5 34 | 29 4 15 17 |
-| 4 | 26 5 13 31 | 4 12 19 14 | 17 2 6 23 | 34 1 22 8 | 25 16 9 29 | 18 32 36 15 | 24 10 30 35 | 20 7 28 33 | 3 21 11 27 |
-| 5 | 28 23 29 18 | 16 35 22 32 | 26 24 14 33 | 2 20 9 27 | 36 11 30 5 | 6 4 34 25 | 15 12 7 3 | 21 17 13 8 | 31 1 10 19 |
-| 6 | 16 21 33 19 | 10 18 25 2 | 4 8 30 20 | 29 26 36 6 | 23 31 34 3 | 9 7 13 35 | 32 11 17 14 | 27 24 1 15 | 12 28 22 5 |
-| 7 | 27 32 12 6 | 33 9 31 17 | 22 3 36 13 | 5 25 24 19 | 8 15 28 10 | 20 1 16 11 | 2 34 21 29 | 26 35 18 4 | 7 14 23 30 |
-| 8 | 30 15 9 22 | 3 20 24 29 | 19 34 32 28 | 31 11 4 7 | 35 6 21 14 | 5 27 10 17 | 1 33 18 13 | 23 36 12 25 | 16 8 2 26 |
-| 9 | 14 36 20 10 | 13 27 34 30 | 15 31 21 25 | 35 3 17 28 | 32 7 26 1 | 8 29 12 33 | 4 5 23 16 | 11 19 2 22 | 18 9 24 6 |
-| 10 | 32 21 4 9 | 20 12 26 34 | 31 24 16 36 | 14 3 8 18 | 33 15 5 2 | 19 27 35 23 | 10 22 29 7 | 17 30 25 1 | 28 13 6 11 |
+| 2 | 12 5 16 22 | 7 34 1 9 | 14 25 18 3 | 19 15 8 27 | 10 6 32 2 | 35 23 30 13 | 17 24 31 4 | 36 20 26 11 | 33 28 29 21 |
+| 3 | 31 7 36 19 | 15 3 26 5 | 22 34 28 10 | 16 32 18 23 | 13 20 25 1 | 29 4 27 12 | 35 14 9 21 | 24 33 8 2 | 6 17 30 11 |
+| 4 | 11 27 34 21 | 30 2 36 18 | 7 23 4 15 | 5 28 35 20 | 12 8 14 31 | 9 16 33 25 | 22 13 6 19 | 3 10 17 29 | 32 1 24 26 |
+| 5 | 23 2 25 17 | 10 33 14 27 | 20 21 12 30 | 3 31 6 9 | 15 11 24 35 | 18 22 8 26 | 1 36 5 29 | 13 32 7 28 | 4 16 34 19 |
+| 6 | 18 1 10 35 | 16 29 20 6 | 31 26 33 13 | 14 30 24 34 | 27 7 22 17 | 11 19 32 3 | 28 12 2 15 | 25 4 21 5 | 9 8 23 36 |
+| 7 | 6 26 4 14 | 23 31 28 11 | 19 35 2 29 | 17 12 1 33 | 21 36 3 16 | 20 24 10 7 | 8 25 32 34 | 30 9 22 15 | 27 18 13 5 |
+| 8 | 29 24 9 13 | 32 4 22 35 | 1 16 11 8 | 26 21 2 7 | 19 30 5 33 | 36 17 28 14 | 3 27 20 23 | 34 18 12 6 | 31 15 10 25 |
+| 9 | 33 20 15 32 | 21 8 13 17 | 24 36 6 27 | 11 22 29 25 | 28 9 4 18 | 2 5 34 31 | 26 10 16 30 | 23 19 14 1 | 35 3 12 7 |
+| 10 | 8 28 30 3 | 25 12 19 24 | 5 32 17 9 | 4 13 36 10 | 34 29 26 23 | 15 6 21 1 | 7 11 18 33 | 27 35 16 31 | 2 14 20 22 |
 
 The [construction](constructions.py) labels bowlers by a row and a pair of base-three digits. Lane pairs also have two digits. In the first nine blocks, add the same offset to each bowler’s digits and the lane digits, working modulo three without carries. Use each of the nine offsets once. In block ten, translate one foursome across the nine lane pairs. Two bowlers from fixed rows keep the same digit difference under translation, so avoiding duplicate differences within each row combination prevents repeat meetings.
 
@@ -378,15 +451,15 @@ Number the bowlers by their seats in the first block. Each cell lists playing or
 | Block | Pair 1 | Pair 2 | Pair 3 | Pair 4 | Pair 5 | Pair 6 | Pair 7 | Pair 8 | Pair 9 | Pair 10 |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1 | 1 2 3 4 | 5 6 7 8 | 9 10 11 12 | 13 14 15 16 | 17 18 19 20 | 21 22 23 24 | 25 26 27 28 | 29 30 31 32 | 33 34 35 36 | 37 38 39 40 |
-| 2 | 30 39 28 33 | 20 29 40 35 | 14 19 6 21 | 10 25 34 37 | 24 1 16 9 | 18 3 26 5 | 38 11 8 23 | 36 7 2 27 | 22 13 12 31 | 4 15 32 17 |
-| 3 | 31 24 25 38 | 15 28 36 22 | 32 33 5 13 | 8 9 21 26 | 39 27 4 10 | 11 37 29 1 | 6 35 18 2 | 23 17 14 34 | 19 40 30 7 | 12 16 20 3 |
-| 4 | 26 32 22 19 | 27 31 17 11 | 16 36 38 30 | 28 12 24 6 | 2 8 37 14 | 7 20 10 15 | 34 4 13 29 | 40 21 33 18 | 3 23 9 39 | 35 5 1 25 |
-| 5 | 15 37 23 35 | 26 2 12 38 | 34 7 31 3 | 22 1 17 30 | 25 11 21 36 | 4 40 9 14 | 19 10 5 16 | 13 24 20 39 | 18 32 8 28 | 6 33 29 27 |
-| 6 | 36 18 14 12 | 16 23 33 4 | 2 25 40 17 | 35 19 39 31 | 3 22 38 29 | 27 34 30 8 | 32 20 37 9 | 1 6 10 26 | 24 15 11 5 | 7 13 28 21 |
-| 7 | 11 16 6 34 | 9 30 18 25 | 23 28 1 20 | 40 3 27 32 | 31 26 15 33 | 17 38 35 13 | 14 39 7 22 | 5 12 4 37 | 21 29 2 10 | 8 36 24 19 |
-| 8 | 10 8 13 40 | 39 21 34 1 | 37 27 22 18 | 29 5 36 23 | 12 35 32 7 | 28 31 16 2 | 33 17 3 24 | 38 9 19 15 | 20 4 25 6 | 30 14 26 11 |
-| 9 | 5 27 20 21 | 32 24 14 10 | 15 29 8 39 | 7 4 18 38 | 6 13 30 23 | 19 12 25 33 | 1 40 31 36 | 11 3 35 28 | 26 16 37 17 | 34 2 9 22 |
-| 10 | 29 7 17 9 | 13 19 3 37 | 24 26 4 35 | 2 11 33 20 | 40 34 28 5 | 39 32 36 6 | 12 15 21 30 | 16 25 22 8 | 27 1 38 14 | 10 31 23 18 |
+| 2 | 25 19 12 8 | 2 29 14 40 | 32 18 21 1 | 23 11 20 5 | 7 35 3 9 | 15 27 31 37 | 13 38 33 24 | 28 17 36 22 | 6 26 4 39 | 34 10 16 30 |
+| 3 | 14 9 34 27 | 26 12 23 17 | 8 37 28 20 | 24 36 2 19 | 38 21 25 29 | 30 1 5 35 | 16 4 32 7 | 3 39 11 13 | 40 31 22 10 | 33 15 6 18 |
+| 4 | 35 37 24 17 | 19 4 9 30 | 7 23 29 33 | 6 32 25 22 | 36 11 1 14 | 34 12 38 3 | 10 39 21 15 | 8 40 16 27 | 18 28 5 13 | 31 20 26 2 |
+| 5 | 36 21 16 6 | 25 33 3 37 | 14 31 4 17 | 28 29 9 39 | 40 5 34 15 | 26 8 32 11 | 22 12 2 35 | 7 24 10 18 | 30 20 27 38 | 13 1 19 23 |
+| 6 | 33 30 11 28 | 21 13 31 34 | 5 16 38 2 | 12 40 18 4 | 24 27 39 32 | 20 14 6 10 | 37 36 23 9 | 35 26 15 19 | 1 7 17 25 | 8 22 29 3 |
+| 7 | 26 29 10 5 | 24 15 28 1 | 22 19 34 39 | 38 35 8 31 | 2 13 30 37 | 16 9 18 25 | 40 17 6 11 | 20 33 4 21 | 14 3 32 23 | 12 27 36 7 |
+| 8 | 15 7 22 38 | 39 16 20 35 | 3 24 40 26 | 27 1 33 10 | 28 31 12 6 | 4 36 13 29 | 30 8 14 18 | 23 25 2 34 | 11 21 37 19 | 32 5 17 9 |
+| 9 | 18 23 39 31 | 10 32 38 36 | 35 13 27 6 | 17 3 30 21 | 22 16 26 33 | 19 7 40 28 | 29 20 1 34 | 5 14 37 12 | 9 2 8 15 | 11 25 24 4 |
+| 10 | 20 40 13 32 | 27 22 18 11 | 36 30 15 25 | 37 34 7 26 | 4 8 10 23 | 39 33 17 2 | 31 5 19 3 | 1 6 9 38 | 12 24 29 16 | 21 28 35 14 |
 
 ### Eleven-block draw for 40 bowlers
 
@@ -397,16 +470,16 @@ Number bowlers by their seats in block 1 of this table. Each cell lists playing 
 | Block | Pair 1 | Pair 2 | Pair 3 | Pair 4 | Pair 5 | Pair 6 | Pair 7 | Pair 8 | Pair 9 | Pair 10 |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1 | 1 2 3 4 | 5 6 7 8 | 9 10 11 12 | 13 14 15 16 | 17 18 19 20 | 21 22 23 24 | 25 26 27 28 | 29 30 31 32 | 33 34 35 36 | 37 38 39 40 |
-| 2 | 30 35 26 40 | 33 18 31 39 | 13 7 22 20 | 10 37 36 28 | 9 16 24 3 | 17 5 1 25 | 38 23 6 11 | 34 4 8 27 | 29 21 12 15 | 2 19 14 32 |
-| 3 | 38 24 29 28 | 26 34 21 14 | 32 35 5 15 | 22 6 25 9 | 40 10 27 2 | 37 31 3 11 | 33 17 4 7 | 23 13 36 19 | 30 39 20 8 | 18 16 12 1 |
-| 4 | 21 32 20 25 | 19 29 11 27 | 34 30 38 16 | 7 26 12 24 | 6 37 4 13 | 18 10 8 14 | 2 36 15 31 | 35 17 22 39 | 23 40 1 9 | 5 28 33 3 |
-| 5 | 37 23 33 14 | 38 12 25 4 | 1 8 29 36 | 19 30 21 3 | 22 28 34 11 | 39 13 2 9 | 20 16 10 5 | 40 15 24 18 | 6 17 26 32 | 7 27 35 31 |
-| 6 | 13 34 17 12 | 35 23 16 2 | 39 4 28 19 | 20 33 29 40 | 31 1 38 21 | 6 27 30 36 | 32 9 37 18 | 25 3 10 7 | 5 11 14 24 | 22 8 15 26 |
-| 7 | 36 11 16 7 | 28 9 17 30 | 18 3 23 26 | 27 32 39 1 | 25 14 35 29 | 19 15 33 38 | 40 8 21 13 | 2 12 37 5 | 31 22 10 4 | 20 24 34 6 |
-| 8 | 39 15 6 10 | 36 3 40 22 | 27 21 37 17 | 31 5 23 34 | 8 12 32 33 | 26 4 16 29 | 24 1 19 35 | 14 9 20 38 | 28 2 7 18 | 11 25 13 30 |
-| 9 | 27 5 18 22 | 24 32 13 10 | 14 31 40 6 | 8 2 38 17 | 15 7 30 23 | 12 20 28 35 | 3 39 34 29 | 11 1 26 33 | 16 25 19 37 | 4 36 9 21 |
-| 10 | 8 31 9 19 | 15 20 1 37 | 24 25 2 33 | 4 11 18 35 | 36 39 5 26 | 32 40 7 34 | 12 14 22 30 | 16 28 6 21 | 3 27 13 38 | 10 29 17 23 |
-| 11 | 3 35 8 6 | 12 20 27 23 | 11 21 39 2 | 15 18 25 34 | 4 19 40 5 | 7 29 9 37 | 28 26 31 13 | 14 24 36 17 | 16 38 32 22 | 1 33 30 10 |
+| 2 | 11 7 25 17 | 1 39 14 31 | 4 20 23 29 | 8 19 10 21 | 6 35 9 2 | 32 28 40 13 | 24 15 33 37 | 22 36 18 26 | 27 3 5 38 | 30 16 12 34 |
+| 3 | 34 9 14 28 | 18 27 21 11 | 19 7 26 40 | 17 24 36 1 | 23 37 31 25 | 35 8 4 30 | 6 16 29 3 | 10 2 38 15 | 22 39 32 12 | 33 20 5 13 |
+| 4 | 35 18 40 24 | 3 17 9 30 | 31 21 6 33 | 5 29 22 25 | 10 4 36 14 | 37 2 34 11 | 38 13 12 23 | 16 28 7 39 | 20 26 8 15 | 19 1 27 32 |
+| 5 | 36 23 16 5 | 33 25 40 2 | 14 32 18 3 | 26 31 38 9 | 39 8 13 34 | 7 27 10 29 | 11 22 35 1 | 24 6 20 12 | 30 19 28 37 | 15 4 17 21 |
+| 6 | 30 33 10 26 | 15 23 32 34 | 8 16 1 37 | 39 11 20 3 | 24 28 29 38 | 14 19 12 5 | 36 40 21 9 | 27 35 13 17 | 4 6 25 18 | 7 22 2 31 |
+| 7 | 12 31 8 27 | 13 26 24 4 | 34 38 17 22 | 35 32 37 7 | 40 1 15 30 | 9 25 16 20 | 18 5 39 10 | 3 33 23 19 | 2 21 29 14 | 28 11 36 6 |
+| 8 | 37 13 6 22 | 38 35 16 19 | 2 39 24 27 | 28 12 4 33 | 26 5 11 32 | 31 3 15 36 | 20 14 30 7 | 21 34 1 25 | 10 40 17 23 | 29 9 18 8 |
+| 9 | 32 20 38 21 | 12 36 37 29 | 28 15 5 35 | 23 30 2 18 | 27 33 22 16 | 6 17 26 39 | 19 4 34 31 | 11 8 14 40 | 13 7 9 1 | 25 24 3 10 |
+| 10 | 29 15 19 39 | 22 10 28 20 | 25 36 30 13 | 40 27 34 6 | 12 21 3 7 | 18 38 1 33 | 17 32 2 8 | 5 9 37 4 | 16 24 31 11 | 23 14 26 35 |
+| 11 | 8 3 22 28 | 4 30 11 38 | 32 1 6 10 | 39 12 25 35 | 36 13 19 2 | 15 23 27 9 | 16 37 21 26 | 7 34 24 18 | 14 29 33 17 | 40 31 20 5 |
 
 Ten repeats is optimal for this opening. After the first ten blocks, every possible foursome contains at least one pair that has already met, and the last block needs ten foursomes. A repeat-free eleven-block draw would need to change at least three of the ten original blocks. For each of the 45 ways to retain eight, enumerating all partitions into previously unmet foursomes yields no three partitions that can coexist without a repeat. [Extension checker](check_soma40.py)
 
@@ -421,17 +494,17 @@ Number bowlers 1–50 in first-block seating order. Each cell gives the playing 
 | Block | Pair 1 | Pair 2 | Pair 3 | Pair 4 | Pair 5 | Pair 6 | Pair 7 | Pair 8 | Pair 9 | Pair 10 |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1 | 1 2 3 4 5 | 6 7 8 9 10 | 11 12 13 14 15 | 16 17 18 19 20 | 21 22 23 24 25 | 26 27 28 29 30 | 31 32 33 34 35 | 36 37 38 39 40 | 41 42 43 44 45 | 46 47 48 49 50 |
-| 2 | 32 28 24 10 16 | 37 33 29 15 21 | 42 38 34 20 26 | 47 43 39 25 31 | 2 48 44 30 36 | 7 3 49 35 41 | 12 8 4 40 46 | 17 13 9 45 1 | 22 18 14 50 6 | 27 23 19 5 11 |
-| 3 | 18 49 30 21 12 | 23 4 35 26 17 | 28 9 40 31 22 | 33 14 45 36 27 | 38 19 50 41 32 | 43 24 5 46 37 | 48 29 10 1 42 | 3 34 15 6 47 | 8 39 20 11 2 | 13 44 25 16 7 |
-| 4 | 19 45 26 37 48 | 24 50 31 42 3 | 29 5 36 47 8 | 34 10 41 2 13 | 39 15 46 7 18 | 44 20 1 12 23 | 49 25 6 17 28 | 4 30 11 22 33 | 9 35 16 27 38 | 14 40 21 32 43 |
-| 5 | 15 31 27 8 44 | 20 36 32 13 49 | 25 41 37 18 4 | 30 46 42 23 9 | 35 1 47 28 14 | 40 6 2 33 19 | 45 11 7 38 24 | 50 16 12 43 29 | 5 21 17 48 34 | 10 26 22 3 39 |
-| 6 | 36 7 23 34 50 | 41 12 28 39 5 | 46 17 33 44 10 | 1 22 38 49 15 | 6 27 43 4 20 | 11 32 48 9 25 | 16 37 3 14 30 | 21 42 8 19 35 | 26 47 13 24 40 | 31 2 18 29 45 |
-| 7 | 47 33 9 20 41 | 2 38 14 25 46 | 7 43 19 30 1 | 12 48 24 35 6 | 17 3 29 40 11 | 22 8 34 45 16 | 27 13 39 50 21 | 32 18 44 5 26 | 37 23 49 10 31 | 42 28 4 15 36 |
-| 8 | 13 29 35 46 22 | 18 34 40 1 27 | 23 39 45 6 32 | 28 44 50 11 37 | 33 49 5 16 42 | 38 4 10 21 47 | 43 9 15 26 2 | 48 14 20 31 7 | 3 19 25 36 12 | 8 24 30 41 17 |
+| 2 | 34 17 24 13 29 | 40 19 30 15 22 | 6 39 4 50 32 | 2 45 9 35 37 | 14 10 5 48 44 | 18 46 41 1 7 | 49 25 20 42 12 | 27 43 16 47 11 | 33 26 36 23 3 | 8 21 31 38 28 |
+| 3 | 50 38 35 15 44 | 39 46 33 17 45 | 41 27 37 22 49 | 25 29 32 43 48 | 31 16 7 40 13 | 36 34 12 5 19 | 47 8 23 30 4 | 28 42 3 9 24 | 20 6 21 1 14 | 26 11 18 2 10 |
+| 4 | 32 28 22 45 12 | 16 50 29 37 23 | 38 1 47 25 9 | 4 33 27 10 42 | 43 15 6 46 34 | 17 49 44 40 2 | 21 19 11 3 48 | 8 41 26 20 13 | 24 18 5 31 39 | 7 36 14 30 35 |
+| 5 | 42 23 40 6 11 | 2 20 34 47 28 | 45 10 21 36 16 | 12 31 1 26 50 | 30 9 49 18 32 | 37 43 14 24 4 | 13 5 46 27 38 | 7 44 19 33 25 | 35 48 22 8 17 | 29 3 15 41 39 |
+| 6 | 47 14 19 41 31 | 48 13 42 18 36 | 40 35 46 26 24 | 30 44 34 39 21 | 37 11 1 33 8 | 20 3 10 32 38 | 22 2 50 7 43 | 29 5 45 49 6 | 15 4 25 28 16 | 9 23 17 12 27 |
+| 7 | 48 20 39 7 27 | 5 35 25 11 41 | 3 30 17 31 43 | 15 24 49 8 36 | 19 45 4 38 26 | 9 13 50 21 33 | 44 37 6 28 18 | 23 14 2 32 46 | 10 40 29 12 47 | 22 34 42 16 1 |
+| 8 | 10 30 37 25 46 | 44 24 32 27 1 | 19 29 2 42 8 | 3 22 13 6 47 | 17 50 28 36 41 | 23 48 15 45 31 | 14 9 39 16 26 | 35 4 12 21 18 | 34 49 38 11 7 | 5 40 20 43 33 |
 
 The [construction](constructions.py) puts the ten bowlers who start in the same position into one row. Each row moves around the ten lane pairs using its own list of eight distinct offsets. Two bowlers meet when the difference between their initial lane indices equals the difference between their rows’ offsets modulo ten. For every pair of rows, those differences are all distinct. Rotating the playing order one seat per block balances positions.
 
-**Nine blocks remain open.** Even if the lanes are reassigned, each lane must see eight different bowlers from each row in the first eight blocks. That leaves room for only two more from each row. Every repeat-free group of five containing bowler 2 would need at least three from that bowler’s row.
+**Nine blocks remain open.** Even if the lanes are reassigned, each lane must see eight different bowlers from each row in the first eight blocks. That leaves room for only two more from each row. Every repeat-free group of five containing one particular bowler would need at least three from that bowler’s row.
 
 A different choice of cyclic offsets also fails for nine blocks. Shift the first row’s offsets to omit 9 and order the blocks so that row reads 0 through 8. Shift each other row to start at 0. Of the 928 rows compatible with the first, no four are mutually compatible. Run `python3 qualifying/check_draw50.py` to [verify both draws and both nine-block restrictions](check_draw50.py).
 
@@ -471,6 +544,45 @@ A different choice of cyclic offsets also fails for nine blocks. Shift the first
 | 8×5 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 R | 1/1 D | 1/1 D | 1/1 D | 2/1 D? | 2/1 D | 2/1 D | 2/1 D |
 | 9×5 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 R | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 2/1 D? | 2/1 D? | 2/1 D |
 | 10×5 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 R | 1/1 D | 1/1 D | 1/1 D | 2/1 D? | 2/1 D? | 2/1 D? | 2/1 D? |
+
+### Walking: worst bowler's total / longest single move (pairs, no wrap-around)
+
+? = above the walking lower bound, so not proven best on walking.
+
+| M×K | B=2 | B=3 | B=4 | B=5 | B=6 | B=7 | B=8 | B=9 | B=10 | B=11 | B=12 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 3×2 | 2/2 | 3/2 | 4/2? | 5/2? | 5/2? | 6/2? | 7/2 | 9/2? | 8/2? | 9/2? | 11/2? |
+| 4×2 | 2/2 | 4/3? | 5/3? | 6/3? | 5/2? | 9/2? | 10/3? | 9/3? | 10/2? | 13/3? | 14/3? |
+| 5×2 | 2/2 | 4/2 | 5/2 | 7/2 | 8/2? | 7/3? | 11/3? | 13/4? | 15/3? | 15/4? | 17/4? |
+| 6×2 | 2/2 | 3/2 | 6/3? | 7/3? | 11/5? | 11/3? | 11/4? | 12/4? | 16/3? | 22/5? | 21/4? |
+| 7×2 | 2/2 | 3/2 | 6/2? | 7/2? | 9/2? | 11/2? | 12/3? | 14/3? | 16/3? | 18/5? | 22/5? |
+| 8×2 | 2/2 | 3/2 | 5/3? | 8/3? | 9/3? | 12/3? | 19/6? | 16/3? | 15/5? | 19/5? | 19/5? |
+| 9×2 | 2/2 | 3/2 | 5/3? | 8/2? | 9/2? | 11/2? | 13/2? | 15/2? | 16/5? | 16/5? | 19/7? |
+| 10×2 | 2/2 | 3/2 | 5/2? | 7/2? | 10/3? | 12/3? | 16/4? | 17/6? | 29/9? | 20/8? | 22/4? |
+| 3×3 | 2/2 | 3/2 | 4/2 | 5/2? | 6/2? | 7/2? | 7/2? | 8/2? | 9/2? | 9/2? | 11/2? |
+| 4×3 | 3/3? | 5/3? | 6/3? | 7/3? | 8/3? | 10/3? | 9/3? | 11/3? | 13/3? | 15/3? | 14/3? |
+| 5×3 | 3/3? | 5/4? | 7/4? | 9/4? | 10/4? | 12/4? | 13/4? | 15/4? | 16/4? | 18/4? | 19/4? |
+| 6×3 | 3/3? | 5/3? | 7/4? | 10/5? | 13/5? | 14/5? | 16/5? | 17/5? | 19/5? | 21/5? | 27/5? |
+| 7×3 | 3/3? | 5/4? | 7/3? | 10/4? | 13/6? | 15/5? | 19/6? | 21/6? | 23/6? | 25/6? | 30/6? |
+| 8×3 | 3/3? | 5/3? | 6/3? | 9/5? | 12/5? | 18/7? | 17/6? | 23/7? | 30/7? | 28/7? | 31/7? |
+| 9×3 | 3/3? | 5/3? | 6/3 | 9/4? | 13/5? | 16/7? | 25/8? | 28/8? | 27/6? | 29/7? | 35/8? |
+| 10×3 | 3/3? | 5/3? | 6/3? | 9/4? | 13/4? | 17/7? | 23/8? | 30/9? | 33/9? | 39/9? | 37/9? |
+| 3×4 | 2/2 | 3/2 | 5/2? | 5/2? | 7/2? | 7/2? | 8/2? | 10/2? | 9/2? | 10/2? | 11/2? |
+| 4×4 | 3/3? | 4/3? | 6/3? | 7/3? | 8/3? | 10/3? | 11/3? | 11/3? | 13/3? | 15/3? | 16/3? |
+| 5×4 | 4/4? | 5/4? | 7/4? | 9/4? | 10/4? | 12/4? | 13/4? | 15/4? | 16/4? | 20/4? | 19/4? |
+| 6×4 | 4/4? | 6/4? | 8/5? | 11/5? | 13/5? | 15/5? | 17/5? | 19/5? | 20/5? | 22/5? | 27/5? |
+| 7×4 | 4/4? | 6/4? | 9/4? | 11/5? | 13/6? | 15/5? | 20/6? | 22/6? | 24/6? | 26/6? | 27/6? |
+| 8×4 | 4/4? | 6/4? | 8/5? | 12/6? | 16/6? | 19/7? | 22/7? | 22/6? | 31/7? | 35/7? | 37/7? |
+| 9×4 | 4/4? | 6/4? | 8/4? | 12/6? | 16/8? | 23/8? | 26/8? | 30/8? | 30/8? | 33/8? | 38/8? |
+| 10×4 | 4/4? | 5/4? | 7/4? | 10/4? | 16/7? | 22/9? | 24/9? | 29/9? | 35/9? | 38/9? | 41/9? |
+| 3×5 | 2/2 | 3/2 | 4/2? | 6/2? | 7/2? | 7/2? | 8/2? | 9/2? | 10/2? | 10/2? | 11/2? |
+| 4×5 | 3/3? | 5/3? | 6/3? | 8/3? | 9/3? | 9/3? | 11/3? | 12/3? | 13/3? | 15/3? | 17/3? |
+| 5×5 | 4/4? | 5/4? | 7/4? | 9/4? | 11/4? | 13/4? | 15/4? | 15/4? | 17/4? | 17/4? | 19/4? |
+| 6×5 | 5/5? | 7/5? | 9/5? | 11/5? | 14/5? | 15/5? | 17/5? | 19/5? | 21/5? | 22/5? | 25/5? |
+| 7×5 | 5/5? | 7/5? | 10/6? | 13/6? | 15/6? | 18/6? | 20/6? | 21/6? | 25/6? | 28/6? | 31/6? |
+| 8×5 | 5/5? | 7/5? | 10/6? | 13/5? | 16/7? | 19/7? | 22/7? | 26/7? | 28/7? | 29/7? | 34/7? |
+| 9×5 | 5/5? | 7/5? | 10/7? | 15/7? | 19/8? | 24/8? | 27/8? | 31/8? | 32/8? | 36/8? | 40/8? |
+| 10×5 | 5/5? | 7/6? | 10/5? | 14/8? | 22/9? | 23/9? | 30/9? | 32/9? | 36/9? | 39/9? | 42/9? |
 
 ### Zero-repeat horizon: largest B with nobody sharing a pair twice
 
@@ -764,14 +876,30 @@ Tuple = (pair_spread, max_meet, max_follow, repeats, follow_repeats, max_ufollow
   (M, K, B) with explicit draw, rule parameters if it is a rule, score, lower
   bounds and the NZ score). `report.py` writes the tables above
   (`results/tables.md`).
-* `verify.py` re-scores every scheme in `schemes.json` from its draw alone,
-  checks rule draws against the rule, and checks the stored bounds.
+* `verify.py` re-scores every scheme in `schemes.json` from its draw alone
+  (ten fields and walking), checks rule draws against the rule, and checks the
+  stored bounds.
+* `walk_bounds.py`: lower bounds on walking (needs OR-Tools; cached in
+  `results/walk_bounds.json`). `test_walk.py`: pair 1 to pair 10 is 9 pairs.
+* `results/walk/`: the low-walking draws of 13 December 2026, read by
+  `build_schemes.py` as further candidates. The search code is in
+  [contrib/qualifying-walk-2026-12-13](../contrib/qualifying-walk-2026-12-13/README.md).
+* `check_walk.py`: an independent check (it does not use `model.py`) of every
+  scheme's ten fields, lane-pair balance and walking, against the archived
+  library, and of the nested 32-, 40- and 50-bowler draws.
+* `archive/`: earlier libraries, with what changed
+  ([archive/README.md](archive/README.md)).
 
-`schemes.json` conventions: bowlers are numbered 1..MK by their block-1 seat
+`schemes.json` conventions: `walk` holds the walking fields of the draw,
+`walk_lower_bound` their bounds, and `walk_optimal` whether the draw meets the
+bound on the comparison. Bowlers are numbered 1..MK by their block-1 seat
 ((pair − 1)·K + position), and pairs are numbered 1..M.
 `draw[block][pair]` lists the bowlers in bowling order. A rule
 `{d, pi}` means the bowler in (pair p, position t) moves to
-(pair p + d[t] mod M, position pi[t]), with 0-based t and pi.
+(pair p + d[t] mod M, position pi[t]), with 0-based t and pi. `rule` is set
+when a rule scores the same as the recommended draw on all ten fields. For one
+block the rule is the draw (`type` "rule"); otherwise `type` is "draw" and
+`rule.draw` and `rule.walk` give the rule's own draw and walking.
 
 ## Reproducing
 
@@ -781,7 +909,9 @@ for K in 2 3 4 5; do for M in 3 4 5 6 7 8 9 10; do ./rulesearch $M $K 12 > resul
 python3 baselines.py
 python3 optimum.py --from-rule --secs 20      # then --construct, plain, --from-free, --soft
 python3 exact.py 3,3,3 4,4,4 ... --timeout 90  # z3 bounds + designs for small / hard cases
-python3 build_schemes.py && python3 verify.py && python3 report.py > results/tables.md
+# low-walking draws: see contrib/qualifying-walk-2026-12-13/README.md (writes results/walk/)
+uv run --with ortools python build_schemes.py && python3 verify.py && python3 report.py > results/tables.md
+python3 test_walk.py && python3 check_walk.py
 ```
 
 Sources: CDE Software KB "Lane Assignments" (lane-change methods), IESA bowling

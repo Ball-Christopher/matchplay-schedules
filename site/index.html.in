@@ -364,6 +364,8 @@ function render() {
   ];
   if (e.blocks) tiles.push(["Oil patterns", `${e.blocks.length}: ${e.blocks.join(" + ")} weeks`, false],
                            ["Same-pattern repeats", String(e.block_repeats), e.block_repeats > 0]);
+  tiles.push(["Same lane pair next week", `${e.same_lane} of ${e.moves} moves`, false]);
+  if (e.pattern_lane_excess !== undefined) tiles.push(["Lane balance per pattern", e.pattern_lane_excess ? `${e.pattern_lane_excess} visits off even` : "even on every pattern", false]);
   if (e.vacant) tiles.push(["Empty slot", `roster number ${e.vacant}`, false]);
   if (e.kind === "x2" || e.kind === "oilx2") tiles.push(["Groups repeated in round 2", String(e.repeated_groups || 0), false]);
   if (isH(e.k)) tiles.push(["Positions", e.k === "a" ? "even within each group size" : "even within each format", false]);

@@ -16,7 +16,7 @@ NMIX = 8  # pair_spread + 7 mixing fields
 def cell(s):
     sc = s["score"]
     txt = f"{sc['max_meet']}/{sc['max_follow']}"
-    if s["type"] == "rule":
+    if s["rule"]:
         mark = "R"
     elif s["best_rule"]["ties_best_mixing"]:
         mark = "r"
@@ -41,6 +41,19 @@ def main():
     for K in (2, 3, 4, 5):
         for M in range(3, 11):
             print(f"| {M}×{K} | " + " | ".join(cell(S[(M, K, b)]) for b in range(1, 13)) + " |")
+    print()
+
+    print("### Walking: worst bowler's total / longest single move (pairs, no wrap-around)\n")
+    print("? = above the walking lower bound, so not proven best on walking.\n")
+    print("| M×K | " + " | ".join(f"B={b}" for b in range(2, 13)) + " |")
+    print("|---|" + "---|" * 11)
+    for K in (2, 3, 4, 5):
+        for M in range(3, 11):
+            row = []
+            for b in range(2, 13):
+                w = S[(M, K, b)]["walk"]
+                row.append(f"{w['worst_walk']}/{w['longest_move']}" + ("" if S[(M, K, b)]["walk_optimal"] else "?"))
+            print(f"| {M}×{K} | " + " | ".join(row) + " |")
     print()
 
     print("### Zero-repeat horizon: largest B with nobody sharing a pair twice\n")

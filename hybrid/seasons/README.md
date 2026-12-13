@@ -2,6 +2,8 @@
 
 In each of these seasons every couple meets two or three times, and never twice on the same oil pattern. A season is two or three rounds in a row. In each round every couple meets once, so a round can run on one pattern.
 
+Lanes and week order in most of these files were re-laid on 13 December 2026, so fewer bowlers stay on the same lane pair two weeks running. Groups, couple counts, season lanes and positions are unchanged or better. The earlier versions are in [archive/2026-12-13](../../archive/2026-12-13/README.md).
+
 - **Two meetings.** These are the shortest seasons we know with two meetings on only two patterns. For 24 bowlers that is 16 weeks (17 with exact lanes), against 23 weeks on three patterns for [all trios](../../3way/v24_oil.json).
 - **Three meetings.** An [ordinary season in fours](../../README.md#4-way) takes as few weeks as possible. The ones here usually take longer, but need three patterns instead of four.
 - **Hybrid or asymmetric.** In a hybrid season everyone in a group plays everyone. In an asymmetric season only the listed couples score. That makes it shorter, and it needs fewer lane pairs.

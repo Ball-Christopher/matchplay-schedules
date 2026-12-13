@@ -13,7 +13,11 @@ def main():
     draw = ten_blocks_36()
     schemes = json.loads(Path(__file__).with_name("schemes.json").read_text())["schemes"]
     published = next(s for s in schemes if s["id"] == "M9_K4_B10")
-    assert relabel(draw) == published["draw"]
+    # The published order (13 Dec 2026) moves blocks and pairs to cut walking.
+    walk = json.loads(Path(__file__).with_name("results").joinpath("walk/M9_K4_B10.json").read_text())["draw"]
+    walk = [[[p - 1 for p in g] for g in block] for block in walk]
+    assert sorted(sorted(map(tuple, b)) for b in walk) == sorted(sorted(map(tuple, b)) for b in draw)
+    assert relabel(walk) == published["draw"]
     lower, _ = bounds(9, 4, 10)
     assert evaluate(draw)["score"] == tuple(lower[f] for f in SCORE_FIELDS)
 

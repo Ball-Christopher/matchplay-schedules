@@ -1,0 +1,13 @@
+Downloading scipy (19.5MiB)
+ Downloaded scipy
+Installed 10 packages in 80ms
+8x4 round 1 (36, 29, 800) 34 draws
+8x4 round 2 (36, 29, 800) 36 draws
+Traceback (most recent call last):
+  File "/Users/chris/Documents/projects/League/schedules/contrib/qualifying-walk-2026-12-13/special.py", line 153, in <module>
+    main()
+    ~~~~^^
+  File "/Users/chris/Documents/projects/League/schedules/contrib/qualifying-walk-2026-12-13/special.py", line 107, in main
+    print("8x4", [key(stats(res["8x4"][1][:b])) for b in (10, 11, 12)])
+                            ~~~^^^^^^^
+KeyError: '8x4'

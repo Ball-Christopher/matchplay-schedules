@@ -4,18 +4,18 @@
  "lambda": 2,
  "blocks": [5, 6],
  "rounds": ["contrib/mixed-weeks-2026-12-13/f-multi-round/rounds/v13_5w_unfair_class1of1.json", "contrib/mixed-weeks-2026-12-13/f-multi-round/rounds/v13_6w_compensating_for1.json"],
- "method": "Season-fair seasons for V-2 and V-3 bowlers, V = 16, 28, 40: L rounds in L*(V-1)/3 + 1 weeks.  Rounds 1..L-1 are the one-meeting fours round on V bowlers without 2 (or 3, not from one foursome) of them: (V-1)/3 weeks, every couple once, every couple in a group scores. They are not fair: the few bowlers who once play 2-way (class A: 2 bowlers for V-2, 6 for V-3) have one more 1-opponent night and two fewer 2-opponent nights than the rest. The A sets of these rounds are made disjoint. The last round is an asymmetric draw of (V-1)/3 + 1 weeks whose scoring nights are chosen again (rescore.py) so that exactly the former A bowlers have one 1-opponent night fewer. Lane pairs: annealed (build_season.py).",
+ "method": "Season-fair seasons for V-2 and V-3 bowlers, V = 16, 28, 40: L rounds in L*(V-1)/3 + 1 weeks.  Rounds 1..L-1 are the one-meeting fours round on V bowlers without 2 (or 3, not from one foursome) of them: (V-1)/3 weeks, every couple once, every couple in a group scores. They are not fair: the few bowlers who once play 2-way (class A: 2 bowlers for V-2, 6 for V-3) have one more 1-opponent night and two fewer 2-opponent nights than the rest. The A sets of these rounds are made disjoint. The last round is an asymmetric draw of (V-1)/3 + 1 weeks whose scoring nights are chosen again (rescore.py) so that exactly the former A bowlers have one 1-opponent night fewer. Lane pairs: annealed (build_season.py). Lanes and week order re-laid on 13 December 2026 (tools/polish) to avoid the same lane pair two weeks running.",
  "weeks": [
-  [[6, 2, 10], [11, 7, 3], [1, 9, 5, 13], [12, 4, 8]],
-  [[4, 11, 1], [9, 3, 6, 12], [13, 8, 2, 7], [10, 5]],
   [[3, 8, 5], [2, 9, 4], [12, 7, 10, 1], [13, 6, 11]],
   [[7, 9], [8, 1, 6], [3, 4, 13, 10], [5, 12, 11, 2]],
+  [[6, 2, 10], [11, 7, 3], [1, 9, 5, 13], [12, 4, 8]],
+  [[4, 11, 1], [9, 3, 6, 12], [13, 8, 2, 7], [10, 5]],
   [[12, 13], [7, 5, 4, 6], [11, 10, 8, 9], [1, 3, 2]],
   [{"group": [8, 11, 9, 5], "scored": [[5, 8], [5, 11], [9, 11], [8, 11]]}, [7, 13, 1], [2, 12], {"group": [10, 6, 3, 4], "scored": [[3, 10], [3, 4], [3, 6], [4, 10], [4, 6]]}],
   [[6, 13, 10, 8], {"group": [2, 9, 12, 3], "scored": [[3, 12], [9, 12], [3, 9], [2, 3]]}, [11, 1], {"group": [4, 5, 7], "scored": [[5, 7], [4, 5]]}],
   [[4, 2, 7, 11], [5, 12, 13], [3, 8], {"group": [6, 1, 9, 10], "scored": [[9, 10], [1, 9], [1, 10], [1, 6]]}],
   [[1, 5, 3], {"group": [10, 13, 2], "scored": [[2, 13], [2, 10]]}, {"group": [4, 6, 12, 11], "scored": [[4, 12], [6, 12], [11, 12], [6, 11]]}, [9, 8, 7]],
-  [[13, 4, 9], {"group": [5, 10, 11], "scored": [[5, 10], [10, 11]]}, {"group": [3, 7, 6], "scored": [[3, 7], [6, 7]]}, {"group": [12, 2, 1, 8], "scored": [[8, 12], [1, 12], [1, 8], [2, 8], [1, 2]]}],
-  [[7, 10, 12], {"group": [8, 1, 4], "scored": [[4, 8], [1, 4]]}, [9, 5, 2, 6], [11, 3, 13]]
+  [[7, 10, 12], {"group": [8, 1, 4], "scored": [[4, 8], [1, 4]]}, [9, 5, 2, 6], [11, 3, 13]],
+  [[13, 4, 9], {"group": [5, 10, 11], "scored": [[5, 10], [10, 11]]}, {"group": [3, 7, 6], "scored": [[3, 7], [6, 7]]}, {"group": [12, 2, 1, 8], "scored": [[8, 12], [1, 12], [1, 8], [2, 8], [1, 2]]}]
  ]
 }

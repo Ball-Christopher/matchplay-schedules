@@ -41,7 +41,9 @@ def check_score(draw):
 def main():
     schemes = json.loads((HERE / "schemes.json").read_text())["schemes"]
     library = {s["B"]: s for s in schemes if (s["M"], s["K"]) == (8, 4)}
-    draw = json.loads((HERE / "results/opt/M8_K4_B12.json").read_text())["draw"]
+    # The low-walking order of 13 Dec 2026, in the labels of the cyclic groups
+    walk = json.loads((HERE / "results/walk/M8_K4_B12.json").read_text())["draw"]
+    draw = [[[p - 1 for p in g] for g in block] for block in walk]
 
     groups = cyclic_groups()
     assert len(groups) == 80
@@ -52,12 +54,14 @@ def main():
     assert missing <= meetings(draw[10])
     assert meetings(draw[10]).isdisjoint(meetings(draw[11]))
 
+    # The first search's draw: same groups block by block (in another block order)
+    first = json.loads((HERE / "results/opt/M8_K4_B12.json").read_text())["draw"]
+    assert sorted(sorted(map(sorted, b)) for b in first[:10]) == sorted(sorted(map(sorted, b)) for b in draw[:10])
+    assert [sorted(map(sorted, b)) for b in first[10:]] == [sorted(map(sorted, b)) for b in draw[10:]]
     for b in (10, 11, 12):
-        saved = json.loads((HERE / f"results/opt/M8_K4_B{b}.json").read_text())
-        assert saved["draw"] == draw[:b]
         assert library[b]["draw"] == relabel(draw[:b])
-        assert list(check_score(draw[:b])) == saved["score"] == saved["lb"]
-        print(f"{b} blocks, {saved['metrics']['repeats']} repeated meetings, all ten bounds met")
+        score = check_score(draw[:b])
+        print(f"{b} blocks, {score[3]} repeated meetings, all ten bounds met")
 
     for half in (draw[:5], draw[5:10]):
         check_score(half)

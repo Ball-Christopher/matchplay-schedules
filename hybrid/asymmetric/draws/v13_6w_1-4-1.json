@@ -8,90 +8,102 @@
   1
  ],
  "lane_bowlers_off": 0,
- "method": "Simulated annealing with lane pairs built in (lanecover.c, weeks 4432,4432,4432,4333,4333,4333, seed 1) until every couple shares a lane pair; CP-SAT chose the scored night of each couple; tools/positions.py ordered the groups.",
+ "method": "Simulated annealing with lane pairs built in (lanecover.c, weeks 4432,4432,4432,4333,4333,4333, seed 1) until every couple shares a lane pair; CP-SAT chose the scored night of each couple; tools/positions.py ordered the groups. Lanes and week order re-laid on 13 December 2026 (tools/polish) to avoid the same lane pair two weeks running.",
  "weeks": [
   [
    {
     "lane": 1,
     "group": [
-     9,
-     1
+     13,
+     11,
+     10,
+     9
     ],
     "scored": [
      [
-      1,
-      9
+      9,
+      10
+     ],
+     [
+      9,
+      11
+     ],
+     [
+      9,
+      13
+     ],
+     [
+      10,
+      11
+     ],
+     [
+      10,
+      13
      ]
     ]
    },
    {
     "lane": 2,
     "group": [
-     10,
-     2,
-     8
+     4,
+     6
     ],
     "scored": [
      [
-      2,
-      8
-     ],
-     [
-      2,
-      10
-     ],
-     [
-      8,
-      10
+      4,
+      6
      ]
     ]
    },
    {
     "lane": 3,
     "group": [
+     1,
      3,
-     5,
-     6,
-     13
+     2
     ],
     "scored": [
      [
-      3,
-      6
+      1,
+      2
      ],
      [
-      5,
-      13
+      1,
+      3
      ],
      [
-      6,
-      13
+      2,
+      3
      ]
     ]
    },
    {
     "lane": 4,
     "group": [
-     4,
      12,
-     7,
-     11
+     8,
+     5,
+     7
     ],
     "scored": [
      [
-      4,
+      5,
       7
      ],
      [
-      4,
-      11
+      5,
+      8
      ],
      [
       7,
-      11
+      8
      ],
      [
-      11,
+      7,
+      12
+     ],
+     [
+      8,
       12
      ]
     ]
@@ -196,96 +208,84 @@
    {
     "lane": 1,
     "group": [
-     13,
-     11,
-     10,
-     9
+     9,
+     1
     ],
     "scored": [
      [
-      9,
-      10
-     ],
-     [
-      9,
-      11
-     ],
-     [
-      9,
-      13
-     ],
-     [
-      10,
-      11
-     ],
-     [
-      10,
-      13
+      1,
+      9
      ]
     ]
    },
    {
     "lane": 2,
     "group": [
-     4,
-     6
+     10,
+     2,
+     8
     ],
     "scored": [
      [
-      4,
-      6
+      2,
+      8
+     ],
+     [
+      2,
+      10
+     ],
+     [
+      8,
+      10
      ]
     ]
    },
    {
     "lane": 3,
     "group": [
-     1,
      3,
-     2
+     5,
+     6,
+     13
     ],
     "scored": [
      [
-      1,
-      2
+      3,
+      6
      ],
      [
-      1,
-      3
+      5,
+      13
      ],
      [
-      2,
-      3
+      6,
+      13
      ]
     ]
    },
    {
     "lane": 4,
     "group": [
+     4,
      12,
-     8,
-     5,
-     7
+     7,
+     11
     ],
     "scored": [
      [
-      5,
+      4,
       7
      ],
      [
-      5,
-      8
+      4,
+      11
      ],
      [
       7,
-      8
+      11
      ],
      [
-      7,
-      12
-     ],
-     [
-      8,
+      11,
       12
      ]
     ]
@@ -390,101 +390,6 @@
    {
     "lane": 1,
     "group": [
-     2,
-     11,
-     5
-    ],
-    "scored": [
-     [
-      2,
-      5
-     ],
-     [
-      2,
-      11
-     ],
-     [
-      5,
-      11
-     ]
-    ]
-   },
-   {
-    "lane": 2,
-    "group": [
-     7,
-     3,
-     13
-    ],
-    "scored": [
-     [
-      3,
-      7
-     ],
-     [
-      3,
-      13
-     ],
-     [
-      7,
-      13
-     ]
-    ]
-   },
-   {
-    "lane": 3,
-    "group": [
-     4,
-     10,
-     12
-    ],
-    "scored": [
-     [
-      4,
-      10
-     ],
-     [
-      4,
-      12
-     ],
-     [
-      10,
-      12
-     ]
-    ]
-   },
-   {
-    "lane": 4,
-    "group": [
-     1,
-     9,
-     8,
-     6
-    ],
-    "scored": [
-     [
-      1,
-      6
-     ],
-     [
-      1,
-      8
-     ],
-     [
-      6,
-      9
-     ],
-     [
-      8,
-      9
-     ]
-    ]
-   }
-  ],
-  [
-   {
-    "lane": 1,
-    "group": [
      10,
      1,
      7
@@ -576,6 +481,101 @@
      [
       4,
       13
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "lane": 1,
+    "group": [
+     2,
+     11,
+     5
+    ],
+    "scored": [
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      11
+     ],
+     [
+      5,
+      11
+     ]
+    ]
+   },
+   {
+    "lane": 2,
+    "group": [
+     7,
+     3,
+     13
+    ],
+    "scored": [
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      13
+     ],
+     [
+      7,
+      13
+     ]
+    ]
+   },
+   {
+    "lane": 3,
+    "group": [
+     4,
+     10,
+     12
+    ],
+    "scored": [
+     [
+      4,
+      10
+     ],
+     [
+      4,
+      12
+     ],
+     [
+      10,
+      12
+     ]
+    ]
+   },
+   {
+    "lane": 4,
+    "group": [
+     1,
+     9,
+     8,
+     6
+    ],
+    "scored": [
+     [
+      1,
+      6
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      6,
+      9
+     ],
+     [
+      8,
+      9
      ]
     ]
    }

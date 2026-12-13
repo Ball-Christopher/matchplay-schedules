@@ -160,6 +160,17 @@ Status as of 1 December 2026. The evidence for each claim is in [METHODS.md](MET
 - **Open:** the remaining cases marked `?` in the qualifying tables.
 - **Library:** the new draws are in `qualifying/schemes.json` wherever they score better (`qualifying/results/astra/`).
 
+## 8. Lane balance within oil patterns
+
+A round of b weeks on n lane pairs is split into oil patterns. Can every bowler visit every lane pair ⌊b_i/n⌋ or ⌈b_i/n⌉ times within each pattern i, as well as over the season, with no couple meeting twice on a pattern? Patterns of n, n and n − 1 weeks (6 + 6 + 5, 8 + 8 + 7, ...) make the season balance and the no-repeat rule automatic once each pattern is perfect.
+
+- **Known:**
+  - Impossible for 12 trios: a perfect 4-week pattern is the 4 × 4 array of three orthogonal Latin squares of order 4, which can't be completed.
+  - For 20 in fours at most one 5-week pattern can be perfect: a perfect pattern is the affine plane of order 5.
+  - Several symmetric families for 24, 32 and 36 in fours are ruled out.
+- **Best so far:** in the library's "Lane balance per pattern" counts; see [OPEN_ISSUES](OPEN_ISSUES.md).
+- **Open:** 18, 24, 30 and 36 trios; 32 and 36 fours.
+
 ---
 
 ## Settled since the library was built

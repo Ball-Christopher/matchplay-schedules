@@ -2,6 +2,8 @@
 
 These schedules let the matchplay format change during the season (2-way, 3-way or 4-way) so that **every couple meets exactly once**. The model is the North City Singles 2019 league. It ran 24 bowlers as 10 weeks of 3-way plus 1 week of 4-way: 11 weeks, one meeting per couple. Pure 3-way can't do this for 24 bowlers, and pure 4-way can't either.
 
+Lanes and week order in most of these files were re-laid on 13 December 2026, so fewer bowlers stay on the same lane pair two weeks running. Groups, couple counts, season lanes and positions are unchanged or better. The earlier versions are in [archive/2026-12-13](../archive/2026-12-13/README.md).
+
 Status: checked by `verify.py` and listed on the website under **Hybrid** (bowling.collapse.nz/schedules). Mixed weeks added for many sizes on 13 December 2026 ([searches](../contrib/mixed-weeks-2026-12-13/README.md)). For two or three meetings per couple, see [seasons](seasons/README.md).
 
 For leagues scoring individual head-to-head comparisons within a foursome, the [24-bowler asymmetric draw](asymmetric/v24.md) gives both the 1/2/6 and 2/0/7 mixes in nine weeks on six lane pairs. Both scoring options cover all 276 couples and balance lane visits and physical bowling positions. Both mixes are [impossible with uniform weeks](#uniform-hybrids-for-24-bowlers) when every couple within a group scores.
