@@ -14,6 +14,8 @@
     --ink: #16181d; --muted: #6b7280; --rule: #d4d7dd;
     --link: #1f3b73; --paper: #fff; --card: #f6f7f9;
     --hi: #fde68a; --hi-ink: #16181d; --pick: #1f3b73; --pick-ink: #fff;
+    /* asymmetric place symbols: 3:1 on paper and card, kept apart under protan, deutan, tritan */
+    --s0: #000487; --s1: #5a0000; --s2: #e76b00; --s3: #7385f5;
     --off: #9a3412; --block: #eef1f6;
     color-scheme: light;
   }
@@ -22,6 +24,7 @@
       --ink: #f4f5f7; --muted: #9aa1ad; --rule: #333842;
       --link: #9db4e2; --paper: #16181d; --card: #1e222a;
       --hi: #6b5a1e; --hi-ink: #fff8e1; --pick: #9db4e2; --pick-ink: #16181d;
+      --s0: #5dfff3; --s1: #e26473; --s2: #ffff00; --s3: #9275ff;
       --off: #fdba74; --block: #232833;
       color-scheme: dark;
     }
@@ -31,6 +34,7 @@
       --ink: #f4f5f7; --muted: #9aa1ad; --rule: #333842;
       --link: #9db4e2; --paper: #16181d; --card: #1e222a;
       --hi: #6b5a1e; --hi-ink: #fff8e1; --pick: #9db4e2; --pick-ink: #16181d;
+      --s0: #5dfff3; --s1: #e26473; --s2: #ffff00; --s3: #9275ff;
       --off: #fdba74; --block: #232833;
       color-scheme: dark;
     }
@@ -137,10 +141,19 @@
   tr.band th { background: var(--block); color: var(--ink); font-size: 0.8rem; font-weight: 600; padding: 0.4em 0.6em; }
   td.grp { min-width: 7.5rem; }
   .who { display: block; white-space: nowrap; cursor: pointer; border-radius: 4px; padding: 0 0.2em; margin: 0 -0.2em; }
-  .who .p { display: inline-block; width: 1.9em; font-size: 0.7rem; color: var(--muted); }
+  .who .p { display: inline-block; width: 1.6em; font-size: 0.7rem; color: var(--muted); }
   .who.empty { color: var(--muted); font-style: italic; cursor: default; }
   .who.on { background: var(--hi); color: var(--hi-ink); }
-  .sc { display: block; font-size: 0.7rem; color: var(--muted); white-space: normal; margin-top: 0.15em; }
+  /* asymmetric weeks: own symbol before the name, the counted opponents' symbols after it */
+  .sym { display: inline-block; width: 0.78em; height: 0.78em; vertical-align: -0.05em; }
+  .sym.s0 { color: var(--s0); } .sym.s1 { color: var(--s1); } .sym.s2 { color: var(--s2); } .sym.s3 { color: var(--s3); }
+  .who .me { margin-right: 0.25em; }
+  .who .vs { margin-left: 0.3em; display: inline-flex; gap: 0.08em; vertical-align: -0.05em; }
+  .who .vs .sym { width: 0.66em; height: 0.66em; }
+  .symkey { background: var(--card); border-radius: 8px; padding: 0.6rem 0.8rem; margin: 0.8rem 0; font-size: 0.85rem; line-height: 1.5; }
+  .symkey .k { white-space: nowrap; margin-right: 0.9em; }
+  .symkey .k .sym { margin-right: 0.25em; }
+  @media print { .sym.s0, .sym.s1, .sym.s2, .sym.s3 { color: #000; } .symkey { background: none; padding: 0; } }
   .wrapsep { display: block; border-top: 1px dashed var(--rule); margin: 0.2em 0; }
   .who.on .p { color: inherit; }
   td.num { text-align: right; font-variant-numeric: tabular-nums; }
@@ -243,6 +256,7 @@
 </div>
 <section id="weeks-view">
   <p class="legend" id="poslegend"></p>
+  <div id="symkey" class="symkey" hidden></div>
   <div class="scroll"><table id="weeks"></table></div>
 </section>
 <section id="bowlers-view" hidden>
@@ -257,7 +271,7 @@ const DATA = /*DATA*/null;
 const POS = { 2: ["L", "R"], 3: ["L1", "R1", "L2"], 4: ["L1", "R1", "L2", "R2"] };
 const POS_TEXT = { 3: "L1 left lane first · R1 right lane first · L2 left lane second", 4: "L1 left lane first · R1 right lane first · L2 left lane second · R2 right lane second",
   h: "Groups of 2, 3 or 4 · L / R left or right lane in 2-way · L1 left lane first · R1 right lane first · L2 left lane second · R2 right lane second · — empty lane pair",
-  a: "Groups of 2, 3 or 4 · L1 left lane first · R1 right lane first · L2 left lane second · R2 right lane second · “scores” lists the only head-to-heads that count that night; otherwise all count · — empty lane pair" };
+  a: "Groups of 2, 3 or 4 · L1 left lane first · R1 right lane first · L2 left lane second · R2 right lane second · symbols show which head-to-heads count (key below) · — empty lane pair" };
 // hybrid and asymmetric entries keep the builder's order: meetings per couple, then weeks
 const KIND_ORDER = { single: 0, even: 1, vacant: 2, x2: 3, oil: 4, oillanes: 4.5, oilx2: 5, uniform: 6, mixed: 6, season2: 7, season3: 8 };
 const TIMES = { 1: "once", 2: "twice", 3: "three times" };
@@ -265,11 +279,18 @@ const TIMES = { 1: "once", 2: "twice", 3: "three times" };
 const isH = k => k === "h" || k === "a";
 const groupsAt = (e, w, g) => isH(e.k) ? w[g] : [w.slice(g * e.k, g * e.k + e.k)];
 const kOf = v => isH(v) ? v : +v;
-// asymmetric: which head-to-heads count in a group of size m, by position ("all except" when shorter)
-function scoreText(sc, m) {
-  const t = ([x, y]) => POS[m][x] + "–" + POS[m][y], has = new Set(sc.map(([x, y]) => x + "," + y)), miss = [];
-  for (let x = 0; x < m; x++) for (let y = x + 1; y < m; y++) if (!has.has(x + "," + y)) miss.push([x, y]);
-  return miss.length < sc.length ? `scores all except ${miss.map(t).join(" · ")}` : `scores only ${sc.map(t).join(" · ")}`;
+// asymmetric: one symbol per place on the pair (shape and colour both say which place)
+const SHAPE = ['<circle cx="5" cy="5" r="4.4"/>', '<rect x="1" y="1" width="8" height="8"/>',
+               '<path d="M5 0.4 9.8 9.3H0.2Z"/>', '<path d="M5 0 10 5 5 10 0 5Z"/>'];
+const sym = (j, cls = "") => `<svg class="sym s${j}${cls}" viewBox="0 0 10 10" aria-hidden="true" fill="currentColor">${SHAPE[j]}</svg>`;
+// a bowler's line: in a partly scored group, own symbol, name, then the symbols of the opponents who count
+function marked(e, i, g, grp, p, q, nm) {
+  const base = `<span class="p">${POS[grp.length][q]}</span>`, on = picked === p ? " on" : "";
+  if (e.k !== "a" || !e.scored[i][g]) return `<span class="who${on}" data-p="${p}" title="Roster number ${p}">${base}${esc(label(p, nm))}</span>`;
+  const opp = scoredAt(e, i, g).filter(c => c.includes(p)).map(c => c[0] === p ? c[1] : c[0]);
+  const vs = grp.map((o, j) => opp.includes(o) ? sym(j) : "").join("");
+  const tip = `Roster number ${p}. Scored against ${opp.map(o => label(o, nm)).join(", ") || "nobody"}`;
+  return `<span class="who${on}" data-p="${p}" title="${esc(tip)}">${base}${sym(q, " me")}${esc(label(p, nm))}<span class="vs">${vs}</span></span>`;
 }
 // asymmetric: scored couples in week i, lane g, as [a, b] roster numbers (all couples when not listed)
 function scoredAt(e, i, g) {
@@ -436,12 +457,16 @@ function render() {
       const gs = groupsAt(e, w, g);
       cells += `<td class="grp">` + (gs.length ? gs.map((grp, gi) => (gi ? `<span class="wrapsep" aria-hidden="true"></span>` : "") + grp.map((p, q) => p === e.vacant
         ? `<span class="who empty"><span class="p">${POS[grp.length][q]}</span>empty</span>`
-        : `<span class="who${picked === p ? " on" : ""}" data-p="${p}" title="Roster number ${p}"><span class="p">${POS[grp.length][q]}</span>${esc(label(p, nm))}</span>`).join("")).join("")
-        : `<span class="who empty">—</span>`) + (k === "a" && e.scored[i][g] && gs.length
-          ? `<span class="sc">${scoreText(e.scored[i][g], gs[0].length)}</span>` : "") + `</td>`;
+        : marked(e, i, g, grp, p, q, nm)).join("")).join("")
+        : `<span class="who empty">—</span>`) + `</td>`;
     }
     rows += `<tr><th class="wk">Week ${i + 1}</th>${cells}</tr>`;
   });
+  const key = $("#symkey");
+  key.hidden = k !== "a";
+  key.innerHTML = k !== "a" ? "" : `<b>Which head-to-heads count.</b> Everyone on a lane pair bowls together as usual, but in some weeks only some of the head-to-heads count. In those weeks each bowler's symbol is shown before their name, and after it the symbols of the opponents whose head-to-head counts for them. The symbol goes by place on the pair, shown beside each name:<br>`
+    + ["L1 (1st)", "R1 (2nd)", "L2 (3rd)", "R2 (4th)"].map((t, j) => `<span class="k">${sym(j)}${t}</span>`).join("")
+    + `<br>Lane pairs without symbols count every head-to-head. Hover a name to list that bowler's counted opponents.`;
   $("#weeks").innerHTML = `<thead><tr><th></th>${lanesHead}</tr></thead><tbody>${rows}</tbody>`;
 
   // bowlers table
