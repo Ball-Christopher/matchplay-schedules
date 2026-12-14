@@ -339,7 +339,7 @@ counting, social golfer, z3). All entries are lane-pair balanced.
   one; after, in 222 (284 since takeovers were scored, below), mostly on three to six pairs, where the full width is short.
   On ten pairs of four for six blocks (12 games of two), the worst bowler walked
   16 pairs instead of 30 and the average move was 2.6 pairs instead of 3.8
-  (now 21 and 3.4, for a worst takeover gap of 3 instead of 4).
+  (now 21 and 3.5, for a worst takeover gap of 2 instead of 4).
   Details per draw: [archive/README.md](archive/README.md).
 * **Taking over a pair** (14 December 2026): re-laying 289 of the 352 draws
   with two or more blocks, with no score field worse and nobody staying on a
@@ -348,15 +348,29 @@ counting, social golfer, z3). All entries are lane-pair balanced.
   more apart in 71 draws (160 before), and the gaps added over all draws fall
   from 123032 to 101358 (18%). Draws with more blocks than pairs gain most:
   five pairs of five for twelve blocks went from a worst gap of 11 to 4. Where
-  nobody meets twice the groups are rigid; eight pairs of four for six blocks
-  allow only four lane layouts, and every layout and block order was checked:
-  a worst gap of 3 (total 416, against 448) is the best those groups give.
+  nobody meets twice the groups can be rigid. The original groups on eight
+  pairs of four for six blocks allow only four lane layouts. Their best gap
+  was 3 (total 416), improved below by changing groups.
   **The cost is walking.** Over the 352 draws the worst bowlers' walks add up
   to 5668 pairs (4813 on 13 December), the longest moves to 1751 (1545), and
   total walking to 119838 (106718), an average move of 2.49 pairs against 2.22.
   Somebody crosses the whole centre in 284 draws (222). That is still less
   than before walking was scored (6795, 1936, 123108, all 352). Details:
   [archive/README.md](archive/README.md).
+* **Four per pair, six blocks** (15 December 2026). A new block order on six
+  pairs and new groups on eight, nine and ten pairs cut the eight draws’ total
+  gap from 2674 to 1884. The worst gap is now 2 on eight and ten pairs and
+  1 on nine. Three pairs is optimal at (2, 60), and the worst gaps on five,
+  seven and nine are optimal. The lower bounds are three on four pairs and
+  two on six pairs. After this pass 83 draws were within one,
+  the gaps summed to 100568 and walking totalled 119848. [Results, proofs and reproduction](../contrib/six-blocks/README.md).
+* **Three or four per pair, six, eight and ten blocks** (15 December 2026).
+  The next pass improved 31 of 48 draws while keeping the ten fields and
+  respecting the existing limits on stays and quick returns. The combined
+  gap fell from 14308 to 11798 and walking rose from 19318 to 19466.
+  Across the library, 89 of 352 draws are within one, 63 have a gap of
+  five or more, gaps sum to 98058 and walking totals 119996.
+  [All 48 draws and optimality proofs](../contrib/even-blocks/README.md).
 * **Following** is never the binding problem in good designs: `max_follow` = 1
   wherever couples meet at most once. Once repeats are forced, ordered follows
   can still almost always be kept at 1.
