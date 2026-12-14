@@ -42,30 +42,41 @@
     position: relative;
     font: 16px/1.5 "IBM Plex Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
     color: var(--ink); background: var(--paper);
-    margin: 0 auto; padding: 6vh 16px 4vh; max-width: 72rem;
+    margin: 0 auto; padding: 0 16px 4vh; max-width: 72rem;
   }
   @media (min-width: 640px) { body { padding-left: 5vw; padding-right: 5vw; } }
   a { color: var(--link); }
-  h1 { font-size: 1.6rem; margin: 0 0 0.2em; }
+  h1 { font-size: 1.6rem; margin: 1.2em 0 0.2em; }
   p.lede { color: var(--muted); margin: 0; max-width: 46rem; }
   h2 {
     font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em;
     color: var(--muted); margin: 2.2em 0 0.8em; padding-bottom: 0.4em;
     border-bottom: 1px solid var(--rule);
   }
+  /* site header: same as the results pages (league-template/site/site.css) */
+  .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 1.2rem; padding: 14px 0 12px; border-bottom: 1px solid var(--rule); }
+  .bar .site { font-weight: 700; color: var(--ink); text-decoration: none; margin-right: auto; }
+  .bar nav { display: flex; flex-wrap: wrap; gap: 0.2rem 1rem; font-size: 0.92rem; }
+  .bar nav a { text-decoration: none; color: var(--muted); padding: 2px 0; border-bottom: 2px solid transparent; }
+  .bar nav a:hover, .bar nav a[aria-current] { color: var(--ink); border-bottom-color: var(--link); }
+  @media (max-width: 560px) { .bar nav { width: 100%; } }
+  nav.sub { display: flex; flex-wrap: wrap; gap: 0.3rem; margin: 1rem 0 0; font-size: 0.9rem; }
+  nav.sub a { text-decoration: none; color: var(--ink); padding: 0.3em 0.8em; border: 1px solid var(--rule); border-radius: 999px; }
+  nav.sub a:hover { border-color: var(--muted); }
+  nav.sub a[aria-current] { background: var(--pick); color: var(--pick-ink); border-color: var(--pick); }
   .theme-switch {
-    position: absolute; top: 12px; right: 16px;
     font: inherit; font-size: 0.75rem; line-height: 1.5; cursor: pointer;
     padding: 0.1em 0.7em; border: 1px solid var(--rule); border-radius: 999px;
     background: var(--paper); color: var(--muted);
   }
   .theme-switch:hover { color: var(--ink); border-color: var(--muted); }
-  nav.top { margin-top: 0.8em; font-size: 0.9rem; display: flex; gap: 1.2em; flex-wrap: wrap; }
 
-  .controls { display: grid; gap: 1.2rem 2rem; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); margin-top: 1.6rem; }
+  .controls { display: flex; flex-wrap: wrap; gap: 1rem 2rem; align-items: flex-start; margin-top: 1.6rem;
+    background: var(--card); border-radius: 10px; padding: 1rem 1.2rem; }
+  .controls > div { min-width: 0; }
   fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
   legend, .label { font-size: 0.8rem; font-weight: 600; color: var(--muted); margin-bottom: 0.4em; padding: 0; }
-  .seg { display: inline-flex; max-width: 100%; border: 1px solid var(--rule); border-radius: 8px; overflow: hidden; }
+  .seg { display: inline-flex; flex-wrap: wrap; max-width: 100%; background: var(--paper); border: 1px solid var(--rule); border-radius: 8px; overflow: hidden; }
   .seg label { cursor: pointer; }
   .seg input { position: absolute; opacity: 0; pointer-events: none; }
   .seg span { display: block; padding: 0.4em clamp(0.4em, 1vw, 1em); white-space: nowrap; font-size: 0.95rem; }
@@ -77,17 +88,23 @@
   }
   input[type=number] { width: 5.5em; }
   .hint { font-size: 0.8rem; color: var(--muted); margin: 0.4em 0 0; }
-  .choices { display: grid; gap: 0.5rem; max-height: 36rem; overflow-y: auto; position: relative; }
+  .choices { display: grid; gap: 0.5rem; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
+    max-height: 30rem; overflow-y: auto; position: relative; padding: 2px; }
   .choice {
-    display: grid; grid-template-columns: auto 1fr; gap: 0.1em 0.6em; align-items: baseline;
+    display: grid; grid-template-columns: auto 1fr; gap: 0.1em 0.6em; align-items: baseline; min-width: 0;
     border: 1px solid var(--rule); border-radius: 8px; padding: 0.55em 0.8em; cursor: pointer; background: var(--card);
   }
+  .choice > span { min-width: 0; overflow-wrap: anywhere; }
   .choice:has(input:checked) { border-color: var(--pick); box-shadow: inset 0 0 0 1px var(--pick); }
-  .meets { margin: 0.5rem 0 0; font-size: 0.85rem; font-weight: 600; color: var(--muted); }
+  .meets { grid-column: 1 / -1; margin: 0.5rem 0 0; font-size: 0.85rem; font-weight: 600; color: var(--muted); }
   .meets:first-child { margin-top: 0; }
   .choice .t { font-weight: 600; }
   .choice .d { grid-column: 2; font-size: 0.85rem; color: var(--muted); }
-  .choice code { font-size: 0.8rem; color: var(--muted); font-weight: 400; margin-left: 0.4em; }
+  .choice code { display: block; font-size: 0.75rem; color: var(--muted); font-weight: 400; }
+  details.names { margin-top: 1rem; }
+  details.names > summary { cursor: pointer; font-size: 0.9rem; color: var(--link); }
+  details.names .inner { display: grid; gap: 0.5rem 1.5rem; grid-template-columns: minmax(0, 24rem) minmax(0, 1fr); align-items: start; margin-top: 0.6rem; }
+  @media (max-width: 640px) { details.names .inner { grid-template-columns: 1fr; } }
   textarea { width: 100%; min-height: 9rem; resize: vertical; font-size: 0.9rem; }
   .row { display: flex; gap: 0.6rem; flex-wrap: wrap; align-items: center; }
   button.b {
@@ -136,7 +153,7 @@
   footer { margin-top: 3rem; font-size: 0.8rem; color: var(--muted); }
 
   @media print {
-    .theme-switch, nav.top, .controls, .tabs, #exports, #bowlers-view, details.method, footer, #toast { display: none !important; }
+    .bar, nav.sub, h2.pick, #choices, details.names, .theme-switch, .controls, .tabs, #exports, #bowlers-view, details.method, footer, #toast { display: none !important; }
     body { padding: 0; max-width: none; }
     #weeks-view { display: block !important; }
     thead th { position: static; }
@@ -146,45 +163,64 @@
 </style>
 </head>
 <body>
-<button class="theme-switch" type="button" id="theme" aria-label="Colour theme"></button>
+<header class="bar">
+  <a class="site" href="https://bowling.collapse.nz/">Bowling results</a>
+  <nav aria-label="Sections">
+    <a href="https://bowling.collapse.nz/leagues/">Leagues</a>
+    <a href="https://bowling.collapse.nz/tournaments/">Tournaments</a>
+    <a href="https://bowling.collapse.nz/rankings/">Rankings</a>
+    <a href="https://bowling.collapse.nz/schedules/" aria-current="page">Schedules</a>
+  </nav>
+  <button class="theme-switch" type="button" id="theme" aria-label="Colour theme"></button>
+</header>
 <h1>Matchplay schedules</h1>
-<p class="lede">Balanced schedules for 3-way and 4-way matchplay leagues of 11 to 40 bowlers, plus hybrid seasons that switch between 2-, 3- and 4-way so every couple meets once, twice or three times, and asymmetric seasons that count only some head-to-heads in a group. In every schedule each couple of bowlers meets equally often, and every bowler gets an even share of the lane pairs and of the bowling positions. Pick a league size, add names if you like, and export the result.</p>
-<nav class="top"><a href="methods.html">How they were made, and the limits</a><a href="schedules.json" download>All schedules (JSON)</a></nav>
+<p class="lede">Balanced schedules for matchplay leagues of 11 to 40 bowlers. Every couple of bowlers meets equally often, and every bowler gets an even share of the lane pairs and the bowling positions. Pick a format and a league size, add names if you like, and export the result.</p>
+<nav class="sub" aria-label="Schedules">
+  <a href="./" aria-current="page">League schedules</a>
+  <a href="qualifying.html">Qualifying movements</a>
+  <a href="methods.html">How they were made</a>
+  <a href="schedules.json" download>All schedules (JSON)</a>
+</nav>
 
 <div class="controls">
   <fieldset>
-    <legend>Bowlers on a lane pair</legend>
+    <legend>Format</legend>
     <div class="seg" id="kseg">
       <label><input type="radio" name="k" value="3"><span>3-way</span></label>
       <label><input type="radio" name="k" value="4"><span>4-way</span></label>
       <label><input type="radio" name="k" value="h"><span>Hybrid</span></label>
       <label><input type="radio" name="k" value="a"><span>Asymmetric</span></label>
     </div>
-    <p class="hint" id="khint">Each pairing in a group is a match: 3 matches a night in 3-way, 6 in 4-way.</p>
-    <div style="margin-top:1rem">
-      <label class="label" for="n" style="display:block">Number of bowlers</label>
-      <select id="n"></select>
-      <p class="hint" id="nhint"></p>
-    </div>
-    <div style="margin-top:1rem">
-      <label class="label" for="lane" style="display:block">First lane</label>
-      <input type="number" id="lane" min="1" max="99" value="1">
-    </div>
   </fieldset>
-  <fieldset>
-    <legend>Schedule</legend>
-    <div class="choices" id="choices"></div>
-  </fieldset>
-  <fieldset>
-    <legend>Bowler names (optional)</legend>
-    <textarea id="names" placeholder="One name per line, in roster order.&#10;Leave blank to use roster numbers." spellcheck="false"></textarea>
-    <div class="row" style="margin-top:0.5rem">
-      <button class="b" type="button" id="shuffle">Random draw</button>
-      <button class="b" type="button" id="unshuffle">List order</button>
-    </div>
-    <p class="hint" id="namehint">Names stay in this browser; nothing is sent anywhere.</p>
-  </fieldset>
+  <div>
+    <label class="label" for="n" style="display:block">Bowlers</label>
+    <select id="n"></select>
+  </div>
+  <div>
+    <label class="label" for="lane" style="display:block">First lane</label>
+    <input type="number" id="lane" min="1" max="99" value="1">
+  </div>
+  <div style="flex-basis:100%">
+    <p class="hint" id="khint" style="margin:0">Each pairing in a group is a match: 3 matches a night in 3-way, 6 in 4-way.</p>
+    <p class="hint" id="nhint" style="margin:0.2em 0 0"></p>
+  </div>
 </div>
+
+<h2 class="pick">Choose a schedule</h2>
+<div class="choices" id="choices"></div>
+<details class="names" id="namebox">
+  <summary>Bowler names (optional)</summary>
+  <div class="inner">
+    <textarea id="names" placeholder="One name per line, in roster order.&#10;Leave blank to use roster numbers." spellcheck="false" aria-label="Bowler names"></textarea>
+    <div>
+      <div class="row">
+        <button class="b" type="button" id="shuffle">Random draw</button>
+        <button class="b" type="button" id="unshuffle">List order</button>
+      </div>
+      <p class="hint" id="namehint">Names stay in this browser; nothing is sent anywhere.</p>
+    </div>
+  </div>
+</details>
 
 <h2 id="title">Balance</h2>
 <div class="summary" id="summary"></div>
@@ -272,6 +308,9 @@ function describe(e) {
   return bits.join(" · ");
 }
 
+// 11, 12, 13, 15 -> "11–13, 15"
+const ranges = a => a.reduce((o, v, i) => { if (i && v === a[i - 1] + 1) o[o.length - 1][1] = v; else o.push([v, v]); return o; }, [])
+  .map(([x, y]) => x === y ? x : y === x + 1 ? `${x}, ${y}` : `${x}–${y}`).join(", ");
 function fillSizes(k, want) {
   const sel = $("#n"), all = sizes(k);
   sel.innerHTML = all.map(n => `<option value="${n}">${n}</option>`).join("");
@@ -279,9 +318,9 @@ function fillSizes(k, want) {
   sel.value = n;
   const missing = []; for (let i = 11; i <= 40; i++) if (!all.includes(i)) missing.push(i);
   $("#nhint").textContent = k === "h"
-    ? `Hybrid schedules exist for ${all.join(", ")}. Every couple meets once, twice or three times; the format changes between (or within) weeks.`
-    : k === "a" ? `Asymmetric schedules exist for ${all.join(", ")}. Every couple is scored once, twice or three times, often in fewer weeks than a hybrid.`
-    : `${k}-way schedules exist for ${all.join(", ")}. A size one below a multiple of ${k} uses the bigger schedule with an empty slot.`;
+    ? `Hybrid schedules exist for ${ranges(all)}. Every couple meets once, twice or three times; the format changes between (or within) weeks.`
+    : k === "a" ? `Asymmetric schedules exist for ${ranges(all)}. Every couple is scored once, twice or three times, often in fewer weeks than a hybrid.`
+    : `${k}-way schedules exist for ${ranges(all)}. A size one below a multiple of ${k} uses the bigger schedule with an empty slot.`;
   $("#khint").textContent = k === "h"
     ? "Hybrid: each week is 2-way, 3-way or 4-way (or a mix), and every bowler gets the same number of each over the season."
     : k === "a" ? "Asymmetric: bowlers share a lane pair as usual, but only some head-to-heads in a group count on some nights. Every bowler gets the same number of nights scoring one, two and three opponents."
@@ -515,6 +554,7 @@ window.addEventListener("hashchange", () => { const id = location.hash.slice(1).
 // ---- start ----------------------------------------------------------------
 (function start() {
   $("#names").value = store.get("schedules-names") || "";
+  if ($("#names").value.trim()) $("#namebox").open = true;
   const h = new URLSearchParams(location.hash.slice(1).replace(/^([^&=]+)(&|$)/, "id=$1$2"));
   const ln = parseInt(h.get("lane"), 10); if (ln > 0) $("#lane").value = ln;
   const want = DATA.find(e => e.id === h.get("id")) || DATA.find(e => e.id === "4w20");

@@ -7,10 +7,12 @@ the weeks alone (as verify.py does), and writes:
   docs/schedules.json   every schedule with its figures and notes
   docs/index.html       the schedule picker (site/index.html with the data inlined)
   docs/methods.html     METHODS.md as HTML (needs pandoc)
+  docs/qualifying.html  the qualifying-movement picker (qualifying/schemes.json inlined)
+  docs/qualifying.json  the recommended qualifying draws
   README.md             the catalogue table between the catalogue markers
 
 Usage: python3 tools/build_pages.py [--site DIR]
-  --site DIR   also copy the three docs/ files into DIR (for example the
+  --site DIR   also copy the docs/ files into DIR (for example the
                website's schedules/ folder)
 """
 import argparse, html, itertools, json, re, shutil, subprocess, sys
@@ -27,7 +29,7 @@ LABEL = {
     "x2": "Two rounds",
     "oil": "One round in oil-pattern blocks",
     "oilx2": "Two rounds in oil-pattern blocks",
-    "oillanes": "One round in oil-pattern blocks, lanes evener within each pattern, season lanes up to one off",
+    "oillanes": "One round in oil-pattern blocks, lanes even per pattern",
 }
 
 # Hand-written context the figures alone can't give.  Keyed by schedule ID.
@@ -453,6 +455,23 @@ def methods_html():
 
 
 
+def qualifying_entries():
+    """The recommended qualifying draws, trimmed to what the picker shows."""
+    src = json.loads((ROOT / "qualifying" / "schemes.json").read_text())
+    fields, out = src["score_fields"], []
+    for q in src["schemes"]:
+        e = {"id": q["id"], "M": q["M"], "K": q["K"], "B": q["B"], "type": q["type"],
+             "score": [q["score"][f] for f in fields], "lb": q["lower_bound"],
+             "proven": q["proven_fields"], "optimal": q["optimal"],
+             "walk": [q["walk"][f] for f in ("worst_walk", "longest_move", "total_walk")],
+             "walk_lb": [q["walk_lower_bound"][f] for f in ("worst_walk", "longest_move", "total_walk")],
+             "walk_optimal": q.get("walk_optimal", False), "draw": q["draw"]}
+        if q["type"] == "rule":
+            e["rule"] = q["rule"]["words"]
+        out.append(e)
+    return sorted(out, key=lambda e: (e["M"], e["K"], e["B"]))
+
+
 def lane_quality(e):
     """Same lane pair in consecutive weeks (summed over bowlers), and lane excess within oil patterns:
     visits above ceil(b/n) or below floor(b/n) for each bowler, lane pair and pattern of b weeks."""
@@ -515,13 +534,17 @@ def main():
     page = page.replace("/*DATA*/null", data.replace("</", "<\\/"))
     (docs / "index.html").write_text(page)
     (docs / "methods.html").write_text(methods_html())
+    qual = json.dumps(qualifying_entries(), separators=(",", ":"))
+    (docs / "qualifying.json").write_text(qual)
+    page = (ROOT / "site" / "qualifying.html.in").read_text()
+    (docs / "qualifying.html").write_text(page.replace("/*DATA*/null", qual.replace("</", "<\\/")))
     readme = (ROOT / "README.md").read_text()
     readme = re.sub(r"(<!-- catalogue:start -->).*?(<!-- catalogue:end -->)",
                     lambda m: m.group(1) + "\n" + catalogue(entries) + "\n" + m.group(2), readme, flags=re.S)
     (ROOT / "README.md").write_text(readme)
     if a.site:
         a.site.mkdir(parents=True, exist_ok=True)
-        for f in ("index.html", "methods.html", "schedules.json"):
+        for f in ("index.html", "methods.html", "schedules.json", "qualifying.html", "qualifying.json"):
             shutil.copy2(docs / f, a.site / f)
     print(f"{len(entries)} schedules -> docs/" + (f" and {a.site}" if a.site else ""))
 

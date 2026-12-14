@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qualifying movements · Matchplay schedules</title>
+<meta name="description" content="Balanced lane movements for qualifying squads: 3 to 10 lane pairs, 2 to 5 bowlers a pair, 1 to 12 blocks. Every bowler gets an even share of the lane pairs, and nobody bowls with or behind the same person more than they must.">
+<!-- Source: schedules/site/qualifying.html.in. tools/build_pages.py inlines
+     qualifying/schemes.json and writes docs/qualifying.html; never edit that copy. -->
+<meta name="color-scheme" content="light dark">
+<script>(function(){try{var t=localStorage.getItem("bowling-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
+<style>
+  :root {
+    --ink: #16181d; --muted: #6b7280; --rule: #d4d7dd;
+    --link: #1f3b73; --paper: #fff; --card: #f6f7f9;
+    --hi: #fde68a; --hi-ink: #16181d; --pick: #1f3b73; --pick-ink: #fff;
+    --off: #9a3412; --block: #eef1f6;
+    color-scheme: light;
+  }
+  @media screen and (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --ink: #f4f5f7; --muted: #9aa1ad; --rule: #333842;
+      --link: #9db4e2; --paper: #16181d; --card: #1e222a;
+      --hi: #6b5a1e; --hi-ink: #fff8e1; --pick: #9db4e2; --pick-ink: #16181d;
+      --off: #fdba74; --block: #232833;
+      color-scheme: dark;
+    }
+  }
+  @media screen {
+    :root[data-theme="dark"] {
+      --ink: #f4f5f7; --muted: #9aa1ad; --rule: #333842;
+      --link: #9db4e2; --paper: #16181d; --card: #1e222a;
+      --hi: #6b5a1e; --hi-ink: #fff8e1; --pick: #9db4e2; --pick-ink: #16181d;
+      --off: #fdba74; --block: #232833;
+      color-scheme: dark;
+    }
+  }
+  html { background: var(--paper); }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body {
+    position: relative;
+    font: 16px/1.5 "IBM Plex Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    color: var(--ink); background: var(--paper);
+    margin: 0 auto; padding: 0 16px 4vh; max-width: 72rem;
+  }
+  @media (min-width: 640px) { body { padding-left: 5vw; padding-right: 5vw; } }
+  a { color: var(--link); }
+  h1 { font-size: 1.6rem; margin: 1.2em 0 0.2em; }
+  p.lede { color: var(--muted); margin: 0; max-width: 46rem; }
+  h2 {
+    font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em;
+    color: var(--muted); margin: 2.2em 0 0.8em; padding-bottom: 0.4em;
+    border-bottom: 1px solid var(--rule);
+  }
+  /* site header: same as the results pages (league-template/site/site.css) */
+  .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 1.2rem; padding: 14px 0 12px; border-bottom: 1px solid var(--rule); }
+  .bar .site { font-weight: 700; color: var(--ink); text-decoration: none; margin-right: auto; }
+  .bar nav { display: flex; flex-wrap: wrap; gap: 0.2rem 1rem; font-size: 0.92rem; }
+  .bar nav a { text-decoration: none; color: var(--muted); padding: 2px 0; border-bottom: 2px solid transparent; }
+  .bar nav a:hover, .bar nav a[aria-current] { color: var(--ink); border-bottom-color: var(--link); }
+  @media (max-width: 560px) { .bar nav { width: 100%; } }
+  nav.sub { display: flex; flex-wrap: wrap; gap: 0.3rem; margin: 1rem 0 0; font-size: 0.9rem; }
+  nav.sub a { text-decoration: none; color: var(--ink); padding: 0.3em 0.8em; border: 1px solid var(--rule); border-radius: 999px; }
+  nav.sub a:hover { border-color: var(--muted); }
+  nav.sub a[aria-current] { background: var(--pick); color: var(--pick-ink); border-color: var(--pick); }
+  .theme-switch {
+    font: inherit; font-size: 0.75rem; line-height: 1.5; cursor: pointer;
+    padding: 0.1em 0.7em; border: 1px solid var(--rule); border-radius: 999px;
+    background: var(--paper); color: var(--muted);
+  }
+  .theme-switch:hover { color: var(--ink); border-color: var(--muted); }
+
+  .controls { display: flex; flex-wrap: wrap; gap: 1rem 2rem; align-items: flex-start; margin-top: 1.6rem;
+    background: var(--card); border-radius: 10px; padding: 1rem 1.2rem; }
+  .controls > div { min-width: 0; }
+  .controls .grow { flex: 1 1 18rem; }
+  fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+  legend, .label { font-size: 0.8rem; font-weight: 600; color: var(--muted); margin-bottom: 0.4em; padding: 0; }
+  .seg { display: inline-flex; flex-wrap: wrap; max-width: 100%; background: var(--paper); border: 1px solid var(--rule); border-radius: 8px; overflow: hidden; }
+  .seg label { cursor: pointer; }
+  .seg input { position: absolute; opacity: 0; pointer-events: none; }
+  .seg span { display: block; padding: 0.4em clamp(0.4em, 1vw, 1em); white-space: nowrap; font-size: 0.95rem; }
+  .seg input:checked + span { background: var(--pick); color: var(--pick-ink); }
+  .seg input:focus-visible + span { outline: 2px solid var(--link); outline-offset: -2px; }
+  select, input[type=number], textarea {
+    font: inherit; color: var(--ink); background: var(--card);
+    border: 1px solid var(--rule); border-radius: 6px; padding: 0.4em 0.6em;
+  }
+  input[type=number] { width: 5.5em; }
+  .hint { font-size: 0.8rem; color: var(--muted); margin: 0.4em 0 0; }
+  .choices { display: grid; gap: 0.5rem; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
+    max-height: 30rem; overflow-y: auto; position: relative; padding: 2px; }
+  .choice {
+    display: grid; grid-template-columns: auto 1fr; gap: 0.1em 0.6em; align-items: baseline; min-width: 0;
+    border: 1px solid var(--rule); border-radius: 8px; padding: 0.55em 0.8em; cursor: pointer; background: var(--card);
+  }
+  .choice > span { min-width: 0; overflow-wrap: anywhere; }
+  .choice:has(input:checked) { border-color: var(--pick); box-shadow: inset 0 0 0 1px var(--pick); }
+  .meets { grid-column: 1 / -1; margin: 0.5rem 0 0; font-size: 0.85rem; font-weight: 600; color: var(--muted); }
+  .meets:first-child { margin-top: 0; }
+  .choice .t { font-weight: 600; }
+  .choice .d { grid-column: 2; font-size: 0.85rem; color: var(--muted); }
+  .choice code { display: block; font-size: 0.75rem; color: var(--muted); font-weight: 400; }
+  details.names { margin-top: 1rem; }
+  details.names > summary { cursor: pointer; font-size: 0.9rem; color: var(--link); }
+  details.names .inner { display: grid; gap: 0.5rem 1.5rem; grid-template-columns: minmax(0, 24rem) minmax(0, 1fr); align-items: start; margin-top: 0.6rem; }
+  @media (max-width: 640px) { details.names .inner { grid-template-columns: 1fr; } }
+  textarea { width: 100%; min-height: 9rem; resize: vertical; font-size: 0.9rem; }
+  .row { display: flex; gap: 0.6rem; flex-wrap: wrap; align-items: center; }
+  button.b {
+    font: inherit; font-size: 0.85rem; cursor: pointer; padding: 0.35em 0.9em;
+    border: 1px solid var(--rule); border-radius: 6px; background: var(--card); color: var(--ink);
+  }
+  button.b:hover { border-color: var(--muted); }
+
+  .summary { display: grid; gap: 0.6rem; grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr)); }
+  .tile { background: var(--card); border-radius: 8px; padding: 0.6em 0.8em; }
+  .tile .k { font-size: 0.75rem; color: var(--muted); }
+  .tile .v { font-weight: 600; }
+  .tile .v.warn::before { content: "▲ "; color: var(--off); }
+  ul.notes { margin: 0.9em 0 0; padding-left: 1.2em; }
+  ul.notes li { margin: 0.25em 0; }
+  details.method { margin-top: 0.8em; font-size: 0.9rem; }
+  details.method p { color: var(--muted); }
+
+  .tabs { display: flex; gap: 0.3rem; border-bottom: 1px solid var(--rule); margin: 2rem 0 1rem; }
+  .tabs button {
+    font: inherit; cursor: pointer; background: none; border: 0; color: var(--muted);
+    padding: 0.5em 0.9em; border-bottom: 2px solid transparent; margin-bottom: -1px;
+  }
+  .tabs button[aria-selected=true] { color: var(--ink); border-bottom-color: var(--pick); font-weight: 600; }
+  .scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  table { border-collapse: collapse; font-size: 0.85rem; }
+  th, td { padding: 0.35em 0.55em; text-align: left; vertical-align: top; border-bottom: 1px solid var(--rule); }
+  thead th { font-size: 0.75rem; color: var(--muted); font-weight: 600; white-space: nowrap; position: sticky; top: 0; background: var(--paper); }
+  th.wk { white-space: nowrap; color: var(--muted); font-weight: 600; }
+  tr.band th { background: var(--block); color: var(--ink); font-size: 0.8rem; font-weight: 600; padding: 0.4em 0.6em; }
+  td.grp { min-width: 7.5rem; }
+  .who { display: block; white-space: nowrap; cursor: pointer; border-radius: 4px; padding: 0 0.2em; margin: 0 -0.2em; }
+  .who .p { display: inline-block; width: 1.9em; font-size: 0.7rem; color: var(--muted); }
+  .who.empty { color: var(--muted); font-style: italic; cursor: default; }
+  .who.on { background: var(--hi); color: var(--hi-ink); }
+  .sc { display: block; font-size: 0.7rem; color: var(--muted); white-space: normal; margin-top: 0.15em; }
+  .wrapsep { display: block; border-top: 1px dashed var(--rule); margin: 0.2em 0; }
+  .who.on .p { color: inherit; }
+  td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  td.num.off { color: var(--off); font-weight: 700; }
+  td.num.off::after { content: " ▲"; font-size: 0.7em; }
+  tr.on td, tr.on th { background: var(--hi); color: var(--hi-ink); }
+  .legend { font-size: 0.8rem; color: var(--muted); margin: 0 0 0.8em; }
+  .empty-state { color: var(--muted); }
+  #toast { position: fixed; bottom: 1rem; left: 50%; transform: translateX(-50%); background: var(--ink); color: var(--paper); padding: 0.4em 1em; border-radius: 6px; font-size: 0.85rem; }
+  footer { margin-top: 3rem; font-size: 0.8rem; color: var(--muted); }
+
+  @media print {
+    .bar, nav.sub, h2.pick, #choices, details.names, .theme-switch, .controls, .tabs, #exports, #bowlers-view, details.method, footer, #toast { display: none !important; }
+    body { padding: 0; max-width: none; }
+    #weeks-view { display: block !important; }
+    thead th { position: static; }
+    table { font-size: 9pt; }
+    tr { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<header class="bar">
+  <a class="site" href="https://bowling.collapse.nz/">Bowling results</a>
+  <nav aria-label="Sections">
+    <a href="https://bowling.collapse.nz/leagues/">Leagues</a>
+    <a href="https://bowling.collapse.nz/tournaments/">Tournaments</a>
+    <a href="https://bowling.collapse.nz/rankings/">Rankings</a>
+    <a href="https://bowling.collapse.nz/schedules/" aria-current="page">Schedules</a>
+  </nav>
+  <button class="theme-switch" type="button" id="theme" aria-label="Colour theme"></button>
+</header>
+<h1>Qualifying movements</h1>
+<p class="lede">Who bowls on which lane pair in each block of a qualifying squad. Every bowler gets an even share of the lane pairs; after that, nobody shares a pair with, or bowls straight after, the same person more often than they must, and the walk between blocks is kept short. Pick the lane pairs, bowlers per pair and number of blocks.</p>
+<nav class="sub" aria-label="Schedules">
+  <a href="./">League schedules</a>
+  <a href="qualifying.html" aria-current="page">Qualifying movements</a>
+  <a href="https://github.com/Ball-Christopher/matchplay-schedules/tree/main/qualifying#qualifying-lane-movements">How they were made</a>
+  <a href="qualifying.json" download>All draws (JSON)</a>
+</nav>
+
+<div class="controls">
+  <div>
+    <label class="label" for="m" style="display:block">Lane pairs</label>
+    <select id="m"></select>
+  </div>
+  <fieldset>
+    <legend>Bowlers on a pair</legend>
+    <div class="seg" id="kseg"></div>
+  </fieldset>
+  <div>
+    <label class="label" for="b" style="display:block">Blocks</label>
+    <select id="b"></select>
+  </div>
+  <div>
+    <label class="label" for="lane" style="display:block">First lane</label>
+    <input type="number" id="lane" min="1" max="99" value="1">
+  </div>
+  <p class="hint" id="squad" style="flex-basis:100%;margin:0"></p>
+</div>
+<details class="names" id="namebox">
+  <summary>Bowler names (optional)</summary>
+  <div class="inner">
+    <textarea id="names" placeholder="One name per line, in starting order:&#10;pair 1 position 1, pair 1 position 2, …&#10;Leave blank to use numbers." spellcheck="false" aria-label="Bowler names"></textarea>
+    <p class="hint">Bowler numbers follow the first block: pair 1 is bowlers 1 to K in bowling order, pair 2 the next K, and so on. Names stay in this browser; nothing is sent anywhere.</p>
+  </div>
+</details>
+
+<h2 id="title">Balance</h2>
+<div class="summary" id="summary"></div>
+<ul class="notes" id="notes"></ul>
+<details class="method"><summary>What is measured, in order</summary>
+<p>Draws are compared on these, most important first. A later measure never costs an earlier one.</p>
+<ol>
+  <li>Lane pairs: every bowler bowls every pair an even share of the blocks (always met).</li>
+  <li>The most blocks any two bowlers share a pair.</li>
+  <li>The most blocks any bowler bowls straight after the same person.</li>
+  <li>Repeated meetings, added over all couples.</li>
+  <li>Repeated follows (same bowler straight ahead), added up.</li>
+  <li>Follows either way round, most and repeated.</li>
+  <li>Everyone meeting everyone, when there are enough blocks.</li>
+  <li>Even left and right lane starts.</li>
+  <li>Even share of bowling positions.</li>
+  <li>Walking: the worst bowler's total walk plus the longest single move, then total walking. A move never wraps round the centre.</li>
+</ol>
+<p>Bowling order on a pair runs 1, 2, 3, …; odd positions start on the left lane, even on the right. In American format each lane sees the odd positions, then the even ones, so with four on a pair 3rd follows 1st, 2nd follows 3rd, 4th follows 2nd and 1st follows 4th.</p>
+<p><a href="https://github.com/Ball-Christopher/matchplay-schedules/tree/main/qualifying#qualifying-lane-movements">Full write-up, proofs and open cases</a></p>
+</details>
+
+<h2>Export</h2>
+<div class="row" id="exports">
+  <button class="b" type="button" data-x="csv">CSV</button>
+  <button class="b" type="button" data-x="json">JSON</button>
+  <button class="b" type="button" data-x="link">Copy link</button>
+  <button class="b" type="button" data-x="print">Print</button>
+</div>
+
+<div class="tabs" role="tablist">
+  <button role="tab" aria-selected="true" data-tab="weeks-view">Blocks</button>
+  <button role="tab" aria-selected="false" data-tab="bowlers-view">Bowlers</button>
+</div>
+<section id="weeks-view">
+  <p class="legend" id="poslegend"></p>
+  <div class="scroll"><table id="weeks"></table></div>
+</section>
+<section id="bowlers-view" hidden>
+  <p class="legend">How often each bowler is on each lane pair and in each position, how many different bowlers they share a pair with, and how far they walk. ▲ marks a count outside the even share.</p>
+  <div class="scroll"><table id="bowlers"></table></div>
+</section>
+<footer>Click any bowler to pick them out in both views. Draws are free to use (CC0).</footer>
+<div id="toast" hidden></div>
+
+<script>
+const DATA = /*DATA*/null;
+const ORD = ["1st", "2nd", "3rd", "4th", "5th"];
+const $ = s => document.querySelector(s);
+const store = { get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+                set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} } };
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const side = t => t % 2 ? "R" : "L";            // t = 0-based position: 1st left, 2nd right, ...
+const posLabel = t => `${t + 1}${side(t)}`;
+let cur = null, picked = null;
+
+(function () {
+  const btn = $("#theme"), modes = ["auto", "light", "dark"], names = { auto: "◐ Auto", light: "☀ Light", dark: "☾ Dark" };
+  let m = store.get("bowling-theme") || "auto";
+  const apply = () => { btn.textContent = names[m];
+    if (m === "auto") document.documentElement.removeAttribute("data-theme"); else document.documentElement.setAttribute("data-theme", m); };
+  btn.onclick = () => { m = modes[(modes.indexOf(m) + 1) % 3]; store.set("bowling-theme", m); apply(); };
+  apply();
+})();
+
+// ---- choosing --------------------------------------------------------------
+const uniq = a => [...new Set(a)].sort((x, y) => x - y);
+const find = (M, K, B) => DATA.find(e => e.M === M && e.K === K && e.B === B);
+const games = B => B === 1 ? "1–2 games" : `${2 * B - 1}–${2 * B} games`;
+function fill(M, K, B) {
+  const Ms = uniq(DATA.map(e => e.M));
+  M = Ms.includes(M) ? M : Ms[0];
+  $("#m").innerHTML = Ms.map(v => `<option value="${v}">${v} (lanes ${2 * v})</option>`).join(""); $("#m").value = M;
+  const Ks = uniq(DATA.filter(e => e.M === M).map(e => e.K));
+  K = Ks.includes(K) ? K : Ks[0];
+  $("#kseg").innerHTML = Ks.map(v => `<label><input type="radio" name="k" value="${v}"${v === K ? " checked" : ""}><span>${v}</span></label>`).join("");
+  const Bs = uniq(DATA.filter(e => e.M === M && e.K === K).map(e => e.B));
+  B = Bs.includes(B) ? B : Bs[Math.min(3, Bs.length - 1)];
+  $("#b").innerHTML = Bs.map(v => `<option value="${v}">${v} (${games(v)} in 2s)</option>`).join(""); $("#b").value = B;
+  select(find(M, K, B));
+}
+function select(e) {
+  cur = e; picked = null;
+  history.replaceState(null, "", `#${e.id}` + (lane() !== 1 ? `&lane=${lane()}` : ""));
+  render();
+}
+const lane = () => Math.max(1, parseInt($("#lane").value, 10) || 1);
+const pairLanes = g => `${lane() + 2 * g}–${lane() + 2 * g + 1}`;
+
+// ---- names ------------------------------------------------------------------
+const nameList = () => $("#names").value.split("\n").map(s => s.trim()).filter(Boolean);
+function label(p) { const n = nameList(); return n[p - 1] || `Bowler ${p}`; }
+
+// ---- stats from the draw ------------------------------------------------------
+function stats() {
+  const { M, K, draw } = cur, N = M * K, lanes = {}, pos = {}, meet = {}, at = {}, walk = {};
+  for (let p = 1; p <= N; p++) { lanes[p] = Array(M).fill(0); pos[p] = Array(K).fill(0); meet[p] = {}; at[p] = []; walk[p] = 0; }
+  draw.forEach(block => block.forEach((grp, g) => grp.forEach((p, t) => {
+    lanes[p][g]++; pos[p][t]++; at[p].push(g);
+    for (const o of grp) if (o !== p) meet[p][o] = (meet[p][o] || 0) + 1;
+  })));
+  for (let p = 1; p <= N; p++) for (let i = 1; i < at[p].length; i++) walk[p] += Math.abs(at[p][i] - at[p][i - 1]);
+  return { lanes, pos, meet, walk, N };
+}
+
+// ---- render -------------------------------------------------------------------
+function render() {
+  const e = cur, { M, K, B, score, lb } = e, s = stats(), N = s.N;
+  $("#squad").textContent = `${N} bowlers: ${M} lane pairs (lanes ${pairLanes(0).split("–")[0]}–${lane() + 2 * M - 1}) with ${K} on each, ${B} block${B > 1 ? "s" : ""}. With 2-game blocks that is ${games(B)}; with 1-game blocks, ${B} game${B > 1 ? "s" : ""}.`;
+  $("#title").textContent = `${N} bowlers, ${M} pairs × ${K}, ${B} block${B > 1 ? "s" : ""}`;
+  const lo = Math.floor(B / M), hi = Math.ceil(B / M);
+  const met = Object.values(s.meet).map(m => Object.keys(m).length), metLo = Math.min(...met), metHi = Math.max(...met);
+  const best = (i, v) => v + (e.proven > i && score[i] === lb[i] ? " (best possible)" : "");
+  const posAll = Object.values(s.pos).flat(), plo = Math.min(...posAll), phi = Math.max(...posAll);
+  const tiles = [
+    ["Lane pairs", lo === hi ? `every pair ${lo}× each` : B < M ? `${B} different pairs each` : `every pair ${lo} or ${hi}× each`, false],
+    ["Most blocks together", best(1, `${score[1]} for any couple`), score[1] > lb[1]],
+    ["Repeated meetings", best(3, String(score[3])), score[3] > lb[3]],
+    ["Same bowler ahead", best(2, `at most ${score[2]} block${score[2] > 1 ? "s" : ""}`), score[2] > lb[2]],
+    ["Different bowlers met", metLo === metHi ? `${metLo} each` : `${metLo}–${metHi} each`, false],
+    ["Positions", plo === phi ? `${plo}× each` : `${plo}–${phi}× each`, false],
+    ["Walking", `worst bowler ${e.walk[0]} pair${e.walk[0] === 1 ? "" : "s"}, longest move ${e.walk[1]}`, false],
+    ["Proven", e.optimal ? "best possible on every measure" : `best possible on the first ${e.proven} of 10 measures`, false],
+  ];
+  $("#summary").innerHTML = tiles.map(([a, b, w]) => `<div class="tile"><div class="k">${a}</div><div class="v${w ? " warn" : ""}">${b}</div></div>`).join("");
+  const notes = [];
+  if (e.rule) notes.push(`This draw is a movement rule, so it can be run from memory: ${esc(e.rule)}. Pairs wrap round (left from pair 1 is pair ${M}).`);
+  if (!e.optimal) notes.push(`▲ marks a figure above the best proven possible; it may still be the true best (see the write-up's open cases).`);
+  if (e.walk_optimal) notes.push("Walking is as short as the bounds allow.");
+  $("#notes").innerHTML = notes.map(t => `<li>${t}</li>`).join("");
+  $("#poslegend").textContent = "Bowling order on each pair: " + Array.from({ length: K }, (_, t) => `${posLabel(t)} = ${ORD[t]}, starts on the ${side(t) === "L" ? "left" : "right"} lane`).join(" · ");
+
+  const head = Array.from({ length: M }, (_, g) => `<th>Lanes ${pairLanes(g)}</th>`).join("");
+  const rows = e.draw.map((block, i) => `<tr><th class="wk">Block ${i + 1}</th>` + block.map(grp => `<td class="grp">` + grp.map((p, t) =>
+    `<span class="who${picked === p ? " on" : ""}" data-p="${p}" title="Bowler ${p}"><span class="p">${posLabel(t)}</span>${esc(label(p))}</span>`).join("") + `</td>`).join("") + `</tr>`).join("");
+  $("#weeks").innerHTML = `<thead><tr><th></th>${head}</tr></thead><tbody>${rows}</tbody>`;
+
+  const bhead = `<th>No.</th><th>Bowler</th>` + Array.from({ length: M }, (_, g) => `<th>${pairLanes(g)}</th>`).join("")
+    + Array.from({ length: K }, (_, t) => `<th>${posLabel(t)}</th>`).join("") + `<th>Met</th><th>Most with one</th><th>Walk</th>`;
+  const pl = Math.floor(B / K), ph = Math.ceil(B / K);
+  let body = "";
+  for (let p = 1; p <= N; p++) {
+    const ms = Object.values(s.meet[p]), mx = ms.length ? Math.max(...ms) : 0;
+    body += `<tr data-p="${p}"${picked === p ? ' class="on"' : ""}><td class="num">${p}</td><td><span class="who" data-p="${p}">${esc(label(p))}</span></td>`
+      + s.lanes[p].map(c => `<td class="num${c < lo || c > hi ? " off" : ""}">${c}</td>`).join("")
+      + s.pos[p].map(c => `<td class="num${c < pl || c > ph ? " off" : ""}">${c}</td>`).join("")
+      + `<td class="num">${ms.length}</td><td class="num">${mx}</td><td class="num">${s.walk[p]}</td></tr>`;
+  }
+  $("#bowlers").innerHTML = `<thead><tr>${bhead}</tr></thead><tbody>${body}</tbody>`;
+}
+
+// ---- exports --------------------------------------------------------------------
+function csv() {
+  const q = s => /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
+  const rows = [["block", "lane_pair", "lanes", "position", "start_lane", "bowler_no", "bowler"]];
+  cur.draw.forEach((block, i) => block.forEach((grp, g) => grp.forEach((p, t) =>
+    rows.push([i + 1, g + 1, pairLanes(g).replace("–", "-"), t + 1, side(t) === "L" ? "left" : "right", p, label(p)]))));
+  return rows.map(r => r.map(x => q(String(x))).join(",")).join("\n") + "\n";
+}
+function json() {
+  const e = cur, bowlers = {};
+  for (let p = 1; p <= e.M * e.K; p++) bowlers[p] = label(p);
+  return JSON.stringify({ id: e.id, lane_pairs: e.M, per_pair: e.K, blocks: e.B, first_lane: lane(),
+    note: "draw[block][pair] lists bowler numbers in bowling order; odd positions start on the left lane",
+    bowlers, draw: e.draw }, null, 1) + "\n";
+}
+function save(text, name, type) {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([text], { type }));
+  a.download = name; document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+function toast(t) { const el = $("#toast"); el.textContent = t; el.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => el.hidden = true, 1800); }
+$("#exports").onclick = async ev => {
+  const x = ev.target.dataset.x; if (!x) return;
+  if (x === "csv") save(csv(), `qualifying-${cur.id}.csv`, "text/csv");
+  if (x === "json") save(json(), `qualifying-${cur.id}.json`, "application/json");
+  if (x === "link") { try { await navigator.clipboard.writeText(location.href); toast("Link copied"); } catch (e) { toast("Copy failed"); } }
+  if (x === "print") window.print();
+};
+
+// ---- events ---------------------------------------------------------------------
+document.querySelectorAll(".tabs button").forEach(b => b.onclick = () => {
+  document.querySelectorAll(".tabs button").forEach(x => { x.setAttribute("aria-selected", x === b); $("#" + x.dataset.tab).hidden = x !== b; });
+});
+document.addEventListener("click", ev => {
+  const w = ev.target.closest(".who[data-p], tr[data-p]"); if (!w) return;
+  const p = +w.dataset.p; picked = picked === p ? null : p; render();
+});
+$("#m").onchange = () => fill(+$("#m").value, cur.K, cur.B);
+$("#kseg").onchange = ev => fill(cur.M, +ev.target.value, cur.B);
+$("#b").onchange = () => select(find(cur.M, cur.K, +$("#b").value));
+$("#lane").oninput = () => { history.replaceState(null, "", `#${cur.id}` + (lane() !== 1 ? `&lane=${lane()}` : "")); render(); };
+$("#names").oninput = () => { store.set("qualifying-names", $("#names").value); render(); };
+window.addEventListener("hashchange", () => { const e = DATA.find(x => x.id === location.hash.slice(1).split("&")[0]); if (e && e !== cur) fill(e.M, e.K, e.B); });
+
+(function start() {
+  $("#names").value = store.get("qualifying-names") || "";
+  if ($("#names").value.trim()) $("#namebox").open = true;
+  const h = new URLSearchParams(location.hash.slice(1).replace(/^([^&=]+)(&|$)/, "id=$1$2"));
+  const ln = parseInt(h.get("lane"), 10); if (ln > 0) $("#lane").value = ln;
+  const e = DATA.find(x => x.id === h.get("id")) || find(6, 4, 4) || DATA[0];
+  fill(e.M, e.K, e.B);
+})();
+</script>
+</body>
+</html>
