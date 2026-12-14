@@ -114,7 +114,8 @@ counts. It is scored after the ten fields and before walking (`succession` in
 | `succ_sum` | takeover gaps added over all couples |
 | `succ_odd` | couples whose two counts add to an odd number (kept for the bound) |
 
-Draws with the same ten fields compare on `succ_max`, then `succ_sum`. A couple
+Draws with the same ten fields compare on `succ_max` first (since 15 December
+2026 together with sharing a pair, below). A couple
 whose counts add to an odd number cannot be level, so `succ_sum` ≥ `succ_odd`;
 a draw whose gaps are all 0 or 1 reaches that bound and is best possible on
 takeovers for its groups and lanes.
@@ -124,9 +125,42 @@ The seven draws with stated nesting properties (8×4 for 10–12 blocks, 10×4 f
 keeps its two sessions) were left as they were: re-laying them for takeovers
 would break the structure described for them below.
 
+### Sharing a pair
+
+The takeover gap only says whether a couple's takeovers are level. Taking over
+from the same bowler twice and being taken over by them twice is level, but it
+is worse mixing than once each way. A couple **share a pair** once for every
+earlier block in which one of them bowled on the pair the other is on now,
+whichever way round: the two takeover counts added together. Two bowlers who
+end up on the same lane pairs in different blocks share a lot; two who visit
+different pairs share little.
+
+The even share is the total over all couples divided by the number of couples,
+rounded up. With every bowler's pair visits balanced that total is fixed by M,
+K and B, so no draw can have its worst couple below the even share. Scored as
+`sharing` in `schemes.json` (`model.sharing`):
+
+| field | meaning |
+|---|---|
+| `share_max` | most times any one couple share a pair |
+| `share_over` | added over couples: how far each is above the even share |
+| `share_target` | the even share (a bound for `share_max`) |
+
+A couple's sharing is the visits they make to the same pairs minus the times
+they meet. So where the number of blocks is a multiple of the number of pairs,
+everyone visits every pair equally often and the meeting fields already fix
+it. The other draws depend on which pairs each bowler visits, which none of the
+ten fields look at. In 4 blocks on 8 pairs, for example, two bowlers who visit
+the same four pairs without meeting take over from each other twice each way.
+
+Takeovers and sharing are compared together, after the ten fields and before
+walking: worst takeover gap, then worst sharing, then the takeover total, then
+the sharing total (`model.turn_key`). Worst couples come first because a total
+can fall while one couple gets worse. The nested draws are left as they are.
+
 ### Walking
 
-Walking is scored after the ten fields and after takeovers, as three separate
+Walking is scored after the ten fields and after takeovers and sharing, as three separate
 fields (`walk` in `schemes.json`, `model.walk`). They never decide anything the
 earlier fields already decide.
 
@@ -371,6 +405,17 @@ counting, social golfer, z3). All entries are lane-pair balanced.
   Across the library, 89 of 352 draws are within one, 63 have a gap of
   five or more, gaps sum to 98058 and walking totals 119996.
   [All 48 draws and optimality proofs](../contrib/even-blocks/README.md).
+* **Sharing a pair** (15 December 2026): 154 of the 352 draws re-laid so that
+  couples share pairs more evenly, with the ten fields, the worst takeover gap,
+  stays and quick returns no worse. The worst couple is at the even share in
+  118 draws (79 before) and 2 or more above it in 56 (94); sharing above the even
+  share adds up to 9508 (11477). Takeovers improved too where the search found
+  it: within 1 in 94 draws (89), 5 or more apart in 49 (63), though the gaps
+  add up to 100006 (98058). Short draws on many pairs gain most (2 to 4 blocks
+  on 8 to 10 pairs, often from 3 or 4 down to the even share of 1 or 2), and
+  walking is the cost there; over all draws total walking is 121550 (119996)
+  and somebody crosses the whole centre in 303 (285). Details:
+  [archive/README.md](archive/README.md).
 * **Following** is never the binding problem in good designs: `max_follow` = 1
   wherever couples meet at most once. Once repeats are forced, ordered follows
   can still almost always be kept at 1.
@@ -942,7 +987,7 @@ Tuple = (pair_spread, max_meet, max_follow, repeats, follow_repeats, max_ufollow
   bounds and the NZ score). `report.py` writes the tables above
   (`results/tables.md`).
 * `verify.py` re-scores every scheme in `schemes.json` from its draw alone
-  (ten fields, takeovers and walking), checks rule draws against the rule, and checks the
+  (ten fields, takeovers, sharing and walking), checks rule draws against the rule, and checks the
   stored bounds.
 * `walk_bounds.py`: lower bounds on walking (needs OR-Tools; cached in
   `results/walk_bounds.json`). `test_walk.py`: pair 1 to pair 10 is 9 pairs.
@@ -952,14 +997,18 @@ Tuple = (pair_spread, max_meet, max_follow, repeats, follow_repeats, max_ufollow
 * `results/succession/`: the draws re-laid for takeover balance on 14 December
   2026, read by `build_schemes.py` as further candidates. The search code is in
   [contrib/succession-2026-12-14](../contrib/succession-2026-12-14/README.md).
+* `results/sharing/`: the draws re-laid for sharing a pair on 15 December 2026,
+  read by `build_schemes.py` as further candidates. The search code is in
+  [contrib/sharing-2026-12-15](../contrib/sharing-2026-12-15/README.md).
 * `check_walk.py`: an independent check (it does not use `model.py`) of every
-  scheme's ten fields, lane-pair balance, takeovers and walking, against the
+  scheme's ten fields, lane-pair balance, takeovers, sharing and walking, against the
   archived library, and of the nested 32-, 40- and 50-bowler draws.
 * `archive/`: earlier libraries, with what changed
   ([archive/README.md](archive/README.md)).
 
 `schemes.json` conventions: `succession` holds the takeover fields of the draw
-(`succ_max`, `succ_sum`, `succ_odd`), `walk` the walking fields,
+(`succ_max`, `succ_sum`, `succ_odd`), `sharing` the sharing fields
+(`share_max`, `share_over`, `share_target`), `walk` the walking fields,
 `walk_lower_bound` the walking bounds, and `walk_optimal` whether the draw meets the
 bound on the comparison. Bowlers are numbered 1..MK by their block-1 seat
 ((pair − 1)·K + position), and pairs are numbered 1..M.
@@ -980,6 +1029,7 @@ python3 optimum.py --from-rule --secs 20      # then --construct, plain, --from-
 python3 exact.py 3,3,3 4,4,4 ... --timeout 90  # z3 bounds + designs for small / hard cases
 # low-walking draws: see contrib/qualifying-walk-2026-12-13/README.md (writes results/walk/)
 # takeover-balanced draws: see contrib/succession-2026-12-14/README.md (writes results/succession/)
+# sharing a pair: see contrib/sharing-2026-12-15/README.md (writes results/sharing/)
 uv run --with ortools python build_schemes.py && python3 verify.py && python3 report.py > results/tables.md
 python3 test_walk.py && python3 check_walk.py
 ```

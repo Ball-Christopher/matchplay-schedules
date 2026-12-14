@@ -1,3 +1,41 @@
+# Archived qualifying library, 15 December 2026
+
+`schemes-2026-12-15.json` is the library as it stood before sharing a pair was
+scored (takeover balance, with Astra's improvements for three and four per
+pair). The current `../schemes.json` replaced it later on 15 December.
+
+## What changed
+
+A couple share a pair once for every earlier block in which one of them bowled
+on the pair the other is on now: the two takeover counts added together. The
+old library only asked that the two counts be level, so a couple could take
+over from each other twice each way. The new library compares takeovers and
+sharing together: worst takeover gap, worst sharing, takeover total, sharing
+total (see "Sharing a pair" in the main README).
+
+154 of the 352 draws with two or more blocks were re-laid, with every one of
+the ten fields, the worst takeover gap, stays and quick returns the same or
+better. Nobody's worst sharing went up. The seven nested draws and the 35 draws
+from Astra's six-, eight- and ten-block searches are unchanged.
+
+| over the 352 draws | before | after |
+|---|---|---|
+| worst couple at the even share (best possible) | 79 | 118 |
+| worst couple 2 or more above it | 94 | 56 |
+| sharing above the even share, added up | 11477 | 9508 |
+| takeovers: every couple within 1 | 89 | 94 |
+| takeovers: worst couple 5 or more apart | 63 | 49 |
+| takeover gaps added up | 98058 | 100006 |
+| total walking | 119996 | 121550 |
+| worst bowler's walk, summed | 5672 | 5775 |
+| longest moves, summed | 1752 | 1846 |
+| somebody crosses the whole centre | 285 | 303 |
+
+The short draws on many pairs gain most: with 2 to 4 blocks on 8 to 10 pairs
+the worst couple often went from sharing a pair 3 or 4 times to the even share
+of 1 or 2. Walking is the cost there: 8 pairs of 3 for 2 blocks walk 68 pairs
+instead of 40, and 8 pairs of 2 for 4 blocks 136 instead of 72.
+
 # Archived qualifying library, 14 December 2026
 
 `schemes-2026-12-14.json` is the library as it stood before takeovers were

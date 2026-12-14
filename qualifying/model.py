@@ -42,6 +42,13 @@ WALK_FIELDS = ("worst_walk", "longest_move", "total_walk")
 # is a meeting, not a takeover).  Each couple should split these evenly.
 SUCC_FIELDS = ("succ_max", "succ_sum")
 
+# Sharing a pair (15 Dec 2026), scored after takeovers and before walking.  A couple
+# share a pair once for every (earlier block, later block) in which one bowls on the
+# pair the other bowls on later: a-over-b plus b-over-a.  Two takeovers each way are
+# worse than one each way, so the largest count and the excess over the even spread
+# are kept down.
+SHARE_FIELDS = ("share_max", "share_over")
+
 
 def lane_cycle(K):
     return list(range(1, K + 1, 2)) + list(range(2, K + 1, 2))
@@ -106,6 +113,7 @@ def evaluate(draw):
                        for f in SCORE_FIELDS)
     r["walk"] = walk(draw)
     r["succession"] = succession(draw)
+    r["sharing"] = sharing(draw)
     return r
 
 
@@ -150,6 +158,46 @@ def succession(draw):
     d = [abs(T[a][b] - T[b][a]) for a in range(n) for b in range(a + 1, n)]
     odd = sum((T[a][b] + T[b][a]) % 2 for a in range(n) for b in range(a + 1, n))
     return dict(succ_max=max(d, default=0), succ_sum=sum(d), succ_odd=odd)
+
+
+def sharing(draw):
+    """Sharing a pair.  U[a][b] = T[a][b] + T[b][a] (see succession): the times a and
+    b bowl on the same pair in different blocks, each earlier visit counted.
+
+    share_target: the even spread, ceil(total / couples); with every bowler's visits
+                  balanced the total is fixed by M, K and B, so nobody can do better
+                  than share_max = share_target
+    share_max:    largest U over couples
+    share_over:   sum over couples of max(0, U - share_target)
+    U = (visits a and b make to the same pairs) - (times they meet), so where every
+    bowler visits every pair equally often the meeting fields already fix it.
+    """
+    B, M = len(draw), len(draw[0])
+    n = sum(len(pr) for pr in draw[0])
+    U = [[0] * n for _ in range(n)]
+    for p in range(M):
+        for t in range(B):
+            for u in range(t + 1, B):
+                for b in draw[t][p]:
+                    for a in draw[u][p]:
+                        if a != b:
+                            U[a][b] += 1
+                            U[b][a] += 1
+    c = [U[a][b] for a in range(n) for b in range(a + 1, n)]
+    target = -(-sum(c) // len(c)) if c else 0
+    return dict(share_max=max(c, default=0), share_over=sum(max(0, x - target) for x in c),
+                share_target=target)
+
+
+def share_key(s):
+    return (s["share_max"], s["share_over"])
+
+
+def turn_key(r):
+    """Takeovers and sharing together (15 Dec 2026): the worst couple on each first,
+    then the totals.  r is an evaluate() result (or has 'succession' and 'sharing')."""
+    s, h = r["succession"], r["sharing"]
+    return (s["succ_max"], h["share_max"], s["succ_sum"], h["share_over"])
 
 
 def succ_key(s):

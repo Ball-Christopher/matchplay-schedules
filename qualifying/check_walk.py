@@ -116,11 +116,30 @@ def takeovers(draw):
     return max(gaps, default=0), sum(gaps)
 
 
+def shares(draw):
+    """(largest, excess over the even spread, even spread) of a-over-b plus b-over-a,
+    counted afresh: for each pair, every earlier visit times every later one by
+    someone else."""
+    occ = {}
+    for t, blk in enumerate(draw):
+        for p, g in enumerate(blk):
+            occ.setdefault(p, []).extend((t, x) for x in g)
+    people = sorted(x for g in draw[0] for x in g)
+    U = {(a, b): 0 for i, a in enumerate(people) for b in people[i + 1:]}
+    for vs in occ.values():
+        for t, a in vs:
+            for u, b in vs:
+                if t < u and a != b:
+                    U[min(a, b), max(a, b)] += 1
+    even = -(-sum(U.values()) // len(U)) if U else 0
+    return max(U.values(), default=0), sum(max(0, v - even) for v in U.values()), even
+
+
 def main():
     new = {s["id"]: s for s in json.loads((HERE / "schemes.json").read_text())["schemes"]}
     old = {s["id"]: s for s in json.loads((HERE / "archive/schemes-2026-12-14.json").read_text())["schemes"]}
     assert new.keys() == old.keys()
-    better = relaid = 0
+    better = relaid = shared = 0
     for id, s in new.items():
         M, K, B = s["M"], s["K"], s["B"]
         sc, visits = score(s["draw"])
@@ -130,9 +149,16 @@ def main():
         w, wo = walking(s["draw"]), walking(old[id]["draw"])
         assert w == s["walk"], id
         t, to = takeovers(s["draw"]), takeovers(old[id]["draw"])
-        assert t <= to, id
-        assert key(w) <= key(wo) or t < to, id
+        h, ho = shares(s["draw"]), shares(old[id]["draw"])
+        assert h[0] >= h[2], id
+        if "sharing" in s:
+            assert (h[0], h[1]) == (s["sharing"]["share_max"], s["sharing"]["share_over"]), id
+        # takeovers and sharing: worst couple on each, then totals (model.turn_key)
+        tk, tko = (t[0], h[0], t[1], h[1]), (to[0], ho[0], to[1], ho[1])
+        assert tk <= tko, id
+        assert key(w) <= key(wo) or tk < tko, id
         relaid += t < to
+        shared += h < ho
         assert w["stays"] <= wo["stays"] and w["quick_returns"] <= wo["quick_returns"], id
         better += key(w) < key(wo)
         r = s["rule"]
@@ -158,7 +184,7 @@ def main():
     assert words(new["M10_K4_B11"]["draw"][:10]) == words(new["M10_K4_B10"]["draw"])
     assert new["M10_K5_B8"]["draw"][:7] == new["M10_K5_B7"]["draw"]
     print(f"{len(new)} schemes: scores, balance and walking verified; {better} walk less than the archived draws,"
-          f" {relaid} have better takeover balance;"
+          f" {relaid} have better takeover balance, {shared} share pairs more evenly;"
           " nested 32-, 40- and 50-bowler draws verified")
 
 
