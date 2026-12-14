@@ -5,12 +5,15 @@
 For every scheme, from the explicit draws alone:
   * every block seats each bowler once, M pairs of K;
   * the ten score fields, recomputed here, equal the stored ones and none is
-    worse than in archive/schemes-2026-12-13.json;
+    worse than in archive/schemes-2026-12-14.json;
   * lane-pair balance: every bowler on every pair floor(B/M) or ceil(B/M) times;
-  * walking along the line (|p - q|, no wrap) equals the stored fields, is no
-    worse than the archived draw under (worst + longest, worst, total), and no
+  * walking along the line (|p - q|, no wrap) equals the stored fields, and no
     bowler stays on a pair, or comes straight back to it, more often in total
     than in the archived draw;
+  * takeovers (a bowls on a pair b bowled on in an earlier block), counted
+    here, give a (largest gap, total gap) no worse than the archived draw's;
+    walking is no worse than the archived draw's under (worst + longest,
+    worst, total) unless that takeover key is better;
   * a listed rule's own draw follows the rule and scores the same;
   * the documented nested draws: 32 bowlers (10, 11, 12 blocks share blocks;
     blocks 1-5 and 6-10 each visit five pairs; nobody back on a pair within two
@@ -98,11 +101,26 @@ def words(draw):
     return sorted(tuple(r[x] for r in P) for x in P[0])
 
 
+def takeovers(draw):
+    """(largest, total) gap between a-takes-over-from-b and b-from-a counts."""
+    seen, T = {}, {}
+    for blk in draw:
+        for p, g in enumerate(blk):
+            for a in g:
+                for b in seen.get(p, []):
+                    if a != b:
+                        T[a, b] = T.get((a, b), 0) + 1
+        for p, g in enumerate(blk):
+            seen.setdefault(p, []).extend(g)
+    gaps = [abs(T.get((a, b), 0) - T.get((b, a), 0)) for (a, b) in set(T) | {(b, a) for a, b in T} if a < b]
+    return max(gaps, default=0), sum(gaps)
+
+
 def main():
     new = {s["id"]: s for s in json.loads((HERE / "schemes.json").read_text())["schemes"]}
-    old = {s["id"]: s for s in json.loads((HERE / "archive/schemes-2026-12-13.json").read_text())["schemes"]}
+    old = {s["id"]: s for s in json.loads((HERE / "archive/schemes-2026-12-14.json").read_text())["schemes"]}
     assert new.keys() == old.keys()
-    better = 0
+    better = relaid = 0
     for id, s in new.items():
         M, K, B = s["M"], s["K"], s["B"]
         sc, visits = score(s["draw"])
@@ -111,7 +129,10 @@ def main():
         assert all(min(v) >= B // M and max(v) <= -(-B // M) for v in visits), id
         w, wo = walking(s["draw"]), walking(old[id]["draw"])
         assert w == s["walk"], id
-        assert key(w) <= key(wo), id
+        t, to = takeovers(s["draw"]), takeovers(old[id]["draw"])
+        assert t <= to, id
+        assert key(w) <= key(wo) or t < to, id
+        relaid += t < to
         assert w["stays"] <= wo["stays"] and w["quick_returns"] <= wo["quick_returns"], id
         better += key(w) < key(wo)
         r = s["rule"]
@@ -136,7 +157,8 @@ def main():
         assert sc["max_meet"] == 1 and sc["pos_spread"] <= 1 and sc["side_spread"] <= 1
     assert words(new["M10_K4_B11"]["draw"][:10]) == words(new["M10_K4_B10"]["draw"])
     assert new["M10_K5_B8"]["draw"][:7] == new["M10_K5_B7"]["draw"]
-    print(f"{len(new)} schemes: scores, balance and walking verified; {better} walk less than the archived draws;"
+    print(f"{len(new)} schemes: scores, balance and walking verified; {better} walk less than the archived draws,"
+          f" {relaid} have better takeover balance;"
           " nested 32-, 40- and 50-bowler draws verified")
 
 

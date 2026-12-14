@@ -175,7 +175,7 @@
   <button class="theme-switch" type="button" id="theme" aria-label="Colour theme"></button>
 </header>
 <h1>Qualifying movements</h1>
-<p class="lede">Who bowls on which lane pair in each block of a qualifying squad. Every bowler gets an even share of the lane pairs; after that, nobody shares a pair with, or bowls straight after, the same person more often than they must, and the walk between blocks is kept short. Pick the lane pairs, bowlers per pair and number of blocks.</p>
+<p class="lede">Who bowls on which lane pair in each block of a qualifying squad. Every bowler gets an even share of the lane pairs; after that, nobody shares a pair with, or bowls straight after, the same person more often than they must. Then each couple should take over a pair from each other about equally often, and the walk between blocks is kept short. Pick the lane pairs, bowlers per pair and number of blocks.</p>
 <nav class="sub" aria-label="Schedules">
   <a href="./">League schedules</a>
   <a href="qualifying.html" aria-current="page">Qualifying movements</a>
@@ -225,6 +225,7 @@
   <li>Everyone meeting everyone, when there are enough blocks.</li>
   <li>Even left and right lane starts.</li>
   <li>Even share of bowling positions.</li>
+  <li>Taking over a pair: you take over from someone each time you bowl on a pair they bowled on in an earlier block, so you inherit the lanes as they left them. For every couple, the times each takes over from the other should be as even as possible: first the worst couple, then the total.</li>
   <li>Walking: the worst bowler's total walk plus the longest single move, then total walking. A move never wraps round the centre.</li>
 </ol>
 <p>Bowling order on a pair runs 1, 2, 3, …; odd positions start on the left lane, even on the right. In American format each lane sees the odd positions, then the even ones, so with four on a pair 3rd follows 1st, 2nd follows 3rd, 4th follows 2nd and 1st follows 4th.</p>
@@ -248,7 +249,7 @@
   <div class="scroll"><table id="weeks"></table></div>
 </section>
 <section id="bowlers-view" hidden>
-  <p class="legend">How often each bowler is on each lane pair and in each position, how many different bowlers they share a pair with, and how far they walk. ▲ marks a count outside the even share.</p>
+  <p class="legend">How often each bowler is on each lane pair and in each position, how many different bowlers they share a pair with, how far they walk, and their most uneven takeover. Click a bowler to see how often everyone takes over a pair from them, and they from everyone. ▲ marks a count outside the even share.</p>
   <div class="scroll"><table id="bowlers"></table></div>
 </section>
 <footer>Click any bowler to pick them out in both views. Draws are free to use (CC0).</footer>
@@ -304,14 +305,18 @@ function label(p) { const n = nameList(); return n[p - 1] || `Bowler ${p}`; }
 
 // ---- stats from the draw ------------------------------------------------------
 function stats() {
-  const { M, K, draw } = cur, N = M * K, lanes = {}, pos = {}, meet = {}, at = {}, walk = {};
-  for (let p = 1; p <= N; p++) { lanes[p] = Array(M).fill(0); pos[p] = Array(K).fill(0); meet[p] = {}; at[p] = []; walk[p] = 0; }
+  const { M, K, draw } = cur, N = M * K, lanes = {}, pos = {}, meet = {}, at = {}, walk = {}, over = {};
+  for (let p = 1; p <= N; p++) { lanes[p] = Array(M).fill(0); pos[p] = Array(K).fill(0); meet[p] = {}; at[p] = []; walk[p] = 0; over[p] = {}; }
+  // over[a][b]: times a bowls on a pair that b bowled on in an earlier block
+  const seen = Array.from({ length: M }, () => []);
+  draw.forEach(block => { block.forEach((grp, g) => grp.forEach(a => seen[g].forEach(b => { if (a !== b) over[a][b] = (over[a][b] || 0) + 1; })));
+                          block.forEach((grp, g) => seen[g].push(...grp)); });
   draw.forEach(block => block.forEach((grp, g) => grp.forEach((p, t) => {
     lanes[p][g]++; pos[p][t]++; at[p].push(g);
     for (const o of grp) if (o !== p) meet[p][o] = (meet[p][o] || 0) + 1;
   })));
   for (let p = 1; p <= N; p++) for (let i = 1; i < at[p].length; i++) walk[p] += Math.abs(at[p][i] - at[p][i - 1]);
-  return { lanes, pos, meet, walk, N };
+  return { lanes, pos, meet, walk, over, N };
 }
 
 // ---- render -------------------------------------------------------------------
@@ -327,16 +332,19 @@ function render() {
     ["Lane pairs", lo === hi ? `every pair ${lo}× each` : B < M ? `${B} different pairs each` : `every pair ${lo} or ${hi}× each`, false],
     ["Most blocks together", best(1, `${score[1]} for any couple`), score[1] > lb[1]],
     ["Repeated meetings", best(3, String(score[3])), score[3] > lb[3]],
-    ["Same bowler ahead", best(2, `at most ${score[2]} block${score[2] > 1 ? "s" : ""}`), score[2] > lb[2]],
+    ["Straight behind the same bowler", best(2, `at most ${score[2]} block${score[2] > 1 ? "s" : ""}`), score[2] > lb[2]],
+    ["Taking over a pair", e.succ[0] === 0 ? "even for every couple" : e.succ[0] === 1 ? `within 1 for every couple${e.succ[2] ? " (best possible)" : ""}` : `worst couple ${e.succ[0]} apart`, false],
     ["Different bowlers met", metLo === metHi ? `${metLo} each` : `${metLo}–${metHi} each`, false],
     ["Positions", plo === phi ? `${plo}× each` : `${plo}–${phi}× each`, false],
     ["Walking", `worst bowler ${e.walk[0]} pair${e.walk[0] === 1 ? "" : "s"}, longest move ${e.walk[1]}`, false],
-    ["Proven", e.optimal ? "best possible on every measure" : `best possible on the first ${e.proven} of 10 measures`, false],
+    ["Proven", (e.optimal ? "best possible on all 10 meeting, following and balance measures" : `best possible on the first ${e.proven} of 10 meeting, following and balance measures`)
+      + (e.succ && e.succ[0] <= 1 ? "; takeovers best possible" : ""), false],
   ];
   $("#summary").innerHTML = tiles.map(([a, b, w]) => `<div class="tile"><div class="k">${a}</div><div class="v${w ? " warn" : ""}">${b}</div></div>`).join("");
   const notes = [];
   if (e.rule) notes.push(`This draw is a movement rule, so it can be run from memory: ${esc(e.rule)}. Pairs wrap round (left from pair 1 is pair ${M}).`);
   if (!e.optimal) notes.push(`▲ marks a figure above the best proven possible; it may still be the true best (see the write-up's open cases).`);
+  if (e.succ[0] > 1) notes.push(`Taking over a pair: the worst couple is ${e.succ[0]} apart (one takes over from the other ${e.succ[0]} more times than the other way round). The measures above come first, and keeping them limits how even this can be. Click a bowler, then open the Bowlers tab to see their takeovers with everyone.`);
   if (e.walk_optimal) notes.push("Walking is as short as the bounds allow.");
   $("#notes").innerHTML = notes.map(t => `<li>${t}</li>`).join("");
   $("#poslegend").textContent = "Bowling order on each pair: " + Array.from({ length: K }, (_, t) => `${posLabel(t)} = ${ORD[t]}, starts on the ${side(t) === "L" ? "left" : "right"} lane`).join(" · ");
@@ -347,7 +355,8 @@ function render() {
   $("#weeks").innerHTML = `<thead><tr><th></th>${head}</tr></thead><tbody>${rows}</tbody>`;
 
   const bhead = `<th>No.</th><th>Bowler</th>` + Array.from({ length: M }, (_, g) => `<th>${pairLanes(g)}</th>`).join("")
-    + Array.from({ length: K }, (_, t) => `<th>${posLabel(t)}</th>`).join("") + `<th>Met</th><th>Most with one</th><th>Walk</th>`;
+    + Array.from({ length: K }, (_, t) => `<th>${posLabel(t)}</th>`).join("") + `<th>Met</th><th>Most with one</th><th>Walk</th><th title="Largest gap with any one bowler between taking over from them and being taken over by them">Takeover gap</th>`
+    + (picked ? `<th>Takes over ${esc(label(picked))}</th><th>${esc(label(picked))} takes over</th>` : "");
   const pl = Math.floor(B / K), ph = Math.ceil(B / K);
   let body = "";
   for (let p = 1; p <= N; p++) {
@@ -355,7 +364,9 @@ function render() {
     body += `<tr data-p="${p}"${picked === p ? ' class="on"' : ""}><td class="num">${p}</td><td><span class="who" data-p="${p}">${esc(label(p))}</span></td>`
       + s.lanes[p].map(c => `<td class="num${c < lo || c > hi ? " off" : ""}">${c}</td>`).join("")
       + s.pos[p].map(c => `<td class="num${c < pl || c > ph ? " off" : ""}">${c}</td>`).join("")
-      + `<td class="num">${ms.length}</td><td class="num">${mx}</td><td class="num">${s.walk[p]}</td></tr>`;
+      + `<td class="num">${ms.length}</td><td class="num">${mx}</td><td class="num">${s.walk[p]}</td>`
+      + `<td class="num">${Math.max(0, ...Array.from({ length: N }, (_, j) => j + 1).filter(o => o !== p).map(o => Math.abs((s.over[p][o] || 0) - (s.over[o][p] || 0))))}</td>`
+      + (picked ? (p === picked ? `<td></td><td></td>` : `<td class="num">${s.over[p][picked] || 0}</td><td class="num">${s.over[picked][p] || 0}</td>`) : "") + `</tr>`;
   }
   $("#bowlers").innerHTML = `<thead><tr>${bhead}</tr></thead><tbody>${body}</tbody>`;
 }

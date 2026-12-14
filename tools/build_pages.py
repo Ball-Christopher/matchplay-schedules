@@ -465,7 +465,8 @@ def qualifying_entries():
              "proven": q["proven_fields"], "optimal": q["optimal"],
              "walk": [q["walk"][f] for f in ("worst_walk", "longest_move", "total_walk")],
              "walk_lb": [q["walk_lower_bound"][f] for f in ("worst_walk", "longest_move", "total_walk")],
-             "walk_optimal": q.get("walk_optimal", False), "draw": q["draw"]}
+             "walk_optimal": q.get("walk_optimal", False), "draw": q["draw"],
+             "succ": [q["succession"][f] for f in ("succ_max", "succ_sum", "succ_odd")]}
         if q["type"] == "rule":
             e["rule"] = q["rule"]["words"]
         out.append(e)

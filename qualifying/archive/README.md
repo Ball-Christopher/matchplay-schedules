@@ -1,3 +1,43 @@
+# Archived qualifying library, 14 December 2026
+
+`schemes-2026-12-14.json` is the library as it stood before takeovers were
+scored (the low-walking library of 13 December, described in the next section).
+The current `../schemes.json` replaced it on 15 December.
+
+## What changed
+
+Bowler *a* takes over from *b* once for every earlier block in which *b*
+bowled on the pair *a* is on now. The old library ignored this, so in some
+draws one of a couple kept arriving on pairs the other had just left: on 32
+bowlers (8 pairs of 4, 6 blocks), bowler 1 took over from bowler 11 four times
+and 11 from 1 once. The new library scores the gap between the two counts after
+the ten fields and before walking (see "Taking over a pair" in the main README).
+
+289 of the 352 draws with two or more blocks were re-laid: new groups, lane
+pairs, block order or bowling order, with every one of the ten fields the same
+or better, and nobody staying on a pair or coming straight back to it more
+often. In three draws a field improved (M4_K4_B9 and M7_K5_B11: side and position
+balance; M7_K5_B12: repeated follows and side and position balance). The seven
+nested draws were left alone. One former rule (M3_K5_B5) is now a table; the
+rule is still listed beside it.
+
+| over the 352 draws | 13 Dec (archived) | 15 Dec |
+|---|---|---|
+| every couple within 1 (best possible) | 44 | 82 |
+| worst couple 5 or more apart | 160 | 71 |
+| largest gap anywhere | 11 | 9 |
+| gaps added over all draws | 123032 | 101358 |
+| worst bowler's walk, summed | 4813 | 5668 |
+| longest moves, summed | 1545 | 1751 |
+| total walking (pairs) | 106718 | 119838 |
+| someone crosses the whole centre | 222 | 284 |
+| proven best on walking | 26 | 14 |
+
+Examples: 25 bowlers on 5 pairs for 12 blocks, worst gap 11 to 4; 40 bowlers on
+10 pairs for 6 blocks, 4 to 3 (worst walk 16 to 21 pairs). On 32 bowlers for 6
+blocks the groups allow only four lane layouts; every layout and block order
+was checked and a worst gap of 3 is the best they give (total gap 448 to 416).
+
 # Archived qualifying library, 13 December 2026
 
 `schemes-2026-12-13.json` is the library as it stood before walking was scored.

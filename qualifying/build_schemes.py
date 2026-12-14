@@ -14,8 +14,8 @@ from __future__ import annotations
 import json
 import os
 
-from model import (MIXING_FIELDS, SCORE_FIELDS, WALK_FIELDS, describe_rule, evaluate, rule_draw,
-                   rule_exclusion, walk_key)
+from model import (MIXING_FIELDS, SCORE_FIELDS, SUCC_FIELDS, WALK_FIELDS, describe_rule, evaluate, rule_draw,
+                   rule_exclusion, walk_key, succ_key)
 from optimum import SGP, bounds, rule_best
 from baselines import schemes as baseline_rules
 
@@ -61,6 +61,12 @@ ASTRA_LB = {k: v for k, v in json.load(open(os.path.join(HERE, "results", "astra
             if not k.startswith("_")}
 
 
+# Draws whose README text states nesting properties (two five-block sessions,
+# extensions that keep the shorter draw): they keep the 13 Dec order of
+# preference, walking straight after the ten fields, so they are not replaced.
+NESTED = {"M8_K4_B10", "M8_K4_B11", "M8_K4_B12", "M10_K4_B10", "M10_K4_B11", "M10_K5_B7", "M10_K5_B8"}
+
+
 def main():
     out, summary = [], []
     for K in (2, 3, 4, 5):
@@ -104,7 +110,22 @@ def main():
                     wd0 = [[[x - 1 for x in pr] for pr in blk] for blk in relabel(json.load(open(pw))["draw"])]
                     ws = evaluate(wd0)
                     cand.append(("draw", tuple(ws["score"]), wd0, ws))
-                cand.sort(key=lambda c: (c[1], walk_key(c[3]["walk"])))   # stable: rule first on ties
+                # draws re-laid for takeover balance (14 Dec 2026, contrib/succession-2026-12-14), 1-based
+                ps = os.path.join(HERE, "results", "succession", f"M{M}_K{K}_B{B}.json")
+                if os.path.exists(ps):
+                    sd0 = [[[x - 1 for x in pr] for pr in blk] for blk in relabel(json.load(open(ps))["draw"])]
+                    ss_ = evaluate(sd0)
+                    cand.append(("draw", tuple(ss_["score"]), sd0, ss_))
+                sid = f"M{M}_K{K}_B{B}"
+                if sid in NESTED:
+                    cand.sort(key=lambda c: (c[1], walk_key(c[3]["walk"])))   # stable: rule first on ties
+                else:
+                    # takeovers rank above walking, but no draw may stay on a pair or come
+                    # straight back more often than the draw walking alone would pick
+                    ref = min(cand, key=lambda c: (c[1], walk_key(c[3]["walk"])))[3]["walk"]
+                    cand = [c for c in cand if c[3]["walk"]["stays"] <= ref["stays"]
+                            and c[3]["walk"]["quick_returns"] <= ref["quick_returns"]]
+                    cand.sort(key=lambda c: (c[1], succ_key(c[3]["succession"]), walk_key(c[3]["walk"])))
                 kind, score, draw, r = cand[0]
                 proven = 0
                 for v, l in zip(score, lbl):
@@ -143,6 +164,7 @@ def main():
                          unconstrained_mixing=list(free_mix),
                          balance_costs_mixing=free_mix < tuple(score[1:NMIX]),
                          walk={f: r["walk"][f] for f in (*WALK_FIELDS, "stays", "quick_returns")},
+                         succession=r["succession"],
                          draw=[[[x + 1 for x in pr] for pr in blk] for blk in draw])
                 wlb = walk_lb(M, K, B, r["repeats"], r["walk"]["stays"])
                 s["walk_lower_bound"] = {f: wlb[f] for f in WALK_FIELDS}
@@ -168,6 +190,14 @@ def main():
                     "Bowlers are numbered by their block-1 seat: (pair-1)*K + position.",
         score_fields=list(SCORE_FIELDS),
         walk_fields=list(WALK_FIELDS),
+        succession_fields=list(SUCC_FIELDS),
+        succession_convention="a takes over from b once for every earlier block in which b "
+                              "bowled on a pair that a bowls on later (any number of blocks "
+                              "earlier). succ_max is the largest |a over b - b over a| over "
+                              "couples and succ_sum their total; succ_odd couples have an odd "
+                              "total and cannot split evenly in this layout. Draws with equal "
+                              "scores compare on (succ_max, succ_sum) before walking, except "
+                              "the nested draws listed in build_schemes.NESTED.",
         walk_convention="lane pairs stand in a line: a move from pair p to pair q walks |p - q| "
                         "pairs, never wrapping round. Draws with equal scores compare on "
                         "worst_walk + longest_move, then worst_walk, then total_walk "

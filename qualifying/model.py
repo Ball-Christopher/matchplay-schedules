@@ -36,6 +36,12 @@ MIXING_FIELDS = SCORE_FIELDS[1:8]
 # stand in a line, so a move from pair p to pair q is |p - q| pairs (no wrap-around).
 WALK_FIELDS = ("worst_walk", "longest_move", "total_walk")
 
+# Taking over a pair (14 Dec 2026), scored after the ten fields and before walking.
+# a "takes over from" b once for every earlier block in which b bowled on a pair
+# that a bowls on later (any number of blocks earlier; bowling on it together
+# is a meeting, not a takeover).  Each couple should split these evenly.
+SUCC_FIELDS = ("succ_max", "succ_sum")
+
 
 def lane_cycle(K):
     return list(range(1, K + 1, 2)) + list(range(2, K + 1, 2))
@@ -99,6 +105,7 @@ def evaluate(draw):
     r["score"] = tuple(-r["min_meet"] if f == "neg_min_meet" else r[f]
                        for f in SCORE_FIELDS)
     r["walk"] = walk(draw)
+    r["succession"] = succession(draw)
     return r
 
 
@@ -118,6 +125,35 @@ def walk(draw):
                 total_walk=sum(sum(s) for s in steps.values()),
                 stays=sum(s.count(0) for s in steps.values()),
                 quick_returns=sum(pair[b][x] == pair[b - 2][x] for b in range(2, len(draw)) for x in pair[0]))
+
+
+def succession(draw):
+    """Takeover balance.  T[a][b] = (earlier block, later block, pair) with b on the
+    pair in the earlier block and a in the later one.
+
+    succ_max:  largest |T[a][b] - T[b][a]| over couples
+    succ_sum:  that difference added over all couples
+    succ_odd:  couples whose T[a][b] + T[b][a] is odd: they cannot split evenly,
+               so succ_sum >= succ_odd and succ_max >= 1 if succ_odd > 0
+               (for this layout; T[a][b] + T[b][a] depends on which pairs a and b share)
+    """
+    B, M = len(draw), len(draw[0])
+    n = sum(len(pr) for pr in draw[0])
+    T = [[0] * n for _ in range(n)]
+    for p in range(M):
+        for t in range(B):
+            for u in range(t + 1, B):
+                for b in draw[t][p]:
+                    for a in draw[u][p]:
+                        if a != b:
+                            T[a][b] += 1
+    d = [abs(T[a][b] - T[b][a]) for a in range(n) for b in range(a + 1, n)]
+    odd = sum((T[a][b] + T[b][a]) % 2 for a in range(n) for b in range(a + 1, n))
+    return dict(succ_max=max(d, default=0), succ_sum=sum(d), succ_odd=odd)
+
+
+def succ_key(s):
+    return (s["succ_max"], s["succ_sum"])
 
 
 def walk_key(w):

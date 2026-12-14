@@ -2,7 +2,7 @@
 
 The work still to do, as a checklist. Each item says what's best so far, what would close it, and where to pick it up. The mathematical background is in [OPEN_PROBLEMS.md](OPEN_PROBLEMS.md), and how things were built is in [METHODS.md](METHODS.md).
 
-Status as of 13 December 2026. Contributions are welcome: open a GitHub issue or pull request, with the weeks in the repository's JSON format so they can be checked (`python3 verify.py`, `python3 hybrid/verify.py`, `python3 qualifying/verify.py`).
+Status as of 15 December 2026. Contributions are welcome: open a GitHub issue or pull request, with the weeks in the repository's JSON format so they can be checked (`python3 verify.py`, `python3 hybrid/verify.py`, `python3 qualifying/verify.py`).
 
 ## Matchplay library (3-way and 4-way, 11–40 bowlers)
 
@@ -89,12 +89,17 @@ Full results and proofs: [hybrid/README.md](hybrid/README.md).
 
 ## Qualifying movements
 
-| Issue | Best so far | Start from |
-|---|---|---|
-| 12 bowlers on three lane pairs, ten blocks | Maximum three meetings and two ordered follows. One ordered follow remains open. The published grouping and 55 one-block deletions from the archived schedules all force a repeated follow. | [Exact check and search result](qualifying/qualifying-draws-2026-12-01.md#remaining-12-bowler-case) |
-| 40 bowlers on ten lane pairs, eleven blocks | Ten repeated meetings, optimal for the published ten-block opening. Zero remains open. At least three opening blocks would have to change. | [Playing order and fixed-group checks](qualifying/README.md#eleven-block-draw-for-40-bowlers) |
-| Walking between lane pairs | Re-laid on 13 December 2026: worst bowler's walk −29%, total −13% over 352 draws. 8 × 4 and 10 × 4 at 6–9 blocks are still well above their bounds, and 10 × 4 at 8 blocks still crosses the whole centre | Longer search; tighter bounds than one block change at a time | [contrib/qualifying-walk-2026-12-13](contrib/qualifying-walk-2026-12-13/README.md) |
-| Other entries marked `?` | Listed under "Open" in [qualifying/README.md](qualifying/README.md), mostly B = 7–12 with 1 meeting not ruled out | `qualifying/exact.py`, `qualifying/anneal.c` |
+| Issue | Best so far | Closed by | Start from |
+|---|---|---|---|
+| 12 bowlers on three lane pairs, ten blocks | Maximum three meetings and two ordered follows. One ordered follow remains open. The published grouping and 55 one-block deletions from the archived schedules all force a repeated follow. | A draw with one ordered follow, or a proof that none exists | [Exact check and search result](qualifying/qualifying-draws-2026-12-01.md#remaining-12-bowler-case) |
+| 40 bowlers on ten lane pairs, eleven blocks | Ten repeated meetings, optimal for the published ten-block opening. Zero remains open. At least three opening blocks would have to change. | A draw with no repeated meeting, or a proof that none exists | [Playing order and fixed-group checks](qualifying/README.md#eleven-block-draw-for-40-bowlers) |
+| Taking over a pair (new measure, 15 December 2026) | Every couple within one takeover of each other, the best possible, in 82 of 352 draws. The worst couples are 9 apart in 4 pairs of 5 × 12 blocks (unchanged: no better draw found without more stays or quick returns) and 7 apart in 7 × 4 at 11–12, 6 × 5 at 11, 8 × 5 and 9 × 5 at 12. 8 × 4 at 6 blocks is 3, proven best for its groups but not for new ones | A bound better than "odd couples can't be level"; a search that changes groups without breaking the meeting design | [contrib/succession-2026-12-14](contrib/succession-2026-12-14/README.md) |
+| Walking between lane pairs | Re-laid on 13 December 2026 (worst bowler's walk −29%, total −13% over 352 draws), then partly given back on 15 December, when takeovers were ranked above walking: total walking +12%, the whole centre crossed in 284 draws (222). 8 × 4 and 10 × 4 at 6–9 blocks are well above their bounds, and 10 × 4 crosses the whole centre at all four lengths | Less walking with takeovers kept; tighter bounds than one block change at a time | [contrib/qualifying-walk-2026-12-13](contrib/qualifying-walk-2026-12-13/README.md), [contrib/succession-2026-12-14](contrib/succession-2026-12-14/README.md) |
+| Other entries marked `?` | Listed under "Open" in [qualifying/README.md](qualifying/README.md), mostly B = 7–12 with 1 meeting not ruled out | A draw at the bound, or a proof that it can't be reached | `qualifying/exact.py`, `qualifying/anneal.c` |
+
+## Settled on 15 December 2026
+
+- **Qualifying: taking over a pair is now scored.** Bowler *a* takes over from *b* once for every earlier block in which *b* bowled on *a*'s pair. The gap between the two counts is scored after the ten fields and before walking. 289 of 352 draws were re-laid: worst couple 5 or more apart in 71 draws (160 before), and three draws (`M4_K4_B9`, `M7_K5_B11`, `M7_K5_B12`) also improved on the ten fields. The seven nested draws are unchanged. [What changed](qualifying/archive/README.md), [measure](qualifying/README.md#taking-over-a-pair)
 
 ## Settled on 13 December 2026
 
