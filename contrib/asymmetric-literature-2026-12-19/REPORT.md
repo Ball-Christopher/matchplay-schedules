@@ -49,3 +49,11 @@ Nothing new. Its weekly identity (u = 2·#one-opponent + #two-opponent is odd, a
 
 - It calls the target "SQS(25) minus 7 blocks". An SQS is a Steiner quadruple system, a different object, and none exists on 25 points. Read as S(2,4,25), the reduction is false: the 43 foursomes cannot all be Steiner blocks (previous addendum).
 - It requires eight weeks of five full foursomes and one of three, with leave degrees 6,6,6,3,…. That assumes the diamond and the star or paw share a week, and that the three high bowlers are distinct. All eight known 294 draws put them in different weeks: in [the star draw](../asymmetric-2026-12-15/294.md), the star is in week 4 and the diamond in week 8.
+
+## Addendum, 20 December: the first model's follow-up
+
+- It concedes the gap in its Steiner proof and gives a repaired case analysis. That agrees with `steiner_subset.py` but adds nothing to it.
+- **Correction, accepted:** at least 16 clean bowlers holds only in the star case. With a paw, the six unscored meetings touch up to 11 bowlers, so only 14 are guaranteed.
+- **New and correct:** the bowlers touched by the unscored meetings can only coincide across a one-opponent role and a two-opponent role. Every clean bowler takes their one-opponent night in a pair group. So with a star and no coincidences, the 16 clean bowlers fill 16 of the 18 pair seats, and the diamond's two low corners fill the other two. (Its "7, 8 or 9 pairs inside the clean set" should be 7 or 8 in that case.)
+- **Error:** it says the affine-plane construction reaches 298. That figure is a ceiling (at most 298), not a draw.
+- A testable template: the last week scores all six unscored couples at once (four foursomes on the clean set, the diamond's corners as the pair, the star leaves as the trio, the four path ends as a foursome). Not tried.
