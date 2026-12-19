@@ -87,3 +87,10 @@ Mostly a correct summary of what is here, with the corrections applied. New clai
 ## Addendum, 20 December: Steiner-system packings (first model)
 
 Its exhaustive results inside the F₂₅ Steiner system, and its second Z₇-invariant Steiner system, are consistent with what is here. For 300 they add nothing new, because 43 Steiner blocks are already ruled out. Not independently checked. Its explicit type II packing was checked ([../k4-packing-2026-12-20](../k4-packing-2026-12-20/README.md)). The three strengthened packing targets (types I, IIa, IIb) with no Steiner assumption were each run for 15 minutes with CP-SAT: all undecided.
+
+## Addendum, 20 December: Steiner colourings (first model)
+
+- Its construction is correct as stated. In a 10-colouring of an S(2,4,25) every class has 5 blocks. Deleting one class P_j, plus two blocks of another class that cover P_j's five missing points, leaves 43 blocks in weeks 5×8, 3. The three bowlers left on 6 all sit out the short week, and two of them never share a block. So the other model's "type I tight" packing target is probably satisfiable by Steiner blocks. It can't serve as an impossibility proof unless it is strengthened, for example with the diamond's low corners and the star/paw partners, as in `../k4-packing-2026-12-20/pack43_strong.py`.
+- The claim that one of the 18 systems has chromatic index 10 (Meszka; survey #DS18) was not checked. The pasted links were search redirects.
+- Its rigidity results inside the F₂₅ system and its local searches (best 278–280) add nothing for 300.
+- Overall, packing-only conditions look too weak for a short proof. Constructions from Steiner systems nearly satisfy them, yet can't complete to a draw.
