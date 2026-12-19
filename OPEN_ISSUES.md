@@ -100,7 +100,7 @@ Full results and proofs: [hybrid/README.md](hybrid/README.md).
 
 ## Progress on 15–18 December 2026
 
-- **Asymmetric 25 in nine weeks: 294 of 300 pairs** (was 291), by Astra. Put twelve bowlers in three rows of four and develop two four-week cycles, so the twelve meet everyone once. The other 13 fill the gaps and cover 72 of their 78 pairs. [Draw and construction by hand](contrib/asymmetric-2026-12-15/294.md). Many partial bounds: 294 is the best for this construction under its scoring assumptions. Reaching 300 from any known 294 means changing at least five physical weeks. The rotating constructions tried cap at 295–298. Still open between 294 and 300. [Search log](contrib/asymmetric-2026-12-15/README.md); all 16 saved draws recounted with separate code in [the check](contrib/asymmetric-check-2026-12-19/README.md).
+- **Asymmetric 25 in nine weeks: 294 of 300 pairs** (was 291), by Astra. Put twelve bowlers in three rows of four and develop two four-week cycles, so the twelve meet everyone once. The other 13 fill the gaps and cover 72 of their 78 pairs. [Draw and construction by hand](contrib/asymmetric-2026-12-15/294.md). Many partial bounds: 294 is the best for this construction under its scoring assumptions. Reaching 300 from any known 294 means changing at least five physical weeks. The rotating constructions tried cap at 295–298. Still open between 294 and 300. [Search log](contrib/asymmetric-2026-12-15/README.md); all 16 saved draws recounted with separate code in [the check](contrib/asymmetric-check-2026-12-19/README.md). A [literature scan](contrib/asymmetric-literature-2026-12-19/REPORT.md) found no earlier work on this problem or on groups where only some matches count.
 
 ## Settled on 15 December 2026
 

@@ -1,0 +1,31 @@
+# Literature scan: asymmetric 25 in nine weeks
+
+19 December 2026. A web search for the problem in [OPEN_ISSUES](../../OPEN_ISSUES.md) (25 bowlers, nine weeks, each week five foursomes, a trio and a pair, every couple scored exactly once, every bowler on 1/1/7), and for close variants. It builds on [hybrid/LITERATURE.md](../../hybrid/LITERATURE.md) and the [24-bowler scan](../packing24-literature-2026-12-13/REPORT.md), which are not repeated here.
+
+How each source was seen: **[read]** relevant part of the full text read; **[abstract]**; **[snippet]** search-engine text only.
+
+## The problem in design-theory terms
+
+Decompose the edges of K₂₅ into nine spanning subgraphs F₁…F₉, where in each Fᵢ every vertex has degree 1, 2 or 3 and the components can be packed into groups of sizes 4,4,4,4,4,3,2 (two components may share a group, for example two separate matches on one lane pair). Each vertex has degree 1 in one factor, 2 in one and 3 in seven. Equivalently it is a resolvable covering of pairs by groups of sizes {2,3,4}, together with a choice of one scored occurrence for each pair, under a degree condition.
+
+## Verdict
+
+**Nothing found on this problem or on any variant with partly scored groups.** No paper was found where only some pairs inside a block count, or where each point must have the same degree profile across classes. Confidence about 85%. The asymmetric relaxation seems to be new.
+
+## Nearest work, and why it does not settle the question
+
+| Area | What is known | Why it does not apply |
+|---|---|---|
+| Uniformly resolvable designs, block sizes {2,3}, {2,4}, {3,4} (Rees 1987; Dinitz–Ling–Danziger 2009; Schuster 2013; Wei–Ge 2017) | Existence spectra, already in hybrid/LITERATURE.md | Every pair in a block counts, and each class has one block size. Not possible at 25 in nine weeks |
+| Class-uniformly resolvable designs (Lamken–Rees–Vanstone 1991; Danziger–Stevens, EJC 11 (2004) R23 [read]) | Same block-size mix in every class; necessary conditions and extremal bounds | Bounds are derived for **two** block sizes only. Our weeks use three, and all pairs in a block count. Nothing on 25 |
+| CURDs with one large block and the rest pairs (Cordova, Diesl, Roth, Trenk, arXiv:2606.27519, June 2026 [abstract]) | Necessary conditions; constructions for 26 and 82 points | Block profile m¹2ⁿ, not 4⁵3¹2¹; whole blocks count |
+| Resolvable coverings by quadruples (Lamken–Mills–Rees 1998; related "maximal resolvable packings and minimal resolvable coverings" [snippet]) | RC(v,4) for v ≡ 0 mod 4 except 12 and a few large cases | Needs v ≡ 0 mod 4. The library already uses these for 24 and 36. Nothing for v ≡ 1 mod 4 with smaller blocks allowed |
+| Uniformly resolvable decompositions into small graphs: paths P₂/P₃/P₄ (Lo Faro–Milici–Tripodi, arXiv:1406.4279), C₄ and K₁,₃ (Gionfriddo–Küçükçifçi–Milici–Yazıcı, arXiv:1506.06618), 3-stars and triangles (Küçükçifçi–Milici–Tuza), resolvable K₄−e designs (Ge, Ling, Colbourn and others, via Gionfriddo–Lo Faro arXiv:1503.00446) [abstract] | Spectra where each class is a factor of one graph type | Closest in spirit: factors made of small subgraphs, not whole blocks. But each class uses a single graph, the degree profile is not controlled, and no group-packing condition |
+| Steiner system S(2,4,25) (18 designs; Kramer–Magliveras–Mathon 1989, Spence 1996) | Not resolvable (needs v ≡ 4 mod 12) | Our draws use 43 full foursomes, not 50 blocks. Not a route to an exact draw by itself |
+| Social golfer problem and incomplete round robins (e.g. greedy SGP/Oberwolfach, arXiv:2007.10704; Wessel–Spieksma arXiv:2607.17901) | "At most once" heuristics and fairness of incomplete formats | Not exact coverage. No partial scoring inside a group |
+
+## What this means
+
+- The 294 lower bound and the exclusions in [asymmetric-2026-12-15](../asymmetric-2026-12-15/README.md) appear to be new. A write-up would have no direct precedent to compare against. Cite the URD, CURD and resolvable-covering work above as the closest context.
+- The nearest established framework is "resolvable decompositions of K_v into small graphs". A paper could present the problem as a mixed-graph, degree-balanced version of it.
+- Not checked: the Handbook of Combinatorial Designs chapters on resolvable coverings and Howell designs, MathSciNet (no access), and any non-English sources.
