@@ -94,3 +94,7 @@ Its exhaustive results inside the F₂₅ Steiner system, and its second Z₇-in
 - The claim that one of the 18 systems has chromatic index 10 (Meszka; survey #DS18) was not checked. The pasted links were search redirects.
 - Its rigidity results inside the F₂₅ system and its local searches (best 278–280) add nothing for 300.
 - Overall, packing-only conditions look too weak for a short proof. Constructions from Steiner systems nearly satisfy them, yet can't complete to a draw.
+
+## Addendum, 20 December: the other eight Steiner systems (first model)
+
+Its result is that the 8 Steiner systems with automorphism group order ≥ 6 all fail its tightened packing test. That adds nothing for 300, since 43 Steiner blocks are already ruled out. Its one-line proof that no Z₉-invariant S(2,4,25) exists is correct. The order-3 element's fixed points form a closed set of size ≡ 1 mod 3: 1, 4 or 13, and 13 is too big for a subdesign of 25. That fixed set is the union of the orbits of size 1 and 3, so the size-9 orbits cover 24 or 21 points, neither a multiple of 9. The table itself was not checked. Further work on Steiner systems isn't useful for this problem.
