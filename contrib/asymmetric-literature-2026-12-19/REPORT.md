@@ -65,3 +65,12 @@ Nothing new. It re-derives the known inventory (five foursomes, a trio and a pai
 - the total number of one-opponent seats in foursomes is odd.
 
 Its list of weekly scored-couple totals has a slip. When the diamond is in a full-trio week and the paw or star is in a path week, the totals are {34⁵, 33³, 31} (paw) and {34⁶, 33², 30} (star), not {34⁵, 33², 32²} and {34⁶, 33, 32, 31}.
+
+## Addendum, 20 December: the first model, third reply (truncated)
+
+The parts checked are correct, and the framing is useful. Let R be the 42 couples scored outside the 43 full foursomes. Every piece (pair, trio, diamond, star or paw) lies inside one connected component of R. Counting each bowler's one-opponent and two-opponent incidences inside a component gives two linear equations per component.
+- A normal 4-bowler component is a K₄ and uses one path trio. A normal 6-bowler component is the triangular prism, not K₃,₃.
+- So the star case has at most two K₄ components and the paw case at most three.
+- The "K₄-merge" inequality is valid: within any set A, the pairs of A sharing a full foursome over the weeks number at most the couples of A outside R.
+
+Not checked: its proof that a 7-bowler component holding both the diamond and the star is impossible, its component-count limits, and the unique paw layout (7, 6, 4, 4, 4). This points to a proof route alongside Fable's: list the possible leave graphs R (42 edges, degrees 3²²6³ or 3²³6¹9¹) up to isomorphism, then test the 43-foursome packing for each with the K₄-merge inequalities.
