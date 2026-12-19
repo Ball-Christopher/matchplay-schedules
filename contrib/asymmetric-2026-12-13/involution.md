@@ -2,7 +2,7 @@
 
 **If an exact 1/1/7 draw exists, the only permutation of bowlers taking its scored weeks to scored weeks is the identity.** This holds even if lane numbers and positions may change. The [earlier bounds](README.md#symmetry-restrictions) exclude odd prime orders and reduce order two to three fixed weeks with either five or three fixed players. Any nontrivial finite symmetry group would have an element of prime order.
 
-**Stronger result.** Even if only the collection of scored groups is preserved, a nonidentity symmetry can fix at most two weeks individually. It suffices to check involutions, since the group has order a power of two and taking a power preserves any weeks already fixed. In fact [every nonidentity symmetry of the collection has order two](#excluding-order-four). The [subsequent search with arbitrary weeks](unordered.md) excludes five and seven fixed players. Any such involution is unique and must fix exactly three players.
+**Stronger result.** Even if only the collection of scored groups is preserved, a nonidentity symmetry can fix at most two weeks individually. It suffices to check involutions, since the group has order a power of two and taking a power preserves any weeks already fixed. In fact [every nonidentity symmetry of the collection has order two](#excluding-order-four). The [subsequent search with arbitrary weeks](unordered.md) goes further and excludes all nonidentity symmetries of the scored groups, even if no week is preserved.
 
 For the draw result alone, use the short argument for five fixed players and the first two rows of the [three-player search](#counts-and-reproduction). The additional group counts and search rows establish the stronger result.
 

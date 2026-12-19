@@ -1,8 +1,16 @@
 # Symmetric scored groups with arbitrary weeks at 25
 
-**Any nonidentity symmetry of the scored groups of an exact nine-week draw must fix exactly three players and exchange eleven pairs.** The search now rules out both five and seven fixed players, even when weeks can be arranged completely freely. Together with the [order restrictions](involution.md#excluding-order-four), this also gives a [short proof of uniqueness](#at-most-one-involution). At three fixed players the [four invariant mover-only foursomes case](#remaining-search) is excluded.
+**An exact nine-week 1/1/7 draw at 25 must have trivial symmetry even on its collection of scored groups.** No permutation of the bowlers except the identity can preserve the 63 groups with their scores, even if it can break up every week. Whether a fully asymmetric draw exists remains open.
 
-The existence question remains open for three fixed players and for draws without symmetry. The [earlier exclusion](involution.md) shows that at most two weeks can be fixed individually. We also show below that the involution can exchange at most two pairs of weeks.
+The [odd-prime argument](README.md#symmetry-restrictions) and Cauchy's theorem reduce the proof to excluding involutions. Any involution fixes an odd number of players, at least three since a fixed player's sole opponent on their degree-one night must be fixed too. The [inventory bounds](involution.md#five-or-more-fixed-players) exclude nine or more fixed players without assumptions on the weeks. The searches below cover all three remaining fixed counts.
+
+| Fixed players | Inputs searched | Complete projections | Every orbit fits some week | Pass both tests |
+|---:|---:|---:|---:|---:|
+| [7](#completion-counts) | 166,978 | 14,762,376 | 0 | 0 |
+| [5](#completion-counts) | 8,558 | 64,892,363 | 0 | 0 |
+| [3](#three-fixed-players) | 800 | 115,374,524 | 6 | 0 |
+
+These 195,029,263 projections include equivalent lists. In all but six, some group orbit cannot be used in any week. In the [six exceptions](#six-lists-that-pass-the-first-test), two different groups would need the same invariant group in two different weeks. The contradiction holds before choosing which member of each exchanged pair of players takes each seat. See [reproduction](#reproduction) for the code and checks.
 
 ## Two collections scoring all 300 pairs
 
@@ -73,7 +81,7 @@ For `U = 0, L = 8` at five fixed players, [batch_groups.py](batch_groups.py) rel
 
 ### Completion counts
 
-**Every completed projection has a group orbit that cannot appear in even one projected week.** Thus these cases fail before the orientation and nine-week compatibility tests. Counts include equivalent lists and apply to this search order.
+**At five and seven fixed players, every completed projection has a group orbit that cannot appear in even one projected week.** Thus these cases fail before the orientation and nine-week compatibility tests. Counts include equivalent lists and apply to this search order.
 
 | Fixed | U and L | Label | Inputs | After mover fours | After all high groups | Complete lists | Survive |
 |---:|---:|---|---:|---:|---:|---:|---:|
@@ -104,7 +112,7 @@ The four batches have quotas `4443333332`, `5333333333`, `5443333322` and `64333
 
 The seven-fixed search excludes **14,762,376** complete projections. The five-fixed search excludes **64,892,363**, including 20,967,658 in the four batches. This settles both fixed counts without any assumption about where the groups are played.
 
-### Remaining search
+## Three fixed players
 
 With three fixed players the 75,800 raw inputs reduce to 800. Each fixed player has a single invariant high group. Indeed, each invariant high group supplies at least one fixed opponent, the degree-one group already supplies one, and there are only two other fixed players. The number of invariant high groups per fixed player must be odd. Thus each fixed player has three invariant appearances and six exchanged appearances, so `N = 18`.
 
@@ -129,16 +137,95 @@ For odd `U` the fixed players all use their degree-two appearances in trios, so 
 | 4 | 10 | 0 | 13 | 13 |
 | 5 | 10 | 303 | 0 | 303 |
 
-**The `U = 4` branch is closed.** The 13 reduced inputs cover all 60 raw cases. Using `--twins`, all 44,981,764 complete projections failed the same week test as above.
+As a check on coverage, [check_three.py](check_three.py) starts directly with the AB, BC and AC groups and the formulas above. It chooses the diamond and invariant paths, assigns axes by their internal matches and fills every omitted match. It bypasses the inventory generator, fixed-seat check and fixed-player assignment search. Using the same explicit relabelling key, it reproduces all 75,800 inputs with their multiplicities and exactly the 800 representatives.
 
-| Label | Inputs | After mover fours | After all high groups | Complete lists | Survive |
-|---|---:|---:|---:|---:|---:|
-| Star | 7 | 238,605,178 | 370,447,652 | 24,618,032 | 0 |
-| Paw | 6 | 197,154,777 | 335,025,748 | 20,363,732 | 0 |
+### Even values of U
 
-This leaves 787 inputs in the five unresolved branches. If the diamond omits a fixed-fixed score, only `U = 0` and `U = 2` remain. At least five of the nine two-player groups are then invariant. If `L = 10`, only `U = 5` remains, so every path is invariant.
+**All even values of U are excluded.** Across the 33 reduced inputs, every complete projection contains at least one group orbit that cannot occur in any projected week. The counts include equivalent projections as above.
+
+| U | Search | Raw | Inputs | After mover fours | After all high groups | Complete lists | Survive |
+|---:|---|---:|---:|---:|---:|---:|---:|
+| 0 | Batch | 12 | 7 | 2,279,712,390 | 2,865,084,168 | 4,329,232 | 0 |
+| 2 | Separate | 12 | 7 | 1,074,161,172 | 876,828,294 | 5,919,096 | 0 |
+| 2 | Batch | 24 | 6 | 1,587,592,585 | 1,756,170,312 | 9,011,868 | 0 |
+| 4 | Separate | 60 | 13 | 435,759,955 | 705,473,400 | 44,981,764 | 0 |
+
+The separate searches use `--twins`. At `U = 4` the seven star inputs account for 24,618,032 complete lists and the six paw inputs for 20,363,732. At `U = 2` the separate searches have two isolated invariant foursomes on movers. The batch has only one.
+
+For each batch, [batch_groups.py](batch_groups.py) reorders the axes by decreasing quota and the fixed players by opponent mask. At `U = 2` it tries the permutations of the three leading axes to align those masks. The batches have quota vectors `65544444444` and `55544444333`, respectively. The `--batch-twins` option combines [the two reductions](#sharing-work-between-equivalent-choices). It only orders interchangeable axes when that transposition preserves **every input** in the batch. The same rule applies to permutations of isolated foursomes as units. They must be isolated in every input, with the same partners by equality of the saturated edges. The mover-only counts are shared, while the high and complete counts include each separate input.
+
+This excludes **64,241,960 complete projections**. The diamond is invariant and its two degree-two players form a distinguished pair. The involution must either fix both players or exchange them. Fixing both would force even `U`, so **it must exchange them**. The diamond may be the BC group or consist entirely of movers. In either case all three fixed players must receive their degree-two scores in three different invariant trios.
+
+### Two axes with quota six
+
+Recall that the quota of an axis is the number of exchanged pairs of full foursomes on movers in which it occurs. Each of its players appears in exactly one group of each such pair. The quota is `4 + S − H`, where `S` counts fixed opponents already scored and `H` counts high appearances in invariant groups. The three-fixed input generator gives no quota above six and at most two axes at six. The checks in [batch_groups.py](batch_groups.py) verify these bounds before splitting the reduced inputs. The quota multiset is preserved by the relabellings used in reduction.
+
+For odd `U`, exhaust all 95 inputs with two axes at six using `--twins`. Again a group orbit fails the week test in every completed list. The path column counts exchanged **pairs** of path trios, so zero means all paths are invariant.
+
+| U | Path pairs | Raw | Inputs | After mover fours | After all high groups | Complete lists | Survive |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1 | 0 | 292 | 15 | 824,635,155 | 39,007,346 | 485,816 | 0 |
+| 1 | 1 | 60 | 5 | 1,333,314,140 | 22,991,420 | 385,824 | 0 |
+| 3 | 0 | 2,100 | 45 | 581,614,575 | 94,057,370 | 227,174 | 0 |
+| 3 | 1 | 20 | 5 | 27,117,520 | 3,059,008 | 721,568 | 0 |
+| 5 | 0 | 2,052 | 25 | 13,311,385 | 24,692,050 | 201,130 | 0 |
+
+Thus **at most one axis may have quota six**. With the even cases, these searches exclude 128 of the 800 reduced inputs at three fixed players, covering 66,263,472 complete projections.
+
+### Five invariant foursomes on movers
+
+**All cases with `U = 5` fail.** The preceding table covers the 25 inputs with two axes at six. For the other 278 inputs the following search tests another 2,080,836 complete projections. Every one has a group orbit that fails the week test.
+
+To group inputs for `--batch-twins`, draw a graph on the eleven axes with an edge for each invariant foursome on movers. Each edge saturates both score orbits between its endpoints. Each axis has only one internal match. Only the diamond can omit such a match in one of these foursomes, and it can omit just one. Consequently at most one axis can have degree two and none can have higher degree. Each component is a singleton, an edge or a path of length two.
+
+[batch_groups.py](batch_groups.py) labels each component by its quotas, putting a path centre first and otherwise sorting by decreasing quota. It sorts components by size and then quota sequence. It uses fixed opponents and low masks to break ties, trying each order of the three fixed players. Each distinct sequence of component labels gives one batch. For example, the suffix `5-5-33-33-43-443` records two singletons, three disjoint edges and a two-edge path with centre quota four. The C++ search checks the quotas and saturated edge set on every input before sharing the mover-only search. In particular it still tests each separate set of invariant groups.
+
+| Axes at six | Batches | Raw | Inputs | After mover fours | After all high groups | Complete lists | Survive |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 0 | 13 | 38,304 | 152 | 233,150,045 | 501,597,342 | 1,438,964 | 0 |
+| 1 | 12 | 21,888 | 126 | 16,851,961 | 142,701,877 | 641,872 | 0 |
+
+### One and three invariant foursomes on movers
+
+After the preceding exclusions, 394 inputs remain. The number of invariant two-player groups is one for AC plus `8 − 2U + 2k` for movers, giving three, five or seven. The same component labelling as at five invariant foursomes gives 39 batches. Within each batch the number of exchanged path pairs is constant.
+
+For the 214 inputs with one axis at quota six use `--batch-twins`. For the other 180 use `--expand`. This option takes the singleton components with quota five, excluding the initial pivot. Permuting them preserves all the mover quotas and saturated edges, but can change fixed opponents, low masks and invariant groups. Before reducing the mover search, attach **every permutation** of those data to each input, including the identity. The expanded batch is therefore closed under all these permutations, so the same smallest-label rule applies to this whole class. Ordinary transpositions outside the class must still preserve every input. Isolated invariant foursomes are disjoint from the new class. The input counts are before expansion. The high-group and complete-list counts include every image tested, so equivalent lists can contribute more than once.
+
+For speed, the three-fixed search can finish the last two mover fours together. Their union must equal the axes with a positive quota and their intersection must equal those still needed twice. A larger quota is impossible. They share at most two axes by the triple test. Precompute every unordered pair of fours for each such union and intersection. Reject saturated edges in either four and previously used edges in their intersection. Put the four containing the current pivot first, using increasing order if both contain it. The usual ordering and symmetry tests apply to the first choice. The second is then forced.
+
+| U | Path pairs | Axes at six | Batches | Raw | Inputs | After mover fours | After all high groups | Complete lists | Pass first test | Survive |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1 | 1 | 1 | 3 | 156 | 18 | 832,028,417 | 90,847,664 | 733,162 | 0 | 0 |
+| 3 | 0 | 1 | 13 | 6,720 | 171 | 663,902,194 | 867,856,623 | 1,055,560 | 0 | 0 |
+| 3 | 1 | 1 | 4 | 204 | 25 | 265,539,086 | 126,543,120 | 10,972,152 | 0 | 0 |
+| 1 | 1 | 0 | 2 | 36 | 8 | 1,822,143,569 | 239,062,104 | 852,256 | 0 | 0 |
+| 3 | 1 | 0 | 7 | 260 | 28 | 1,392,569,079 | 785,710,888 | 32,179,760 | 6 | 0 |
+| 3 | 0 | 0 | 10 | 3,600 | 144 | 3,739,924,194 | 1,525,195,336 | 1,237,326 | 0 | 0 |
+
+Together the four three-fixed tables account for all 75,800 raw cases, 800 representatives and **115,374,524 complete projections**. The [per-file counts](unordered_counts.tsv) identify where the six exceptions occur.
+
+### Six lists that pass the first test
+
+In [these six lists](blocked.txt), **every group orbit belongs to some possible projected week**. A second test is needed. Consider an orbit with two groups. If the groups cannot play together, they need two different weeks. No invariant group can be compulsory in both weeks, since it occurs only once in the season.
+
+For each exchanged orbit, [unordered.cpp](unordered.cpp) first tries to form a week containing both copies. This is possible only for a mover-only four because the other types would repeat a fixed player, the pair slot or the trio slot. If the two copies must play separately, remove one invariant group at a time and try to form a week with one copy. Failure proves that the removed group is compulsory.
+
+[check_blocked.py](check_blocked.py) independently lists **all** projected weeks for the six cases. It enumerates a pair, a trio and the first two of five sorted foursomes, then looks up every possible last three foursomes giving the required seat totals. All six certificates are especially simple. The indicated orbit fits just one projected week. That week takes only one copy and requires the indicated invariant group.
+
+| List | Possible weeks | Exchanged orbit | Required invariant group | Only week using the orbit |
+|---:|---:|---:|---:|---|
+| 1 | 7 | 13 | 10 | 36, 10, 13, 17, 23, 29, 31 |
+| 2 | 7 | 13 | 10 | 36, 10, 13, 17, 25, 29, 31 |
+| 3 | 9 | 13 | 2 | 2, 32, 13, 23, 28, 29, 30 |
+| 4 | 9 | 13 | 2 | 2, 32, 13, 23, 28, 29, 31 |
+| 5 | 7 | 13 | 7 | 7, 10, 13, 15, 21, 28, 29 |
+| 6 | 8 | 21 | 2 | 2, 10, 21, 25, 26, 28, 31 |
+
+In each line of `blocked.txt` the two numbers after `blocked` identify the exchanged orbit and compulsory group. Number the following fields from 1. The first 11 are invariant and the other 26 occur twice. In each field the first mask uses bits 0–2 for the fixed players and bits 3 and 4 for the pair and trio slots. The second mask specifies the axes. The tests ignore binary labels, so choosing different players at the ends of the axes cannot remove these contradictions.
 
 ## At most one involution
+
+The next two bounds are independent checks from before the three-fixed search was complete. Neither is needed for the full exclusion.
 
 By the [order restrictions](involution.md#excluding-order-four), two different nonidentity symmetries would generate a Klein four-group. Count pairs consisting of a player and a group element fixing that player. The identity contributes 25 and the three involutions contribute three each, giving 34. Every player orbit contributes exactly four such pairs by orbit-stabiliser. Since four does not divide 34, there is **at most one nonidentity symmetry**.
 
@@ -184,7 +271,7 @@ Thus the AB and BC weeks are invariant. The AC week must also be invariant since
 
 ## Reproduction
 
-Use Python 3.10 or later with assertions enabled and a C++17 compiler. The input reduction for three and five fixed players needs pynauty. These commands run from this directory. The larger completion searches can take several minutes even when split across cores. Outside batch mode, each line is independent and the counters can be added by label. The C++ executable returns failure on a survivor.
+Use Python 3.10 or later with assertions enabled and a C++17 compiler. The input reduction for three and five fixed players needs pynauty. These commands run from this directory. The larger completion searches can take hours of processor time. Set `--jobs` to suit the machine. Outside batch mode, each line is independent and the counters can be added by label. The C++ executable returns failure on a survivor.
 
 ```sh
 set -e
@@ -216,13 +303,16 @@ for file in "$work"/eight-*.in; do
   "$work/search" --batch < "$file"
 done
 uv run --with pynauty==2.8.8.1 python reduce_groups.py < "$work/three" > "$work/three-reduced"
-uv run --with pynauty==2.8.8.1 python reduce_groups.py --minimum 4 --maximum 4 \
-  < "$work/three" > "$work/three-u4"
-"$work/search" --twins < "$work/three-u4"
+uv run --with pynauty==2.8.8.1 python check_three.py "$work/three" "$work/three-reduced"
+python3 batch_groups.py --three "$work/batches" < "$work/three-reduced"
+python3 check_blocked.py
+python3 check_batches.py "$work/search" "$work/batches" --jobs 8
 # Optional independent Klein four-group test
 python3 klein.py < "$work/five"
 ```
 
-For parallel batch runs replace `--batch` by `--batch i k` for every `i` from zero to `k − 1` on the same input file. The second choice of a mover-only four determines the shard by its prefix number modulo `k`. Count the input lines once per file, and add all other counters across shards. The reported batches used 64 shards each.
+[check_batches.py](check_batches.py) compares all three-fixed inputs and completion counts with [unordered_counts.tsv](unordered_counts.tsv) and checks the full multiset of blocked lists. Use `--only 'batch-u5-*.in'` for a smaller run. To reproduce the raw column run `batch_groups.py --three` on `"$work/three"` in another directory and count the lines per file. For manual completion runs use `--twins` on the single and sixes files, `--batch-twins` on batch files and `--expand` on expand files. Sum the star and paw counters for each separate search file.
+
+For parallel batch runs append `i k` after the mode for every `i` from zero to `k − 1` on the same input file. The prefix number modulo `k` determines the shard at the second choice of a mover-only four for `--batch`, the seventh choice for three fixed players with even `U` and the fourth choice for odd `U`. Count the input lines once per file and add all other counters across shards. The reported batches used 64 shards each at five fixed players and for even `U`, 32 each at `U = 5` and 128 each at `U = 1, 3`.
 
 The first nine fields of a starting case are the fixed count, paw flag, `N`, `L`, the numbers of exchanged orbits of pairs, paths and triangles, and the degree-one and degree-two masks already used on movers. Then come one mask per fixed player of axes already met, the number of invariant groups and their triples of size, fixed-player mask and axis mask.

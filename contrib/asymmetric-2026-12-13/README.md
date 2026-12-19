@@ -4,7 +4,7 @@ All four existence questions remain open. The two JSON files here are **incomple
 
 | Bowlers | Weeks sought | Mix | Result |
 |---:|---:|---|---|
-| 25 | 9 | 1/1/7 | [291 of 300](v25_trial.json). Only two scoring patterns survive. An exact draw has [no nonidentity symmetry preserving the weeks](involution.md) and at most [one preserving the scored groups](unordered.md), which must fix exactly three players. |
+| 25 | 9 | 1/1/7 | [291 of 300](v25_trial.json). Only two scoring patterns survive. An exact draw must have [trivial symmetry even on the scored groups](unordered.md), allowing arbitrary weeks. |
 | 26 | 9 | 1/0/8 | [317 of 325](v26_trial.json), up from [313](../asymmetric-2026-12-03/v26_8w_prefix.json). A solution must break every odd-prime symmetry even of the unordered quartet set. |
 | 37 | 13 | 1/1/11 | Fourteen scoring patterns. A solution obtained by deleting three from the published 40 must change at least five intact foursomes. |
 | 38 | 13 | 1/0/12 | The zero-star case excludes all two-row rotations of order 19 even with unrestricted weeks. Stronger deletion bounds in both cases. |
@@ -114,7 +114,11 @@ For (5,5), each fixed player meets twelve movers in the four moved weeks, and ei
 
 An involution would therefore have to fix **three weeks** and **three or five players**. The [involution proof and reproducible search](involution.md) exclude both. With five fixed players, counting forces each mover to have exactly one low appearance or fixed opponent across the fixed weeks, yet any meeting with a fixed player uses at least two of those allowances. With three fixed players, all 26,932 projected group lists in the main search contain a group orbit that cannot appear in any remaining week. The extension allows the other six weeks to be arranged freely. A nonidentity symmetry of the collection of scored groups can fix at most two weeks individually, regardless of how many players it fixes.
 
-This excludes every prime order. By Cauchy's theorem any exact draw has trivial symmetry on the scored weeks. For the scored groups considered without weeks, [order four is also impossible](involution.md#excluding-order-four). The [search with completely arbitrary weeks](unordered.md) rules out five and seven fixed players. The five-fixed search tested 64,892,363 complete projections across all 8,558 reduced inputs. Each has a group orbit that cannot fit into any week. At most one nonidentity symmetry can remain. It must fix [exactly three players](unordered.md#remaining-search), exchange eleven pairs of players, fix at most two weeks and exchange at most two pairs of weeks. The branch with exactly four invariant foursomes entirely on movers is also excluded.
+This excludes every prime order. By Cauchy's theorem any exact draw has trivial symmetry on the scored weeks.
+
+### At 25 the scored groups also admit only the identity
+
+The [search with completely arbitrary weeks](unordered.md) excludes all involutions of the scored groups. With seven and five fixed players, every completed projection has a group orbit that cannot fit into any week. With three fixed players, only six of 115,374,524 complete projections pass that first test. [Each of the six](unordered.md#six-lists-that-pass-the-first-test) would require one invariant group to be used in two weeks. The counts include equivalent lists. Together with the odd-prime exclusion, this proves that **any exact draw is fully asymmetric even after forgetting weeks, lanes and positions**.
 
 The [two symmetric collections](unordered.md#two-collections-scoring-all-300-pairs) both score all 300 pairs and give everyone the required mix. Their groups can form at most four and three compatible weeks respectively. The best trial arranged into all nine weeks remains at 291 pairs.
 
