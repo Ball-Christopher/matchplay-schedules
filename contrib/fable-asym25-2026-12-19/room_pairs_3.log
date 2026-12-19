@@ -1,0 +1,4 @@
+new best 280 doubles 3 FEASIBLE
+new best 283 doubles 3 FEASIBLE
+E0 ((0, 1), (2, 4), (3, 6), (5, 7), (8, 9)) mates 36 candidates so far 1580 {'skip': 1570, None: 3, 280: 3, 283: 1, 282: 1, 281: 2}
+best 283 {'skip': 1570, None: 3, 280: 3, 283: 1, 282: 1, 281: 2}
