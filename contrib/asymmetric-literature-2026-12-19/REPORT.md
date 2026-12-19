@@ -42,3 +42,10 @@ Chris passed on another model's answer to the self-contained problem statement. 
 Consequence: a solution can't be built by choosing 43 blocks of one of the 18 Steiner systems S(2,4,25) and rescoring the rest. Partial embeddings (fewer of the 43 being Steiner blocks) are untested.
 
 Run: `uv run --with ortools python steiner_subset.py`
+
+## Addendum, 20 December: a third model's answer
+
+Nothing new. Its weekly identity (u = 2·#one-opponent + #two-opponent is odd, at least 7, and sums to 75) is a restatement of the known profile count. Its 12 season profiles are the known forced structure (43 full foursomes, a diamond, a star or paw, 6–7 triangles) split by week. Its "equivalent formulation" has two errors:
+
+- It calls the target "SQS(25) minus 7 blocks". An SQS is a Steiner quadruple system, a different object, and none exists on 25 points. Read as S(2,4,25), the reduction is false: the 43 foursomes cannot all be Steiner blocks (previous addendum).
+- It requires eight weeks of five full foursomes and one of three, with leave degrees 6,6,6,3,…. That assumes the diamond and the star or paw share a week, and that the three high bowlers are distinct. All eight known 294 draws put them in different weeks: in [the star draw](../asymmetric-2026-12-15/294.md), the star is in week 4 and the diamond in week 8.
