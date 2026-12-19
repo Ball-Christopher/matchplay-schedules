@@ -57,3 +57,11 @@ Nothing new. Its weekly identity (u = 2·#one-opponent + #two-opponent is odd, a
 - **New and correct:** the bowlers touched by the unscored meetings can only coincide across a one-opponent role and a two-opponent role. Every clean bowler takes their one-opponent night in a pair group. So with a star and no coincidences, the 16 clean bowlers fill 16 of the 18 pair seats, and the diamond's two low corners fill the other two. (Its "7, 8 or 9 pairs inside the clean set" should be 7 or 8 in that case.)
 - **Error:** it says the affine-plane construction reaches 298. That figure is a ceiling (at most 298), not a draw.
 - A testable template: the last week scores all six unscored couples at once (four foursomes on the clean set, the diamond's corners as the pair, the star leaves as the trio, the four path ends as a foursome). Not tried.
+
+## Addendum, 20 December: a fourth answer
+
+Nothing new. It re-derives the known inventory (five foursomes, a trio and a pair every week; 43 full foursomes, a diamond, and a paw with 3 path trios or a star with 2), with a clean degree-count proof. Two consequences are correct but routine:
+- at least 4 weeks (paw) or 5 (star) are "full" weeks of 34 scored couples, so week 1 can be fixed as a full week when breaking symmetry;
+- the total number of one-opponent seats in foursomes is odd.
+
+Its list of weekly scored-couple totals has a slip. When the diamond is in a full-trio week and the paw or star is in a path week, the totals are {34⁵, 33³, 31} (paw) and {34⁶, 33², 30} (star), not {34⁵, 33², 32²} and {34⁶, 33, 32, 31}.
