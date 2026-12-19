@@ -83,3 +83,7 @@ Mostly a correct summary of what is here, with the corrections applied. New clai
 - At most 41 of the 43 full foursomes can be blocks of one S(2,4,25) (42 ruled out). This was by case analysis and CP-SAT, with a positive control.
 - Component-size profiles of the leftover graph: 46 (star) and 77 (paw). A 7-bowler component holding both the diamond and the star is ruled out by the K₄-merge inequality.
 - Its simulated annealing reached only 278, and failed to pack 43 edge-disjoint foursomes into nine weeks even with everything else ignored. Note that all eight known 294 draws reuse two couples between full foursomes, so no edge-disjoint packing of the 43 is known at all. `../k4-packing-2026-12-20/pack43.py` tests that subproblem directly.
+
+## Addendum, 20 December: Steiner-system packings (first model)
+
+Its exhaustive results inside the F₂₅ Steiner system, and its second Z₇-invariant Steiner system, are consistent with what is here. For 300 they add nothing new, because 43 Steiner blocks are already ruled out. Not independently checked. Its explicit type II packing was checked ([../k4-packing-2026-12-20](../k4-packing-2026-12-20/README.md)). The three strengthened packing targets (types I, IIa, IIb) with no Steiner assumption were each run for 15 minutes with CP-SAT: all undecided.
