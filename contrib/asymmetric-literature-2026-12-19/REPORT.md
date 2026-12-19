@@ -29,3 +29,16 @@ Decompose the edges of K₂₅ into nine spanning subgraphs F₁…F₉, where i
 - The 294 lower bound and the exclusions in [asymmetric-2026-12-15](../asymmetric-2026-12-15/README.md) appear to be new. A write-up would have no direct precedent to compare against. Cite the URD, CURD and resolvable-covering work above as the closest context.
 - The nearest established framework is "resolvable decompositions of K_v into small graphs". A paper could present the problem as a mixed-graph, degree-balanced version of it.
 - Not checked: the Handbook of Combinatorial Designs chapters on resolvable coverings and Howell designs, MathSciNet (no access), and any non-English sources.
+
+## Addendum, 20 December: another model's answer
+
+Chris passed on another model's answer to the self-contained problem statement. What it adds:
+
+- **Its "Theorem 1" is already known.** Every week is five foursomes, a trio and a pair. There are 43 full foursomes and a diamond, with a paw (6 K3 + 3 P3 trios) or a star (7 K3 + 2 P3). This is in [asymmetric-2026-12-13](../asymmetric-2026-12-13/README.md#scoring-patterns-at-25-and-37) (`profiles.py`). Its counting is correct and a little shorter (n₁ + n₂ summed over pieces is 50).
+- **Its side note on deleting three bowlers from the 28-bowler round** (39 full foursomes, 19 bowlers on 0/3/6) is consistent with the existing deletion bounds and adds nothing.
+- **Its "Theorem 2", new here: the 43 full foursomes cannot all be blocks of an S(2,4,25).** The written proof has a gap. It assumes every triangle of the leftover edges, and every scored piece, lies inside one of the seven leftover blocks. In a linear space a triangle can use three different blocks, and a piece can cross from one block to another at a shared point. The statement is true all the same. [`steiner_subset.py`](steiner_subset.py) enumerates the seven ways the seven leftover blocks can overlap. For each it asks CP-SAT whether their 42 edges split into 9 pairs, the trios, a diamond and a paw or star, with every bowler's night counts. Weeks are ignored. All 14 cases are infeasible. With the trio counts released, the minimum number of path trios is 5 in every case that is feasible at all, against at most 3 allowed. A one-block control and a two-block control are feasible, as expected.
+- Its CP-SAT script was not included in what was passed on. It was described as never run.
+
+Consequence: a solution can't be built by choosing 43 blocks of one of the 18 Steiner systems S(2,4,25) and rescoring the rest. Partial embeddings (fewer of the 43 being Steiner blocks) are untested.
+
+Run: `uv run --with ortools python steiner_subset.py`
