@@ -13,7 +13,8 @@ Run: uv run --with ortools python ring9_rank.py RANK_SECONDS JOBS TOP RERUN_SECO
 import json, glob, os, sys, subprocess
 from concurrent.futures import ProcessPoolExecutor
 
-RANK_S, JOBS, TOP, RERUN_S = float(sys.argv[1]), int(sys.argv[2]), int(sys.argv[3]), float(sys.argv[4])
+if __name__ == "__main__":
+    RANK_S, JOBS, TOP, RERUN_S = float(sys.argv[1]), int(sys.argv[2]), int(sys.argv[3]), float(sys.argv[4])
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 def open_cases():
