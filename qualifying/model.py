@@ -50,9 +50,10 @@ SUCC_FIELDS = ("succ_max", "succ_sum")
 SHARE_FIELDS = ("share_max", "share_over")
 
 # Links (20 Dec 2026): each squad should be comparable on its own, with no
-# separate subgroups. Scored after the ten fields and before takeovers, sharing
-# and walking (walking is the lowest priority).
-LINK_FIELDS = ("groups", "unlinked", "neg_min_link", "link_spread", "neg_lambda2")
+# separate subgroups. groups..link_spread are scored after the ten fields and
+# before takeovers and sharing; lambda2 after takeovers and sharing and before
+# walking (walking is the lowest priority).
+LINK_FIELDS = ("groups", "unlinked", "neg_min_link", "link_spread")
 
 
 def lane_cycle(K):
@@ -239,9 +240,17 @@ def links(draw):
 def links_key(c):
     """How draws with equal ten fields compare on links (smaller is better):
     fewest separate groups, then fewest unlinked couples of pairs, then the most
-    bowlers linking the worst-linked two pairs, then the most even links, then
-    the highest algebraic connectivity."""
-    return (c["groups"], c["unlinked"], -c["min_link"], c["link_spread"], -c["lambda2"])
+    bowlers linking the worst-linked two pairs, then the most even links. The
+    algebraic connectivity is compared later, after takeovers and sharing
+    (see full_key), so a tiny gain in it never costs takeover balance."""
+    return (c["groups"], c["unlinked"], -c["min_link"], c["link_spread"])
+
+
+def full_key(r):
+    """The whole order after the ten fields (20 Dec 2026): links, takeovers and
+    sharing, algebraic connectivity, then walking. r is an evaluate() result
+    with r["links"] = links(draw)."""
+    return (links_key(r["links"]), turn_key(r), -r["links"]["lambda2"], walk_key(r["walk"]))
 
 
 def share_key(s):

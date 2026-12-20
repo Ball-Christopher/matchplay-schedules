@@ -1,4 +1,28 @@
-# Archived qualifying library, 15 December 2026
+# Archived qualifying library, 20 December 2026
+
+`schemes-2026-12-20.json` is the library as it stood before links were scored. The current `../schemes.json` replaced it on 20 December.
+
+## What changed
+
+Each squad should be comparable on its own. Ten draws split into groups who never met, and three of those were really two separate events on the two halves of the centre. After the ten fields, draws now compare on:
+1. separate groups, then couples of pairs no bowler bowls on both, then the fewest and the spread of bowlers linking two pairs;
+2. takeovers and sharing;
+3. algebraic connectivity;
+4. walking, the lowest priority.
+
+51 draws changed, with every one of the ten fields, stays and quick returns the same. 31 were re-laid (`contrib/qualifying-subgroups-2026-12-20/relink.py`, or an exhaustive search for 4×2 at 2 blocks). The rest switched to draws already on file. Takeovers, sharing and walking got worse in some changed draws, as links now come first. The seven nested draws are unchanged.
+
+| over the 352 draws | before | after |
+|---|---|---|
+| split into separate groups | 10 | 0 |
+| with some two pairs unlinked | 31 | 9 |
+| unlinked couples of pairs, added up | 246 | 98 |
+| takeovers: every couple within 1 | 94 | 86 |
+| worst sharing at the even share | 118 | 109 |
+| total walking | 121550 | 122276 |
+| worst bowler's walk, summed | 5775 | 5915 |
+
+# Earlier: 15 December 2026
 
 `schemes-2026-12-15.json` is the library as it stood before sharing a pair was
 scored (takeover balance, with Astra's improvements for three and four per

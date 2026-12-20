@@ -1,0 +1,105 @@
+batch 1: M10_K2_B2 M8_K3_B4 M10_K4_B3
+M10_K2_B2 moves 1178204 | links {'groups': 2, 'unlinked': 25, 'min_link': 0, 'max_link': 1, 'link_spread': 1, 'far': 150, 'lambda2': -0.0} -> {'groups': 1, 'unlinked': 25, 'min_link': 0, 'max_link': 1, 'link_spread': 1, 'far': 150, 'lambda2': 0.098}
+  turn (1, 1, 40, 0) -> (1, 1, 40, 0) | walk (8, 4, 40) -> (10, 5, 44)
+  written
+M8_K3_B4 moves 721270 | links {'groups': 2, 'unlinked': 16, 'min_link': 0, 'max_link': 12, 'link_spread': 12, 'far': 144, 'lambda2': -0.0} -> {'groups': 1, 'unlinked': 0, 'min_link': 4, 'max_link': 6, 'link_spread': 2, 'far': 0, 'lambda2': 5.124}
+  turn (1, 4, 96, 168) -> (3, 3, 224, 27) | walk (9, 6, 120) -> (22, 15, 210)
+  written
+M10_K4_B3 moves 325318 | links {'groups': 2, 'unlinked': 25, 'min_link': 0, 'max_link': 6, 'link_spread': 6, 'far': 400, 'lambda2': 0.0} -> {'groups': 1, 'unlinked': 0, 'min_link': 2, 'max_link': 3, 'link_spread': 1, 'far': 33, 'lambda2': 4.687}
+  turn (2, 2, 200, 180) -> (2, 2, 382, 61) | walk (9, 5, 160) -> (26, 17, 282)
+  written
+batch 2: M4_K2_B2 M6_K2_B2 M6_K2_B3
+M4_K2_B2 moves 4834021 | links {'groups': 2, 'unlinked': 2, 'min_link': 0, 'max_link': 2, 'link_spread': 2, 'far': 16, 'lambda2': -0.0} -> {'groups': 2, 'unlinked': 2, 'min_link': 0, 'max_link': 2, 'link_spread': 2, 'far': 16, 'lambda2': -0.0}
+  turn (1, 2, 8, 4) -> (1, 2, 8, 4) | walk (4, 2, 12) -> (4, 2, 12)
+  no improvement
+M6_K2_B2 moves 3049065 | links {'groups': 2, 'unlinked': 3, 'min_link': 0, 'max_link': 1, 'link_spread': 1, 'far': 42, 'lambda2': 0.0} -> {'groups': 1, 'unlinked': 3, 'min_link': 0, 'max_link': 1, 'link_spread': 1, 'far': 42, 'lambda2': 0.268}
+  turn (1, 1, 24, 0) -> (1, 1, 24, 0) | walk (8, 4, 26) -> (10, 5, 26)
+  written
+M6_K2_B3 moves 2676544 | links {'groups': 2, 'unlinked': 3, 'min_link': 0, 'max_link': 4, 'link_spread': 4, 'far': 36, 'lambda2': -0.0} -> {'groups': 1, 'unlinked': 0, 'min_link': 2, 'max_link': 3, 'link_spread': 1, 'far': 12, 'lambda2': 1.468}
+  turn (1, 2, 12, 0) -> (2, 3, 36, 1) | walk (9, 5, 52) -> (14, 9, 58)
+  written
+batch 3: M7_K2_B2 M8_K2_B2 M9_K2_B2
+M7_K2_B2 moves 2013970 | links {'groups': 2, 'unlinked': 7, 'min_link': 0, 'max_link': 1, 'link_spread': 1, 'far': 63, 'lambda2': 0.0} -> {'groups': 1, 'unlinked': 7, 'min_link': 0, 'max_link': 1, 'link_spread': 1, 'far': 63, 'lambda2': 0.198}
+  turn (1, 1, 28, 0) -> (1, 1, 28, 0) | walk (8, 4, 32) -> (10, 5, 32)
+  written
+M8_K2_B2 moves 1650064 | links {'groups': 2, 'unlinked': 12, 'min_link': 0, 'max_link': 1, 'link_spread': 1, 'far': 88, 'lambda2': -0.0} -> {'groups': 1, 'unlinked': 12, 'min_link': 0, 'max_link': 1, 'link_spread': 1, 'far': 88, 'lambda2': 0.152}
+  turn (1, 1, 32, 0) -> (1, 1, 32, 0) | walk (8, 4, 36) -> (12, 6, 40)
+  written
+M9_K2_B2 moves 1393565 | links {'groups': 2, 'unlinked': 18, 'min_link': 0, 'max_link': 1, 'link_spread': 1, 'far': 117, 'lambda2': 0.0} -> {'groups': 1, 'unlinked': 18, 'min_link': 0, 'max_link': 1, 'link_spread': 1, 'far': 117, 'lambda2': 0.121}
+  turn (1, 1, 36, 0) -> (1, 1, 36, 0) | walk (8, 4, 40) -> (8, 4, 40)
+  written
+batch 4: M10_K4_B4 M8_K2_B3 M9_K2_B4
+M10_K4_B4 moves 334099 | links {'groups': 2, 'unlinked': 5, 'min_link': 0, 'max_link': 6, 'link_spread': 6, 'far': 400, 'lambda2': 0.0} -> {'groups': 1, 'unlinked': 0, 'min_link': 4, 'max_link': 6, 'link_spread': 2, 'far': 8, 'lambda2': 6.833}
+  turn (2, 2, 320, 0) -> (2, 4, 554, 33) | walk (19, 11, 360) -> (29, 20, 434)
+  written
+M8_K2_B3 moves 1645326 | links {'groups': 1, 'unlinked': 1, 'min_link': 0, 'max_link': 2, 'link_spread': 2, 'far': 48, 'lambda2': 1.173} -> {'groups': 1, 'unlinked': 0, 'min_link': 1, 'max_link': 2, 'link_spread': 1, 'far': 48, 'lambda2': 0.955}
+  turn (1, 1, 96, 0) -> (2, 2, 66, 16) | walk (13, 7, 78) -> (18, 11, 90)
+  written
+M9_K2_B4 moves 1249334 | links {'groups': 1, 'unlinked': 2, 'min_link': 0, 'max_link': 4, 'link_spread': 4, 'far': 41, 'lambda2': 1.719} -> {'groups': 1, 'unlinked': 0, 'min_link': 2, 'max_link': 4, 'link_spread': 2, 'far': 29, 'lambda2': 1.776}
+  turn (1, 2, 42, 0) -> (2, 3, 104, 6) | walk (18, 11, 166) -> (25, 17, 182)
+  written
+batch 5: M10_K2_B3 M10_K2_B4 M5_K3_B2
+M10_K2_B3 moves 1348424 | links {'groups': 1, 'unlinked': 3, 'min_link': 0, 'max_link': 2, 'link_spread': 2, 'far': 108, 'lambda2': 0.601} -> {'groups': 1, 'unlinked': 0, 'min_link': 1, 'max_link': 2, 'link_spread': 1, 'far': 100, 'lambda2': 0.956}
+  turn (1, 1, 120, 0) -> (2, 2, 104, 12) | walk (14, 8, 112) -> (23, 14, 146)
+  written
+M10_K2_B4 moves 1227741 | links {'groups': 1, 'unlinked': 5, 'min_link': 0, 'max_link': 4, 'link_spread': 4, 'far': 76, 'lambda2': 0.848} -> {'groups': 1, 'unlinked': 0, 'min_link': 2, 'max_link': 4, 'link_spread': 2, 'far': 53, 'lambda2': 1.634}
+  turn (1, 2, 60, 0) -> (2, 3, 128, 3) | walk (20, 12, 184) -> (27, 18, 220)
+  written
+M5_K3_B2 moves 2341967 | links {'groups': 1, 'unlinked': 1, 'min_link': 0, 'max_link': 2, 'link_spread': 2, 'far': 27, 'lambda2': 1.0} -> {'groups': 1, 'unlinked': 0, 'min_link': 1, 'max_link': 2, 'link_spread': 1, 'far': 25, 'lambda2': 1.382}
+  turn (1, 2, 33, 6) -> (1, 2, 35, 5) | walk (6, 3, 28) -> (8, 4, 28)
+  written
+batch 6: M6_K3_B2 M8_K3_B2 M9_K3_B2
+M6_K3_B2 moves 1322941 | links {'groups': 1, 'unlinked': 6, 'min_link': 0, 'max_link': 2, 'link_spread': 2, 'far': 57, 'lambda2': 1.0} -> {'groups': 1, 'unlinked': 0, 'min_link': 1, 'max_link': 2, 'link_spread': 1, 'far': 51, 'lambda2': 1.268}
+  turn (1, 2, 36, 9) -> (1, 2, 48, 3) | walk (6, 3, 34) -> (10, 5, 38)
+  written
+M8_K3_B2 moves 845259 | links {'groups': 1, 'unlinked': 4, 'min_link': 0, 'max_link': 1, 'link_spread': 1, 'far': 140, 'lambda2': 0.63} -> {'groups': 1, 'unlinked': 4, 'min_link': 0, 'max_link': 1, 'link_spread': 1, 'far': 136, 'lambda2': 0.83}
+  turn (1, 1, 72, 0) -> (1, 1, 72, 0) | walk (12, 6, 68) -> (12, 6, 68)
+  written
+M9_K3_B2 moves 699908 | links {'groups': 1, 'unlinked': 9, 'min_link': 0, 'max_link': 1, 'link_spread': 1, 'far': 195, 'lambda2': 0.627} -> {'groups': 1, 'unlinked': 9, 'min_link': 0, 'max_link': 1, 'link_spread': 1, 'far': 195, 'lambda2': 0.888}
+  turn (1, 1, 81, 0) -> (1, 1, 81, 0) | walk (12, 6, 80) -> (14, 7, 88)
+  written
+batch 7: M10_K3_B2 M10_K3_B3 M6_K4_B2
+M10_K3_B2 moves 671944 | links {'groups': 1, 'unlinked': 15, 'min_link': 0, 'max_link': 1, 'link_spread': 1, 'far': 265, 'lambda2': 0.45} -> {'groups': 1, 'unlinked': 15, 'min_link': 0, 'max_link': 1, 'link_spread': 1, 'far': 255, 'lambda2': 1.0}
+  turn (1, 1, 90, 0) -> (1, 1, 90, 0) | walk (12, 6, 90) -> (14, 7, 90)
+  written
+M10_K3_B3 moves 611462 | links {'groups': 1, 'unlinked': 3, 'min_link': 0, 'max_link': 4, 'link_spread': 4, 'far': 107, 'lambda2': 1.985} -> {'groups': 1, 'unlinked': 0, 'min_link': 1, 'max_link': 3, 'link_spread': 2, 'far': 95, 'lambda2': 2.698}
+  turn (1, 2, 198, 36) -> (2, 2, 216, 37) | walk (16, 9, 184) -> (23, 14, 226)
+  written
+M6_K4_B2 moves 965054 | links {'groups': 1, 'unlinked': 3, 'min_link': 0, 'max_link': 2, 'link_spread': 2, 'far': 48, 'lambda2': 2.0} -> {'groups': 1, 'unlinked': 0, 'min_link': 1, 'max_link': 2, 'link_spread': 1, 'far': 42, 'lambda2': 2.268}
+  turn (1, 2, 72, 12) -> (1, 2, 78, 9) | walk (8, 4, 52) -> (10, 5, 52)
+  written
+batch 8: M6_K4_B3 M7_K4_B2 M8_K4_B2
+M6_K4_B3 moves 861071 | links {'groups': 1, 'unlinked': 1, 'min_link': 0, 'max_link': 6, 'link_spread': 6, 'far': 0, 'lambda2': 6.0} -> {'groups': 1, 'unlinked': 1, 'min_link': 0, 'max_link': 6, 'link_spread': 6, 'far': 0, 'lambda2': 6.0}
+  turn (2, 2, 144, 0) -> (2, 2, 144, 0) | walk (11, 7, 104) -> (11, 7, 104)
+  no improvement
+M7_K4_B2 moves 748220 | links {'groups': 1, 'unlinked': 7, 'min_link': 0, 'max_link': 2, 'link_spread': 2, 'far': 98, 'lambda2': 1.753} -> {'groups': 1, 'unlinked': 0, 'min_link': 1, 'max_link': 2, 'link_spread': 1, 'far': 84, 'lambda2': 2.586}
+  turn (1, 2, 84, 14) -> (1, 2, 98, 7) | walk (8, 4, 64) -> (12, 6, 68)
+  written
+M8_K4_B2 moves 578691 | links {'groups': 1, 'unlinked': 12, 'min_link': 0, 'max_link': 2, 'link_spread': 2, 'far': 160, 'lambda2': 2.0} -> {'groups': 1, 'unlinked': 0, 'min_link': 1, 'max_link': 2, 'link_spread': 1, 'far': 154, 'lambda2': 2.0}
+  turn (1, 2, 96, 16) -> (1, 2, 120, 4) | walk (8, 4, 72) -> (14, 7, 96)
+  written
+batch 9: M8_K4_B4 M10_K4_B2 M7_K5_B2
+M8_K4_B4 moves 494883 | links {'groups': 1, 'unlinked': 4, 'min_link': 0, 'max_link': 8, 'link_spread': 8, 'far': 0, 'lambda2': 8.0} -> {'groups': 1, 'unlinked': 4, 'min_link': 0, 'max_link': 8, 'link_spread': 8, 'far': 0, 'lambda2': 8.0}
+  turn (2, 3, 320, 80) -> (2, 3, 320, 80) | walk (17, 11, 252) -> (17, 11, 252)
+  no improvement
+M10_K4_B2 moves 391767 | links {'groups': 1, 'unlinked': 5, 'min_link': 0, 'max_link': 1, 'link_spread': 1, 'far': 338, 'lambda2': 1.548} -> {'groups': 1, 'unlinked': 5, 'min_link': 0, 'max_link': 1, 'link_spread': 1, 'far': 336, 'lambda2': 1.655}
+  turn (1, 1, 160, 0) -> (1, 1, 160, 0) | walk (16, 8, 140) -> (16, 8, 150)
+  written
+M7_K5_B2 moves 495927 | links {'groups': 1, 'unlinked': 2, 'min_link': 0, 'max_link': 2, 'link_spread': 2, 'far': 67, 'lambda2': 3.0} -> {'groups': 1, 'unlinked': 0, 'min_link': 1, 'max_link': 2, 'link_spread': 1, 'far': 63, 'lambda2': 3.198}
+  turn (1, 2, 143, 16) -> (1, 2, 147, 14) | walk (10, 5, 88) -> (12, 6, 88)
+  written
+batch 10: M8_K5_B2 M9_K5_B2 M10_K5_B2
+M8_K5_B2 moves 492902 | links {'groups': 1, 'unlinked': 8, 'min_link': 0, 'max_link': 2, 'link_spread': 2, 'far': 148, 'lambda2': 2.586} -> {'groups': 1, 'unlinked': 0, 'min_link': 1, 'max_link': 2, 'link_spread': 1, 'far': 132, 'lambda2': 3.268}
+  turn (1, 2, 160, 20) -> (1, 2, 176, 12) | walk (10, 5, 104) -> (14, 7, 124)
+  written
+M9_K5_B2 moves 393629 | links {'groups': 1, 'unlinked': 12, 'min_link': 0, 'max_link': 2, 'link_spread': 2, 'far': 258, 'lambda2': 2.0} -> {'groups': 1, 'unlinked': 0, 'min_link': 1, 'max_link': 2, 'link_spread': 1, 'far': 234, 'lambda2': 3.0}
+  turn (1, 2, 183, 21) -> (1, 2, 207, 9) | walk (10, 5, 120) -> (16, 8, 154)
+  written
+M10_K5_B2 moves 319721 | links {'groups': 1, 'unlinked': 20, 'min_link': 0, 'max_link': 2, 'link_spread': 2, 'far': 385, 'lambda2': 2.0} -> {'groups': 1, 'unlinked': 0, 'min_link': 1, 'max_link': 2, 'link_spread': 1, 'far': 363, 'lambda2': 2.764}
+  turn (1, 2, 200, 25) -> (1, 2, 240, 5) | walk (10, 5, 130) -> (18, 9, 186)
+  written
+batch last: M10_K5_B3
+M10_K5_B3 moves 344046 | links {'groups': 1, 'unlinked': 7, 'min_link': 0, 'max_link': 6, 'link_spread': 6, 'far': 51, 'lambda2': 4.551} -> {'groups': 1, 'unlinked': 0, 'min_link': 2, 'max_link': 5, 'link_spread': 3, 'far': 19, 'lambda2': 6.85}
+  turn (2, 2, 458, 180) -> (2, 3, 582, 109) | walk (17, 10, 290) -> (24, 15, 346)
+  written
+done

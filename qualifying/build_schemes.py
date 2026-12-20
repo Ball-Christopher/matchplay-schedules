@@ -15,7 +15,7 @@ import json
 import os
 
 from model import (MIXING_FIELDS, SCORE_FIELDS, SHARE_FIELDS, SUCC_FIELDS, WALK_FIELDS, describe_rule, evaluate,
-                   rule_draw, rule_exclusion, walk_key, turn_key)
+                   rule_draw, rule_exclusion, walk_key, turn_key, links, full_key)
 from optimum import SGP, bounds, rule_best
 from baselines import schemes as baseline_rules
 
@@ -122,6 +122,15 @@ def main():
                     hd0 = [[[x - 1 for x in pr] for pr in blk] for blk in relabel(json.load(open(ph))["draw"])]
                     hs_ = evaluate(hd0)
                     cand.append(("draw", tuple(hs_["score"]), hd0, hs_))
+                # draws re-laid for links, no separate subgroups (20 Dec 2026,
+                # contrib/qualifying-subgroups-2026-12-20), 1-based
+                pl = os.path.join(HERE, "results", "links", f"M{M}_K{K}_B{B}.json")
+                if os.path.exists(pl):
+                    ld0 = [[[x - 1 for x in pr] for pr in blk] for blk in relabel(json.load(open(pl))["draw"])]
+                    ls_ = evaluate(ld0)
+                    cand.append(("draw", tuple(ls_["score"]), ld0, ls_))
+                for c in cand:
+                    c[3]["links"] = links(c[2])
                 sid = f"M{M}_K{K}_B{B}"
                 if sid in NESTED:
                     cand.sort(key=lambda c: (c[1], walk_key(c[3]["walk"])))   # stable: rule first on ties
@@ -132,7 +141,8 @@ def main():
                     ref = min(cand, key=lambda c: (c[1], walk_key(c[3]["walk"])))[3]["walk"]
                     cand = [c for c in cand if c[3]["walk"]["stays"] <= ref["stays"]
                             and c[3]["walk"]["quick_returns"] <= ref["quick_returns"]]
-                    cand.sort(key=lambda c: (c[1], turn_key(c[3]), walk_key(c[3]["walk"])))
+                    # links (no separate subgroups) rank above takeovers and sharing
+                    cand.sort(key=lambda c: (c[1], full_key(c[3])))
                 kind, score, draw, r = cand[0]
                 proven = 0
                 for v, l in zip(score, lbl):
@@ -173,6 +183,7 @@ def main():
                          walk={f: r["walk"][f] for f in (*WALK_FIELDS, "stays", "quick_returns")},
                          succession=r["succession"],
                          sharing=r["sharing"],
+                         links=r["links"],
                          draw=[[[x + 1 for x in pr] for pr in blk] for blk in draw])
                 wlb = walk_lb(M, K, B, r["repeats"], r["walk"]["stays"])
                 s["walk_lower_bound"] = {f: wlb[f] for f in WALK_FIELDS}
@@ -200,6 +211,13 @@ def main():
         walk_fields=list(WALK_FIELDS),
         succession_fields=list(SUCC_FIELDS),
         sharing_fields=list(SHARE_FIELDS),
+        links_fields=["groups", "unlinked", "min_link", "link_spread", "lambda2"],
+        links_convention="after the ten fields and before takeovers and sharing: fewest "
+                         "separate groups of bowlers who never meet, then fewest couples of pairs no "
+                         "bowler bowls on both, then the most bowlers linking the worst-linked two pairs, "
+                         "then the most even links (model.links_key). The algebraic connectivity of the "
+                         "meeting graph (lambda2, higher is better) comes after takeovers and sharing "
+                         "and before walking (model.full_key)",
         sharing_convention="a couple share a pair once for every earlier block in which one "
                            "bowled on a pair the other bowls on later: a over b plus b over a. "
                            "share_target is the even spread, ceil(total / couples), and no draw "

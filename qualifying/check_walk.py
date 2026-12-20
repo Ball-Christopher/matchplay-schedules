@@ -135,11 +135,39 @@ def shares(draw):
     return max(U.values(), default=0), sum(max(0, v - even) for v in U.values()), even
 
 
+def links(draw):
+    """Links (20 Dec 2026), written apart from model.links: separate groups of
+    bowlers who never meet, couples of pairs no bowler bowls on both, the fewest
+    bowlers on any two pairs (negated), most minus fewest, and the algebraic
+    connectivity of the meeting graph (negated, rounded)."""
+    import numpy as np
+    from itertools import combinations as C
+    M = len(draw[0]); people = sorted({x for g in draw[0] for x in g}); ix = {x: i for i, x in enumerate(people)}
+    n = len(people); root = list(range(n))
+    def find(a):
+        while root[a] != a:
+            a = root[a]
+        return a
+    A = np.zeros((n, n)); seen = [set() for _ in range(n)]
+    for blk in draw:
+        for p, g in enumerate(blk):
+            for x in g:
+                seen[ix[x]].add(p)
+            for a, b in C(g, 2):
+                root[find(ix[a])] = find(ix[b]); A[ix[a], ix[b]] = A[ix[b], ix[a]] = 1
+    groups = len({find(i) for i in range(n)})
+    cnt = {e: sum(1 for v in seen if e[0] in v and e[1] in v) for e in C(range(M), 2)} or {(0, 1): 0}
+    lam = sorted(np.linalg.eigvalsh(np.diag(A.sum(1)) - A))[1]
+    return (groups, sum(c == 0 for c in cnt.values()), -min(cnt.values()),
+            max(cnt.values()) - min(cnt.values()), -round(float(lam), 3))
+
+
 def main():
     new = {s["id"]: s for s in json.loads((HERE / "schemes.json").read_text())["schemes"]}
     old = {s["id"]: s for s in json.loads((HERE / "archive/schemes-2026-12-14.json").read_text())["schemes"]}
     assert new.keys() == old.keys()
-    better = relaid = shared = 0
+    better = relaid = shared = linked = 0
+    NESTED = {"M8_K4_B10", "M8_K4_B11", "M8_K4_B12", "M10_K4_B10", "M10_K4_B11", "M10_K5_B7", "M10_K5_B8"}
     for id, s in new.items():
         M, K, B = s["M"], s["K"], s["B"]
         sc, visits = score(s["draw"])
@@ -155,8 +183,18 @@ def main():
             assert (h[0], h[1]) == (s["sharing"]["share_max"], s["sharing"]["share_over"]), id
         # takeovers and sharing: worst couple on each, then totals (model.turn_key)
         tk, tko = (t[0], h[0], t[1], h[1]), (to[0], ho[0], to[1], ho[1])
-        assert tk <= tko, id
-        assert key(w) <= key(wo) or tk < tko, id
+        # links rank above takeovers and sharing (20 Dec 2026); the algebraic
+        # connectivity (last links field) ranks after them, before walking
+        lk_all, lko_all = links(s["draw"]), links(old[id]["draw"])
+        lk, lko = lk_all[:4], lko_all[:4]
+        assert lk <= lko or id in NESTED, id
+        if "links" in s:
+            L = s["links"]
+            assert lk_all == (L["groups"], L["unlinked"], -L["min_link"], L["link_spread"], -L["lambda2"]), id
+        assert lk < lko or tk <= tko, id
+        assert lk < lko or tk < tko or lk_all[4] <= lko_all[4], id
+        assert lk < lko or tk < tko or lk_all[4] < lko_all[4] or key(w) <= key(wo), id
+        linked += lk < lko
         relaid += t < to
         shared += h < ho
         assert w["stays"] <= wo["stays"] and w["quick_returns"] <= wo["quick_returns"], id
@@ -184,7 +222,7 @@ def main():
     assert words(new["M10_K4_B11"]["draw"][:10]) == words(new["M10_K4_B10"]["draw"])
     assert new["M10_K5_B8"]["draw"][:7] == new["M10_K5_B7"]["draw"]
     print(f"{len(new)} schemes: scores, balance and walking verified; {better} walk less than the archived draws,"
-          f" {relaid} have better takeover balance, {shared} share pairs more evenly;"
+          f" {relaid} have better takeover balance, {shared} share pairs more evenly, {linked} have better links;"
           " nested 32-, 40- and 50-bowler draws verified")
 
 

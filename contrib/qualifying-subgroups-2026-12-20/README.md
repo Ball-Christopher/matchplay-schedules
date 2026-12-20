@@ -33,3 +33,12 @@ Findings:
 - **Linking every two pairs directly forces someone to walk the length of the centre.** Some bowler must bowl on both pair 1 and pair 10. With one link per pair couple, CP-SAT proves worst walk + longest move ≥ 14 (published: 9). Even pair links (2–3) cost more again.
 - **Far = 0 (everyone within two steps) wasn't reached.** It isn't ruled out by counting: each bowler reaches up to 9 + 54 others in two steps, and there are only 39.
 - **Sharing's worst couple rises from 2 to 3** in all three versions, though the total over the even share falls.
+
+## Library rebuild (20–21 December)
+
+Decided 20 December: links rank above walking, and walking is the lowest priority. λ₂ ranks after takeovers and sharing. In a first build with λ₂ inside the links key, 21 already-connected draws switched for tiny λ₂ gains, at up to five more on the worst takeover gap.
+
+- [`library_links.json`](library_links.json) holds the survey before the rebuild ([`score_library.py`](score_library.py)).
+- [`relink.py`](relink.py) re-laid the 31 split or unlinked draws, three at a time, for 10 minutes each ([`relink.log`](relink.log), order in `relink_order.txt`). 28 improved. 4×2 at 2 blocks was solved by an exhaustive search over block 2.
+- 6×4 at 3 blocks and 8×4 at 4 didn't improve with bowler swaps or group swaps. An exhaustive relabelling shows 6×4's published groups must leave one couple of pairs unlinked. Both now use draws already on file that link every two pairs.
+- Result: 51 draws changed. No draw of two or more blocks splits into groups. Unlinked couples of pairs fell from 246 to 98, all in nine 2-block draws that can't link every two pairs by counting. Totals before and after are in [`qualifying/archive/README.md`](../../qualifying/archive/README.md).

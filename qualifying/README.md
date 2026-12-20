@@ -160,7 +160,7 @@ can fall while one couple gets worse. The nested draws are left as they are.
 
 ### Links (no separate subgroups)
 
-Added 20 December 2026. The draws aren't yet re-selected on it. Each squad should be comparable on its own: the ten fields only limit repetition, and 10 published draws split into groups who never meet. Three of those are really two separate events, one on each half of the centre: 10×2 for 2 blocks, 8×3 for 4 and 10×4 for 3. `model.links` scores, in order (`model.links_key`):
+Added 20 December 2026. Each squad should be comparable on its own. The ten fields only limit repetition, and before this 10 published draws split into groups who never met. Three of those were really two separate events, one on each half of the centre: 10×2 for 2 blocks, 8×3 for 4 and 10×4 for 3. `model.links` measures:
 
 | field | meaning |
 |---|---|
@@ -168,8 +168,17 @@ Added 20 December 2026. The draws aren't yet re-selected on it. Each squad shoul
 | `unlinked` | couples of pairs that no bowler bowls on both |
 | `min_link`, `link_spread` | fewest bowlers bowling on both of two pairs (higher is better), then most minus fewest |
 | `lambda2` | algebraic connectivity of the meeting graph: 0 when split, higher means harder to cut into subgroups |
+| `far` | couples who neither met nor met a common bowler (reported, not scored) |
 
-`far` (couples who neither met nor met a common bowler) is reported but not scored. Links rank after the ten fields and before takeovers, sharing and walking. Walking is the lowest priority, and linking pair 1 to pair M directly means some bowler walks the length of the centre. [Survey and test](../contrib/qualifying-subgroups-2026-12-20/README.md)
+The order after the ten fields is (`model.full_key`):
+1. groups, unlinked, min_link, link_spread;
+2. takeovers and sharing;
+3. lambda2;
+4. walking, which is the lowest priority.
+
+λ₂ comes after takeovers so that a tiny gain in it never costs takeover balance. Linking pair 1 to pair M directly means some bowler walks the length of the centre.
+
+Now no draw of two or more blocks splits into groups. Every draw that can link every two pairs does: 51 draws changed, with the ten fields unchanged. Nine 2-block draws (6–10×2, 8–10×3, 10×4) can't link every two pairs. With 2 blocks each bowler links one couple of pairs, and there are more couples of pairs than bowlers. [Survey, test and re-lay](../contrib/qualifying-subgroups-2026-12-20/README.md)
 
 ### Walking
 
@@ -1043,6 +1052,7 @@ python3 exact.py 3,3,3 4,4,4 ... --timeout 90  # z3 bounds + designs for small /
 # low-walking draws: see contrib/qualifying-walk-2026-12-13/README.md (writes results/walk/)
 # takeover-balanced draws: see contrib/succession-2026-12-14/README.md (writes results/succession/)
 # sharing a pair: see contrib/sharing-2026-12-15/README.md (writes results/sharing/)
+# links, no separate subgroups: see contrib/qualifying-subgroups-2026-12-20/README.md (writes results/links/)
 uv run --with ortools python build_schemes.py && python3 verify.py && python3 report.py > results/tables.md
 python3 test_walk.py && python3 check_walk.py
 ```
