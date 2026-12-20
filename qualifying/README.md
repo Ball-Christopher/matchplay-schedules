@@ -158,6 +158,19 @@ walking: worst takeover gap, then worst sharing, then the takeover total, then
 the sharing total (`model.turn_key`). Worst couples come first because a total
 can fall while one couple gets worse. The nested draws are left as they are.
 
+### Links (no separate subgroups)
+
+Added 20 December 2026. The draws aren't yet re-selected on it. Each squad should be comparable on its own: the ten fields only limit repetition, and 10 published draws split into groups who never meet. Three of those are really two separate events, one on each half of the centre: 10×2 for 2 blocks, 8×3 for 4 and 10×4 for 3. `model.links` scores, in order (`model.links_key`):
+
+| field | meaning |
+|---|---|
+| `groups` | separate groups in the meeting graph (1 = none) |
+| `unlinked` | couples of pairs that no bowler bowls on both |
+| `min_link`, `link_spread` | fewest bowlers bowling on both of two pairs (higher is better), then most minus fewest |
+| `lambda2` | algebraic connectivity of the meeting graph: 0 when split, higher means harder to cut into subgroups |
+
+`far` (couples who neither met nor met a common bowler) is reported but not scored. Links rank after the ten fields and before takeovers, sharing and walking. Walking is the lowest priority, and linking pair 1 to pair M directly means some bowler walks the length of the centre. [Survey and test](../contrib/qualifying-subgroups-2026-12-20/README.md)
+
 ### Walking
 
 Walking is scored after the ten fields and after takeovers and sharing, as three separate

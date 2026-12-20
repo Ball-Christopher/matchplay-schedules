@@ -49,6 +49,11 @@ SUCC_FIELDS = ("succ_max", "succ_sum")
 # are kept down.
 SHARE_FIELDS = ("share_max", "share_over")
 
+# Links (20 Dec 2026): each squad should be comparable on its own, with no
+# separate subgroups. Scored after the ten fields and before takeovers, sharing
+# and walking (walking is the lowest priority).
+LINK_FIELDS = ("groups", "unlinked", "neg_min_link", "link_spread", "neg_lambda2")
+
 
 def lane_cycle(K):
     return list(range(1, K + 1, 2)) + list(range(2, K + 1, 2))
@@ -187,6 +192,56 @@ def sharing(draw):
     target = -(-sum(c) // len(c)) if c else 0
     return dict(share_max=max(c, default=0), share_over=sum(max(0, x - target) for x in c),
                 share_target=target)
+
+
+def links(draw):
+    """Links between bowlers and between pairs (20 Dec 2026).
+
+    groups:       separate groups in the meeting graph (bowlers who share a pair in
+                  some block are joined); 1 means no separate subgroups
+    unlinked:     couples of pairs that no bowler bowls on both (their lane
+                  conditions are never compared directly)
+    min_link, max_link: fewest and most bowlers who bowl on both of two pairs;
+                  link_spread = max_link - min_link
+    far:          couples who neither met nor met a common bowler (not scored)
+    lambda2:      algebraic connectivity of the meeting graph (second-smallest
+                  Laplacian eigenvalue): 0 when split, larger means the squad is
+                  harder to cut into subgroups
+    """
+    import numpy as np
+    M = len(draw[0])
+    n = sum(len(pr) for pr in draw[0])
+    adj = np.zeros((n, n), int)
+    visits = [set() for _ in range(n)]
+    for blk in draw:
+        for p, pr in enumerate(blk):
+            for x in pr:
+                visits[x].add(p)
+            for a, b in combinations(pr, 2):
+                adj[a, b] = adj[b, a] = 1
+    reach = adj + np.eye(n, dtype=int)
+    for _ in range(max(1, n.bit_length())):
+        reach = ((reach @ reach) > 0).astype(int)
+    groups = len({tuple(r) for r in reach})
+    two = ((adj + np.eye(n, dtype=int)) @ (adj + np.eye(n, dtype=int))) > 0
+    far = int((~two).sum() // 2)
+    lam = float(np.sort(np.linalg.eigvalsh(np.diag(adj.sum(1)) - adj))[1]) if n > 1 else 0.0
+    co = {e: 0 for e in combinations(range(M), 2)}
+    for V in visits:
+        for e in combinations(sorted(V), 2):
+            co[e] += 1
+    vals = list(co.values()) or [0]
+    return dict(groups=groups, unlinked=sum(v == 0 for v in vals), min_link=min(vals),
+                max_link=max(vals), link_spread=max(vals) - min(vals), far=far,
+                lambda2=round(lam, 3))
+
+
+def links_key(c):
+    """How draws with equal ten fields compare on links (smaller is better):
+    fewest separate groups, then fewest unlinked couples of pairs, then the most
+    bowlers linking the worst-linked two pairs, then the most even links, then
+    the highest algebraic connectivity."""
+    return (c["groups"], c["unlinked"], -c["min_link"], c["link_spread"], -c["lambda2"])
 
 
 def share_key(s):
