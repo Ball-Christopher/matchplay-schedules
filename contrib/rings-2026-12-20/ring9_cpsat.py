@@ -17,7 +17,7 @@ free couple shares a group.
 
 Run: uv run --with ortools python ring9_cpsat.py [seconds_per_case]
 """
-import json, sys
+import json, os, sys
 from itertools import combinations
 from collections import Counter
 from ortools.sat.python import cp_model
@@ -76,7 +76,7 @@ def hosts(E0, E1):
         h[p] = base + (0 if p in E0 else 1 if p in E1 else 2)
     return h
 
-def solve(E0, E1, maximise=False):
+def solve(E0, E1, maximise=False, strict=False):
     h = hosts(set(E0), set(E1))
     if sum(h.values()) != sum(len(r) for r in []) and False: pass
     # week shapes: the two idle groups complete {4,4,4,4,4,3,2}
@@ -148,12 +148,12 @@ def solve(E0, E1, maximise=False):
                 if size == 3: n3.append(lit)
         m.Add(sum(n2) <= 1)
         m.Add(sum(n2) + sum(n3) <= 2)
-    if not maximise:
+    if not maximise or strict:
         for (f, g), v in meet.items():
             m.Add(v <= 2)   # each couple has at most one unscored meeting
     if maximise:
         m.Maximize(sum(covered))
-    s = cp_model.CpSolver(); s.parameters.max_time_in_seconds = LIMIT; s.parameters.num_workers = 6
+    s = cp_model.CpSolver(); s.parameters.max_time_in_seconds = LIMIT; s.parameters.num_workers = int(os.environ.get("RING9_WORKERS", 6))
     st = s.Solve(m)
     if maximise:
         return s.StatusName(st), s.WallTime(), (s.ObjectiveValue(), s.BestObjectiveBound())
