@@ -19,8 +19,10 @@ The earlier enumeration in [`ring10_stageA.py`](ring10_stageA.py) (routes only, 
 
 Not done: a second, separately written check.
 
-## Ring of nine: 793 of 910 cases ruled out, 117 open
+## Ring of nine: 803 of 910 cases ruled out, 107 open
 
 Nine ring players (week w: {w±i} and the single {w}), 16 free players, 325 routes. Being clean makes each ring player's pair night and trio night into two disjoint routes E0 and E1. These fix every ring part's host count: a pair part takes 0, 1 or 2 free players and a single takes 1, 2 or 3, as E0, E1 or neither. That gives 910 cases (9 E0 classes). [`ring9_cpsat.py`](ring9_cpsat.py) adds two valid constraints: each couple shares a group at most twice (every couple has at most one unscored meeting), and each free player has at most one pair group and at most two groups of two or three (the five 1/1/7 size profiles). Sample cases take 1–2 minutes or more, against a few seconds for the ring of ten. The run uses three shards at 300 s a case. Undecided cases will be listed.
 
 Result (finished 20 December): no case found a draw. 793 cases are INFEASIBLE and 117 were UNKNOWN at 300 s. The open cases are listed in `ring9_results_*.json`. By E0 class (infeasible / open; class 0 gives no cases): 1: 42/0, 2: 112/15, 3: 119/3, 4: 59/29, 5: 82/5, 6: 156/21, 7: 81/6, 8: 142/38. The ring of nine is therefore not ruled out yet. The open cases need a longer time limit.
+
+Ranking and rerun (20 December, [`ring9_rank.py`](ring9_rank.py)). Each open case was solved for 60 s with "every free couple shares a group" relaxed, maximising how many of the 120 free couples do. All 117 reached 101–109, and none had a proved bound below 120. The ten best (106–109) were rerun one at a time on all 18 cores with a 30-minute limit. All ten are INFEASIBLE, in 133–558 s (`ring9_rerun.json`). So 107 cases remain open. A high relaxed score did not mean a case was close to feasible.
