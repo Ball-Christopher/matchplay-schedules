@@ -1,0 +1,96 @@
+
+draws/3way_v12_x2.json: round 1 identical True, round 1 groups and lanes identical True
+  same lane next week                                         13                          12   <-- changed
+  couples, consecutive weeks                                   6                           5   <-- changed
+  patterns                                           4+4+3+3+4+4                 4+4+3+4+4+3   <-- changed
+  worst running position gap                                   2                           1   <-- changed
+  weeks with position gap over 1                               1                           0   <-- changed
+  prefix spread by week differs
+    [1, 1, 1, 1, 2, 2, 2, 1, 1, 1, 0, 1, 1, 1, 2, 2, 2, 1, 1, 1, 1, 0]
+    [1, 1, 1, 1, 2, 2, 2, 1, 1, 1, 0, 1, 1, 1, 1, 2, 2, 2, 1, 1, 1, 0]
+
+draws/3way_v12_x2_round1order.json: round 1 identical False, round 1 groups and lanes identical True
+  worst running position gap                                   2                           1   <-- changed
+  weeks with position gap over 1                               1                           0   <-- changed
+  prefix spread by week same
+
+draws/3way_v12_x2_sameorder.json: round 1 identical True, round 1 groups and lanes identical True
+  lane pairs walked                                          388                         382   <-- changed
+  worst running position gap                                   2                           1   <-- changed
+  weeks with position gap over 1                               1                           0   <-- changed
+  prefix spread by week same
+
+draws/4way_v12_moves_x2.json: round 1 identical True, round 1 groups and lanes identical True
+  same lane next week                                         48                          50   <-- changed
+  couples, consecutive weeks                                  78                          76   <-- changed
+  lane pairs walked                                          272                         268   <-- changed
+  worst running position gap                                   2                           1   <-- changed
+  weeks with position gap over 1                              10                           0   <-- changed
+  prefix spread by week same
+
+draws/4way_v12_moves_x2_round1order.json: round 1 identical False, round 1 groups and lanes identical True
+  worst running position gap                                   2                           1   <-- changed
+  weeks with position gap over 1                              10                           0   <-- changed
+  prefix spread by week same
+
+draws/4way_v12_x2.json: round 1 identical True, round 1 groups and lanes identical True
+  worst running position gap                                   2                           1   <-- changed
+  weeks with position gap over 1                              10                           0   <-- changed
+  prefix spread by week same
+
+draws/4way_v12_x2_round1order.json: round 1 identical False, round 1 groups and lanes identical True
+  worst running position gap                                   2                           1   <-- changed
+  weeks with position gap over 1                              10                           0   <-- changed
+  prefix spread by week same
+
+draws/4way_v20_x2.json: round 1 identical True, round 1 groups and lanes identical True
+  worst running position gap                                   2                           1   <-- changed
+  weeks with position gap over 1                               1                           0   <-- changed
+  prefix spread by week same
+
+draws/4way_v20_x2_round1order.json: round 1 identical False, round 1 groups and lanes identical True
+  worst running position gap                                   2                           1   <-- changed
+  weeks with position gap over 1                               1                           0   <-- changed
+  prefix spread by week same
+
+draws/4way_v32_x2.json: round 1 identical True, round 1 groups and lanes identical True
+  worst running position gap                                   2                           1   <-- changed
+  weeks with position gap over 1                               1                           0   <-- changed
+  prefix spread by week same
+
+draws/4way_v32_x2_round1order.json: round 1 identical False, round 1 groups and lanes identical True
+  worst running position gap                                   2                           1   <-- changed
+  weeks with position gap over 1                               1                           0   <-- changed
+  prefix spread by week same
+
+other/3way_v36_x2.json: round 1 identical True, round 1 groups and lanes identical True
+  worst running position gap                                   2                           1   <-- changed
+  weeks with position gap over 1                               1                           0   <-- changed
+  prefix spread by week same
+
+other/4way_v20_oil_x2.json: round 1 identical True, round 1 groups and lanes identical True
+  worst running position gap                                   2                           1   <-- changed
+  weeks with position gap over 1                               1                           0   <-- changed
+  prefix spread by week same
+
+other/4way_v24_x2.json: round 1 identical True, round 1 groups and lanes identical True
+  worst running position gap                                   2                           1   <-- changed
+  weeks with position gap over 1                               1                           0   <-- changed
+  prefix spread by week same
+
+other/4way_v32_oil_x2.json: round 1 identical True, round 1 groups and lanes identical True
+  worst running position gap                                   2                           1   <-- changed
+  weeks with position gap over 1                               1                           0   <-- changed
+  prefix spread by week same
+
+other/4way_v36_oil_x2.json: round 1 identical True, round 1 groups and lanes identical True
+  lane pairs walked                                         7618                        7614   <-- changed
+  worst running position gap                                   2                           1   <-- changed
+  weeks with position gap over 1                               4                           0   <-- changed
+  prefix spread by week same
+
+other/4way_v36_x2.json: round 1 identical True, round 1 groups and lanes identical True
+  lane pairs walked                                         7618                        7614   <-- changed
+  worst running position gap                                   2                           1   <-- changed
+  weeks with position gap over 1                               4                           0   <-- changed
+  prefix spread by week same

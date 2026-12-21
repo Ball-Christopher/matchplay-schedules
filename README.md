@@ -123,7 +123,7 @@ A `-vacant` schedule is for N−1 bowlers. The table is written by `tools/build_
 |---|---|---|---|---|---|---|
 | `3w12` | 12 | 11 | 2× | exact | 4+4+3 | [3way/v12.toml](3way/v12.toml) |
 | `3w12-vacant` | 11 (slot 12 empty) | 11 | 2× | exact |  | [3way/v12_vacant.toml](3way/v12_vacant.toml) |
-| `3w12-x2` | 12 | 22 | 4× | exact | 4+4+3+3+4+4 | [3way/v12_x2.toml](3way/v12_x2.toml) |
+| `3w12-x2` | 12 | 22 | 4× | exact | 4+4+3+4+4+3 | [3way/v12_x2.toml](3way/v12_x2.toml) |
 | `3w12-oil-lanes` | 12 | 11 | 2× | 2 bowler(s) off | 4+4+3 | [3way/v12_oil_lanes.toml](3way/v12_oil_lanes.toml) |
 | `3w15` | 15 | 7 | 1× | 1 bowler(s) off |  | [3way/v15.toml](3way/v15.toml) |
 | `3w15-vacant` | 14 (slot 15 empty) | 7 | 1× | exact |  | [3way/v15_vacant.toml](3way/v15_vacant.toml) |
