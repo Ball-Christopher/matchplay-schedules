@@ -175,7 +175,7 @@
   <button class="theme-switch" type="button" id="theme" aria-label="Colour theme"></button>
 </header>
 <h1>Qualifying movements</h1>
-<p class="lede">Who bowls on which lane pair in each block of a qualifying squad. Every bowler gets an even share of the lane pairs; after that, nobody shares a pair with, or bowls straight after, the same person more often than they must. Then each couple should take over a pair from each other about equally often, and the walk between blocks is kept short. Pick the lane pairs, bowlers per pair and number of blocks.</p>
+<p class="lede">Who bowls on which lane pair in each block of a qualifying squad. Every bowler gets an even share of the lane pairs; after that, nobody shares a pair with, or bowls straight after, the same person more often than they must. Then the squad is kept as one field, with bowlers linking the lane pairs to each other, so scores can be compared across the whole squad. After that, each couple should take over a pair from each other about equally often. A short walk between blocks comes last. Pick the lane pairs, bowlers per pair and number of blocks.</p>
 <nav class="sub" aria-label="Schedules">
   <a href="./">League schedules</a>
   <a href="qualifying.html" aria-current="page">Qualifying movements</a>
@@ -225,7 +225,9 @@
   <li>Everyone meeting everyone, when there are enough blocks.</li>
   <li>Even left and right lane starts.</li>
   <li>Even share of bowling positions.</li>
-  <li>Taking over a pair: you take over from someone each time you bowl on a pair they bowled on in an earlier block, so you inherit the lanes as they left them. For every couple, the times each takes over from the other should be as even as possible: first the worst couple, then the total.</li>
+  <li>One field: from two blocks up, the squad never splits into separate groups who don't meet, even through others. As many couples of lane pairs as possible are linked by someone who bowls on both, with those links spread evenly.</li>
+  <li>Taking over a pair: you take over from someone each time you bowl on a pair they bowled on in an earlier block, so you inherit the lanes as they left them. For every couple, the times each takes over from the other should be as even as possible: first the worst couple, then the total. Sharing a pair (takeovers either way, added together) is compared alongside it.</li>
+  <li>How hard the squad would be to cut into groups who rarely meet.</li>
   <li>Walking: the worst bowler's total walk plus the longest single move, then total walking. A move never wraps round the centre.</li>
 </ol>
 <p>Bowling order on a pair runs 1, 2, 3, …; odd positions start on the left lane, even on the right. In American format each lane sees the odd positions, then the even ones, so with four on a pair 3rd follows 1st, 2nd follows 3rd, 4th follows 2nd and 1st follows 4th.</p>
@@ -321,7 +323,7 @@ function stats() {
 
 // ---- render -------------------------------------------------------------------
 function render() {
-  const e = cur, { M, K, B, score, lb } = e, s = stats(), N = s.N;
+  const e = cur, { M, K, B, score, lb, links } = e, s = stats(), N = s.N;
   $("#squad").textContent = `${N} bowlers: ${M} lane pairs (lanes ${pairLanes(0).split("–")[0]}–${lane() + 2 * M - 1}) with ${K} on each, ${B} block${B > 1 ? "s" : ""}. With 2-game blocks that is ${games(B)}; with 1-game blocks, ${B} game${B > 1 ? "s" : ""}.`;
   $("#title").textContent = `${N} bowlers, ${M} pairs × ${K}, ${B} block${B > 1 ? "s" : ""}`;
   const lo = Math.floor(B / M), hi = Math.ceil(B / M);
@@ -333,6 +335,7 @@ function render() {
     ["Most blocks together", best(1, `${score[1]} for any couple`), score[1] > lb[1]],
     ["Repeated meetings", best(3, String(score[3])), score[3] > lb[3]],
     ["Straight behind the same bowler", best(2, `at most ${score[2]} block${score[2] > 1 ? "s" : ""}`), score[2] > lb[2]],
+    ...(B > 1 ? [["Linking the lane pairs", links[1] ? `${M * (M - 1) / 2 - links[1]} of ${M * (M - 1) / 2} couples of pairs share a bowler` : `every two pairs share ${links[2] === links[3] ? links[2] : `${links[2]}–${links[3]}`} bowler${links[3] === 1 ? "" : "s"}`, false]] : []),
     ["Taking over a pair", e.succ[0] === 0 ? "even for every couple" : e.succ[0] === 1 ? `within 1 for every couple${e.succ[2] ? " (best possible)" : ""}` : `worst couple ${e.succ[0]} apart`, false],
     ["Sharing a pair", e.share[0] <= e.share[2] ? `at most ${e.share[0]}× for any couple (best possible)` : `worst couple ${e.share[0]}× (even share ${e.share[2]})`, false],
     ["Different bowlers met", metLo === metHi ? `${metLo} each` : `${metLo}–${metHi} each`, false],
@@ -345,6 +348,7 @@ function render() {
   const notes = [];
   if (e.rule) notes.push(`This draw is a movement rule, so it can be run from memory: ${esc(e.rule)}. Pairs wrap round (left from pair 1 is pair ${M}).`);
   if (!e.optimal) notes.push(`▲ marks a figure above the best proven possible; it may still be the true best (see the write-up's open cases).`);
+  if (B > 1 && links[1]) notes.push(`Linking the lane pairs: ${links[1]} couple${links[1] > 1 ? "s" : ""} of pairs have nobody who bowls on both. In ${B} blocks each bowler links only one couple of pairs, and ${N} bowlers can't cover all ${M * (M - 1) / 2}. The squad is still one field: everyone is connected through the people they meet.`);
   if (e.succ[0] > 1) notes.push(`Taking over a pair: the worst couple is ${e.succ[0]} apart (one takes over from the other ${e.succ[0]} more times than the other way round). The measures above come first, and keeping them limits how even this can be. Click a bowler, then open the Bowlers tab to see their takeovers with everyone.`);
   if (e.share[0] > e.share[2]) notes.push(`Sharing a pair: a couple share a pair once for every earlier block in which one bowled on the pair the other is on now, whichever way round. Taking over twice each way is worse than once each way. The worst couple here share ${e.share[0]} times, against an even share of ${e.share[2]}. Click a bowler, then open the Bowlers tab to see who they share with most.`);
   if (e.walk_optimal) notes.push("Walking is as short as the bounds allow.");

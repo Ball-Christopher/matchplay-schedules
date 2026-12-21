@@ -467,7 +467,8 @@ def qualifying_entries():
              "walk_lb": [q["walk_lower_bound"][f] for f in ("worst_walk", "longest_move", "total_walk")],
              "walk_optimal": q.get("walk_optimal", False), "draw": q["draw"],
              "succ": [q["succession"][f] for f in ("succ_max", "succ_sum", "succ_odd")],
-             "share": [q["sharing"][f] for f in ("share_max", "share_over", "share_target")]}
+             "share": [q["sharing"][f] for f in ("share_max", "share_over", "share_target")],
+             "links": [q["links"][f] for f in ("groups", "unlinked", "min_link", "max_link")]}
         if q["type"] == "rule":
             e["rule"] = q["rule"]["words"]
         out.append(e)
