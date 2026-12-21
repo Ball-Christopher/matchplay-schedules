@@ -103,6 +103,7 @@ For leagues scoring individual head-to-head comparisons within a foursome, the [
 | 26 | 1 / 3 / 6 | 10 | 8 | exact | 1 | mixed |  | `v26_1-3-6_mixed_8lanes` |
 | 26 | 1 / 6 / 4 | 11 | 9 | exact |  | mixed |  | `v26_1-6-4_mixed` |
 | 26 | 1 / 6 / 4 | 11 | 8 | exact | 3 | mixed |  | `v26_1-6-4_mixed_8lanes` |
+| 26 | 1 / 9 / 2 | 12 | 9 | exact |  | mixed |  | `v26_1-9-2_mixed` |
 | 26 | 1 / 12 / 0 | 13 | 9 | exact |  | mixed | `3way/v27_vacant` | `v26_1-12-0_mixed` |
 | 26 | 7 / 0 / 6 | 13 | 10 | exact |  | mixed |  | `v26_7-0-6_mixed` |
 | 26 | 7 / 0 / 6 | 13 | 7 | exact | 39 | mixed |  | `v26_7-0-6_mixed_7lanes` |
@@ -273,7 +274,7 @@ python3 hybrid/verify.py hybrid/files/v28_6-0-7.json hybrid/files/v36_3-1-10.jso
 - **Uniform lanes.** Seek better lanes for the 36-bowler files that are not exact.
 - **37:** 0/6/8 in 14 weeks has 3 bowlers off on lanes, and 0/12/4 in 16 has not been found.
 - **Mixed, only 3-way and 4-way groups:** 25 in 10 weeks (0/6/4), and 31 in 11 or 13 (0/3/8, 0/9/4).
-- **Other mixed options not found:** 24 1/2/6, 26 1/0/8 and 1/9/2, 34 3/3/8, 38 1/3/10 and 1/6/8. (27 0/1/8 and 39 0/1/12 were found by Astra: delete one bowler from the 28- or 40-bowler one-meeting fours round. The same trick gives a hybrid for v − 1 whenever a one-meeting fours round on v exists; these are the library's `4way/v{v}_vacant` files seen as hybrids, and `v15_0-1-4_mixed` is the same idea for 16.)
+- **Other mixed options not found:** 24 1/2/6, 26 1/0/8, 34 3/3/8, 38 1/3/10 and 1/6/8. (27 0/1/8 and 39 0/1/12 were found by Astra: delete one bowler from the 28- or 40-bowler one-meeting fours round. The same trick gives a hybrid for v − 1 whenever a one-meeting fours round on v exists; these are the library's `4way/v{v}_vacant` files seen as hybrids, and `v15_0-1-4_mixed` is the same idea for 16.) 26 1/9/2 was found on 22 December 2026 ([method](../contrib/issues-2026-12-22/24-hybrid-26/README.md)).
 
 ## Practical caveats
 

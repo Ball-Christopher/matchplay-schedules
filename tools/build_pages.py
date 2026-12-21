@@ -20,13 +20,17 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-KINDS = {"": "single", "_even": "even", "_vacant": "vacant", "_x2": "x2", "_oil": "oil", "_oil_x2": "oilx2", "_oil_lanes": "oillanes"}
-SUFFIX = {"single": "", "even": "-even", "vacant": "-vacant", "x2": "-x2", "oil": "-oil", "oilx2": "-oil-x2", "oillanes": "-oil-lanes"}
+KINDS = {"": "single", "_even": "even", "_vacant": "vacant", "_x2": "x2", "_oil": "oil", "_oil_x2": "oilx2", "_oil_lanes": "oillanes",
+         "_moves": "moves", "_moves_x2": "movesx2"}
+SUFFIX = {"single": "", "even": "-even", "vacant": "-vacant", "x2": "-x2", "oil": "-oil", "oilx2": "-oil-x2", "oillanes": "-oil-lanes",
+          "moves": "-moves", "movesx2": "-moves-x2"}
 LABEL = {
     "single": "One round",
     "even": "One round, opponents kept even all season",
     "vacant": "One round, one slot empty",
     "x2": "Two rounds",
+    "moves": "One round, fewer weeks on the same lane pair",
+    "movesx2": "Two rounds, fewer weeks on the same lane pair",
     "oil": "One round in oil-pattern blocks",
     "oilx2": "Two rounds in oil-pattern blocks",
     "oillanes": "One round in oil-pattern blocks, lanes even per pattern",
@@ -37,7 +41,11 @@ NOTES = {
     "3w15": ["Exact lane balance is impossible for 15 bowlers in threes: every one of the 7 "
              "possible Kirkman designs was checked, and a published result agrees. The two-round schedule 3w15-x2 is exact."],
     "4w12": ["Exact lane balance is impossible for 12 bowlers in fours over 11 weeks (a published result: "
-             "no GBTD(4,3) exists), so 1 bowler off is the best possible. The two-round schedule 4w12-x2 is exact."],
+             "no GBTD(4,3) exists), so 1 bowler off is the best possible. The two-round schedule 4w12-x2 is exact.",
+             "Staying on a lane pair trades one for one with meeting the same person two weeks running: 27 and 33 here, 24 and 36 in 4w12-moves. The total of 60 is the fewest possible."],
+    "4w12-moves": ["Bowlers stay on the same lane pair 24 times (27 in 4w12), and couples meet two weeks running 36 times (33 in 4w12). Everything else but walking is the same. The total of 60 is the fewest possible."],
+    "4w12-x2": ["Round 1 is 4w12. Bowlers stay on the same lane pair 54 times and couples meet two weeks running 72 times; 48 and 78 in 4w12-moves-x2. The total of 126 is the fewest possible."],
+    "4w12-moves-x2": ["Round 1 is 4w12-moves. Bowlers stay on the same lane pair 48 times (54 in 4w12-x2), and couples meet two weeks running 78 times (72 in 4w12-x2). The total of 126 is the fewest possible."],
     "4w16": ["Exact lane balance is impossible for 16 bowlers in fours over 5 weeks (the affine-plane "
              "argument in the methods). The two-round schedule 4w16-x2 is exact."],
     "4w16-vacant": ["Exact lane balance is impossible here too; 3 bowlers off is the best possible."],
@@ -72,6 +80,8 @@ ANCHOR = {  # which METHODS.md section explains the hard part of each schedule
     "even": "8-short-seasons-prefix-spread",
     "vacant": "5-vacancy-n1-files",
     "x2": "6-two-round-files",
+    "moves": "18-lanes-from-week-to-week-and-within-each-pattern-13-december-2026",
+    "movesx2": "18-lanes-from-week-to-week-and-within-each-pattern-13-december-2026",
     "oil": "10-oil-pattern-blocks",
     "oilx2": "10-oil-pattern-blocks",
     "oillanes": "18-lanes-from-week-to-week-and-within-each-pattern-13-december-2026",
@@ -112,7 +122,7 @@ def analyse(path):
     e = {
         "id": sid, "file": f"{path.parent.name}/{path.stem}", "k": k, "slots": v,
         "bowlers": len(real), "kind": kind, "label": LABEL[kind], "weeks": W,
-        "lanes": n, "lambda": lam[0], "rounds": 2 if kind in ("x2", "oilx2") else 1,
+        "lanes": n, "lambda": lam[0], "rounds": 2 if kind in ("x2", "oilx2", "movesx2") else 1,
         "vacant": vac, "blocks": blocks, "lane_range": [lo, hi], "lane_off": off,
         "position_range": [plo, phi], "prefix_spread": prefix,
         "worst_prefix": max(prefix[:-1]) if r > 1 else 0,
@@ -138,7 +148,7 @@ def analyse(path):
         dup = [i + 1 for i, g in enumerate(week_groups) if g in week_groups[:i]]
         notes.append(f"{r - distinct} week(s) repeat an earlier week's groups exactly "
                      f"(week {', '.join(map(str, dup))}). The lane pairs differ, so balance is unaffected.")
-    if kind in ("x2", "oilx2"):
+    if kind in ("x2", "oilx2", "movesx2"):
         half = r // 2
         first = {g for wk in W[:half] for g in (frozenset(wk[i * k:(i + 1) * k]) for i in range(n))}
         again = sum(frozenset(wk[i * k:(i + 1) * k]) in first for wk in W[half:] for i in range(n))
@@ -504,7 +514,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--site", type=Path)
     a = ap.parse_args()
-    order = {"single": 0, "even": 1, "vacant": 2, "x2": 3, "oil": 4, "oillanes": 4.5, "oilx2": 5}
+    order = {"single": 0, "even": 1, "moves": 1.5, "vacant": 2, "x2": 3, "movesx2": 3.5, "oil": 4, "oillanes": 4.5, "oilx2": 5}
     entries = sorted((analyse(p) for f in ("3way", "4way") for p in (ROOT / f).glob("v*.json")),
                      key=lambda e: (e["k"], e["slots"], order[e["kind"]]))
     seasons = [analyse_season(p) for p in (ROOT / "hybrid" / "seasons").glob("v*.json")]

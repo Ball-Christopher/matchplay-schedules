@@ -1,0 +1,66 @@
+design 0: fewest repeats on a pattern 27, splits kept 72, lane assignments 0
+design 1: fewest repeats on a pattern 27, splits kept 12, lane assignments 6
+  spread 3, off within patterns 55, meet 30: stay 30 walk 120
+  spread 3, off within patterns 55, meet 33: stay 28 walk 122
+  spread 3, off within patterns 55, meet 36: stay 27 walk 122
+  spread 3, off within patterns 55, meet 39: stay 26 walk 122
+design 2: fewest repeats on a pattern 28, splits kept 0, lane assignments 0
+design 3: fewest repeats on a pattern 27, splits kept 16, lane assignments 16
+  spread 3, off within patterns 57, meet 30: stay 30 walk 120
+  spread 3, off within patterns 57, meet 33: stay 27 walk 124
+  spread 3, off within patterns 57, meet 36: stay 25 walk 126
+  spread 3, off within patterns 57, meet 39: stay 24 walk 126
+design 4: fewest repeats on a pattern 28, splits kept 0, lane assignments 48
+design 7: fewest repeats on a pattern 27, splits kept 1, lane assignments 16
+  spread 3, off within patterns 57, meet 30: stay 30 walk 120
+  spread 3, off within patterns 57, meet 33: stay 27 walk 124
+  spread 3, off within patterns 57, meet 36: stay 25 walk 126
+  spread 3, off within patterns 57, meet 39: stay 24 walk 126
+  spread 3, off within patterns 58, meet 30: stay 31 walk 118
+  spread 3, off within patterns 58, meet 33: stay 28 walk 122
+  spread 3, off within patterns 58, meet 36: stay 27 walk 122
+  spread 3, off within patterns 59, meet 36: stay 26 walk 124
+  spread 3, off within patterns 60, meet 30: stay 33 walk 114
+  spread 3, off within patterns 60, meet 33: stay 30 walk 118
+  spread 3, off within patterns 60, meet 36: stay 28 walk 120
+  spread 3, off within patterns 60, meet 39: stay 26 walk 122
+  spread 3, off within patterns 67, meet 30: stay 32 walk 116
+  spread 3, off within patterns 67, meet 33: stay 29 walk 120
+  spread 3, off within patterns 67, meet 39: stay 25 walk 124
+  spread 3, off within patterns 68, meet 30: stay 34 walk 112
+  spread 3, off within patterns 68, meet 33: stay 31 walk 116
+  spread 3, off within patterns 68, meet 36: stay 29 walk 118
+design 0: fewest repeats on a pattern 27, splits kept 72, lane assignments 0
+design 1: fewest repeats on a pattern 27, splits kept 12, lane assignments 6
+  spread 3, off within patterns 55, meet 30: stay 30 walk 120
+  spread 3, off within patterns 55, meet 33: stay 28 walk 122
+  spread 3, off within patterns 55, meet 36: stay 27 walk 122
+  spread 3, off within patterns 55, meet 39: stay 26 walk 122
+design 2: fewest repeats on a pattern 28, splits kept 0, lane assignments 0
+design 3: fewest repeats on a pattern 27, splits kept 16, lane assignments 16
+  spread 3, off within patterns 57, meet 30: stay 30 walk 120
+  spread 3, off within patterns 57, meet 33: stay 27 walk 124
+  spread 3, off within patterns 57, meet 36: stay 25 walk 126
+  spread 3, off within patterns 57, meet 39: stay 24 walk 126
+  spread 3, off within patterns 61, meet 39: stay 23 walk 128
+design 4: fewest repeats on a pattern 28, splits kept 0, lane assignments 48
+design 7: fewest repeats on a pattern 27, splits kept 1, lane assignments 16
+  spread 3, off within patterns 57, meet 30: stay 30 walk 120
+  spread 3, off within patterns 57, meet 33: stay 27 walk 124
+  spread 3, off within patterns 57, meet 36: stay 25 walk 126
+  spread 3, off within patterns 57, meet 39: stay 24 walk 126
+  spread 3, off within patterns 58, meet 30: stay 31 walk 118
+  spread 3, off within patterns 58, meet 33: stay 28 walk 122
+  spread 3, off within patterns 58, meet 36: stay 26 walk 124
+  spread 3, off within patterns 60, meet 30: stay 33 walk 114
+  spread 3, off within patterns 60, meet 33: stay 30 walk 118
+  spread 3, off within patterns 60, meet 36: stay 28 walk 120
+  spread 3, off within patterns 60, meet 39: stay 26 walk 122
+  spread 3, off within patterns 61, meet 39: stay 23 walk 128
+  spread 3, off within patterns 67, meet 30: stay 32 walk 116
+  spread 3, off within patterns 67, meet 33: stay 29 walk 120
+  spread 3, off within patterns 67, meet 36: stay 27 walk 122
+  spread 3, off within patterns 67, meet 39: stay 25 walk 124
+  spread 3, off within patterns 68, meet 30: stay 34 walk 112
+  spread 3, off within patterns 68, meet 33: stay 31 walk 116
+  spread 3, off within patterns 68, meet 36: stay 29 walk 118

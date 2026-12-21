@@ -1,0 +1,5 @@
+design 0: orders by couples meeting in consecutive weeks: {}
+design 1: orders by couples meeting in consecutive weeks: {}
+design 2: orders by couples meeting in consecutive weeks: {}
+design 3: orders by couples meeting in consecutive weeks: {30: 64512, 33: 55296, 36: 6912}
+design 4: orders by couples meeting in consecutive weeks: {}

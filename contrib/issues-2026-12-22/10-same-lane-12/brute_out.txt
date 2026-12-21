@@ -1,0 +1,33 @@
+each line: lane assignments, week orders, {couples meeting in consecutive weeks: fewest same-lane moves}
+4w12-oil, its own patterns (16, 10368, {30: 30, 33: 27, 36: 25, 39: 23})
+design 0, 12 bowlers (0, 0, {})
+design 0, oil: fewest repeats 27, 72 splits (0, 0, {})
+design 1, 12 bowlers (6, 0, {})
+design 1, oil: fewest repeats 27, 12 splits (6, 124416, {30: 30, 33: 28, 36: 27, 39: 26})
+design 1, bowler 3 missing (4, 345600, {20: 30}) | empty slot on one lane pair {20: 30}
+design 2, 12 bowlers (0, 0, {})
+design 2, oil: fewest repeats 28, 88 splits 
+design 2, bowler 8 missing (1, 633600, {20: 30}) | empty slot on one lane pair {20: 30}
+design 3, 12 bowlers (16, 126720, {30: 30, 33: 27, 36: 24})
+design 3, oil: fewest repeats 27, 16 splits (16, 165888, {30: 30, 33: 27, 36: 25, 39: 23})
+design 3, bowler 0 missing (1, 126720, {20: 32, 21: 29, 22: 28, 23: 27, 24: 26, 25: 25, 26: 24, 27: 23, 28: 22}) | empty slot on one lane pair {}
+design 3, bowler 1 missing (3, 126720, {20: 31, 21: 29, 22: 28, 23: 27, 24: 26, 25: 25, 26: 24, 27: 23, 28: 22, 30: 21}) | empty slot on one lane pair {}
+design 3, bowler 2 missing (8, 126720, {20: 30, 23: 27, 26: 24}) | empty slot on one lane pair {20: 30}
+design 3, bowler 3 missing (3, 126720, {20: 31, 21: 29, 22: 28, 23: 27, 24: 26, 25: 25, 26: 24, 27: 23, 28: 22, 30: 21}) | empty slot on one lane pair {}
+design 3, bowler 4 missing (8, 270720, {20: 30, 21: 29, 22: 28, 23: 27, 24: 26, 25: 25, 26: 24, 28: 23, 29: 22, 30: 21, 31: 20}) | empty slot on one lane pair {20: 30}
+design 3, bowler 5 missing (1, 126720, {20: 32, 21: 29, 22: 28, 23: 27, 24: 26, 25: 25, 26: 24, 27: 23, 28: 22}) | empty slot on one lane pair {}
+design 3, bowler 6 missing (1, 126720, {20: 32, 21: 29, 22: 28, 23: 27, 24: 26, 25: 25, 26: 24, 27: 23, 28: 22}) | empty slot on one lane pair {}
+design 3, bowler 7 missing (3, 126720, {20: 31, 21: 29, 22: 28, 23: 27, 24: 26, 25: 25, 26: 24, 27: 23, 28: 22, 30: 21}) | empty slot on one lane pair {}
+design 3, bowler 8 missing (8, 270720, {20: 30, 21: 29, 22: 28, 23: 27, 24: 26, 25: 25, 26: 24, 28: 23, 29: 22, 30: 21, 31: 20}) | empty slot on one lane pair {20: 30}
+design 3, bowler 9 missing (8, 126720, {20: 30, 23: 27, 26: 24}) | empty slot on one lane pair {20: 30}
+design 3, bowler 10 missing (1, 126720, {20: 32, 21: 29, 22: 28, 23: 27, 24: 26, 25: 25, 26: 24, 27: 23, 28: 22}) | empty slot on one lane pair {}
+design 3, bowler 11 missing (3, 126720, {20: 31, 21: 29, 22: 28, 23: 27, 24: 26, 25: 25, 26: 24, 27: 23, 28: 22, 30: 21}) | empty slot on one lane pair {}
+design 4, 12 bowlers (48, 0, {})
+design 4, oil: fewest repeats 28, 576 splits 
+design 4, bowler 0 missing (14, 144000, {20: 30, 23: 27, 26: 24}) | empty slot on one lane pair {20: 30}
+design 4, bowler 1 missing (14, 144000, {20: 30, 23: 27, 26: 24}) | empty slot on one lane pair {20: 30}
+design 4, bowler 4 missing (14, 144000, {20: 30, 23: 27, 26: 24}) | empty slot on one lane pair {20: 30}
+design 4, bowler 5 missing (14, 144000, {20: 30, 23: 27, 26: 24}) | empty slot on one lane pair {20: 30}
+design 4, bowler 6 missing (14, 144000, {20: 30, 23: 27, 26: 24}) | empty slot on one lane pair {20: 30}
+design 4, bowler 7 missing (14, 144000, {20: 30, 23: 27, 26: 24}) | empty slot on one lane pair {20: 30}
+python3 check_brute.py  226.90s user 2.99s system 71% cpu 5:21.47 total

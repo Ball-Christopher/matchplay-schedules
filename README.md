@@ -165,8 +165,10 @@ A `-vacant` schedule is for N−1 bowlers. The table is written by `tools/build_
 | `3w39-vacant` | 38 (slot 39 empty) | 19 | 1× | exact |  | [3way/v39_vacant.toml](3way/v39_vacant.toml) |
 | `3w39-x2` | 39 | 38 | 2× | exact | 19+19 | [3way/v39_x2.toml](3way/v39_x2.toml) |
 | `4w12` | 12 | 11 | 3× | 1 bowler(s) off |  | [4way/v12.toml](4way/v12.toml) |
+| `4w12-moves` | 12 | 11 | 3× | 1 bowler(s) off |  | [4way/v12_moves.toml](4way/v12_moves.toml) |
 | `4w12-vacant` | 11 (slot 12 empty) | 11 | 3× | exact |  | [4way/v12_vacant.toml](4way/v12_vacant.toml) |
 | `4w12-x2` | 12 | 22 | 6× | exact |  | [4way/v12_x2.toml](4way/v12_x2.toml) |
+| `4w12-moves-x2` | 12 | 22 | 6× | exact |  | [4way/v12_moves_x2.toml](4way/v12_moves_x2.toml) |
 | `4w12-oil` | 12 | 11 | 3× | 1 bowler(s) off | 2+3+3+3 (27 repeats) | [4way/v12_oil.toml](4way/v12_oil.toml) |
 | `4w16` | 16 | 5 | 1× | 12 bowler(s) off |  | [4way/v16.toml](4way/v16.toml) |
 | `4w16-vacant` | 15 (slot 16 empty) | 5 | 1× | 3 bowler(s) off |  | [4way/v16_vacant.toml](4way/v16_vacant.toml) |
@@ -310,6 +312,7 @@ A `-vacant` schedule is for N−1 bowlers. The table is written by `tools/build_
 | `hy26-1-3-6-8lanes` | 26 | 10 | 1× | exact | 3 weeks 3-way, 6 weeks 4-way, 1 week 2-way | [hybrid/files/v26_1-3-6_mixed_8lanes.json](hybrid/files/v26_1-3-6_mixed_8lanes.json) |
 | `hy26-1-6-4` | 26 | 11 | 1× | exact | 6 weeks 3-way, 4 weeks 4-way, 1 week 2-way | [hybrid/files/v26_1-6-4_mixed.json](hybrid/files/v26_1-6-4_mixed.json) |
 | `hy26-1-6-4-8lanes` | 26 | 11 | 1× | exact | 6 weeks 3-way, 4 weeks 4-way, 1 week 2-way | [hybrid/files/v26_1-6-4_mixed_8lanes.json](hybrid/files/v26_1-6-4_mixed_8lanes.json) |
+| `hy26-1-9-2` | 26 | 12 | 1× | exact | 9 weeks 3-way, 2 weeks 4-way, 1 week 2-way | [hybrid/files/v26_1-9-2_mixed.json](hybrid/files/v26_1-9-2_mixed.json) |
 | `hy26-1-12-0` | 26 | 13 | 1× | exact | 12 weeks 3-way, 1 week 2-way | [hybrid/files/v26_1-12-0_mixed.json](hybrid/files/v26_1-12-0_mixed.json) |
 | `hy26-7-0-6` | 26 | 13 | 1× | exact | 6 weeks 4-way, 7 weeks 2-way | [hybrid/files/v26_7-0-6_mixed.json](hybrid/files/v26_7-0-6_mixed.json) |
 | `hy26-7-0-6-7lanes` | 26 | 13 | 1× | exact | 6 weeks 4-way, 7 weeks 2-way | [hybrid/files/v26_7-0-6_mixed_7lanes.json](hybrid/files/v26_7-0-6_mixed_7lanes.json) |
