@@ -182,7 +182,9 @@ A `-vacant` schedule is for N−1 bowlers. The table is written by `tools/build_
 | `4w24` | 24 | 23 | 3× | exact |  | [4way/v24.toml](4way/v24.toml) |
 | `4w24-even` | 24 | 23 | 3× | exact |  | [4way/v24_even.toml](4way/v24_even.toml) |
 | `4w24-vacant` | 23 (slot 24 empty) | 23 | 3× | exact |  | [4way/v24_vacant.toml](4way/v24_vacant.toml) |
+| `4w24-even-vacant` | 23 (slot 24 empty) | 23 | 3× | exact |  | [4way/v24_even_vacant.toml](4way/v24_even_vacant.toml) |
 | `4w24-x2` | 24 | 46 | 6× | exact | 1+1+1+1+1+1+1+1+1+1+1+1+1+3+1+1+1+4+6+5+6+6 | [4way/v24_x2.toml](4way/v24_x2.toml) |
+| `4w24-even-x2` | 24 | 46 | 6× | exact | 4+1+1+1+1+1+1+1+1+1+1+1+1+5+1+1+6+5+6+6 | [4way/v24_even_x2.toml](4way/v24_even_x2.toml) |
 | `4w24-oil` | 24 | 23 | 3× | exact | 6+5+6+6 | [4way/v24_oil.toml](4way/v24_oil.toml) |
 | `4w24-oil-lanes` | 24 | 23 | 3× | 20 bowler(s) off | 6+5+6+6 | [4way/v24_oil_lanes.toml](4way/v24_oil_lanes.toml) |
 | `4w24-oil-x2` | 24 | 46 | 6× | exact | 6+5+6+6+6+5+6+6 | [4way/v24_oil_x2.toml](4way/v24_oil_x2.toml) |

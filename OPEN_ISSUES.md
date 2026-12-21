@@ -2,7 +2,7 @@
 
 The work still to do, as a checklist. Each item says what's best so far, what would close it, and where to pick it up. The mathematical background is in [OPEN_PROBLEMS.md](OPEN_PROBLEMS.md), and how things were built is in [METHODS.md](METHODS.md).
 
-Status as of 21 December 2026. Contributions are welcome: open a GitHub issue or pull request, with the weeks in the repository's JSON format so they can be checked (`python3 verify.py`, `python3 hybrid/verify.py`, `python3 qualifying/verify.py`).
+Status as of 22 December 2026. Contributions are welcome: open a GitHub issue or pull request, with the weeks in the repository's JSON format so they can be checked (`python3 verify.py`, `python3 hybrid/verify.py`, `python3 qualifying/verify.py`).
 
 ## Matchplay library (3-way and 4-way, 11–40 bowlers)
 
@@ -10,7 +10,6 @@ Status as of 21 December 2026. Contributions are welcome: open a GitHub issue or
 |---|---|---|---|
 | Evener lanes during a 4-way round | Spread 2 is now reached with no repeated foursome at [20](contrib/prefix-2026-12-12/README.md), [24](contrib/prefix-2026-12-13/v24.json) and [36](contrib/prefix-2026-12-13/v36.json), all lane-exact. The largest lane gap at any point is 2 for 24, but 3 for 20 (8 weeks) and 36 (4 weeks). | Lane gap 2 all season at 20 and 36. At 20, both current sets of foursomes are ruled out, so it needs new groups. | `contrib/prefix-2026-12-12/exhaustive.py` |
 | A 24-bowler round that is best at everything | The [new 24](contrib/prefix-2026-12-13/README.md) has spread 2, lane gap 2 and no repeated foursome, but needs 15 oil patterns. The oil round needs 4, with a lane gap of 4 and three repeated foursomes. | One round with 4 patterns, lane gap 2 and no repeated foursome, as the new 36 nearly manages | `contrib/prefix-2026-12-13` |
-| Vacancy and two-round files for the spread-2 rounds | 20 and 36 are done: the main files now use the oil weeks, so `_vacant`, `_x2` and `_oil_x2` all reach spread 2. 24: `4way/v24_even` has neither. | Build them for 24 | `tools/polish/x2write.py`, `tools/rotate_vacancy.py` |
 | Prefix order searched jointly with lanes | Order tuned after lanes are fixed | A joint search | METHODS 11 |
 
 These are impossible and can't be fixed: exact lanes for 3-way 15, 4-way 12 and 4-way 16, and a rotating vacancy for 14 in trios and for 11 or 15 in fours.
@@ -100,6 +99,7 @@ Full results and proofs: [hybrid/README.md](hybrid/README.md).
 
 ## Settled on 22 December 2026
 
+- **Vacancy and two-round files for the evener 24:** `4w24-even-vacant` and `4w24-even-x2`, both at spread 2, kept beside `4w24-vacant` and `4w24-x2`. [Comparison](contrib/issues-2026-12-22/03-vacancy-24/README.md)
 - **26 bowlers in 12 weeks (1/9/2):** solved with a symmetry of order three that also moves the weeks. Exact lanes on 9 pairs, none wrapped: `hy26-1-9-2`. [Method](contrib/issues-2026-12-22/24-hybrid-26/README.md)
 - **Same lane pair, 12 bowlers in fours:** a bound, better `4w12-oil` and `4w12-x2`, and `4w12-moves` as an option. [Proof](contrib/issues-2026-12-22/10-same-lane-12/README.md)
 

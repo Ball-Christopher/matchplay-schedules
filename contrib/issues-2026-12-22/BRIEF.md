@@ -1,6 +1,6 @@
 # Working rules for the open-issue agents · 22 December 2026
 
-Each agent takes one row of [OPEN_ISSUES.md](../../OPEN_ISSUES.md), five at a time. Nothing goes into the library until it has been checked in the main session.
+Each agent takes one row of [OPEN_ISSUES.md](../../OPEN_ISSUES.md), up to ten at a time. Nothing goes into the library until it has been checked in the main session.
 
 **Where to work**
 - Write only inside your own folder, `contrib/issues-2026-12-22/<NN-slug>/`. Everything else in the repository is read-only.
@@ -9,8 +9,8 @@ Each agent takes one row of [OPEN_ISSUES.md](../../OPEN_ISSUES.md), five at a ti
 - `teams/` belongs to another study. Leave it alone.
 
 **The machine is shared**
-- 18 cores and 64 GB between five agents. Use at most 3 cores and 8 GB (CP-SAT: `num_workers = 3`).
-- About 90 minutes of wall time in all. Every search needs its own time limit. Stop everything you started before you finish, by process id, and nobody else's.
+- 18 cores and 64 GB between up to ten agents and the owner's other projects. Use at most 2 cores and 5 GB (CP-SAT: `num_workers = 2`), and start every long run with `nice -n 10`.
+- About 2 hours of wall time in all. The machine is busy, so judge searches by work done (nodes, moves, restarts), not seconds. Every search needs its own time limit. Stop everything you started before you finish, by process id, and nobody else's. Put scratch files in your own folder and delete the ones not worth keeping at the end.
 - OR-Tools: `uv run -q --with ortools python ...`.
 
 **How to work**

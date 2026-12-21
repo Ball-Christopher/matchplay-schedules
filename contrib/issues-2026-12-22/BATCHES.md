@@ -1,6 +1,6 @@
 # Batches · 22 December 2026
 
-One agent per issue, five at a time. Numbers are the order of the rows in OPEN_ISSUES.md at commit 77ce917. Row 31 (shortest asymmetric seasons, other sizes) only points to rows 32–35, so it has no agent. Issues that change the same files are in different batches, so that each starts from checked results.
+One agent per issue. Batch 1 ran five at a time; from then on, up to ten run at once and a new one starts as each finishes, roughly in the order below. Issues 22 and 23 were brought forward, because the method that solved 24 may suit them. Numbers are the order of the rows in OPEN_ISSUES.md at commit 77ce917. Row 31 (shortest asymmetric seasons, other sizes) only points to rows 32–35, so it has no agent. Issues that change the same files are in different batches, so that each starts from checked results.
 
 | Batch | Issues |
 |---|---|
