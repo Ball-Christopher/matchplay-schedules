@@ -26490,20 +26490,20 @@
 "score": {
 "pair_spread": 1,
 "max_meet": 3,
-"max_follow": 2,
+"max_follow": 1,
 "repeats": 114,
-"follow_repeats": 5,
-"max_ufollow": 3,
-"ufollow_repeats": 55,
+"follow_repeats": 0,
+"max_ufollow": 2,
+"ufollow_repeats": 54,
 "neg_min_meet": -2,
-"side_spread": 5,
-"pos_spread": 5
+"side_spread": 0,
+"pos_spread": 1
 },
 "extra": {
 "min_meet": 2,
 "never_met": 0,
-"min_distinct_followed": 9,
-"min_distinct_followers": 9
+"min_distinct_followed": 10,
+"min_distinct_followers": 10
 },
 "lower_bound": [
 1,
@@ -26517,9 +26517,9 @@
 0,
 1
 ],
-"proven_fields": 2,
-"optimal": false,
-"mixing_optimal": false,
+"proven_fields": 10,
+"optimal": true,
+"mixing_optimal": true,
 "sgp_rounds_known": 1,
 "sgp_rounds_max": 1,
 "rule": null,
@@ -26567,29 +26567,29 @@
 ],
 "unconstrained_mixing": [
 3,
-2,
+1,
 114,
-3,
-3,
+0,
+2,
 54,
 -2
 ],
-"balance_costs_mixing": true,
+"balance_costs_mixing": false,
 "walk": {
 "worst_walk": 12,
 "longest_move": 2,
-"total_walk": 120,
-"stays": 19,
+"total_walk": 114,
+"stays": 23,
 "quick_returns": 23
 },
 "succession": {
 "succ_max": 3,
-"succ_sum": 96,
-"succ_odd": 30
+"succ_sum": 88,
+"succ_odd": 34
 },
 "sharing": {
 "share_max": 32,
-"share_over": 3,
+"share_over": 1,
 "share_target": 31
 },
 "links": {
@@ -26604,7 +26604,7 @@
 "walk_lower_bound": {
 "worst_walk": 9,
 "longest_move": 2,
-"total_walk": 106
+"total_walk": 98
 },
 "walk_optimal": false
 },

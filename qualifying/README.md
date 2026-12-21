@@ -668,7 +668,7 @@ A different choice of cyclic offsets also fails for nine blocks. Shift the first
 | 8×3 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 2/1 D |
 | 9×3 | 1/1 R | 1/1 r | 1/1 r | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D |
 | 10×3 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D |
-| 3×4 | 1/1 R | 2/1 r | 3/1 r | 2/1 D | 2/1 D | 2/1 D | 3/1 D | 3/1 D | 3/1 D | 3/2 D? | 4/1 D | 4/2 D |
+| 3×4 | 1/1 R | 2/1 r | 3/1 r | 2/1 D | 2/1 D | 2/1 D | 3/1 D | 3/1 D | 3/1 D | 3/1 D | 4/1 D | 4/2 D |
 | 4×4 | 1/1 R | 2/1 r | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 3/1 D | 3/1 D |
 | 5×4 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 3/1 D? |
 | 6×4 | 1/1 R | 1/1 r | 1/1 R | 1/1 D | 1/1 D | 2/1 D | 2/1 D? | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D |
@@ -887,7 +887,6 @@ Mixing tuple = (max meet, max follow, repeats, follow repeats, max unordered fol
 - 3×4 B=5: balanced [2, 1, 36, 0, 2, 8, 0] vs unconstrained [2, 1, 30, 0, 2, 6, 0]
 - 3×4 B=6: balanced [2, 1, 54, 0, 2, 18, 0] vs unconstrained [2, 1, 45, 0, 2, 9, 0]
 - 3×4 B=8: balanced [3, 1, 78, 0, 2, 30, -1] vs unconstrained [3, 1, 78, 0, 2, 30, -2]
-- 3×4 B=10: balanced [3, 2, 114, 5, 3, 55, -2] vs unconstrained [3, 2, 114, 3, 3, 54, -2]
 - 3×4 B=11: balanced [4, 1, 132, 0, 2, 66, -2] vs unconstrained [3, 2, 132, 8, 3, 66, -3]
 - 3×4 B=12: balanced [4, 2, 150, 12, 3, 78, -2] vs unconstrained [4, 2, 150, 12, 3, 78, -3]
 - 4×4 B=2: balanced [2, 1, 4, 0, 1, 0, 0] vs unconstrained [1, 1, 0, 0, 1, 0, 0]
@@ -964,7 +963,6 @@ Mixing tuple = (max meet, max follow, repeats, follow repeats, max unordered fol
 
 Tuple = (pair_spread, max_meet, max_follow, repeats, follow_repeats, max_ufollow, ufollow_repeats, -min_meet); bound = simple counting bound, or z3 where run.
 
-- 3×4 B=10: best [1, 3, 2, 114, 5, 3, 55, -2] vs bound [1, 3, 1, 114, 0, 2, 54, -2] (first gap: max_follow)
 - 5×4 B=12: best [1, 3, 1, 170, 0, 2, 50, -1] vs bound [1, 2, 1, 170, 0, 2, 50, -1] (first gap: max_meet)
 - 6×4 B=7: best [1, 2, 1, 19, 0, 1, 0, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
 - 9×4 B=11: best [1, 2, 1, 47, 0, 1, 0, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
@@ -1061,7 +1059,7 @@ python3 exact.py 3,3,3 4,4,4 ... --timeout 90  # z3 bounds + designs for small /
 # takeover-balanced draws: see contrib/succession-2026-12-14/README.md (writes results/succession/)
 # sharing a pair: see contrib/sharing-2026-12-15/README.md (writes results/sharing/)
 # links, no separate subgroups: see contrib/qualifying-subgroups-2026-12-20/README.md (writes results/links/)
-uv run --with ortools python build_schemes.py && python3 verify.py && python3 report.py > results/tables.md
+uv run --with ortools python build_schemes.py && python3 verify.py && python3 report.py > results/tables.md && python3 sync_readme.py
 python3 test_walk.py && python3 check_walk.py
 ```
 

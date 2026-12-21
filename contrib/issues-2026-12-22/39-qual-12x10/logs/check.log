@@ -1,0 +1,16 @@
+published {'pair_spread': 1, 'max_meet': 3, 'max_follow': 2, 'repeats': 114, 'follow_repeats': 5, 'max_ufollow': 3, 'ufollow_repeats': 55, 'neg_min_meet': -2, 'side_spread': 5, 'pos_spread': 5, 'succ_max': 3, 'share_max': 32, 'succ_sum': 96, 'share_over': 3, 'succ_odd': 30, 'walk': (14, 12, 120)} 
+  library score (1, 3, 2, 114, 5, 3, 55, -2, 5, 5) full_key ((1, 0, -12, 0), (3, 32, 96, 3), -12.0, (14, 12, 120)) {'groups': 1, 'unlinked': 0, 'min_link': 12, 'max_link': 12, 'link_spread': 0, 'far': 0, 'lambda2': 12.0}
+draw.json {'pair_spread': 1, 'max_meet': 3, 'max_follow': 1, 'repeats': 114, 'follow_repeats': 0, 'max_ufollow': 2, 'ufollow_repeats': 54, 'neg_min_meet': -2, 'side_spread': 0, 'pos_spread': 1, 'succ_max': 3, 'share_max': 32, 'succ_sum': 88, 'share_over': 1, 'succ_odd': 34, 'walk': (14, 12, 114)} 
+  library score (1, 3, 1, 114, 0, 2, 54, -2, 0, 1) full_key ((1, 0, -12, 0), (3, 32, 88, 1), -12.0, (14, 12, 114)) {'groups': 1, 'unlinked': 0, 'min_link': 12, 'max_link': 12, 'link_spread': 0, 'far': 0, 'lambda2': 12.0}
+stated lower bound [1, 3, 1, 114, 0, 2, 54, -2, 0, 1]
+new beats published: True
+| 1 | 1 2 3 4 | 5 6 7 8 | 9 10 11 12 |
+| 2 | 4 9 6 12 | 10 5 2 3 | 1 7 8 11 |
+| 3 | 5 11 2 7 | 8 9 1 3 | 6 12 4 10 |
+| 4 | 8 6 3 10 | 12 2 11 1 | 4 9 7 5 |
+| 5 | 12 1 6 7 | 10 5 11 9 | 3 8 4 2 |
+| 6 | 7 10 2 9 | 5 8 12 4 | 3 11 1 6 |
+| 7 | 8 4 10 11 | 3 6 9 7 | 12 1 5 2 |
+| 8 | 9 5 1 8 | 2 11 6 4 | 7 3 10 12 |
+| 9 | 11 3 12 5 | 4 7 10 1 | 2 8 9 6 |
+| 10 | 11 4 9 3 | 7 12 8 2 | 6 10 5 1 |

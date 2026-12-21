@@ -504,3 +504,5 @@ order in which draws are compared.
 | 10×5 | 10 | 46 / 9 / 1652 | 36 / 9 / 1492 | 14 / 3 / 672 |  |
 | 10×5 | 11 | 48 / 9 / 1792 | 39 / 9 / 1612 | 15 / 3 / 724 |  |
 | 10×5 | 12 | 56 / 9 / 1928 | 42 / 9 / 1730 | 15 / 2 / 738 |  |
+
+On 22 December 2026, 3×4 at 10 blocks was replaced by a draw with no repeated follow ([method](../../contrib/issues-2026-12-22/39-qual-12x10/README.md)).

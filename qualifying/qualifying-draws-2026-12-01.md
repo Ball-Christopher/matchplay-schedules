@@ -35,6 +35,8 @@ The remaining draws use cyclic sets of blocks or combine two shorter draws after
 
 ## Remaining 12-bowler case
 
+**Solved on 22 December 2026:** a different grouping allows at most one ordered follow with lanes balanced. The [new draw](../contrib/issues-2026-12-22/39-qual-12x10/README.md) is published. What follows is the earlier record.
+
 For three lane pairs of four over ten blocks, the published draw has at most three meetings per couple and two follows in the same direction. An open question is whether the follow maximum can fall to one while preserving lane balance and the meeting cap.
 
 For fixed groups, a foursome admits six directed cycles up to rotation. Choosing one cycle per group and allowing each ordered pair of bowlers in at most one chosen cycle is an exact feasibility test. It rules out the published grouping and all 55 ways of deleting one block from the five archived eleven-block schedules. Moving those groups to other lanes cannot change the follow result. Run the [fixed-group checker](check_follow12.py) with `python3 qualifying/check_follow12.py`.

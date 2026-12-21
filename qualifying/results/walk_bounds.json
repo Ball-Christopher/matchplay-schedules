@@ -959,6 +959,16 @@
 "total_walk": 106,
 "worst_walk": 9
 },
+"M3_K4_B10_r114_s23": {
+"key": [
+11,
+9,
+98
+],
+"longest_move": 2,
+"total_walk": 98,
+"worst_walk": 9
+},
 "M3_K4_B10_r114_s33": {
 "key": [
 9,
