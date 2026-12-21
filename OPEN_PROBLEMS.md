@@ -171,7 +171,7 @@ A round of b weeks on n lane pairs is split into oil patterns. Can every bowler 
   - For 20 in fours at most one 5-week pattern can be perfect: a perfect pattern is the affine plane of order 5.
   - Several symmetric families for 24, 32 and 36 in fours are ruled out.
 - **Best so far:** in the library's "Lane balance per pattern" counts; see [OPEN_ISSUES](OPEN_ISSUES.md).
-- **Open:** 18, 24, 30 and 36 trios; 32 and 36 fours. Also, how often a bowler must stay on the same lane pair two weeks running when there are only 3 or 4 lane pairs (no lower bounds yet).
+- **Open:** 18, 24, 30 and 36 trios; 32 and 36 fours. Also, how often a bowler must stay on the same lane pair two weeks running when there are only 3 or 4 lane pairs. For 15 and 16 bowlers in fours the fewest is [proved](contrib/open-issues-findings-2026-12-21/README.md#same-lane-pair-two-weeks-running-15-and-16-bowlers); 12 is open.
 
 ---
 

@@ -10,7 +10,7 @@ Each squad should be comparable on its own. Ten draws split into groups who neve
 3. algebraic connectivity;
 4. walking, the lowest priority.
 
-51 draws changed, with every one of the ten fields, stays and quick returns the same. 31 were re-laid (`contrib/qualifying-subgroups-2026-12-20/relink.py`, or an exhaustive search for 4×2 at 2 blocks). The rest switched to draws already on file. Takeovers, sharing and walking got worse in some changed draws, as links now come first. The seven nested draws are unchanged.
+51 draws changed, with every one of the ten fields, stays and quick returns the same. 31 were re-laid (`contrib/qualifying-subgroups-2026-12-20/relink.py`, or an exhaustive search for 4×2 at 2 blocks). The rest switched to draws already on file. Takeovers, sharing and walking got worse in some changed draws, as links now come first. The seven nested draws are unchanged. On 21 December 8×3 at 4 blocks was replaced again by a [better draw](../../contrib/open-issues-findings-2026-12-21/README.md). The table is from before that.
 
 | over the 352 draws | before | after |
 |---|---|---|

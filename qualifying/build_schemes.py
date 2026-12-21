@@ -15,7 +15,7 @@ import json
 import os
 
 from model import (MIXING_FIELDS, SCORE_FIELDS, SHARE_FIELDS, SUCC_FIELDS, WALK_FIELDS, describe_rule, evaluate,
-                   rule_draw, rule_exclusion, walk_key, turn_key, links, full_key)
+                   rule_draw, rule_exclusion, walk_key, turn_key, links, full_key, overlap_repeats)
 from optimum import SGP, bounds, rule_best
 from baselines import schemes as baseline_rules
 
@@ -144,6 +144,11 @@ def main():
                     # links (no separate subgroups) rank above takeovers and sharing
                     cand.sort(key=lambda c: (c[1], full_key(c[3])))
                 kind, score, draw, r = cand[0]
+                # repeats forced by how blocks overlap, for draws with no couple
+                # meeting more often than in this one (contrib/open-issues-findings-2026-12-21)
+                ov = overlap_repeats(M, K, B, r["max_meet"])
+                i = SCORE_FIELDS.index("repeats")
+                lbl[i] = max(lbl[i], ov)
                 proven = 0
                 for v, l in zip(score, lbl):
                     if v != l:

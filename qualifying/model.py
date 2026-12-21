@@ -330,6 +330,37 @@ def lower_bounds(M, K, B, sgp_max):
     return mm, rep, -minm
 
 
+def overlap_repeats(M, K, B, max_meet):
+    """Fewest repeated meetings of any draw with balanced pair visits in which no
+    couple meets more than max_meet times (21 Dec 2026).
+
+    Take two blocks and one pair p. Of the K bowlers on p in the earlier block, d
+    are on p again and the other K - d spread over the M - 1 other pairs, so at
+    least C(d,2) + (cheapest split of K - d) couples meet in both blocks. Balanced
+    visits fix the total of d: a bowler with v visits to a pair adds C(v,2). The
+    cheapest way to share that total out bounds the sum over couples of C(meetings,2),
+    and repeats that large need at least the returned number (None if impossible)."""
+    c2 = lambda x: x * (x - 1) // 2
+    q, r = divmod(B, M)
+    stay = M * K * (r * c2(q + 1) + (M - r) * c2(q))
+    cost = []
+    for d in range(K + 1):
+        a, b = divmod(K - d, M - 1)
+        cost.append(c2(d) + b * c2(a + 1) + (M - 1 - b) * c2(a))
+    best = [0] + [10**9] * stay
+    for _ in range(M * c2(B)):
+        best = [min(best[x - d] + cost[d] for d in range(min(K, x) + 1)) for x in range(stay + 1)]
+    need, pairs, tot = best[stay], c2(M * K), B * M * c2(K)
+    for z in range(pairs + 1):          # z couples never meet
+        extra = tot - (pairs - z)       # repeated meetings
+        if extra < 0 or extra > (pairs - z) * (max_meet - 1):
+            continue
+        a, b = divmod(extra, max_meet - 1) if max_meet > 1 else (0, 0)
+        if a * c2(max_meet) + c2(b + 1) >= need:
+            return extra
+    return None
+
+
 def describe_rule(M, K, d, pi):
     """Plain-words description: one line per starting position."""
     def side(t):
