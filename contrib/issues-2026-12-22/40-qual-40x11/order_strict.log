@@ -1,0 +1,35 @@
+valid; sharing {'share_max': 12, 'share_over': 0, 'share_target': 12} lambda2 30.178
+((1, 1, 1, 0, 0, 1, 0, 0, 1, 1), ((1, 0, -40, 0), (4, 12, 1042, 0), -30.178, (50, 41, 1396)))
+valid; sharing {'share_max': 12, 'share_over': 0, 'share_target': 12} lambda2 30.178
+((1, 1, 1, 0, 0, 1, 0, 0, 1, 1), ((1, 0, -40, 0), (4, 12, 1042, 0), -30.178, (50, 41, 1396)))
+valid; sharing {'share_max': 13, 'share_over': 10, 'share_target': 12} lambda2 29.172
+((1, 1, 1, 0, 0, 1, 0, 0, 1, 1), ((1, 0, -40, 0), (5, 13, 1094, 10), -29.172, (49, 40, 1390)))
+valid; sharing {'share_max': 12, 'share_over': 0, 'share_target': 12} lambda2 29.806
+((1, 1, 1, 0, 0, 1, 0, 0, 1, 1), ((1, 0, -40, 0), (4, 12, 1070, 0), -29.806, (49, 40, 1378)))
+valid; sharing {'share_max': 12, 'share_over': 0, 'share_target': 12} lambda2 29.561
+((1, 1, 1, 0, 0, 1, 0, 0, 1, 1), ((1, 0, -40, 0), (4, 12, 988, 0), -29.561, (50, 41, 1362)))
+valid; sharing {'share_max': 13, 'share_over': 10, 'share_target': 12} lambda2 29.442
+((1, 1, 1, 0, 0, 1, 0, 0, 1, 1), ((1, 0, -40, 0), (5, 13, 1080, 10), -29.442, (50, 41, 1360)))
+valid; sharing {'share_max': 12, 'share_over': 0, 'share_target': 12} lambda2 30.173
+no such order
+valid; sharing {'share_max': 12, 'share_over': 0, 'share_target': 12} lambda2 29.937
+((1, 1, 1, 0, 0, 1, 0, 0, 1, 1), ((1, 0, -40, 0), (4, 12, 1018, 0), -29.937, (51, 42, 1414)))
+valid; sharing {'share_max': 12, 'share_over': 0, 'share_target': 12} lambda2 29.952
+no such order
+valid; sharing {'share_max': 13, 'share_over': 10, 'share_target': 12} lambda2 29.69
+no such order
+valid; sharing {'share_max': 13, 'share_over': 10, 'share_target': 12} lambda2 29.865
+((1, 1, 1, 0, 0, 1, 0, 0, 1, 1), ((1, 0, -40, 0), (4, 13, 1186, 10), -29.865, (50, 41, 1404)))
+valid; sharing {'share_max': 13, 'share_over': 10, 'share_target': 12} lambda2 28.951
+((1, 1, 1, 0, 0, 1, 0, 0, 1, 1), ((1, 0, -40, 0), (4, 13, 1072, 10), -28.951, (50, 41, 1440)))
+valid; sharing {'share_max': 12, 'share_over': 0, 'share_target': 12} lambda2 29.66
+((1, 1, 1, 0, 0, 1, 0, 0, 1, 1), ((1, 0, -40, 0), (4, 12, 1100, 0), -29.66, (50, 41, 1358)))
+valid; sharing {'share_max': 12, 'share_over': 0, 'share_target': 12} lambda2 29.806
+((1, 1, 1, 0, 0, 1, 0, 0, 1, 1), ((1, 0, -40, 0), (4, 12, 1070, 0), -29.806, (49, 40, 1378)))
+valid; sharing {'share_max': 13, 'share_over': 10, 'share_target': 12} lambda2 28.951
+((1, 1, 1, 0, 0, 1, 0, 0, 1, 1), ((1, 0, -40, 0), (4, 13, 1072, 10), -28.951, (50, 41, 1440)))
+valid; sharing {'share_max': 13, 'share_over': 10, 'share_target': 12} lambda2 28.951
+((1, 1, 1, 0, 0, 1, 0, 0, 1, 1), ((1, 0, -40, 0), (4, 13, 1072, 10), -28.951, (50, 41, 1440)))
+published ((1, 2, 1, 10, 0, 1, 0, 0, 1, 1), ((1, 0, -40, 0), (5, 12, 1060, 0), -28.725, (47, 38, 1284)))
+best      ((1, 1, 1, 0, 0, 1, 0, 0, 1, 1), ((1, 0, -40, 0), (4, 12, 988, 0), -29.561, (50, 41, 1362)))
+{'M': 10, 'K': 4, 'B': 11, 'max_meet': 1, 'min_meet': 0, 'repeats': 0, 'never_met': 120, 'max_follow': 1, 'follow_repeats': 0, 'max_ufollow': 1, 'ufollow_repeats': 0, 'min_distinct_followed': 11, 'min_distinct_followers': 11, 'pair_spread': 1, 'side_spread': 1, 'pos_spread': 1, 'score': (1, 1, 1, 0, 0, 1, 0, 0, 1, 1), 'walk': {'worst_walk': 41, 'longest_move': 9, 'total_walk': 1362, 'stays': 0, 'quick_returns': 0}, 'succession': {'succ_max': 4, 'succ_sum': 988, 'succ_odd': 600}, 'sharing': {'share_max': 12, 'share_over': 0, 'share_target': 12}, 'links': {'groups': 1, 'unlinked': 0, 'min_link': 40, 'max_link': 40, 'link_spread': 0, 'far': 0, 'lambda2': 29.561}}

@@ -603,27 +603,27 @@ Number the bowlers by their seats in the first block. Each cell lists playing or
 
 ### Eleven-block draw for 40 bowlers
 
-The first ten blocks use the same groups and lane assignments as the ten-block draw, with playing positions chosen for the longer event. The eleventh block has ten repeated meetings, one per foursome. Twenty bowlers meet 32 distinct opponents and the other twenty meet 33. Everyone visits nine lane pairs once and one twice, starts on each side five or six times, and plays each position two or three times. Nobody follows the same opponent twice in either direction.
+Since 22 December 2026 nobody meets twice: every bowler meets 33 different opponents. All ten scoring fields are at their bounds. Everyone visits nine lane pairs once and one twice, starts on each side five or six times, and plays each position two or three times. Nobody follows the same opponent twice in either direction. A tenfold symmetry moving bowlers and lane pairs together reduces the draw to 44 offsets, which annealing solves ([method](../contrib/issues-2026-12-22/40-qual-40x11/README.md)).
+
+It isn't the ten-block draw with a block added. That version, with ten repeated meetings (the fewest possible after those ten blocks), is `M10_K4_B11` in [archive/schemes-2026-12-22.json](archive/schemes-2026-12-22.json).
 
 Number bowlers by their seats in block 1 of this table. Each cell lists playing order.
 
 | Block | Pair 1 | Pair 2 | Pair 3 | Pair 4 | Pair 5 | Pair 6 | Pair 7 | Pair 8 | Pair 9 | Pair 10 |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1 | 1 2 3 4 | 5 6 7 8 | 9 10 11 12 | 13 14 15 16 | 17 18 19 20 | 21 22 23 24 | 25 26 27 28 | 29 30 31 32 | 33 34 35 36 | 37 38 39 40 |
-| 2 | 11 7 25 17 | 1 39 14 31 | 4 20 23 29 | 8 19 10 21 | 6 35 9 2 | 32 28 40 13 | 24 15 33 37 | 22 36 18 26 | 27 3 5 38 | 30 16 12 34 |
-| 3 | 34 9 14 28 | 18 27 21 11 | 19 7 26 40 | 17 24 36 1 | 23 37 31 25 | 35 8 4 30 | 6 16 29 3 | 10 2 38 15 | 22 39 32 12 | 33 20 5 13 |
-| 4 | 35 18 40 24 | 3 17 9 30 | 31 21 6 33 | 5 29 22 25 | 10 4 36 14 | 37 2 34 11 | 38 13 12 23 | 16 28 7 39 | 20 26 8 15 | 19 1 27 32 |
-| 5 | 36 23 16 5 | 33 25 40 2 | 14 32 18 3 | 26 31 38 9 | 39 8 13 34 | 7 27 10 29 | 11 22 35 1 | 24 6 20 12 | 30 19 28 37 | 15 4 17 21 |
-| 6 | 30 33 10 26 | 15 23 32 34 | 8 16 1 37 | 39 11 20 3 | 24 28 29 38 | 14 19 12 5 | 36 40 21 9 | 27 35 13 17 | 4 6 25 18 | 7 22 2 31 |
-| 7 | 12 31 8 27 | 13 26 24 4 | 34 38 17 22 | 35 32 37 7 | 40 1 15 30 | 9 25 16 20 | 18 5 39 10 | 3 33 23 19 | 2 21 29 14 | 28 11 36 6 |
-| 8 | 37 13 6 22 | 38 35 16 19 | 2 39 24 27 | 28 12 4 33 | 26 5 11 32 | 31 3 15 36 | 20 14 30 7 | 21 34 1 25 | 10 40 17 23 | 29 9 18 8 |
-| 9 | 32 20 38 21 | 12 36 37 29 | 28 15 5 35 | 23 30 2 18 | 27 33 22 16 | 6 17 26 39 | 19 4 34 31 | 11 8 14 40 | 13 7 9 1 | 25 24 3 10 |
-| 10 | 29 15 19 39 | 22 10 28 20 | 25 36 30 13 | 40 27 34 6 | 12 21 3 7 | 18 38 1 33 | 17 32 2 8 | 5 9 37 4 | 16 24 31 11 | 23 14 26 35 |
-| 11 | 8 3 22 28 | 4 30 11 38 | 32 1 6 10 | 39 12 25 35 | 36 13 19 2 | 15 23 27 9 | 16 37 21 26 | 7 34 24 18 | 14 29 33 17 | 40 31 20 5 |
+| 2 | 9 35 25 19 | 15 12 24 17 | 1 28 20 5 | 21 39 30 3 | 8 10 2 13 | 6 37 16 33 | 7 31 40 34 | 11 36 27 38 | 29 26 4 22 | 32 23 14 18 |
+| 3 | 17 26 13 39 | 28 31 16 9 | 36 4 40 21 | 25 33 32 5 | 34 30 6 23 | 10 18 1 35 | 15 2 22 38 | 7 14 19 37 | 24 11 8 20 | 3 29 12 27 |
+| 4 | 11 15 6 29 | 4 25 18 37 | 8 3 34 16 | 2 27 9 23 | 26 21 7 1 | 38 13 31 12 | 14 5 17 36 | 10 40 24 33 | 32 19 28 39 | 35 20 22 30 |
+| 5 | 38 5 18 34 | 11 32 2 21 | 27 22 19 6 | 28 40 35 29 | 4 33 12 14 | 20 7 39 9 | 24 37 13 30 | 23 15 8 26 | 3 10 17 31 | 16 25 36 1 |
+| 6 | 14 28 30 8 | 27 13 1 40 | 18 15 33 39 | 38 7 10 4 | 22 31 11 25 | 19 29 36 2 | 20 32 3 6 | 17 35 21 16 | 37 12 23 5 | 34 9 26 24 |
+| 7 | 12 22 16 40 | 26 19 33 30 | 13 23 29 7 | 18 24 6 31 | 3 28 37 36 | 27 8 32 17 | 39 11 4 35 | 20 34 25 2 | 14 1 9 38 | 10 21 5 15 |
+| 8 | 31 33 20 23 | 36 39 22 10 | 26 35 37 32 | 19 1 11 34 | 16 29 38 24 | 40 25 14 3 | 18 21 8 12 | 9 5 4 13 | 15 30 7 27 | 2 6 17 28 |
+| 9 | 37 27 34 10 | 23 3 38 35 | 39 24 2 14 | 36 12 20 26 | 40 9 15 32 | 30 16 5 11 | 1 17 29 33 | 7 18 28 22 | 25 6 21 13 | 4 8 31 19 |
+| 10 | 24 32 36 7 | 21 20 29 14 | 30 17 38 25 | 22 37 9 8 | 35 27 5 31 | 34 4 28 15 | 19 16 23 10 | 12 39 1 6 | 2 40 26 18 | 33 3 13 11 |
+| 11 | 33 38 21 28 | 32 13 34 22 | 31 1 37 15 | 23 11 40 17 | 29 8 39 25 | 6 14 10 26 | 30 36 18 9 | 5 24 3 19 | 16 4 27 20 | 12 7 35 2 |
 
-Ten repeats is optimal for this opening. After the first ten blocks, every possible foursome contains at least one pair that has already met, and the last block needs ten foursomes. A repeat-free eleven-block draw would need to change at least three of the ten original blocks. For each of the 45 ways to retain eight, enumerating all partitions into previously unmet foursomes yields no three partitions that can coexist without a repeat. [Extension checker](check_soma40.py)
-
-A separate search ruled out deleting one block from the published twelve-block qualifying groups, even with arbitrary lane reassignment. It also ruled out all eleven-block subsets of the 176 archived thirteen-block schedules from PG(3,3). For each subset, the checker enumerates every choice of one foursome per block that puts all 40 bowlers on one lane pair over the season. It then asks whether ten such choices can use every foursome exactly once. A simultaneous rotation reduces the 13,728 geometry cases to 3,168 representatives. The unrestricted eleven-block problem remains open. [Lane checker](check_lanes40.py)
+Earlier searches had ruled out some sources: a repeat-free draw has to change at least three of the ten original blocks ([extension checker](check_soma40.py)), and it can't be the twelve-block groups less a block or eleven blocks of the 176 archived thirteen-block schedules from PG(3,3) ([lane checker](check_lanes40.py)).
 
 ### Seven and eight blocks for 50 bowlers
 
@@ -675,7 +675,7 @@ A different choice of cyclic offsets also fails for nine blocks. Shift the first
 | 7×4 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 1/1 D | 1/1 D | 2/1 D | 2/1 D | 2/1 D |
 | 8×4 | 1/1 R | 1/1 r | 1/1 r | 1/1 R | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 2/1 D | 2/1 D |
 | 9×4 | 1/1 R | 1/1 r | 1/1 r | 1/1 R | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 2/1 D? | 2/1 D |
-| 10×4 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 2/1 D? | 1/1 D |
+| 10×4 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D |
 | 3×5 | 1/1 R | 2/1 r | 3/1 r | 3/1 D | 2/1 R | 2/1 D | 3/1 D | 3/1 D | 3/1 D | 4/1 D | 4/1 D | 4/1 D |
 | 4×5 | 1/1 R | 2/1 r | 2/1 r | 2/1 r | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 3/1 D? | 3/1 D | 3/1 D | 3/1 D |
 | 5×5 | 1/1 R | 2/1 r | 2/1 r | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D |
@@ -714,7 +714,7 @@ A different choice of cyclic offsets also fails for nine blocks. Shift the first
 | 7×4 | 6/6? | 7/6? | 9/6? | 14/6? | 14/6? | 17/6? | 21/6? | 24/6? | 27/6? | 29/6? | 31/6? |
 | 8×4 | 7/7? | 10/7? | 12/7? | 15/7? | 17/7? | 19/7? | 20/7? | 22/7? | 31/7? | 35/7? | 37/7? |
 | 9×4 | 8/8? | 9/8? | 13/8? | 17/8? | 20/8? | 25/8? | 25/8? | 31/8? | 32/8? | 37/8? | 40/8? |
-| 10×4 | 8/8? | 10/9? | 15/9? | 19/9? | 23/9? | 26/9? | 30/9? | 35/9? | 35/9? | 38/9? | 44/9? |
+| 10×4 | 8/8? | 10/9? | 15/9? | 19/9? | 23/9? | 26/9? | 30/9? | 35/9? | 35/9? | 41/9? | 44/9? |
 | 3×5 | 2/2 | 3/2 | 4/2? | 6/2? | 7/2? | 8/2? | 9/2? | 10/2? | 11/2? | 13/2? | 15/2? |
 | 4×5 | 3/3? | 5/3? | 6/3? | 8/3? | 10/3? | 11/3? | 12/3? | 15/3? | 16/3? | 17/3? | 17/3? |
 | 5×5 | 4/4? | 6/4? | 8/4? | 10/4? | 11/4? | 13/4? | 16/4? | 17/4? | 20/4? | 21/4? | 22/4? |
@@ -914,7 +914,6 @@ Mixing tuple = (max meet, max follow, repeats, follow repeats, max unordered fol
 - 7×4 B=12: balanced [2, 1, 134, 0, 2, 11, 0] vs unconstrained [2, 1, 126, 0, 2, 5, -1]
 - 9×4 B=11: balanced [2, 1, 47, 0, 1, 0, 0] vs unconstrained [2, 1, 23, 0, 1, 0, 0]
 - 9×4 B=12: balanced [2, 1, 59, 0, 1, 0, 0] vs unconstrained [2, 1, 46, 0, 1, 0, 0]
-- 10×4 B=11: balanced [2, 1, 10, 0, 1, 0, 0] vs unconstrained [2, 1, 9, 0, 1, 0, 0]
 - 3×5 B=2: balanced [2, 1, 12, 0, 1, 0, 0] vs unconstrained [2, 1, 6, 0, 1, 0, 0]
 - 3×5 B=3: balanced [3, 1, 24, 0, 1, 0, 0] vs unconstrained [2, 1, 18, 0, 1, 0, 0]
 - 3×5 B=4: balanced [3, 1, 34, 0, 1, 0, 0] vs unconstrained [2, 1, 36, 0, 1, 0, 0]
@@ -965,7 +964,6 @@ Tuple = (pair_spread, max_meet, max_follow, repeats, follow_repeats, max_ufollow
 - 5×4 B=12: best [1, 3, 1, 170, 0, 2, 50, -1] vs bound [1, 2, 1, 170, 0, 2, 50, -1] (first gap: max_meet)
 - 6×4 B=7: best [1, 2, 1, 19, 0, 1, 0, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
 - 9×4 B=11: best [1, 2, 1, 47, 0, 1, 0, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
-- 10×4 B=11: best [1, 2, 1, 10, 0, 1, 0, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
 - 4×5 B=9: best [1, 3, 1, 170, 0, 2, 3, -1] vs bound [1, 2, 1, 170, 0, 1, 0, -1] (first gap: max_meet)
 - 6×5 B=7: best [1, 2, 1, 51, 0, 1, 0, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
 - 6×5 B=11: best [1, 3, 1, 228, 0, 1, 0, 0] vs bound [1, 2, 1, 225, 0, 1, 0, -1] (first gap: max_meet)
@@ -1031,7 +1029,7 @@ Tuple = (pair_spread, max_meet, max_follow, repeats, follow_repeats, max_ufollow
   [contrib/sharing-2026-12-15](../contrib/sharing-2026-12-15/README.md).
 * `check_walk.py`: an independent check (it does not use `model.py`) of every
   scheme's ten fields, lane-pair balance, takeovers, sharing and walking, against the
-  archived library, and of the nested 32-, 40- and 50-bowler draws.
+  archived library, and of the nested 32- and 50-bowler draws.
 * `archive/`: earlier libraries, with what changed
   ([archive/README.md](archive/README.md)).
 

@@ -46,7 +46,6 @@ Every one of these is a "never meet twice" target: no repeat couple, which is th
 
 Two cases look harder than they used to:
 
-- **10×4, 11 blocks** (40 bowlers) has groups that certainly exist: the resolvable 4-design on 40 points has 13 rounds. But the lanes have already been ruled out on all 176 PG(3,3) designs and the 12-block draw, so it needs a 40-point design that doesn't come from PG(3,3). Level 3–4.
 - **9×4, 11 blocks** and **6×4, 7 blocks** also have known groups: RGDD(36,4,3) with 11 rounds, and RGDD(24,4,3) with 7. Their difficulty is all in the lanes. Level 3, and those designs are an untried seed as far as the repository records.
 
 ## Every open issue, by level
@@ -69,7 +68,6 @@ Two cases look harder than they used to:
 | 5 | 9×5 at 11 · 10×5 at 12 |
 | 4–5 | 10×5 at 10 and 11 · 9×5 at 10 |
 | 4 | 6×5 at 7 · 7×5 at 8 · 8×5 at 9 |
-| 3–4 | 10×4 at 11 (40 bowlers, no repeat; not from PG(3,3)) |
 | 3 | 10×5 at 9 (the groups exist, from RITD(10,2;5) + G(1); lanes are the question) · 9×4 at 11 · 6×4 at 7 · "meet at most twice" at 4×5 at 9, 5×4 at 12, 6×5 at 11 and 12 · takeover questions at six blocks with four per pair (can four pairs reach 3, six reach 2, eight or ten reach 1) · bounds for sharing a pair above the even share, and the four 4-block cases still at 4 · 12 bowlers at 10 blocks with one ordered follow (small enough for an exhaustive search) |
 | 2 | Less walking with takeovers kept, and tighter walking bounds |
 

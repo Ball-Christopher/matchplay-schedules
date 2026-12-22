@@ -64,7 +64,7 @@ ASTRA_LB = {k: v for k, v in json.load(open(os.path.join(HERE, "results", "astra
 # Draws whose README text states nesting properties (two five-block sessions,
 # extensions that keep the shorter draw): they keep the 13 Dec order of
 # preference, walking straight after the ten fields, so they are not replaced.
-NESTED = {"M8_K4_B10", "M8_K4_B11", "M8_K4_B12", "M10_K4_B10", "M10_K4_B11", "M10_K5_B7", "M10_K5_B8"}
+NESTED = {"M8_K4_B10", "M8_K4_B11", "M8_K4_B12", "M10_K4_B10", "M10_K5_B7", "M10_K5_B8"}
 
 
 def main():

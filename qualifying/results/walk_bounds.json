@@ -329,6 +329,16 @@
 "total_walk": 720,
 "worst_walk": 18
 },
+"M10_K4_B11_r0_s0": {
+"key": [
+24,
+20,
+800
+],
+"longest_move": 4,
+"total_walk": 800,
+"worst_walk": 20
+},
 "M10_K4_B11_r10_s0": {
 "key": [
 23,

@@ -17,9 +17,8 @@ For every scheme, from the explicit draws alone:
   * a listed rule's own draw follows the rule and scores the same;
   * the documented nested draws: 32 bowlers (10, 11, 12 blocks share blocks;
     blocks 1-5 and 6-10 each visit five pairs; nobody back on a pair within two
-    blocks; one start on each side in blocks 1-2, 3-4, ...), 40 bowlers (eleven
-    blocks start with the ten-block draw), 50 bowlers (seven blocks are the
-    first seven of eight).
+    blocks; one start on each side in blocks 1-2, 3-4, ...), 50 bowlers (seven
+    blocks are the first seven of eight).
 """
 import json
 from itertools import combinations
@@ -167,7 +166,7 @@ def main():
     old = {s["id"]: s for s in json.loads((HERE / "archive/schemes-2026-12-14.json").read_text())["schemes"]}
     assert new.keys() == old.keys()
     better = relaid = shared = linked = 0
-    NESTED = {"M8_K4_B10", "M8_K4_B11", "M8_K4_B12", "M10_K4_B10", "M10_K4_B11", "M10_K5_B7", "M10_K5_B8"}
+    NESTED = {"M8_K4_B10", "M8_K4_B11", "M8_K4_B12", "M10_K4_B10", "M10_K5_B7", "M10_K5_B8"}
     for id, s in new.items():
         M, K, B = s["M"], s["K"], s["B"]
         sc, visits = score(s["draw"])
@@ -219,11 +218,10 @@ def main():
     for half in (d[10][:5], d[10][5:]):
         sc, _ = score(half)
         assert sc["max_meet"] == 1 and sc["pos_spread"] <= 1 and sc["side_spread"] <= 1
-    assert words(new["M10_K4_B11"]["draw"][:10]) == words(new["M10_K4_B10"]["draw"])
     assert new["M10_K5_B8"]["draw"][:7] == new["M10_K5_B7"]["draw"]
     print(f"{len(new)} schemes: scores, balance and walking verified; {better} walk less than the archived draws,"
           f" {relaid} have better takeover balance, {shared} share pairs more evenly, {linked} have better links;"
-          " nested 32-, 40- and 50-bowler draws verified")
+          " nested 32- and 50-bowler draws verified")
 
 
 if __name__ == "__main__":
