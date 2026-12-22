@@ -84,7 +84,7 @@ For leagues that change oil pattern in blocks, the aim is that no couple meets t
 | 3way/v30_oil_x2 | 6 (10,9,10,9,10,10) | 0 | exact | round 1 = v30_oil; lanes even within every pattern; 6 is optimal for this round 1 |
 | 3way/v36_oil_x2 | 6 (12,11,12,12,11,12) | 0 | exact | round 1 = v36_oil; lanes even within every pattern; lower bound 5 |
 | 4way/v24_oil_x2 | 8 (6,5,6,6,6,5,6,6) | 0 | exact | round 1 = v24_oil; optimal (Astra) |
-| 4way/v32_oil_x2 | 8 (8,7,8,8,8,7,8,8) | 0 | exact | round 1 = the v32_oil before 22 December; optimal (Astra) |
+| 4way/v32_oil_x2 | 8 (8,8,7,8,8,7,8,8) | 0 | exact | round 1 = v32_oil; optimal |
 | 4way/v20_oil_x2 | 8 (5,5,4,5,5,5,4,5) | 0 | exact | round 1 = v20_oil; optimal; no group repeated (13 Dec 2026) |
 | 4way/v36_oil_x2 | 8 (9,9,9,8,9,9,9,8) | 0 | exact | round 1 = v36_oil; lower bound 7 |
 | 4way/v12_oil | 4 (2,3,3,3) | 27 | 1 off | repeats unavoidable: any two weeks of 12 in fours share a couple |
@@ -192,7 +192,7 @@ A `-vacant` schedule is for N−1 bowlers. The table is written by `tools/build_
 | `4w32-vacant` | 31 (slot 32 empty) | 31 | 3× | exact |  | [4way/v32_vacant.toml](4way/v32_vacant.toml) |
 | `4w32-x2` | 32 | 62 | 6× | exact |  | [4way/v32_x2.toml](4way/v32_x2.toml) |
 | `4w32-oil` | 32 | 31 | 3× | exact | 8+8+7+8 | [4way/v32_oil.toml](4way/v32_oil.toml) |
-| `4w32-oil-x2` | 32 | 62 | 6× | exact | 8+7+8+8+8+7+8+8 | [4way/v32_oil_x2.toml](4way/v32_oil_x2.toml) |
+| `4w32-oil-x2` | 32 | 62 | 6× | exact | 8+8+7+8+8+7+8+8 | [4way/v32_oil_x2.toml](4way/v32_oil_x2.toml) |
 | `4w36` | 36 | 35 | 3× | exact |  | [4way/v36.toml](4way/v36.toml) |
 | `4w36-vacant` | 35 (slot 36 empty) | 35 | 3× | exact |  | [4way/v36_vacant.toml](4way/v36_vacant.toml) |
 | `4w36-x2` | 36 | 70 | 6× | exact | 9+9+9+8+9+9+9+8 | [4way/v36_x2.toml](4way/v36_x2.toml) |

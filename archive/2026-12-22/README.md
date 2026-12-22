@@ -55,5 +55,6 @@
 | `3w12-vacant`, `3w12-x2` | same names in `3way/` | rebuilt on the new `3w12` ([figures](../../contrib/issues-2026-12-22/14-repeated-groups/README.md)) | walking slightly longer |
 | `3w12-oil-lanes` | `3way/v12_oil_lanes` | removed: 24 visits off within patterns against 27 in the new `3w12`, but 2 bowlers off over the season and worse on everything else except walking | |
 | `3w18-oil-x2`, `3w24-oil-x2`, `3w30-oil-x2`, `3w36-oil-x2` | same names in `3way/` | rebuilt on the new round 1s: lane visits off within patterns 128, 199, 339, 977 → 0; round-1 trios in round 2 3, 12, 12, 21 → 0; same lane next week 46, 19, 30, 55 → 2, 1, 1, 1 | oil patterns 5 → 6 |
+| `4w32-oil-x2` | `4way/v32_oil_x2` | rebuilt on the new `4w32-oil`: lane visits off within patterns 1054 → 420; same lane next week 120 → 40; couples in consecutive weeks 14 → 8 | walking 5280 → 5558 |
 
 Season lanes (except where the table says better), positions and couple counts are unchanged, and no file needs more oil patterns. [Proofs and checks](../../contrib/issues-2026-12-22/10-same-lane-12/README.md)
