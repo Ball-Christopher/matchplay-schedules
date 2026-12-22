@@ -1,0 +1,8704 @@
+{
+"M3_K2_B2": {
+"before": [
+4,
+2,
+8
+],
+"renumbered": [
+4,
+2,
+8
+],
+"published_best_order": [
+4,
+2,
+8
+],
+"after": [
+4,
+2,
+8
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M3_K2_B3": {
+"before": [
+5,
+3,
+16
+],
+"renumbered": [
+5,
+3,
+16
+],
+"published_best_order": [
+5,
+3,
+16
+],
+"after": [
+5,
+3,
+16
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 3
+},
+"M3_K2_B4": {
+"before": [
+6,
+4,
+22
+],
+"renumbered": [
+6,
+4,
+22
+],
+"published_best_order": [
+6,
+4,
+22
+],
+"after": [
+6,
+4,
+22
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 6
+},
+"M3_K2_B5": {
+"before": [
+8,
+6,
+24
+],
+"renumbered": [
+8,
+6,
+24
+],
+"published_best_order": [
+8,
+6,
+24
+],
+"after": [
+8,
+6,
+24
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 12
+},
+"M3_K2_B6": {
+"before": [
+9,
+7,
+32
+],
+"renumbered": [
+9,
+7,
+32
+],
+"published_best_order": [
+9,
+7,
+32
+],
+"after": [
+9,
+7,
+32
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 48
+},
+"M3_K2_B7": {
+"before": [
+9,
+7,
+36
+],
+"renumbered": [
+9,
+7,
+36
+],
+"published_best_order": [
+9,
+7,
+36
+],
+"after": [
+9,
+7,
+36
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 2
+},
+"M3_K2_B8": {
+"before": [
+10,
+8,
+42
+],
+"renumbered": [
+10,
+8,
+42
+],
+"published_best_order": [
+10,
+8,
+42
+],
+"after": [
+10,
+8,
+42
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 64
+},
+"M3_K2_B9": {
+"before": [
+13,
+11,
+50
+],
+"renumbered": [
+13,
+11,
+50
+],
+"published_best_order": [
+13,
+11,
+50
+],
+"after": [
+13,
+11,
+50
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 24
+},
+"M3_K2_B10": {
+"before": [
+12,
+10,
+48
+],
+"renumbered": [
+12,
+10,
+48
+],
+"published_best_order": [
+12,
+10,
+48
+],
+"after": [
+11,
+9,
+52
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 160,
+"how": "groups moved"
+},
+"M3_K2_B11": {
+"before": [
+12,
+10,
+56
+],
+"renumbered": [
+12,
+10,
+56
+],
+"published_best_order": [
+12,
+10,
+54
+],
+"after": [
+12,
+10,
+54
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 3488,
+"how": "blocks reordered"
+},
+"M3_K2_B12": {
+"before": [
+14,
+12,
+66
+],
+"renumbered": [
+14,
+12,
+66
+],
+"published_best_order": [
+14,
+12,
+64
+],
+"after": [
+14,
+12,
+64
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 124,
+"how": "blocks reordered"
+},
+"M4_K2_B2": {
+"before": [
+6,
+3,
+12
+],
+"renumbered": [
+6,
+3,
+12
+],
+"published_best_order": [
+6,
+3,
+12
+],
+"after": [
+6,
+3,
+12
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M4_K2_B3": {
+"before": [
+7,
+4,
+24
+],
+"renumbered": [
+7,
+4,
+24
+],
+"published_best_order": [
+7,
+4,
+24
+],
+"after": [
+7,
+4,
+24
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 3
+},
+"M4_K2_B4": {
+"before": [
+8,
+5,
+36
+],
+"renumbered": [
+8,
+5,
+36
+],
+"published_best_order": [
+8,
+5,
+36
+],
+"after": [
+8,
+5,
+36
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 12
+},
+"M4_K2_B5": {
+"before": [
+9,
+6,
+44
+],
+"renumbered": [
+9,
+6,
+44
+],
+"published_best_order": [
+9,
+6,
+44
+],
+"after": [
+9,
+6,
+44
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 4
+},
+"M4_K2_B6": {
+"before": [
+10,
+7,
+48
+],
+"renumbered": [
+10,
+7,
+48
+],
+"published_best_order": [
+10,
+7,
+48
+],
+"after": [
+10,
+7,
+48
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 16
+},
+"M4_K2_B7": {
+"before": [
+13,
+10,
+68
+],
+"renumbered": [
+13,
+10,
+68
+],
+"published_best_order": [
+12,
+9,
+64
+],
+"after": [
+12,
+9,
+64
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 16,
+"how": "blocks reordered"
+},
+"M4_K2_B8": {
+"before": [
+15,
+12,
+84
+],
+"renumbered": [
+15,
+12,
+84
+],
+"published_best_order": [
+15,
+12,
+84
+],
+"after": [
+15,
+12,
+84
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M4_K2_B9": {
+"before": [
+16,
+13,
+96
+],
+"renumbered": [
+16,
+13,
+96
+],
+"published_best_order": [
+16,
+13,
+96
+],
+"after": [
+16,
+13,
+96
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M4_K2_B10": {
+"before": [
+16,
+13,
+92
+],
+"renumbered": [
+16,
+13,
+92
+],
+"published_best_order": [
+16,
+13,
+88
+],
+"after": [
+16,
+13,
+88
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 42,
+"how": "blocks reordered"
+},
+"M4_K2_B11": {
+"before": [
+17,
+14,
+102
+],
+"renumbered": [
+17,
+14,
+102
+],
+"published_best_order": [
+17,
+14,
+102
+],
+"after": [
+17,
+14,
+102
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 4
+},
+"M4_K2_B12": {
+"before": [
+21,
+18,
+118
+],
+"renumbered": [
+21,
+18,
+118
+],
+"published_best_order": [
+20,
+17,
+118
+],
+"after": [
+20,
+17,
+118
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1,
+"how": "blocks reordered"
+},
+"M5_K2_B2": {
+"before": [
+8,
+4,
+20
+],
+"renumbered": [
+8,
+4,
+20
+],
+"published_best_order": [
+8,
+4,
+20
+],
+"after": [
+8,
+4,
+20
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M5_K2_B3": {
+"before": [
+9,
+5,
+40
+],
+"renumbered": [
+9,
+5,
+40
+],
+"published_best_order": [
+9,
+5,
+40
+],
+"after": [
+9,
+5,
+40
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 2
+},
+"M5_K2_B4": {
+"before": [
+10,
+6,
+56
+],
+"renumbered": [
+10,
+6,
+56
+],
+"published_best_order": [
+10,
+6,
+56
+],
+"after": [
+10,
+6,
+56
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 10
+},
+"M5_K2_B5": {
+"before": [
+13,
+9,
+72
+],
+"renumbered": [
+13,
+9,
+72
+],
+"published_best_order": [
+13,
+9,
+72
+],
+"after": [
+13,
+9,
+72
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 50
+},
+"M5_K2_B6": {
+"before": [
+14,
+10,
+80
+],
+"renumbered": [
+14,
+10,
+80
+],
+"published_best_order": [
+14,
+10,
+80
+],
+"after": [
+14,
+10,
+80
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 7
+},
+"M5_K2_B7": {
+"before": [
+17,
+13,
+108
+],
+"renumbered": [
+17,
+13,
+108
+],
+"published_best_order": [
+17,
+13,
+108
+],
+"after": [
+17,
+13,
+108
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M5_K2_B8": {
+"before": [
+18,
+14,
+118
+],
+"renumbered": [
+18,
+14,
+118
+],
+"published_best_order": [
+18,
+14,
+118
+],
+"after": [
+18,
+14,
+118
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M5_K2_B9": {
+"before": [
+20,
+16,
+140
+],
+"renumbered": [
+20,
+16,
+140
+],
+"published_best_order": [
+20,
+16,
+140
+],
+"after": [
+20,
+16,
+140
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M5_K2_B10": {
+"before": [
+23,
+19,
+166
+],
+"renumbered": [
+23,
+19,
+166
+],
+"published_best_order": [
+22,
+18,
+160
+],
+"after": [
+22,
+18,
+160
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 2,
+"how": "blocks reordered"
+},
+"M5_K2_B11": {
+"before": [
+23,
+19,
+174
+],
+"renumbered": [
+23,
+19,
+174
+],
+"published_best_order": [
+23,
+19,
+174
+],
+"after": [
+23,
+19,
+174
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M5_K2_B12": {
+"before": [
+27,
+23,
+200
+],
+"renumbered": [
+27,
+23,
+200
+],
+"published_best_order": [
+27,
+23,
+200
+],
+"after": [
+27,
+23,
+200
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M6_K2_B2": {
+"before": [
+8,
+4,
+26
+],
+"renumbered": [
+8,
+4,
+26
+],
+"published_best_order": [
+8,
+4,
+26
+],
+"after": [
+8,
+4,
+26
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M6_K2_B3": {
+"before": [
+11,
+6,
+54
+],
+"renumbered": [
+11,
+6,
+54
+],
+"published_best_order": [
+11,
+6,
+54
+],
+"after": [
+11,
+6,
+54
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M6_K2_B4": {
+"before": [
+13,
+9,
+80
+],
+"renumbered": [
+13,
+9,
+80
+],
+"published_best_order": [
+13,
+9,
+80
+],
+"after": [
+12,
+8,
+80
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1,
+"how": "bowlers swapped"
+},
+"M6_K2_B5": {
+"before": [
+16,
+11,
+104
+],
+"renumbered": [
+16,
+11,
+104
+],
+"published_best_order": [
+16,
+11,
+104
+],
+"after": [
+16,
+11,
+104
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 2
+},
+"M6_K2_B6": {
+"before": [
+17,
+12,
+126
+],
+"renumbered": [
+17,
+12,
+126
+],
+"published_best_order": [
+16,
+11,
+112
+],
+"after": [
+16,
+11,
+112
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 18,
+"how": "blocks reordered"
+},
+"M6_K2_B7": {
+"before": [
+19,
+14,
+148
+],
+"renumbered": [
+19,
+14,
+148
+],
+"published_best_order": [
+19,
+14,
+148
+],
+"after": [
+19,
+14,
+140
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1,
+"how": "bowlers swapped"
+},
+"M6_K2_B8": {
+"before": [
+22,
+17,
+178
+],
+"renumbered": [
+22,
+17,
+178
+],
+"published_best_order": [
+22,
+17,
+178
+],
+"after": [
+22,
+17,
+178
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 2
+},
+"M6_K2_B9": {
+"before": [
+25,
+20,
+208
+],
+"renumbered": [
+25,
+20,
+208
+],
+"published_best_order": [
+25,
+20,
+208
+],
+"after": [
+24,
+19,
+204
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1,
+"how": "groups moved"
+},
+"M6_K2_B10": {
+"before": [
+27,
+22,
+236
+],
+"renumbered": [
+27,
+22,
+236
+],
+"published_best_order": [
+26,
+21,
+222
+],
+"after": [
+26,
+21,
+222
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 2,
+"how": "blocks reordered"
+},
+"M6_K2_B11": {
+"before": [
+30,
+25,
+256
+],
+"renumbered": [
+30,
+25,
+256
+],
+"published_best_order": [
+30,
+25,
+256
+],
+"after": [
+30,
+25,
+256
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M6_K2_B12": {
+"before": [
+30,
+25,
+256
+],
+"renumbered": [
+30,
+25,
+256
+],
+"published_best_order": [
+29,
+24,
+254
+],
+"after": [
+29,
+24,
+254
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 5,
+"how": "blocks reordered"
+},
+"M7_K2_B2": {
+"before": [
+8,
+4,
+32
+],
+"renumbered": [
+8,
+4,
+32
+],
+"published_best_order": [
+8,
+4,
+32
+],
+"after": [
+8,
+4,
+32
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M7_K2_B3": {
+"before": [
+13,
+7,
+68
+],
+"renumbered": [
+13,
+7,
+68
+],
+"published_best_order": [
+13,
+7,
+68
+],
+"after": [
+13,
+7,
+68
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 3
+},
+"M7_K2_B4": {
+"before": [
+15,
+9,
+112
+],
+"renumbered": [
+15,
+9,
+112
+],
+"published_best_order": [
+15,
+9,
+112
+],
+"after": [
+15,
+9,
+112
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 3
+},
+"M7_K2_B5": {
+"before": [
+18,
+12,
+140
+],
+"renumbered": [
+18,
+12,
+140
+],
+"published_best_order": [
+18,
+12,
+140
+],
+"after": [
+18,
+12,
+140
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M7_K2_B6": {
+"before": [
+21,
+15,
+166
+],
+"renumbered": [
+21,
+15,
+166
+],
+"published_best_order": [
+21,
+15,
+166
+],
+"after": [
+21,
+15,
+166
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M7_K2_B7": {
+"before": [
+19,
+15,
+192
+],
+"renumbered": [
+19,
+15,
+192
+],
+"published_best_order": [
+19,
+15,
+192
+],
+"after": [
+19,
+15,
+192
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1470
+},
+"M7_K2_B8": {
+"before": [
+24,
+18,
+242
+],
+"renumbered": [
+24,
+18,
+242
+],
+"published_best_order": [
+24,
+18,
+242
+],
+"after": [
+23,
+17,
+200
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 4,
+"how": "bowlers swapped"
+},
+"M7_K2_B9": {
+"before": [
+28,
+22,
+252
+],
+"renumbered": [
+28,
+22,
+252
+],
+"published_best_order": [
+28,
+22,
+252
+],
+"after": [
+28,
+22,
+252
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M7_K2_B10": {
+"before": [
+32,
+26,
+318
+],
+"renumbered": [
+32,
+26,
+318
+],
+"published_best_order": [
+32,
+26,
+318
+],
+"after": [
+32,
+26,
+318
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M7_K2_B11": {
+"before": [
+34,
+28,
+348
+],
+"renumbered": [
+34,
+28,
+348
+],
+"published_best_order": [
+34,
+28,
+348
+],
+"after": [
+34,
+28,
+348
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M7_K2_B12": {
+"before": [
+35,
+29,
+360
+],
+"renumbered": [
+35,
+29,
+360
+],
+"published_best_order": [
+35,
+29,
+360
+],
+"after": [
+35,
+29,
+360
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M8_K2_B2": {
+"before": [
+8,
+4,
+36
+],
+"renumbered": [
+8,
+4,
+36
+],
+"published_best_order": [
+8,
+4,
+36
+],
+"after": [
+8,
+4,
+36
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M8_K2_B3": {
+"before": [
+12,
+7,
+80
+],
+"renumbered": [
+12,
+7,
+80
+],
+"published_best_order": [
+12,
+7,
+80
+],
+"after": [
+12,
+7,
+80
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 2
+},
+"M8_K2_B4": {
+"before": [
+17,
+11,
+136
+],
+"renumbered": [
+17,
+11,
+136
+],
+"published_best_order": [
+16,
+10,
+140
+],
+"after": [
+16,
+10,
+140
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 2,
+"how": "blocks reordered"
+},
+"M8_K2_B5": {
+"before": [
+20,
+13,
+170
+],
+"renumbered": [
+20,
+13,
+170
+],
+"published_best_order": [
+20,
+13,
+170
+],
+"after": [
+20,
+13,
+170
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M8_K2_B6": {
+"before": [
+21,
+15,
+218
+],
+"renumbered": [
+21,
+15,
+218
+],
+"published_best_order": [
+21,
+15,
+218
+],
+"after": [
+21,
+15,
+218
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M8_K2_B7": {
+"before": [
+24,
+17,
+232
+],
+"renumbered": [
+24,
+17,
+232
+],
+"published_best_order": [
+24,
+17,
+232
+],
+"after": [
+24,
+17,
+232
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M8_K2_B8": {
+"before": [
+28,
+21,
+308
+],
+"renumbered": [
+28,
+21,
+308
+],
+"published_best_order": [
+28,
+21,
+308
+],
+"after": [
+28,
+21,
+308
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 8
+},
+"M8_K2_B9": {
+"before": [
+33,
+26,
+368
+],
+"renumbered": [
+33,
+26,
+368
+],
+"published_best_order": [
+33,
+26,
+368
+],
+"after": [
+33,
+26,
+362
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1,
+"how": "bowlers swapped"
+},
+"M8_K2_B10": {
+"before": [
+32,
+25,
+342
+],
+"renumbered": [
+32,
+25,
+342
+],
+"published_best_order": [
+31,
+24,
+356
+],
+"after": [
+30,
+23,
+344
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 22,
+"how": "blocks reordered, bowlers swapped"
+},
+"M8_K2_B11": {
+"before": [
+37,
+30,
+404
+],
+"renumbered": [
+37,
+30,
+404
+],
+"published_best_order": [
+37,
+30,
+404
+],
+"after": [
+37,
+30,
+404
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M8_K2_B12": {
+"before": [
+38,
+31,
+452
+],
+"renumbered": [
+38,
+31,
+452
+],
+"published_best_order": [
+35,
+28,
+384
+],
+"after": [
+35,
+28,
+384
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 57,
+"how": "blocks reordered"
+},
+"M9_K2_B2": {
+"before": [
+8,
+4,
+40
+],
+"renumbered": [
+8,
+4,
+40
+],
+"published_best_order": [
+8,
+4,
+40
+],
+"after": [
+8,
+4,
+40
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M9_K2_B3": {
+"before": [
+14,
+8,
+92
+],
+"renumbered": [
+14,
+8,
+92
+],
+"published_best_order": [
+14,
+8,
+92
+],
+"after": [
+14,
+8,
+92
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 3
+},
+"M9_K2_B4": {
+"before": [
+20,
+12,
+164
+],
+"renumbered": [
+20,
+12,
+164
+],
+"published_best_order": [
+20,
+12,
+164
+],
+"after": [
+20,
+12,
+164
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M9_K2_B5": {
+"before": [
+23,
+15,
+216
+],
+"renumbered": [
+23,
+15,
+216
+],
+"published_best_order": [
+23,
+15,
+216
+],
+"after": [
+23,
+15,
+216
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M9_K2_B6": {
+"before": [
+24,
+16,
+248
+],
+"renumbered": [
+24,
+16,
+248
+],
+"published_best_order": [
+24,
+16,
+234
+],
+"after": [
+22,
+15,
+232
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 2,
+"how": "blocks reordered, bowlers swapped, bowlers swapped"
+},
+"M9_K2_B7": {
+"before": [
+26,
+19,
+280
+],
+"renumbered": [
+26,
+19,
+280
+],
+"published_best_order": [
+25,
+19,
+280
+],
+"after": [
+24,
+17,
+258
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1,
+"how": "blocks reordered, bowlers swapped, bowlers swapped"
+},
+"M9_K2_B8": {
+"before": [
+22,
+16,
+264
+],
+"renumbered": [
+22,
+16,
+264
+],
+"published_best_order": [
+22,
+16,
+264
+],
+"after": [
+22,
+16,
+264
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 7290
+},
+"M9_K2_B9": {
+"before": [
+26,
+20,
+304
+],
+"renumbered": [
+26,
+20,
+304
+],
+"published_best_order": [
+26,
+20,
+304
+],
+"after": [
+26,
+20,
+304
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 65610
+},
+"M9_K2_B10": {
+"before": [
+41,
+33,
+520
+],
+"renumbered": [
+41,
+33,
+520
+],
+"published_best_order": [
+41,
+33,
+520
+],
+"after": [
+41,
+33,
+520
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M9_K2_B11": {
+"before": [
+40,
+32,
+494
+],
+"renumbered": [
+40,
+32,
+494
+],
+"published_best_order": [
+40,
+32,
+494
+],
+"after": [
+39,
+31,
+486
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 2,
+"how": "bowlers swapped"
+},
+"M9_K2_B12": {
+"before": [
+47,
+39,
+592
+],
+"renumbered": [
+47,
+39,
+592
+],
+"published_best_order": [
+47,
+39,
+592
+],
+"after": [
+47,
+39,
+592
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M10_K2_B2": {
+"before": [
+8,
+4,
+42
+],
+"renumbered": [
+8,
+4,
+42
+],
+"published_best_order": [
+8,
+4,
+42
+],
+"after": [
+8,
+4,
+42
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M10_K2_B3": {
+"before": [
+16,
+9,
+114
+],
+"renumbered": [
+16,
+9,
+114
+],
+"published_best_order": [
+16,
+9,
+114
+],
+"after": [
+16,
+9,
+114
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 3
+},
+"M10_K2_B4": {
+"before": [
+22,
+13,
+206
+],
+"renumbered": [
+22,
+13,
+206
+],
+"published_best_order": [
+22,
+13,
+206
+],
+"after": [
+22,
+13,
+206
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M10_K2_B5": {
+"before": [
+24,
+16,
+266
+],
+"renumbered": [
+24,
+16,
+266
+],
+"published_best_order": [
+24,
+16,
+266
+],
+"after": [
+24,
+16,
+266
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M10_K2_B6": {
+"before": [
+29,
+20,
+334
+],
+"renumbered": [
+29,
+20,
+334
+],
+"published_best_order": [
+29,
+20,
+334
+],
+"after": [
+29,
+20,
+334
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M10_K2_B7": {
+"before": [
+33,
+24,
+392
+],
+"renumbered": [
+33,
+24,
+392
+],
+"published_best_order": [
+33,
+24,
+392
+],
+"after": [
+33,
+24,
+392
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M10_K2_B8": {
+"before": [
+35,
+27,
+440
+],
+"renumbered": [
+35,
+27,
+440
+],
+"published_best_order": [
+35,
+27,
+440
+],
+"after": [
+34,
+27,
+446
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 4,
+"how": "bowlers swapped"
+},
+"M10_K2_B9": {
+"before": [
+36,
+27,
+528
+],
+"renumbered": [
+36,
+27,
+528
+],
+"published_best_order": [
+34,
+26,
+480
+],
+"after": [
+34,
+26,
+480
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 27,
+"how": "blocks reordered"
+},
+"M10_K2_B10": {
+"before": [
+44,
+35,
+634
+],
+"renumbered": [
+44,
+35,
+634
+],
+"published_best_order": [
+43,
+35,
+634
+],
+"after": [
+43,
+35,
+634
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 10,
+"how": "blocks reordered"
+},
+"M10_K2_B11": {
+"before": [
+46,
+37,
+660
+],
+"renumbered": [
+46,
+37,
+660
+],
+"published_best_order": [
+46,
+37,
+660
+],
+"after": [
+46,
+37,
+660
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M10_K2_B12": {
+"before": [
+50,
+41,
+724
+],
+"renumbered": [
+50,
+41,
+724
+],
+"published_best_order": [
+50,
+41,
+724
+],
+"after": [
+50,
+41,
+724
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M3_K3_B2": {
+"before": [
+4,
+2,
+12
+],
+"renumbered": [
+4,
+2,
+12
+],
+"published_best_order": [
+4,
+2,
+12
+],
+"after": [
+4,
+2,
+12
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M3_K3_B3": {
+"before": [
+5,
+3,
+24
+],
+"renumbered": [
+5,
+3,
+24
+],
+"published_best_order": [
+5,
+3,
+24
+],
+"after": [
+5,
+3,
+24
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 3
+},
+"M3_K3_B4": {
+"before": [
+6,
+4,
+32
+],
+"renumbered": [
+6,
+4,
+32
+],
+"published_best_order": [
+6,
+4,
+32
+],
+"after": [
+6,
+4,
+32
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M3_K3_B5": {
+"before": [
+8,
+6,
+36
+],
+"renumbered": [
+8,
+6,
+36
+],
+"published_best_order": [
+8,
+6,
+36
+],
+"after": [
+8,
+6,
+36
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 3
+},
+"M3_K3_B6": {
+"before": [
+9,
+7,
+50
+],
+"renumbered": [
+9,
+7,
+50
+],
+"published_best_order": [
+9,
+7,
+50
+],
+"after": [
+9,
+7,
+50
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 2
+},
+"M3_K3_B7": {
+"before": [
+10,
+8,
+58
+],
+"renumbered": [
+10,
+8,
+58
+],
+"published_best_order": [
+10,
+8,
+58
+],
+"after": [
+10,
+8,
+58
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M3_K3_B8": {
+"before": [
+11,
+9,
+64
+],
+"renumbered": [
+11,
+9,
+64
+],
+"published_best_order": [
+11,
+9,
+64
+],
+"after": [
+11,
+9,
+64
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 2
+},
+"M3_K3_B9": {
+"before": [
+12,
+10,
+80
+],
+"renumbered": [
+12,
+10,
+80
+],
+"published_best_order": [
+12,
+10,
+80
+],
+"after": [
+12,
+10,
+80
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 5
+},
+"M3_K3_B10": {
+"before": [
+14,
+12,
+86
+],
+"renumbered": [
+14,
+12,
+86
+],
+"published_best_order": [
+14,
+12,
+86
+],
+"after": [
+14,
+12,
+86
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M3_K3_B11": {
+"before": [
+14,
+12,
+88
+],
+"renumbered": [
+14,
+12,
+88
+],
+"published_best_order": [
+14,
+12,
+88
+],
+"after": [
+14,
+12,
+88
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M3_K3_B12": {
+"before": [
+15,
+13,
+104
+],
+"renumbered": [
+15,
+13,
+104
+],
+"published_best_order": [
+15,
+13,
+104
+],
+"after": [
+15,
+13,
+104
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 2
+},
+"M4_K3_B2": {
+"before": [
+6,
+3,
+20
+],
+"renumbered": [
+6,
+3,
+20
+],
+"published_best_order": [
+6,
+3,
+20
+],
+"after": [
+6,
+3,
+20
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M4_K3_B3": {
+"before": [
+8,
+5,
+40
+],
+"renumbered": [
+8,
+5,
+40
+],
+"published_best_order": [
+8,
+5,
+40
+],
+"after": [
+8,
+5,
+40
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 3
+},
+"M4_K3_B4": {
+"before": [
+9,
+6,
+60
+],
+"renumbered": [
+9,
+6,
+60
+],
+"published_best_order": [
+9,
+6,
+60
+],
+"after": [
+9,
+6,
+60
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 12
+},
+"M4_K3_B5": {
+"before": [
+10,
+7,
+70
+],
+"renumbered": [
+10,
+7,
+70
+],
+"published_best_order": [
+10,
+7,
+70
+],
+"after": [
+10,
+7,
+70
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 18
+},
+"M4_K3_B6": {
+"before": [
+12,
+9,
+86
+],
+"renumbered": [
+12,
+9,
+86
+],
+"published_best_order": [
+12,
+9,
+86
+],
+"after": [
+12,
+9,
+86
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M4_K3_B7": {
+"before": [
+14,
+11,
+108
+],
+"renumbered": [
+14,
+11,
+108
+],
+"published_best_order": [
+14,
+11,
+108
+],
+"after": [
+14,
+11,
+108
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M4_K3_B8": {
+"before": [
+15,
+12,
+116
+],
+"renumbered": [
+15,
+12,
+116
+],
+"published_best_order": [
+15,
+12,
+116
+],
+"after": [
+15,
+12,
+116
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 4
+},
+"M4_K3_B9": {
+"before": [
+16,
+13,
+144
+],
+"renumbered": [
+16,
+13,
+144
+],
+"published_best_order": [
+16,
+13,
+144
+],
+"after": [
+16,
+13,
+144
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 2
+},
+"M4_K3_B10": {
+"before": [
+18,
+15,
+158
+],
+"renumbered": [
+18,
+15,
+158
+],
+"published_best_order": [
+18,
+15,
+158
+],
+"after": [
+18,
+15,
+158
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M4_K3_B11": {
+"before": [
+20,
+17,
+170
+],
+"renumbered": [
+20,
+17,
+170
+],
+"published_best_order": [
+19,
+16,
+174
+],
+"after": [
+19,
+16,
+174
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 12,
+"how": "blocks reordered"
+},
+"M4_K3_B12": {
+"before": [
+19,
+16,
+170
+],
+"renumbered": [
+19,
+16,
+170
+],
+"published_best_order": [
+19,
+16,
+170
+],
+"after": [
+19,
+16,
+170
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 10
+},
+"M5_K3_B2": {
+"before": [
+8,
+4,
+28
+],
+"renumbered": [
+8,
+4,
+28
+],
+"published_best_order": [
+8,
+4,
+28
+],
+"after": [
+8,
+4,
+28
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M5_K3_B3": {
+"before": [
+10,
+6,
+60
+],
+"renumbered": [
+10,
+6,
+60
+],
+"published_best_order": [
+10,
+6,
+60
+],
+"after": [
+10,
+6,
+60
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 2
+},
+"M5_K3_B4": {
+"before": [
+11,
+7,
+88
+],
+"renumbered": [
+11,
+7,
+88
+],
+"published_best_order": [
+11,
+7,
+88
+],
+"after": [
+11,
+7,
+88
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 10
+},
+"M5_K3_B5": {
+"before": [
+14,
+10,
+116
+],
+"renumbered": [
+14,
+10,
+116
+],
+"published_best_order": [
+14,
+10,
+116
+],
+"after": [
+14,
+10,
+116
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 50
+},
+"M5_K3_B6": {
+"before": [
+15,
+11,
+134
+],
+"renumbered": [
+15,
+11,
+134
+],
+"published_best_order": [
+15,
+11,
+134
+],
+"after": [
+15,
+11,
+134
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M5_K3_B7": {
+"before": [
+18,
+14,
+170
+],
+"renumbered": [
+18,
+14,
+170
+],
+"published_best_order": [
+18,
+14,
+170
+],
+"after": [
+18,
+14,
+170
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M5_K3_B8": {
+"before": [
+20,
+16,
+186
+],
+"renumbered": [
+20,
+16,
+186
+],
+"published_best_order": [
+20,
+16,
+186
+],
+"after": [
+20,
+16,
+186
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M5_K3_B9": {
+"before": [
+21,
+17,
+212
+],
+"renumbered": [
+21,
+17,
+212
+],
+"published_best_order": [
+21,
+17,
+212
+],
+"after": [
+21,
+17,
+212
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M5_K3_B10": {
+"before": [
+24,
+20,
+256
+],
+"renumbered": [
+24,
+20,
+256
+],
+"published_best_order": [
+24,
+20,
+248
+],
+"after": [
+24,
+20,
+248
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 2,
+"how": "blocks reordered"
+},
+"M5_K3_B11": {
+"before": [
+25,
+21,
+264
+],
+"renumbered": [
+25,
+21,
+264
+],
+"published_best_order": [
+24,
+20,
+274
+],
+"after": [
+24,
+20,
+274
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 5,
+"how": "blocks reordered"
+},
+"M5_K3_B12": {
+"before": [
+27,
+23,
+286
+],
+"renumbered": [
+27,
+23,
+286
+],
+"published_best_order": [
+27,
+23,
+286
+],
+"after": [
+27,
+23,
+286
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M6_K3_B2": {
+"before": [
+10,
+5,
+38
+],
+"renumbered": [
+10,
+5,
+38
+],
+"published_best_order": [
+10,
+5,
+38
+],
+"after": [
+10,
+5,
+38
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M6_K3_B3": {
+"before": [
+11,
+6,
+78
+],
+"renumbered": [
+11,
+6,
+78
+],
+"published_best_order": [
+11,
+6,
+78
+],
+"after": [
+11,
+6,
+78
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M6_K3_B4": {
+"before": [
+14,
+9,
+122
+],
+"renumbered": [
+14,
+9,
+122
+],
+"published_best_order": [
+14,
+9,
+122
+],
+"after": [
+14,
+9,
+122
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M6_K3_B5": {
+"before": [
+16,
+11,
+166
+],
+"renumbered": [
+16,
+11,
+166
+],
+"published_best_order": [
+16,
+11,
+166
+],
+"after": [
+16,
+11,
+166
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M6_K3_B6": {
+"before": [
+18,
+13,
+208
+],
+"renumbered": [
+18,
+13,
+208
+],
+"published_best_order": [
+18,
+13,
+208
+],
+"after": [
+18,
+13,
+208
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 180
+},
+"M6_K3_B7": {
+"before": [
+20,
+15,
+232
+],
+"renumbered": [
+20,
+15,
+232
+],
+"published_best_order": [
+20,
+15,
+232
+],
+"after": [
+20,
+15,
+232
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M6_K3_B8": {
+"before": [
+22,
+17,
+258
+],
+"renumbered": [
+22,
+17,
+258
+],
+"published_best_order": [
+22,
+17,
+258
+],
+"after": [
+22,
+17,
+258
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M6_K3_B9": {
+"before": [
+26,
+21,
+296
+],
+"renumbered": [
+26,
+21,
+296
+],
+"published_best_order": [
+26,
+21,
+296
+],
+"after": [
+26,
+21,
+296
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M6_K3_B10": {
+"before": [
+28,
+23,
+360
+],
+"renumbered": [
+28,
+23,
+360
+],
+"published_best_order": [
+28,
+23,
+360
+],
+"after": [
+28,
+23,
+360
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M6_K3_B11": {
+"before": [
+30,
+25,
+384
+],
+"renumbered": [
+30,
+25,
+384
+],
+"published_best_order": [
+30,
+25,
+384
+],
+"after": [
+30,
+25,
+384
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M6_K3_B12": {
+"before": [
+32,
+27,
+444
+],
+"renumbered": [
+32,
+27,
+444
+],
+"published_best_order": [
+32,
+27,
+444
+],
+"after": [
+32,
+27,
+444
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 207360
+},
+"M7_K3_B2": {
+"before": [
+12,
+6,
+56
+],
+"renumbered": [
+12,
+6,
+56
+],
+"published_best_order": [
+12,
+6,
+56
+],
+"after": [
+12,
+6,
+56
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M7_K3_B3": {
+"before": [
+13,
+7,
+112
+],
+"renumbered": [
+13,
+7,
+112
+],
+"published_best_order": [
+13,
+7,
+112
+],
+"after": [
+13,
+7,
+112
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M7_K3_B4": {
+"before": [
+17,
+11,
+168
+],
+"renumbered": [
+17,
+11,
+168
+],
+"published_best_order": [
+17,
+11,
+168
+],
+"after": [
+17,
+11,
+168
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 3
+},
+"M7_K3_B5": {
+"before": [
+19,
+13,
+224
+],
+"renumbered": [
+19,
+13,
+224
+],
+"published_best_order": [
+19,
+13,
+224
+],
+"after": [
+19,
+13,
+224
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 2
+},
+"M7_K3_B6": {
+"before": [
+21,
+15,
+280
+],
+"renumbered": [
+21,
+15,
+280
+],
+"published_best_order": [
+21,
+15,
+280
+],
+"after": [
+21,
+15,
+280
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 42
+},
+"M7_K3_B7": {
+"before": [
+25,
+19,
+336
+],
+"renumbered": [
+25,
+19,
+336
+],
+"published_best_order": [
+25,
+19,
+336
+],
+"after": [
+25,
+19,
+336
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 294
+},
+"M7_K3_B8": {
+"before": [
+27,
+21,
+356
+],
+"renumbered": [
+27,
+21,
+356
+],
+"published_best_order": [
+27,
+21,
+356
+],
+"after": [
+27,
+21,
+356
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 7
+},
+"M7_K3_B9": {
+"before": [
+29,
+23,
+416
+],
+"renumbered": [
+29,
+23,
+416
+],
+"published_best_order": [
+29,
+23,
+416
+],
+"after": [
+29,
+23,
+416
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M7_K3_B10": {
+"before": [
+32,
+26,
+466
+],
+"renumbered": [
+32,
+26,
+466
+],
+"published_best_order": [
+32,
+26,
+466
+],
+"after": [
+32,
+26,
+466
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M7_K3_B11": {
+"before": [
+33,
+27,
+504
+],
+"renumbered": [
+33,
+27,
+504
+],
+"published_best_order": [
+33,
+27,
+504
+],
+"after": [
+33,
+27,
+504
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M7_K3_B12": {
+"before": [
+38,
+32,
+576
+],
+"renumbered": [
+38,
+32,
+576
+],
+"published_best_order": [
+38,
+32,
+576
+],
+"after": [
+38,
+32,
+576
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M8_K3_B2": {
+"before": [
+12,
+6,
+68
+],
+"renumbered": [
+12,
+6,
+68
+],
+"published_best_order": [
+12,
+6,
+68
+],
+"after": [
+12,
+6,
+68
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M8_K3_B3": {
+"before": [
+15,
+8,
+138
+],
+"renumbered": [
+15,
+8,
+138
+],
+"published_best_order": [
+15,
+8,
+138
+],
+"after": [
+13,
+7,
+138
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1,
+"how": "bowlers swapped"
+},
+"M8_K3_B4": {
+"before": [
+17,
+10,
+176
+],
+"renumbered": [
+17,
+10,
+176
+],
+"published_best_order": [
+17,
+10,
+176
+],
+"after": [
+17,
+10,
+176
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 4
+},
+"M8_K3_B5": {
+"before": [
+22,
+15,
+274
+],
+"renumbered": [
+22,
+15,
+274
+],
+"published_best_order": [
+22,
+15,
+274
+],
+"after": [
+22,
+15,
+274
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M8_K3_B6": {
+"before": [
+25,
+18,
+344
+],
+"renumbered": [
+25,
+18,
+344
+],
+"published_best_order": [
+25,
+18,
+344
+],
+"after": [
+25,
+18,
+344
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M8_K3_B7": {
+"before": [
+28,
+21,
+416
+],
+"renumbered": [
+28,
+21,
+416
+],
+"published_best_order": [
+28,
+21,
+416
+],
+"after": [
+28,
+21,
+416
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 3
+},
+"M8_K3_B8": {
+"before": [
+26,
+20,
+432
+],
+"renumbered": [
+26,
+20,
+432
+],
+"published_best_order": [
+26,
+20,
+432
+],
+"after": [
+26,
+20,
+432
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1120
+},
+"M8_K3_B9": {
+"before": [
+32,
+25,
+544
+],
+"renumbered": [
+32,
+25,
+544
+],
+"published_best_order": [
+32,
+25,
+544
+],
+"after": [
+32,
+25,
+544
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 2
+},
+"M8_K3_B10": {
+"before": [
+37,
+30,
+644
+],
+"renumbered": [
+37,
+30,
+644
+],
+"published_best_order": [
+37,
+30,
+644
+],
+"after": [
+37,
+30,
+644
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M8_K3_B11": {
+"before": [
+39,
+32,
+682
+],
+"renumbered": [
+39,
+32,
+682
+],
+"published_best_order": [
+39,
+32,
+682
+],
+"after": [
+39,
+32,
+682
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M8_K3_B12": {
+"before": [
+42,
+35,
+732
+],
+"renumbered": [
+42,
+35,
+732
+],
+"published_best_order": [
+42,
+35,
+732
+],
+"after": [
+42,
+35,
+732
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M9_K3_B2": {
+"before": [
+12,
+6,
+80
+],
+"renumbered": [
+12,
+6,
+80
+],
+"published_best_order": [
+12,
+6,
+80
+],
+"after": [
+12,
+6,
+80
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M9_K3_B3": {
+"before": [
+15,
+8,
+160
+],
+"renumbered": [
+15,
+8,
+160
+],
+"published_best_order": [
+15,
+8,
+160
+],
+"after": [
+14,
+8,
+160
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1,
+"how": "bowlers swapped, bowlers swapped"
+},
+"M9_K3_B4": {
+"before": [
+21,
+13,
+248
+],
+"renumbered": [
+21,
+13,
+248
+],
+"published_best_order": [
+21,
+13,
+248
+],
+"after": [
+21,
+13,
+248
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M9_K3_B5": {
+"before": [
+25,
+17,
+348
+],
+"renumbered": [
+25,
+17,
+348
+],
+"published_best_order": [
+25,
+17,
+348
+],
+"after": [
+25,
+17,
+348
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M9_K3_B6": {
+"before": [
+27,
+19,
+420
+],
+"renumbered": [
+27,
+19,
+420
+],
+"published_best_order": [
+27,
+19,
+420
+],
+"after": [
+27,
+19,
+420
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M9_K3_B7": {
+"before": [
+31,
+23,
+522
+],
+"renumbered": [
+31,
+23,
+522
+],
+"published_best_order": [
+31,
+23,
+522
+],
+"after": [
+31,
+23,
+522
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M9_K3_B8": {
+"before": [
+33,
+25,
+612
+],
+"renumbered": [
+33,
+25,
+612
+],
+"published_best_order": [
+33,
+25,
+612
+],
+"after": [
+33,
+25,
+612
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 32
+},
+"M9_K3_B9": {
+"before": [
+39,
+31,
+700
+],
+"renumbered": [
+39,
+31,
+700
+],
+"published_best_order": [
+38,
+30,
+684
+],
+"after": [
+38,
+30,
+684
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 3240,
+"how": "blocks reordered"
+},
+"M9_K3_B10": {
+"before": [
+39,
+31,
+732
+],
+"renumbered": [
+39,
+31,
+732
+],
+"published_best_order": [
+39,
+31,
+732
+],
+"after": [
+39,
+31,
+722
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 252,
+"how": "bowlers swapped"
+},
+"M9_K3_B11": {
+"before": [
+44,
+36,
+880
+],
+"renumbered": [
+44,
+36,
+880
+],
+"published_best_order": [
+43,
+35,
+864
+],
+"after": [
+43,
+35,
+856
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 5,
+"how": "blocks reordered, bowlers swapped"
+},
+"M9_K3_B12": {
+"before": [
+48,
+40,
+968
+],
+"renumbered": [
+48,
+40,
+968
+],
+"published_best_order": [
+47,
+39,
+928
+],
+"after": [
+47,
+39,
+928
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 4,
+"how": "blocks reordered"
+},
+"M10_K3_B2": {
+"before": [
+12,
+6,
+90
+],
+"renumbered": [
+12,
+6,
+90
+],
+"published_best_order": [
+12,
+6,
+90
+],
+"after": [
+12,
+6,
+90
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M10_K3_B3": {
+"before": [
+17,
+9,
+190
+],
+"renumbered": [
+17,
+9,
+190
+],
+"published_best_order": [
+17,
+9,
+190
+],
+"after": [
+17,
+9,
+190
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M10_K3_B4": {
+"before": [
+21,
+13,
+302
+],
+"renumbered": [
+21,
+13,
+300
+],
+"published_best_order": [
+21,
+13,
+300
+],
+"after": [
+20,
+12,
+286
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1,
+"how": "renumbered, bowlers swapped"
+},
+"M10_K3_B5": {
+"before": [
+28,
+19,
+420
+],
+"renumbered": [
+28,
+19,
+420
+],
+"published_best_order": [
+28,
+19,
+420
+],
+"after": [
+28,
+19,
+420
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M10_K3_B6": {
+"before": [
+29,
+20,
+496
+],
+"renumbered": [
+29,
+20,
+496
+],
+"published_best_order": [
+29,
+20,
+496
+],
+"after": [
+29,
+20,
+496
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 3
+},
+"M10_K3_B7": {
+"before": [
+34,
+25,
+608
+],
+"renumbered": [
+34,
+25,
+608
+],
+"published_best_order": [
+34,
+25,
+608
+],
+"after": [
+34,
+25,
+608
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M10_K3_B8": {
+"before": [
+39,
+30,
+724
+],
+"renumbered": [
+39,
+30,
+724
+],
+"published_best_order": [
+39,
+30,
+724
+],
+"after": [
+39,
+30,
+724
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M10_K3_B9": {
+"before": [
+42,
+33,
+840
+],
+"renumbered": [
+42,
+33,
+840
+],
+"published_best_order": [
+42,
+33,
+840
+],
+"after": [
+42,
+33,
+840
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 2
+},
+"M10_K3_B10": {
+"before": [
+44,
+35,
+934
+],
+"renumbered": [
+44,
+35,
+934
+],
+"published_best_order": [
+44,
+35,
+934
+],
+"after": [
+44,
+35,
+934
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 10
+},
+"M10_K3_B11": {
+"before": [
+48,
+39,
+1008
+],
+"renumbered": [
+48,
+39,
+1008
+],
+"published_best_order": [
+48,
+39,
+1008
+],
+"after": [
+48,
+39,
+1008
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 10
+},
+"M10_K3_B12": {
+"before": [
+53,
+44,
+1160
+],
+"renumbered": [
+53,
+44,
+1160
+],
+"published_best_order": [
+53,
+44,
+1160
+],
+"after": [
+53,
+44,
+1152
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1,
+"how": "groups moved"
+},
+"M3_K4_B2": {
+"before": [
+4,
+2,
+16
+],
+"renumbered": [
+4,
+2,
+16
+],
+"published_best_order": [
+4,
+2,
+16
+],
+"after": [
+4,
+2,
+16
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M3_K4_B3": {
+"before": [
+5,
+3,
+32
+],
+"renumbered": [
+5,
+3,
+32
+],
+"published_best_order": [
+5,
+3,
+32
+],
+"after": [
+5,
+3,
+32
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 3
+},
+"M3_K4_B4": {
+"before": [
+7,
+5,
+40
+],
+"renumbered": [
+7,
+5,
+40
+],
+"published_best_order": [
+7,
+5,
+40
+],
+"after": [
+7,
+5,
+40
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 4
+},
+"M3_K4_B5": {
+"before": [
+8,
+6,
+48
+],
+"renumbered": [
+8,
+6,
+48
+],
+"published_best_order": [
+8,
+6,
+48
+],
+"after": [
+8,
+6,
+48
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 8
+},
+"M3_K4_B6": {
+"before": [
+10,
+8,
+72
+],
+"renumbered": [
+10,
+8,
+72
+],
+"published_best_order": [
+10,
+8,
+72
+],
+"after": [
+10,
+8,
+72
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 12
+},
+"M3_K4_B7": {
+"before": [
+10,
+8,
+78
+],
+"renumbered": [
+10,
+8,
+78
+],
+"published_best_order": [
+10,
+8,
+78
+],
+"after": [
+10,
+8,
+78
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M3_K4_B8": {
+"before": [
+12,
+10,
+92
+],
+"renumbered": [
+12,
+10,
+92
+],
+"published_best_order": [
+12,
+10,
+92
+],
+"after": [
+12,
+10,
+92
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M3_K4_B9": {
+"before": [
+12,
+10,
+102
+],
+"renumbered": [
+12,
+10,
+102
+],
+"published_best_order": [
+12,
+10,
+102
+],
+"after": [
+12,
+10,
+102
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 6
+},
+"M3_K4_B10": {
+"before": [
+14,
+12,
+114
+],
+"renumbered": [
+14,
+12,
+114
+],
+"published_best_order": [
+14,
+12,
+114
+],
+"after": [
+14,
+12,
+114
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M3_K4_B11": {
+"before": [
+14,
+12,
+116
+],
+"renumbered": [
+14,
+12,
+116
+],
+"published_best_order": [
+14,
+12,
+116
+],
+"after": [
+14,
+12,
+116
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 3
+},
+"M3_K4_B12": {
+"before": [
+16,
+14,
+136
+],
+"renumbered": [
+16,
+14,
+136
+],
+"published_best_order": [
+16,
+14,
+136
+],
+"after": [
+16,
+14,
+136
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 5
+},
+"M4_K4_B2": {
+"before": [
+6,
+3,
+24
+],
+"renumbered": [
+6,
+3,
+24
+],
+"published_best_order": [
+6,
+3,
+24
+],
+"after": [
+6,
+3,
+24
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M4_K4_B3": {
+"before": [
+7,
+4,
+52
+],
+"renumbered": [
+7,
+4,
+52
+],
+"published_best_order": [
+7,
+4,
+52
+],
+"after": [
+7,
+4,
+52
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 3
+},
+"M4_K4_B4": {
+"before": [
+9,
+6,
+76
+],
+"renumbered": [
+9,
+6,
+76
+],
+"published_best_order": [
+9,
+6,
+76
+],
+"after": [
+9,
+6,
+76
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 12
+},
+"M4_K4_B5": {
+"before": [
+11,
+8,
+108
+],
+"renumbered": [
+11,
+8,
+108
+],
+"published_best_order": [
+11,
+8,
+108
+],
+"after": [
+11,
+8,
+108
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 4
+},
+"M4_K4_B6": {
+"before": [
+12,
+9,
+114
+],
+"renumbered": [
+12,
+9,
+114
+],
+"published_best_order": [
+12,
+9,
+114
+],
+"after": [
+12,
+9,
+114
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M4_K4_B7": {
+"before": [
+14,
+11,
+132
+],
+"renumbered": [
+14,
+11,
+132
+],
+"published_best_order": [
+14,
+11,
+132
+],
+"after": [
+14,
+11,
+132
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M4_K4_B8": {
+"before": [
+14,
+11,
+164
+],
+"renumbered": [
+14,
+11,
+164
+],
+"published_best_order": [
+14,
+11,
+164
+],
+"after": [
+14,
+11,
+164
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 416
+},
+"M4_K4_B9": {
+"before": [
+17,
+14,
+166
+],
+"renumbered": [
+17,
+14,
+166
+],
+"published_best_order": [
+17,
+14,
+166
+],
+"after": [
+17,
+14,
+166
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 16
+},
+"M4_K4_B10": {
+"before": [
+18,
+15,
+200
+],
+"renumbered": [
+18,
+15,
+200
+],
+"published_best_order": [
+18,
+15,
+200
+],
+"after": [
+18,
+15,
+200
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M4_K4_B11": {
+"before": [
+20,
+17,
+222
+],
+"renumbered": [
+20,
+17,
+222
+],
+"published_best_order": [
+20,
+17,
+222
+],
+"after": [
+20,
+17,
+222
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M4_K4_B12": {
+"before": [
+22,
+19,
+258
+],
+"renumbered": [
+22,
+19,
+258
+],
+"published_best_order": [
+22,
+19,
+258
+],
+"after": [
+22,
+19,
+258
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 2
+},
+"M5_K4_B2": {
+"before": [
+8,
+4,
+40
+],
+"renumbered": [
+8,
+4,
+40
+],
+"published_best_order": [
+8,
+4,
+40
+],
+"after": [
+8,
+4,
+40
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M5_K4_B3": {
+"before": [
+9,
+5,
+80
+],
+"renumbered": [
+9,
+5,
+80
+],
+"published_best_order": [
+9,
+5,
+80
+],
+"after": [
+9,
+5,
+80
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 3
+},
+"M5_K4_B4": {
+"before": [
+11,
+7,
+120
+],
+"renumbered": [
+11,
+7,
+120
+],
+"published_best_order": [
+11,
+7,
+120
+],
+"after": [
+11,
+7,
+120
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 10
+},
+"M5_K4_B5": {
+"before": [
+14,
+10,
+160
+],
+"renumbered": [
+14,
+10,
+160
+],
+"published_best_order": [
+14,
+10,
+160
+],
+"after": [
+14,
+10,
+160
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 50
+},
+"M5_K4_B6": {
+"before": [
+15,
+11,
+184
+],
+"renumbered": [
+15,
+11,
+184
+],
+"published_best_order": [
+15,
+11,
+184
+],
+"after": [
+15,
+11,
+184
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 40
+},
+"M5_K4_B7": {
+"before": [
+17,
+13,
+214
+],
+"renumbered": [
+17,
+13,
+214
+],
+"published_best_order": [
+17,
+13,
+214
+],
+"after": [
+17,
+13,
+214
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M5_K4_B8": {
+"before": [
+19,
+15,
+250
+],
+"renumbered": [
+19,
+15,
+250
+],
+"published_best_order": [
+19,
+15,
+250
+],
+"after": [
+19,
+15,
+250
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M5_K4_B9": {
+"before": [
+21,
+17,
+300
+],
+"renumbered": [
+21,
+17,
+300
+],
+"published_best_order": [
+21,
+17,
+300
+],
+"after": [
+21,
+17,
+300
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M5_K4_B10": {
+"before": [
+24,
+20,
+342
+],
+"renumbered": [
+24,
+20,
+342
+],
+"published_best_order": [
+24,
+20,
+342
+],
+"after": [
+24,
+20,
+342
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 4
+},
+"M5_K4_B11": {
+"before": [
+25,
+21,
+382
+],
+"renumbered": [
+25,
+21,
+382
+],
+"published_best_order": [
+25,
+21,
+382
+],
+"after": [
+25,
+21,
+382
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 2
+},
+"M5_K4_B12": {
+"before": [
+28,
+24,
+412
+],
+"renumbered": [
+28,
+24,
+412
+],
+"published_best_order": [
+28,
+24,
+412
+],
+"after": [
+28,
+24,
+412
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 10
+},
+"M6_K4_B2": {
+"before": [
+10,
+5,
+52
+],
+"renumbered": [
+10,
+5,
+52
+],
+"published_best_order": [
+10,
+5,
+52
+],
+"after": [
+10,
+5,
+52
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M6_K4_B3": {
+"before": [
+12,
+7,
+108
+],
+"renumbered": [
+12,
+7,
+108
+],
+"published_best_order": [
+12,
+7,
+108
+],
+"after": [
+12,
+7,
+108
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M6_K4_B4": {
+"before": [
+14,
+9,
+166
+],
+"renumbered": [
+14,
+9,
+166
+],
+"published_best_order": [
+14,
+9,
+166
+],
+"after": [
+14,
+9,
+166
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 4
+},
+"M6_K4_B5": {
+"before": [
+17,
+12,
+216
+],
+"renumbered": [
+17,
+12,
+216
+],
+"published_best_order": [
+17,
+12,
+216
+],
+"after": [
+17,
+12,
+216
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 4
+},
+"M6_K4_B6": {
+"before": [
+19,
+14,
+268
+],
+"renumbered": [
+19,
+14,
+268
+],
+"published_best_order": [
+19,
+14,
+268
+],
+"after": [
+19,
+14,
+268
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 6
+},
+"M6_K4_B7": {
+"before": [
+21,
+16,
+314
+],
+"renumbered": [
+21,
+16,
+314
+],
+"published_best_order": [
+21,
+16,
+314
+],
+"after": [
+21,
+16,
+314
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 24
+},
+"M6_K4_B8": {
+"before": [
+23,
+18,
+380
+],
+"renumbered": [
+23,
+18,
+380
+],
+"published_best_order": [
+23,
+18,
+380
+],
+"after": [
+23,
+18,
+380
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 2
+},
+"M6_K4_B9": {
+"before": [
+25,
+20,
+398
+],
+"renumbered": [
+25,
+20,
+398
+],
+"published_best_order": [
+25,
+20,
+398
+],
+"after": [
+25,
+20,
+398
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M6_K4_B10": {
+"before": [
+29,
+24,
+460
+],
+"renumbered": [
+29,
+24,
+460
+],
+"published_best_order": [
+29,
+24,
+460
+],
+"after": [
+29,
+24,
+460
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M6_K4_B11": {
+"before": [
+30,
+25,
+504
+],
+"renumbered": [
+30,
+25,
+504
+],
+"published_best_order": [
+30,
+25,
+504
+],
+"after": [
+30,
+25,
+504
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M6_K4_B12": {
+"before": [
+32,
+27,
+586
+],
+"renumbered": [
+32,
+27,
+586
+],
+"published_best_order": [
+32,
+27,
+586
+],
+"after": [
+32,
+27,
+586
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 6
+},
+"M7_K4_B2": {
+"before": [
+12,
+6,
+68
+],
+"renumbered": [
+12,
+6,
+68
+],
+"published_best_order": [
+12,
+6,
+68
+],
+"after": [
+12,
+6,
+68
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M7_K4_B3": {
+"before": [
+13,
+7,
+136
+],
+"renumbered": [
+13,
+7,
+136
+],
+"published_best_order": [
+13,
+7,
+136
+],
+"after": [
+13,
+7,
+136
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 2
+},
+"M7_K4_B4": {
+"before": [
+17,
+11,
+224
+],
+"renumbered": [
+17,
+11,
+224
+],
+"published_best_order": [
+15,
+9,
+200
+],
+"after": [
+15,
+9,
+200
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 6,
+"how": "blocks reordered"
+},
+"M7_K4_B5": {
+"before": [
+20,
+14,
+284
+],
+"renumbered": [
+20,
+14,
+284
+],
+"published_best_order": [
+20,
+14,
+284
+],
+"after": [
+20,
+14,
+284
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 5
+},
+"M7_K4_B6": {
+"before": [
+20,
+14,
+328
+],
+"renumbered": [
+20,
+14,
+328
+],
+"published_best_order": [
+20,
+14,
+328
+],
+"after": [
+20,
+14,
+328
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 168
+},
+"M7_K4_B7": {
+"before": [
+23,
+17,
+400
+],
+"renumbered": [
+23,
+17,
+400
+],
+"published_best_order": [
+23,
+17,
+400
+],
+"after": [
+23,
+17,
+400
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1176
+},
+"M7_K4_B8": {
+"before": [
+27,
+21,
+482
+],
+"renumbered": [
+27,
+21,
+482
+],
+"published_best_order": [
+27,
+21,
+482
+],
+"after": [
+27,
+21,
+482
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 42
+},
+"M7_K4_B9": {
+"before": [
+30,
+24,
+534
+],
+"renumbered": [
+30,
+24,
+534
+],
+"published_best_order": [
+30,
+24,
+534
+],
+"after": [
+30,
+24,
+534
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M7_K4_B10": {
+"before": [
+33,
+27,
+640
+],
+"renumbered": [
+33,
+27,
+640
+],
+"published_best_order": [
+33,
+27,
+640
+],
+"after": [
+33,
+27,
+640
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M7_K4_B11": {
+"before": [
+35,
+29,
+670
+],
+"renumbered": [
+35,
+29,
+670
+],
+"published_best_order": [
+35,
+29,
+670
+],
+"after": [
+35,
+29,
+670
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M7_K4_B12": {
+"before": [
+37,
+31,
+754
+],
+"renumbered": [
+37,
+31,
+754
+],
+"published_best_order": [
+37,
+31,
+754
+],
+"after": [
+37,
+31,
+754
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M8_K4_B2": {
+"before": [
+14,
+7,
+88
+],
+"renumbered": [
+14,
+7,
+88
+],
+"published_best_order": [
+14,
+7,
+88
+],
+"after": [
+14,
+7,
+88
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M8_K4_B3": {
+"before": [
+17,
+10,
+164
+],
+"renumbered": [
+14,
+8,
+164
+],
+"published_best_order": [
+14,
+8,
+164
+],
+"after": [
+12,
+7,
+158
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 3,
+"how": "renumbered, bowlers swapped, groups moved"
+},
+"M8_K4_B4": {
+"before": [
+19,
+12,
+280
+],
+"renumbered": [
+19,
+12,
+280
+],
+"published_best_order": [
+19,
+12,
+280
+],
+"after": [
+19,
+12,
+280
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M8_K4_B5": {
+"before": [
+22,
+15,
+386
+],
+"renumbered": [
+22,
+15,
+386
+],
+"published_best_order": [
+22,
+15,
+386
+],
+"after": [
+22,
+15,
+386
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M8_K4_B6": {
+"before": [
+24,
+17,
+448
+],
+"renumbered": [
+24,
+17,
+448
+],
+"published_best_order": [
+24,
+17,
+448
+],
+"after": [
+24,
+17,
+448
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 12
+},
+"M8_K4_B7": {
+"before": [
+26,
+19,
+528
+],
+"renumbered": [
+26,
+19,
+528
+],
+"published_best_order": [
+26,
+19,
+528
+],
+"after": [
+26,
+19,
+528
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 2352
+},
+"M8_K4_B8": {
+"before": [
+27,
+20,
+560
+],
+"renumbered": [
+27,
+20,
+560
+],
+"published_best_order": [
+27,
+20,
+560
+],
+"after": [
+27,
+20,
+560
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1120
+},
+"M8_K4_B9": {
+"before": [
+29,
+22,
+618
+],
+"renumbered": [
+29,
+22,
+618
+],
+"published_best_order": [
+29,
+22,
+618
+],
+"after": [
+29,
+22,
+610
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1680,
+"how": "bowlers swapped"
+},
+"M9_K4_B2": {
+"before": [
+16,
+8,
+120
+],
+"renumbered": [
+16,
+8,
+120
+],
+"published_best_order": [
+16,
+8,
+120
+],
+"after": [
+16,
+8,
+120
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M9_K4_B3": {
+"before": [
+17,
+9,
+240
+],
+"renumbered": [
+17,
+9,
+240
+],
+"published_best_order": [
+17,
+9,
+240
+],
+"after": [
+17,
+9,
+240
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M9_K4_B4": {
+"before": [
+21,
+13,
+348
+],
+"renumbered": [
+21,
+13,
+348
+],
+"published_best_order": [
+21,
+13,
+348
+],
+"after": [
+21,
+13,
+348
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 5
+},
+"M9_K4_B5": {
+"before": [
+25,
+17,
+444
+],
+"renumbered": [
+25,
+17,
+444
+],
+"published_best_order": [
+25,
+17,
+444
+],
+"after": [
+25,
+17,
+444
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M9_K4_B6": {
+"before": [
+28,
+20,
+584
+],
+"renumbered": [
+28,
+20,
+584
+],
+"published_best_order": [
+28,
+20,
+584
+],
+"after": [
+28,
+20,
+584
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M9_K4_B7": {
+"before": [
+33,
+25,
+706
+],
+"renumbered": [
+33,
+25,
+706
+],
+"published_best_order": [
+33,
+25,
+706
+],
+"after": [
+33,
+25,
+706
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 2
+},
+"M9_K4_B8": {
+"before": [
+33,
+25,
+816
+],
+"renumbered": [
+33,
+25,
+816
+],
+"published_best_order": [
+33,
+25,
+816
+],
+"after": [
+33,
+25,
+816
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 32
+},
+"M9_K4_B9": {
+"before": [
+39,
+31,
+960
+],
+"renumbered": [
+39,
+31,
+960
+],
+"published_best_order": [
+39,
+31,
+960
+],
+"after": [
+39,
+31,
+960
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 540
+},
+"M9_K4_B10": {
+"before": [
+40,
+32,
+992
+],
+"renumbered": [
+40,
+32,
+992
+],
+"published_best_order": [
+40,
+32,
+992
+],
+"after": [
+40,
+32,
+992
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 105
+},
+"M9_K4_B11": {
+"before": [
+45,
+37,
+1108
+],
+"renumbered": [
+45,
+37,
+1108
+],
+"published_best_order": [
+45,
+37,
+1108
+],
+"after": [
+45,
+37,
+1108
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 18
+},
+"M9_K4_B12": {
+"before": [
+48,
+40,
+1200
+],
+"renumbered": [
+48,
+40,
+1200
+],
+"published_best_order": [
+48,
+40,
+1200
+],
+"after": [
+48,
+40,
+1200
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M10_K4_B2": {
+"before": [
+16,
+8,
+140
+],
+"renumbered": [
+16,
+8,
+140
+],
+"published_best_order": [
+16,
+8,
+140
+],
+"after": [
+16,
+8,
+140
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M10_K4_B3": {
+"before": [
+19,
+10,
+284
+],
+"renumbered": [
+19,
+10,
+284
+],
+"published_best_order": [
+19,
+10,
+284
+],
+"after": [
+19,
+10,
+284
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M10_K4_B4": {
+"before": [
+24,
+15,
+422
+],
+"renumbered": [
+24,
+15,
+422
+],
+"published_best_order": [
+23,
+14,
+414
+],
+"after": [
+23,
+14,
+414
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 3,
+"how": "blocks reordered"
+},
+"M10_K4_B5": {
+"before": [
+28,
+19,
+562
+],
+"renumbered": [
+28,
+19,
+562
+],
+"published_best_order": [
+28,
+19,
+554
+],
+"after": [
+28,
+19,
+554
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 2,
+"how": "blocks reordered"
+},
+"M10_K4_B6": {
+"before": [
+32,
+23,
+726
+],
+"renumbered": [
+32,
+23,
+726
+],
+"published_best_order": [
+32,
+23,
+726
+],
+"after": [
+32,
+23,
+726
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M10_K4_B7": {
+"before": [
+35,
+26,
+852
+],
+"renumbered": [
+35,
+26,
+852
+],
+"published_best_order": [
+35,
+26,
+852
+],
+"after": [
+35,
+26,
+852
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 2
+},
+"M10_K4_B8": {
+"before": [
+39,
+30,
+968
+],
+"renumbered": [
+39,
+30,
+968
+],
+"published_best_order": [
+39,
+30,
+968
+],
+"after": [
+39,
+30,
+968
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M10_K4_B9": {
+"before": [
+44,
+35,
+1106
+],
+"renumbered": [
+44,
+35,
+1106
+],
+"published_best_order": [
+44,
+35,
+1106
+],
+"after": [
+44,
+35,
+1106
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M10_K4_B11": {
+"before": [
+50,
+41,
+1362
+],
+"renumbered": [
+50,
+41,
+1362
+],
+"published_best_order": [
+50,
+41,
+1362
+],
+"after": [
+50,
+41,
+1362
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 10
+},
+"M10_K4_B12": {
+"before": [
+53,
+44,
+1534
+],
+"renumbered": [
+53,
+44,
+1534
+],
+"published_best_order": [
+53,
+44,
+1534
+],
+"after": [
+53,
+44,
+1534
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M3_K5_B2": {
+"before": [
+4,
+2,
+20
+],
+"renumbered": [
+4,
+2,
+20
+],
+"published_best_order": [
+4,
+2,
+20
+],
+"after": [
+4,
+2,
+20
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M3_K5_B3": {
+"before": [
+5,
+3,
+40
+],
+"renumbered": [
+5,
+3,
+40
+],
+"published_best_order": [
+5,
+3,
+40
+],
+"after": [
+5,
+3,
+40
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 3
+},
+"M3_K5_B4": {
+"before": [
+6,
+4,
+48
+],
+"renumbered": [
+6,
+4,
+48
+],
+"published_best_order": [
+6,
+4,
+48
+],
+"after": [
+6,
+4,
+48
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 4
+},
+"M3_K5_B5": {
+"before": [
+8,
+6,
+64
+],
+"renumbered": [
+8,
+6,
+64
+],
+"published_best_order": [
+8,
+6,
+64
+],
+"after": [
+8,
+6,
+64
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 10
+},
+"M3_K5_B6": {
+"before": [
+9,
+7,
+80
+],
+"renumbered": [
+9,
+7,
+80
+],
+"published_best_order": [
+9,
+7,
+80
+],
+"after": [
+9,
+7,
+80
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 60
+},
+"M3_K5_B7": {
+"before": [
+10,
+8,
+90
+],
+"renumbered": [
+10,
+8,
+90
+],
+"published_best_order": [
+10,
+8,
+90
+],
+"after": [
+10,
+8,
+90
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 6
+},
+"M3_K5_B8": {
+"before": [
+12,
+10,
+108
+],
+"renumbered": [
+12,
+10,
+108
+],
+"published_best_order": [
+12,
+10,
+108
+],
+"after": [
+12,
+10,
+108
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M3_K5_B9": {
+"before": [
+12,
+10,
+128
+],
+"renumbered": [
+12,
+10,
+128
+],
+"published_best_order": [
+12,
+10,
+128
+],
+"after": [
+12,
+10,
+128
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 4
+},
+"M3_K5_B10": {
+"before": [
+13,
+11,
+146
+],
+"renumbered": [
+13,
+11,
+146
+],
+"published_best_order": [
+13,
+11,
+146
+],
+"after": [
+13,
+11,
+146
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M3_K5_B11": {
+"before": [
+15,
+13,
+164
+],
+"renumbered": [
+15,
+13,
+164
+],
+"published_best_order": [
+15,
+13,
+164
+],
+"after": [
+15,
+13,
+164
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M3_K5_B12": {
+"before": [
+17,
+15,
+172
+],
+"renumbered": [
+17,
+15,
+172
+],
+"published_best_order": [
+17,
+15,
+172
+],
+"after": [
+17,
+15,
+172
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M4_K5_B2": {
+"before": [
+6,
+3,
+32
+],
+"renumbered": [
+6,
+3,
+32
+],
+"published_best_order": [
+6,
+3,
+32
+],
+"after": [
+6,
+3,
+32
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M4_K5_B3": {
+"before": [
+8,
+5,
+64
+],
+"renumbered": [
+8,
+5,
+64
+],
+"published_best_order": [
+8,
+5,
+64
+],
+"after": [
+8,
+5,
+64
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 3
+},
+"M4_K5_B4": {
+"before": [
+9,
+6,
+100
+],
+"renumbered": [
+9,
+6,
+100
+],
+"published_best_order": [
+9,
+6,
+100
+],
+"after": [
+9,
+6,
+100
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 8
+},
+"M4_K5_B5": {
+"before": [
+11,
+8,
+118
+],
+"renumbered": [
+11,
+8,
+118
+],
+"published_best_order": [
+11,
+8,
+118
+],
+"after": [
+11,
+8,
+118
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M4_K5_B6": {
+"before": [
+13,
+10,
+146
+],
+"renumbered": [
+13,
+10,
+146
+],
+"published_best_order": [
+13,
+10,
+146
+],
+"after": [
+13,
+10,
+146
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M4_K5_B7": {
+"before": [
+14,
+11,
+178
+],
+"renumbered": [
+14,
+11,
+178
+],
+"published_best_order": [
+14,
+11,
+178
+],
+"after": [
+14,
+11,
+178
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 4
+},
+"M4_K5_B8": {
+"before": [
+15,
+12,
+210
+],
+"renumbered": [
+15,
+12,
+210
+],
+"published_best_order": [
+15,
+12,
+210
+],
+"after": [
+15,
+12,
+210
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 16
+},
+"M4_K5_B9": {
+"before": [
+18,
+15,
+246
+],
+"renumbered": [
+18,
+15,
+246
+],
+"published_best_order": [
+18,
+15,
+246
+],
+"after": [
+18,
+15,
+246
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M4_K5_B10": {
+"before": [
+19,
+16,
+266
+],
+"renumbered": [
+19,
+16,
+266
+],
+"published_best_order": [
+19,
+16,
+266
+],
+"after": [
+19,
+16,
+266
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M4_K5_B11": {
+"before": [
+20,
+17,
+286
+],
+"renumbered": [
+20,
+17,
+286
+],
+"published_best_order": [
+20,
+17,
+286
+],
+"after": [
+20,
+17,
+286
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M4_K5_B12": {
+"before": [
+20,
+17,
+292
+],
+"renumbered": [
+20,
+17,
+292
+],
+"published_best_order": [
+20,
+17,
+292
+],
+"after": [
+20,
+17,
+292
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 4
+},
+"M5_K5_B2": {
+"before": [
+8,
+4,
+48
+],
+"renumbered": [
+8,
+4,
+48
+],
+"published_best_order": [
+8,
+4,
+48
+],
+"after": [
+8,
+4,
+48
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M5_K5_B3": {
+"before": [
+10,
+6,
+96
+],
+"renumbered": [
+10,
+6,
+96
+],
+"published_best_order": [
+10,
+6,
+96
+],
+"after": [
+10,
+6,
+96
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M5_K5_B4": {
+"before": [
+12,
+8,
+148
+],
+"renumbered": [
+12,
+8,
+148
+],
+"published_best_order": [
+12,
+8,
+148
+],
+"after": [
+12,
+8,
+148
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M5_K5_B5": {
+"before": [
+14,
+10,
+184
+],
+"renumbered": [
+14,
+10,
+184
+],
+"published_best_order": [
+14,
+10,
+184
+],
+"after": [
+14,
+10,
+184
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 15
+},
+"M5_K5_B6": {
+"before": [
+15,
+11,
+232
+],
+"renumbered": [
+15,
+11,
+232
+],
+"published_best_order": [
+15,
+11,
+232
+],
+"after": [
+15,
+11,
+232
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M5_K5_B7": {
+"before": [
+17,
+13,
+268
+],
+"renumbered": [
+17,
+13,
+268
+],
+"published_best_order": [
+17,
+13,
+268
+],
+"after": [
+17,
+13,
+268
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M5_K5_B8": {
+"before": [
+20,
+16,
+316
+],
+"renumbered": [
+20,
+16,
+316
+],
+"published_best_order": [
+20,
+16,
+316
+],
+"after": [
+20,
+16,
+316
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M5_K5_B9": {
+"before": [
+21,
+17,
+360
+],
+"renumbered": [
+21,
+17,
+360
+],
+"published_best_order": [
+21,
+17,
+360
+],
+"after": [
+21,
+17,
+360
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 5
+},
+"M5_K5_B10": {
+"before": [
+24,
+20,
+408
+],
+"renumbered": [
+24,
+20,
+408
+],
+"published_best_order": [
+24,
+20,
+408
+],
+"after": [
+24,
+20,
+408
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 125
+},
+"M5_K5_B11": {
+"before": [
+25,
+21,
+420
+],
+"renumbered": [
+25,
+21,
+420
+],
+"published_best_order": [
+25,
+21,
+420
+],
+"after": [
+25,
+21,
+420
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 80
+},
+"M5_K5_B12": {
+"before": [
+26,
+22,
+460
+],
+"renumbered": [
+26,
+22,
+460
+],
+"published_best_order": [
+26,
+22,
+460
+],
+"after": [
+26,
+22,
+450
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 24,
+"how": "groups moved"
+},
+"M6_K5_B2": {
+"before": [
+10,
+5,
+70
+],
+"renumbered": [
+10,
+5,
+70
+],
+"published_best_order": [
+10,
+5,
+70
+],
+"after": [
+10,
+5,
+70
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M6_K5_B3": {
+"before": [
+12,
+7,
+140
+],
+"renumbered": [
+12,
+7,
+140
+],
+"published_best_order": [
+12,
+7,
+140
+],
+"after": [
+12,
+7,
+140
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 3
+},
+"M6_K5_B4": {
+"before": [
+14,
+9,
+204
+],
+"renumbered": [
+14,
+9,
+204
+],
+"published_best_order": [
+14,
+9,
+204
+],
+"after": [
+14,
+9,
+204
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M6_K5_B5": {
+"before": [
+17,
+12,
+272
+],
+"renumbered": [
+17,
+12,
+272
+],
+"published_best_order": [
+17,
+12,
+272
+],
+"after": [
+17,
+12,
+272
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M6_K5_B6": {
+"before": [
+20,
+15,
+334
+],
+"renumbered": [
+20,
+15,
+334
+],
+"published_best_order": [
+19,
+14,
+340
+],
+"after": [
+19,
+14,
+340
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 6,
+"how": "blocks reordered"
+},
+"M6_K5_B7": {
+"before": [
+21,
+16,
+404
+],
+"renumbered": [
+21,
+16,
+404
+],
+"published_best_order": [
+21,
+16,
+404
+],
+"after": [
+21,
+16,
+404
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M6_K5_B8": {
+"before": [
+24,
+19,
+450
+],
+"renumbered": [
+24,
+19,
+450
+],
+"published_best_order": [
+24,
+19,
+450
+],
+"after": [
+24,
+19,
+448
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1,
+"how": "bowlers swapped"
+},
+"M6_K5_B9": {
+"before": [
+27,
+22,
+512
+],
+"renumbered": [
+27,
+22,
+512
+],
+"published_best_order": [
+27,
+22,
+512
+],
+"after": [
+27,
+22,
+512
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M6_K5_B10": {
+"before": [
+28,
+23,
+578
+],
+"renumbered": [
+28,
+23,
+578
+],
+"published_best_order": [
+28,
+23,
+578
+],
+"after": [
+28,
+23,
+578
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M6_K5_B11": {
+"before": [
+32,
+27,
+674
+],
+"renumbered": [
+32,
+27,
+674
+],
+"published_best_order": [
+32,
+27,
+674
+],
+"after": [
+32,
+27,
+674
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M6_K5_B12": {
+"before": [
+34,
+29,
+718
+],
+"renumbered": [
+34,
+29,
+718
+],
+"published_best_order": [
+32,
+27,
+730
+],
+"after": [
+32,
+27,
+730
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 12,
+"how": "blocks reordered"
+},
+"M7_K5_B2": {
+"before": [
+12,
+6,
+88
+],
+"renumbered": [
+12,
+6,
+88
+],
+"published_best_order": [
+12,
+6,
+88
+],
+"after": [
+12,
+6,
+88
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M7_K5_B3": {
+"before": [
+13,
+7,
+176
+],
+"renumbered": [
+13,
+7,
+176
+],
+"published_best_order": [
+13,
+7,
+176
+],
+"after": [
+13,
+7,
+176
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 3
+},
+"M7_K5_B4": {
+"before": [
+17,
+11,
+270
+],
+"renumbered": [
+17,
+11,
+270
+],
+"published_best_order": [
+17,
+11,
+270
+],
+"after": [
+17,
+11,
+270
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 6
+},
+"M7_K5_B5": {
+"before": [
+20,
+14,
+356
+],
+"renumbered": [
+20,
+14,
+356
+],
+"published_best_order": [
+20,
+14,
+356
+],
+"after": [
+20,
+14,
+356
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 19
+},
+"M7_K5_B6": {
+"before": [
+22,
+16,
+462
+],
+"renumbered": [
+22,
+16,
+462
+],
+"published_best_order": [
+22,
+16,
+462
+],
+"after": [
+22,
+16,
+462
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 168
+},
+"M7_K5_B7": {
+"before": [
+24,
+18,
+548
+],
+"renumbered": [
+24,
+18,
+548
+],
+"published_best_order": [
+24,
+18,
+548
+],
+"after": [
+24,
+18,
+548
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1176
+},
+"M7_K5_B8": {
+"before": [
+26,
+20,
+608
+],
+"renumbered": [
+26,
+20,
+608
+],
+"published_best_order": [
+26,
+20,
+608
+],
+"after": [
+26,
+20,
+598
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 840,
+"how": "bowlers swapped"
+},
+"M7_K5_B9": {
+"before": [
+30,
+24,
+688
+],
+"renumbered": [
+30,
+24,
+688
+],
+"published_best_order": [
+30,
+24,
+688
+],
+"after": [
+30,
+24,
+688
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M7_K5_B10": {
+"before": [
+32,
+26,
+760
+],
+"renumbered": [
+32,
+26,
+760
+],
+"published_best_order": [
+32,
+26,
+760
+],
+"after": [
+32,
+26,
+760
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M7_K5_B11": {
+"before": [
+37,
+31,
+914
+],
+"renumbered": [
+37,
+31,
+914
+],
+"published_best_order": [
+36,
+30,
+912
+],
+"after": [
+36,
+30,
+912
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 10752,
+"how": "blocks reordered"
+},
+"M7_K5_B12": {
+"before": [
+39,
+33,
+1014
+],
+"renumbered": [
+39,
+33,
+1014
+],
+"published_best_order": [
+39,
+33,
+1012
+],
+"after": [
+39,
+33,
+1012
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 53760,
+"how": "blocks reordered"
+},
+"M8_K5_B2": {
+"before": [
+14,
+7,
+104
+],
+"renumbered": [
+14,
+7,
+104
+],
+"published_best_order": [
+14,
+7,
+104
+],
+"after": [
+14,
+7,
+104
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M8_K5_B3": {
+"before": [
+16,
+9,
+208
+],
+"renumbered": [
+16,
+9,
+208
+],
+"published_best_order": [
+16,
+9,
+208
+],
+"after": [
+16,
+9,
+208
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 2
+},
+"M8_K5_B4": {
+"before": [
+19,
+12,
+354
+],
+"renumbered": [
+19,
+12,
+354
+],
+"published_best_order": [
+19,
+12,
+354
+],
+"after": [
+19,
+12,
+354
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M8_K5_B5": {
+"before": [
+22,
+15,
+464
+],
+"renumbered": [
+22,
+15,
+464
+],
+"published_best_order": [
+22,
+15,
+464
+],
+"after": [
+22,
+15,
+464
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M8_K5_B6": {
+"before": [
+25,
+18,
+580
+],
+"renumbered": [
+25,
+18,
+580
+],
+"published_best_order": [
+25,
+18,
+580
+],
+"after": [
+25,
+18,
+580
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M8_K5_B7": {
+"before": [
+26,
+19,
+672
+],
+"renumbered": [
+26,
+19,
+672
+],
+"published_best_order": [
+26,
+19,
+672
+],
+"after": [
+26,
+19,
+672
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 644
+},
+"M8_K5_B8": {
+"before": [
+29,
+22,
+744
+],
+"renumbered": [
+29,
+22,
+744
+],
+"published_best_order": [
+29,
+22,
+744
+],
+"after": [
+29,
+22,
+744
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 5152
+},
+"M8_K5_B9": {
+"before": [
+34,
+27,
+950
+],
+"renumbered": [
+34,
+27,
+950
+],
+"published_best_order": [
+34,
+27,
+950
+],
+"after": [
+34,
+27,
+950
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M8_K5_B10": {
+"before": [
+38,
+31,
+1016
+],
+"renumbered": [
+38,
+31,
+1016
+],
+"published_best_order": [
+38,
+31,
+1016
+],
+"after": [
+38,
+31,
+1016
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M8_K5_B11": {
+"before": [
+40,
+33,
+1096
+],
+"renumbered": [
+40,
+33,
+1096
+],
+"published_best_order": [
+40,
+33,
+1096
+],
+"after": [
+40,
+33,
+1096
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M8_K5_B12": {
+"before": [
+44,
+37,
+1268
+],
+"renumbered": [
+44,
+37,
+1268
+],
+"published_best_order": [
+44,
+37,
+1268
+],
+"after": [
+44,
+37,
+1268
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M9_K5_B2": {
+"before": [
+16,
+8,
+132
+],
+"renumbered": [
+16,
+8,
+132
+],
+"published_best_order": [
+16,
+8,
+132
+],
+"after": [
+16,
+8,
+132
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M9_K5_B3": {
+"before": [
+18,
+10,
+284
+],
+"renumbered": [
+18,
+10,
+284
+],
+"published_best_order": [
+18,
+10,
+284
+],
+"after": [
+17,
+9,
+270
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1,
+"how": "bowlers swapped, bowlers swapped, bowlers swapped"
+},
+"M9_K5_B4": {
+"before": [
+22,
+14,
+444
+],
+"renumbered": [
+22,
+14,
+444
+],
+"published_best_order": [
+22,
+14,
+444
+],
+"after": [
+22,
+14,
+444
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 2
+},
+"M9_K5_B5": {
+"before": [
+26,
+18,
+576
+],
+"renumbered": [
+26,
+18,
+576
+],
+"published_best_order": [
+26,
+18,
+576
+],
+"after": [
+26,
+18,
+576
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M9_K5_B6": {
+"before": [
+29,
+21,
+716
+],
+"renumbered": [
+29,
+21,
+716
+],
+"published_best_order": [
+29,
+21,
+716
+],
+"after": [
+29,
+21,
+716
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M9_K5_B7": {
+"before": [
+33,
+25,
+872
+],
+"renumbered": [
+33,
+25,
+872
+],
+"published_best_order": [
+33,
+25,
+872
+],
+"after": [
+33,
+25,
+872
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 4
+},
+"M9_K5_B8": {
+"before": [
+35,
+27,
+992
+],
+"renumbered": [
+35,
+27,
+992
+],
+"published_best_order": [
+35,
+27,
+992
+],
+"after": [
+35,
+27,
+992
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 24
+},
+"M9_K5_B9": {
+"before": [
+39,
+31,
+1180
+],
+"renumbered": [
+39,
+31,
+1180
+],
+"published_best_order": [
+39,
+31,
+1168
+],
+"after": [
+39,
+31,
+1168
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1944,
+"how": "blocks reordered"
+},
+"M9_K5_B10": {
+"before": [
+42,
+34,
+1280
+],
+"renumbered": [
+42,
+34,
+1280
+],
+"published_best_order": [
+42,
+34,
+1280
+],
+"after": [
+42,
+34,
+1280
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M9_K5_B11": {
+"before": [
+46,
+38,
+1414
+],
+"renumbered": [
+46,
+38,
+1414
+],
+"published_best_order": [
+46,
+38,
+1414
+],
+"after": [
+46,
+38,
+1414
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M9_K5_B12": {
+"before": [
+49,
+41,
+1608
+],
+"renumbered": [
+49,
+41,
+1608
+],
+"published_best_order": [
+48,
+40,
+1602
+],
+"after": [
+48,
+40,
+1602
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1,
+"how": "blocks reordered"
+},
+"M10_K5_B2": {
+"before": [
+18,
+9,
+170
+],
+"renumbered": [
+18,
+9,
+170
+],
+"published_best_order": [
+18,
+9,
+170
+],
+"after": [
+18,
+9,
+170
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M10_K5_B3": {
+"before": [
+20,
+11,
+352
+],
+"renumbered": [
+20,
+11,
+352
+],
+"published_best_order": [
+20,
+11,
+352
+],
+"after": [
+20,
+11,
+352
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M10_K5_B4": {
+"before": [
+24,
+15,
+530
+],
+"renumbered": [
+24,
+15,
+530
+],
+"published_best_order": [
+24,
+15,
+530
+],
+"after": [
+24,
+15,
+530
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M10_K5_B5": {
+"before": [
+29,
+20,
+710
+],
+"renumbered": [
+29,
+20,
+710
+],
+"published_best_order": [
+29,
+20,
+710
+],
+"after": [
+29,
+20,
+710
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M10_K5_B6": {
+"before": [
+32,
+23,
+896
+],
+"renumbered": [
+32,
+23,
+896
+],
+"published_best_order": [
+32,
+23,
+896
+],
+"after": [
+32,
+23,
+896
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 2
+},
+"M10_K5_B9": {
+"before": [
+43,
+34,
+1424
+],
+"renumbered": [
+43,
+34,
+1424
+],
+"published_best_order": [
+42,
+33,
+1436
+],
+"after": [
+42,
+33,
+1436
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 4,
+"how": "blocks reordered"
+},
+"M10_K5_B10": {
+"before": [
+47,
+38,
+1582
+],
+"renumbered": [
+47,
+38,
+1582
+],
+"published_best_order": [
+46,
+37,
+1576
+],
+"after": [
+46,
+37,
+1576
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 10,
+"how": "blocks reordered"
+},
+"M10_K5_B11": {
+"before": [
+51,
+42,
+1798
+],
+"renumbered": [
+51,
+42,
+1798
+],
+"published_best_order": [
+51,
+42,
+1798
+],
+"after": [
+51,
+42,
+1798
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+},
+"M10_K5_B12": {
+"before": [
+54,
+45,
+1902
+],
+"renumbered": [
+54,
+45,
+1902
+],
+"published_best_order": [
+54,
+45,
+1902
+],
+"after": [
+54,
+45,
+1902
+],
+"after_renum_proved": true,
+"after_order_proved": true,
+"block_orders": 1
+}
+}

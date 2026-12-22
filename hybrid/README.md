@@ -19,7 +19,7 @@ For leagues scoring individual head-to-head comparisons within a foursome, the [
 
 ## Results (v = bowlers, R = weeks)
 
-130 published schedules, 109 of them lane-exact. "Wrapped" counts lane pairs shared by two 2-way matches over the season; each shared pair holds two matches, and the other occupied pairs hold one each.
+130 published schedules, 110 of them lane-exact. "Wrapped" counts lane pairs shared by two 2-way matches over the season; each shared pair holds two matches, and the other occupied pairs hold one each.
 
 | v | mix (2/3/4-way weeks) | R | lane pairs | lanes | wrapped | weeks | note | file |
 |---:|---|---:|---:|---|---:|---|---|---|
@@ -145,7 +145,7 @@ For leagues scoring individual head-to-head comparisons within a foursome, the [
 | 36 | 3 / 1 / 10 | 14 | 12 | exact | 18 | uniform |  | `v36_3-1-10` |
 | 36 | 2 / 3 / 9 | 14 | 11 | exact | 15 | mixed |  | `v36_2-3-9_mixed` |
 | 36 | 1 / 17 / 0 | 18 | 12 | exact | 6 | uniform | NKTS | `v36_1-17-0` |
-| 37 | 0 / 6 / 8 | 14 | 11 | **1 off** |  | mixed | shortest possible | `v37_0-6-8_mixed` |
+| 37 | 0 / 6 / 8 | 14 | 11 | exact |  | mixed | shortest possible | `v37_0-6-8_mixed` |
 | 37 | 6 / 3 / 8 | 17 | 12 | exact | 36 | mixed |  | `v37_6-3-8_mixed` |
 | 38 | 1 / 0 / 12 | 13 | 10 | exact | 3 | mixed | shortest possible | `v38_1-0-12_mixed` |
 | 38 | 1 / 6 / 8 | 15 | 11 | exact | 6 | mixed |  | `v38_1-6-8_mixed` |

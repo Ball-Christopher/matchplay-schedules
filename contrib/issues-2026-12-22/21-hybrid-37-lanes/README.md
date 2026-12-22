@@ -1,28 +1,80 @@
-# 37 bowlers in 14 weeks: one bowler off, was three (22 December 2026)
+# 37 bowlers in 14 weeks: exact lanes (23 December 2026)
 
-**Improved, not closed.** Same groups, new lanes and week order. Bowler 6 never visits lane pair 11; every other visit count is right. Whether these groups can have exact lanes is **undecided**.
+**Solved.** The same weekly groups as before now have exact season lanes: every bowler is on each of the 11 lane pairs once or twice. 14 weeks was already the shortest possible.
 
-| Measure | Now (`v37_0-6-8_mixed`) | New (`v37_14w_0-6-8.json`) |
-|---|---:|---:|
-| Bowlers off season lanes (visits off) | 3 (3) | **1 (1)** |
-| Same lane pair two weeks running | 1 | **0** |
-| Mean lane change | 4.08 | **3.80** |
-| Position spread within trios, within fours | 0 | 0 |
-| Couples meeting exactly once | all 666 | all 666 |
-| Lane pairs, groups sharing one | 11, none | 11, none |
+| Measure | Original | In the library (6ddc08b) | [`v37_14w_0-6-8_exact.json`](v37_14w_0-6-8_exact.json) |
+|---|---:|---:|---:|
+| Bowlers off season lanes | 3 | 1 | **0** |
+| Same lane pair two weeks running | 1 | 0 | 0 |
+| Mean lane change | 4.08 | 3.80 | **3.56** |
+| Position spread within trios, within fours | 0 | 0 | 0 |
+| Lane pairs, groups sharing one | 11, none | 11, none | 11, none |
 
-Nothing measured got worse.
+The two-meeting season is rebuilt from it:
 
-**The two-meeting season gains too.** `v37_28w_0-12-16.json` plays the new round twice, with bowlers and lane pairs renamed in round 2:
+| Measure | Original | In the library (6ddc08b) | [`v37_28w_0-12-16_exact.json`](v37_28w_0-12-16_exact.json) |
+|---|---:|---:|---:|
+| Bowlers off over 28 weeks | 0 | 0 | 0 |
+| Bowlers off within each round | 3, 3 | 1, 1 | **0, 0** |
+| Same lane pair two weeks running | 3 | 0 | 0 |
+| Couples meeting two weeks running | 2 | 0 | 0 |
+| Mean lane change | 3.98 | 3.86 | **3.66** |
+| Position spread, repeated groups | 0, 0 | 0, 0 | 0, 0 |
 
-| Measure | Now (`seasons/v37_28w_0-12-16`) | New |
-|---|---:|---:|
-| Bowlers off over 28 weeks | 0 | 0 |
-| Bowlers off within each round | 3, 3 | **1, 1** |
-| Same lane pair two weeks running | 3 | **0** |
-| Couples meeting two weeks running | 2 | **0** |
-| Mean lane change | 3.98 | **3.86** |
-| Position spread, repeated groups | 0, 0 | 0, 0 |
+Nothing measured got worse in either. `v37_14w_0-6-8.json` and `v37_28w_0-12-16.json` here are the earlier one-off versions.
+
+## The run that found it
+
+Four seeds of `ptf.c` (601 to 604), one core each, up to four hours each:
+
+| Seed | CPU seconds | Visits to one off | Exact |
+|---|---:|---:|---|
+| 601 | 3,721 | 20 | **yes** |
+| 602 | 4,398 | 20 | **yes** |
+| 603 | about 9,800 | 32 | stopped by hand |
+| 604 | about 9,200 | 35 | stopped by hand |
+
+Two earlier seeds (401, 402) were stopped after 845 s each with none.
+
+So about 7.5 CPU hours on the four gave two exact lanings and 107 visits to one bowler off. The two exact lanings are unrelated: they agree on 38 of 154 places after matching up the lane pairs. Both are in `exact.txt`. The one with less walking was used, after `walk.c` renamed the lane pairs and re-ordered the weeks together. The walking figure is the best found, not proved least.
+
+## Controls
+
+`plant.c` makes groups of the same shape (week sizes, everyone on 6 trios and 8 fours), but 36 to 76 couples meet twice instead of none.
+
+| Control | CPU seconds | Visits to one off | Exact |
+|---|---:|---:|---|
+| Hidden exact laning, 1 | 240 | 4 | yes |
+| Hidden exact laning, 2 | 401 | 4 | no |
+| No laning built in, 1 | 400 | 5 | no |
+
+A fourth was stopped early. The laning found in the first is not the hidden one (41 of 154 places agree, about what unrelated ones do). One bowler off came up about once in 80 CPU seconds, against once in 250 for the real groups, so the real groups are about three times harder. A few hundred seconds without an exact laning therefore meant little, which is why the first day's runs were inconclusive. This is a small control: three instances, one success.
+
+## Repairing the one-off lanings a few weeks at a time
+
+`weeks.cpp` keeps the lanes of the other weeks and searches the freed ones completely. From each of the 15 lanings in `one_off.txt`:
+
+| Weeks freed | Choices tried | Can't be exact | Not settled |
+|---|---:|---:|---:|
+| 4 | 15,015 (all) | 15,015 | 0 |
+| 5 | 30,030 (all) | 30,030 | 0 |
+| 6 | 45,045 (all) | 45,019 | 26 (3 million node limit) |
+
+Control: with 5 or 6 weeks freed from a hidden exact laning it solved 100 of 100. Following every low state of the tempering with this repair (5 weeks) didn't help either: none solved from over 10,000 states on a control that has exact lanes. The exact lanings are not close to the one-off ones.
+
+## Checks (23 December)
+
+- `hybrid/verify.py` and `hybrid/seasons/verify.py`: both new files valid, 0 off lanes, 0 off positions.
+- `check.py`, written separately, gives the tables above. It reports a copy with two groups' lane pairs swapped in one week as 5 bowlers off.
+- The weekly groups are the same as the library file's.
+
+To repeat: `cc -O3 -march=native -o ptf ptf.c -lm && ./ptf 601 14400 .38 .47 4 1 1 .96 < g37.txt > p601.txt` (the last line is exact), then `order.c`, `finish.py`, `rename.py`, `twice.py`. The binary `walk` is built from `walk.c`.
+
+---
+
+# First day: one bowler off (22 December 2026)
+
+What follows is the first day's log. Its "undecided" question is settled above.
 
 ## How
 
@@ -43,9 +95,8 @@ About 220 billion tempering moves (roughly 90 CPU minutes, a rounded total) and 
 
 This says nothing about lanes without symmetry.
 
-## What is not settled
+## The complete column search
 
-- **Exact lanes for these groups.** No proof either way. No counting obstruction was found: one bowler off is reached, and a rough count assuming independent visits expects many exact lanings. That count is a heuristic.
 - **The complete column search.** `relane.c` is the 25-bowler idea applied to some of the lane pairs: list every season a lane pair could have, then cover the groups with disjoint ones. The lists grow about fivefold per lane pair: about 100 seasons on 5 lane pairs, 600 on 6, 3,200 on 7, 15,000 on 8. That suggests about two million on all 11, too many to cover completely by this program; one try on 9 was stopped unfinished after over five minutes. Freeing 8 lane pairs at a time (3 of the 11 kept) was completed 26 times, from three states two off and four states one off. None had an exact completion. That covers only those choices of kept lane pairs. Control: given the 25-bowler season with its lanes shuffled, `relane.c` lists the same 1,794 lane seasons as issue 23's program and finds exact lanes.
 
 ## Other groups tried
@@ -72,12 +123,3 @@ The published layout (3+3+2+2+2+2) was also rerun for different groups, for abou
 ## Interrupted runs
 
 Another agent stopped processes by name between about 18:53 and 19:41. Every run here from that window either printed its normal ending, was stopped from this folder by process id, or was still alive afterwards, so nothing was rerun. The later usage limit cut off nothing either: the one run then going finished its 60 anneals. The last two `ptf` runs were stopped by hand before their time limits.
-
-## Next
-
-Run `ptf` for longer, one seed a core. One bowler off came up about once in five CPU minutes over the last runs, in clusters. Each step down has been 10 to 20 times rarer than the one before, so an exact one might take one to several CPU hours, if it exists.
-
-    cc -O3 -march=native -o ptf ptf.c -lm && ./ptf SEED 14400 .38 .47 4 1 1 .96 < g37.txt > sols.txt
-    cc -O3 -o order order.c && grep SOL sols.txt > s && ./order g37.txt < s | paste -d# - s | python3 finish.py g37.txt out.json
-
-`sols.txt` also holds states with one off, so keep only the last line if it reports cost 0.

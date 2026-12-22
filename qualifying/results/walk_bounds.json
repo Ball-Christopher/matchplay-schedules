@@ -2609,6 +2609,16 @@
 "total_walk": 118,
 "worst_walk": 12
 },
+"M5_K2_B10_r5_s5": {
+"key": [
+14,
+12,
+114
+],
+"longest_move": 2,
+"total_walk": 114,
+"worst_walk": 12
+},
 "M5_K2_B10_r5_s6": {
 "key": [
 13,
@@ -4578,6 +4588,16 @@
 "longest_move": 3,
 "total_walk": 266,
 "worst_walk": 9
+},
+"M6_K5_B8_r83_s10": {
+"key": [
+13,
+10,
+284
+],
+"longest_move": 3,
+"total_walk": 284,
+"worst_walk": 10
 },
 "M6_K5_B8_r83_s11": {
 "key": [

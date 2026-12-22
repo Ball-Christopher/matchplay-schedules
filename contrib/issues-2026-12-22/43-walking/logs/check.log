@@ -1,0 +1,5 @@
+52 new draws, 0 rejected; all published numbers reproduced; 261 sizes renumbered in Python
+changed above walking (all for the better) {'quick_returns': 13, 'ten': 0, 'stays': 4, 'lambda2': 10, 'succ_sum': 2, 'share_over': 1}
+walking fields {'worst_walk down': 34, 'total_walk up': 9, 'total_walk down': 38, 'longest_move down': 7}
+totals {('worst_walk', 0): 5837, ('worst_walk', 1): 5795, ('longest_move', 0): 1892, ('longest_move', 1): 1884, ('total_walk', 0): 122890, ('total_walk', 1): 122440}
+at the lower bound 9 -> 9 ; whole centre crossed 327 -> 322

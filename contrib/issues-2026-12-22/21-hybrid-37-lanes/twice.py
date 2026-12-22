@@ -28,4 +28,4 @@ while time.time() < T and (best is None or best[0] > (0, 0)):
     rep = sum(frozenset(g) in old for w in X for g in w if g); again = sum(frozenset(e) in end for g in X[0] if g for e in combinations(g, 2))
     if best is None or (rep, again) < best[0]: best = ((rep, again), X)
 print(tries, 'renamings; repeated groups, couples meeting twice running at the join:', best and best[0])
-json.dump({'players': v, 'lane_pairs': n, 'lambda': 2, 'blocks': [14, 14], 'method': 'The one-meeting round (one bowler off lanes) twice; round 2 has its bowlers and lane pairs renamed (contrib/issues-2026-12-22/21-hybrid-37-lanes/twice.py).', 'weeks': W + best[1]}, open(sys.argv[2], 'w'), indent=1)
+json.dump({'players': v, 'lane_pairs': n, 'lambda': 2, 'blocks': [14, 14], 'method': f'The one-meeting round {sys.argv[1]} twice; round 2 has its bowlers and lane pairs renamed (contrib/issues-2026-12-22/21-hybrid-37-lanes/twice.py), then lane pairs renamed over the season for less walking (rename.py).', 'weeks': W + best[1]}, open(sys.argv[2], 'w'), indent=1)
