@@ -381,6 +381,7 @@ A `-vacant` schedule is for N−1 bowlers. The table is written by `tools/build_
 | `hy37-0-6-8` | 37 | 14 | 1× | 3 bowler(s) off | 6 weeks 3-way, 8 weeks 4-way | [hybrid/files/v37_0-6-8_mixed.json](hybrid/files/v37_0-6-8_mixed.json) |
 | `hy37-6-3-8` | 37 | 17 | 1× | exact | 3 weeks 3-way, 8 weeks 4-way, 6 weeks 2-way | [hybrid/files/v37_6-3-8_mixed.json](hybrid/files/v37_6-3-8_mixed.json) |
 | `hy37-0-12-16-x2` | 37 | 28 | 2× | exact | 12 weeks 3-way, 16 weeks 4-way; patterns 14+14 | [hybrid/seasons/v37_28w_0-12-16.json](hybrid/seasons/v37_28w_0-12-16.json) |
+| `hy38-1-0-12` | 38 | 13 | 1× | exact | 12 weeks 4-way, 1 week 2-way | [hybrid/files/v38_1-0-12_mixed.json](hybrid/files/v38_1-0-12_mixed.json) |
 | `hy38-1-6-8` | 38 | 15 | 1× | exact | 6 weeks 3-way, 8 weeks 4-way, 1 week 2-way | [hybrid/files/v38_1-6-8_mixed.json](hybrid/files/v38_1-6-8_mixed.json) |
 | `hy38-1-9-6` | 38 | 16 | 1× | exact | 9 weeks 3-way, 6 weeks 4-way, 1 week 2-way | [hybrid/files/v38_1-9-6_mixed.json](hybrid/files/v38_1-9-6_mixed.json) |
 | `hy38-7-0-10-10lanes` | 38 | 17 | 1× | exact | 10 weeks 4-way, 7 weeks 2-way | [hybrid/files/v38_7-0-10_mixed_10lanes.json](hybrid/files/v38_7-0-10_mixed_10lanes.json) |
@@ -490,6 +491,7 @@ A `-vacant` schedule is for N−1 bowlers. The table is written by `tools/build_
 | `as37-2-8-18-x2` | 37 | 28 | 2× | exact | asymmetric: 18 nights scoring 3 opponents, 8 nights scoring 2 opponents, 2 nights scoring 1 opponent; patterns 14+14 | [hybrid/seasons/v37_28w_2-8-18_asym.json](hybrid/seasons/v37_28w_2-8-18_asym.json) |
 | `as37-1-10-29-x3` | 37 | 40 | 3× | exact | asymmetric: 29 nights scoring 3 opponents, 10 nights scoring 2 opponents, 1 night scoring 1 opponent; patterns 13+13+14 | [hybrid/seasons/v37_40w_1-10-29_asym.json](hybrid/seasons/v37_40w_1-10-29_asym.json) |
 | `as37-3-12-27-x3` | 37 | 42 | 3× | exact | asymmetric: 27 nights scoring 3 opponents, 12 nights scoring 2 opponents, 3 nights scoring 1 opponent; patterns 14+14+14 | [hybrid/seasons/v37_42w_3-12-27_asym.json](hybrid/seasons/v37_42w_3-12-27_asym.json) |
+| `as38-1-0-12` | 38 | 13 | 1× | exact | asymmetric: 12 nights scoring 3 opponents, 1 night scoring 1 opponent | [hybrid/asymmetric/draws/v38_13w_1-0-12.json](hybrid/asymmetric/draws/v38_13w_1-0-12.json) |
 | `as38-1-3-10` | 38 | 14 | 1× | exact | asymmetric: 10 nights scoring 3 opponents, 3 nights scoring 2 opponents, 1 night scoring 1 opponent | [hybrid/asymmetric/draws/v38_14w_1-3-10.json](hybrid/asymmetric/draws/v38_14w_1-3-10.json) |
 | `as38-1-5-21-x2` | 38 | 27 | 2× | exact | asymmetric: 21 nights scoring 3 opponents, 5 nights scoring 2 opponents, 1 night scoring 1 opponent; patterns 13+14 | [hybrid/seasons/v38_27w_1-5-21_asym.json](hybrid/seasons/v38_27w_1-5-21_asym.json) |
 | `as38-2-6-20-x2` | 38 | 28 | 2× | exact | asymmetric: 20 nights scoring 3 opponents, 6 nights scoring 2 opponents, 2 nights scoring 1 opponent; patterns 14+14 | [hybrid/seasons/v38_28w_2-6-20_asym.json](hybrid/seasons/v38_28w_2-6-20_asym.json) |

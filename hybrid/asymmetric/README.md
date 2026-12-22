@@ -50,6 +50,7 @@ They're on the web page under **Asymmetric** (bowling.collapse.nz/schedules). Th
 | 36 | 12 | 0/1/11 | 9 | exact | [v36_12w_0-1-11](draws/v36_12w_0-1-11.json) | shortest possible; all foursomes, Lamken–Mills–Rees covering (Claude) |
 | 37 | 14 | 1/4/9 | 10 | exact | [v37_14w_1-4-9](draws/v37_14w_1-4-9.json) | 40-bowler round minus 3 (Astra) |
 | 37 | 15 | 1/7/7 | 10 | exact | [v37_15w_1-7-7](draws/v37_15w_1-7-7.json) | |
+| 38 | 13 | 1/0/12 | 10 | exact | [v38_13w_1-0-12](draws/v38_13w_1-0-12.json) | shortest possible; symmetry of order nine; also works as a regular hybrid ([method](../../contrib/issues-2026-12-22/35-asym-38/README.md)) |
 | 38 | 14 | 1/3/10 | 10 | exact | [v38_14w_1-3-10](draws/v38_14w_1-3-10.json) | 40-bowler round minus 2 (Astra) |
 
 For 33 bowlers in 12 weeks the [regular hybrid](../files/v33_0-4-8_mixed.json) uses ten lane pairs, with five bowlers off lane balance.

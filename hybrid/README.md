@@ -145,6 +145,7 @@ For leagues scoring individual head-to-head comparisons within a foursome, the [
 | 36 | 1 / 17 / 0 | 18 | 12 | exact | 6 | uniform | NKTS | `v36_1-17-0` |
 | 37 | 0 / 6 / 8 | 14 | 11 | **3 off** |  | mixed | shortest possible | `v37_0-6-8_mixed` |
 | 37 | 6 / 3 / 8 | 17 | 12 | exact | 36 | mixed |  | `v37_6-3-8_mixed` |
+| 38 | 1 / 0 / 12 | 13 | 10 | exact | 3 | mixed | shortest possible | `v38_1-0-12_mixed` |
 | 38 | 1 / 6 / 8 | 15 | 11 | exact | 6 | mixed |  | `v38_1-6-8_mixed` |
 | 38 | 1 / 9 / 6 | 16 | 13 | exact |  | mixed |  | `v38_1-9-6_mixed` |
 | 38 | 7 / 0 / 10 | 17 | 10 | exact | 58 | mixed |  | `v38_7-0-10_mixed_10lanes` |
