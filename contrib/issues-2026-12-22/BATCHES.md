@@ -13,3 +13,5 @@ One agent per issue. Batch 1 ran five at a time; from then on, up to ten run at 
 | 7 | 04 prefix order with lanes · 15 4-way 36 two rounds · 22 hybrid 38 · 30 citations · 38 asymmetric lanes |
 | 8 | 11 files left on 13 December · 23 hybrid 25 and 31 · 28 hybrid 24 on 1/2/6 · 33 asymmetric 26 · 36 fewer lane pairs at 33 and 34 |
 | 9 | 20 lane-exact 88 · 32 asymmetric 25 · 34 asymmetric 37 · 35 asymmetric 38 |
+
+Issue 07 was merged into 14 when the new trios oil rounds became the main ones: that agent builds the matching two-round files, and the new `3w12` with its two-round and vacancy files.

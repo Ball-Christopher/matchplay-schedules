@@ -74,13 +74,13 @@ For leagues that change oil pattern in blocks, the aim is that no couple meets t
 | File | Patterns (weeks each) | Same-pattern repeats | Lanes | Notes |
 |---|---|---|---|---|
 | 3way/v12 | 3 (4,4,3) | 0 | exact | lower bound 3 |
-| 3way/v18_oil | 3 (8,5,4) | 0 | exact | lower bound reached |
-| 3way/v24_oil | 3 (11,6,6) | 0 | exact | lower bound reached |
-| 3way/v30_oil | 3 (14,9,6) | 0 | exact | lower bound reached |
-| 3way/v36_oil | 3 (16,10,9) | 0 | exact | lower bound reached |
-| 3way/v18_oil_x2 | 5 (8,5,6,7,8) over two rounds | 0 | exact | round 1 = v18_oil; 5 is optimal |
-| 3way/v24_oil_x2 | 5 (11,6,8,10,11) | 0 | exact | round 1 = v24_oil; optimal (Astra) |
-| 3way/v30_oil_x2 | 5 (14,9,8,13,14) | 0 | exact | round 1 = v30_oil; optimal (Astra) |
+| 3way/v18_oil | 3 (7,5,5) | 0 | exact | lower bound reached |
+| 3way/v24_oil | 3 (8,8,7) | 0 | exact | lower bound reached |
+| 3way/v30_oil | 3 (10,9,10) | 0 | exact | lower bound reached |
+| 3way/v36_oil | 3 (12,11,12) | 0 | exact | lower bound reached |
+| 3way/v18_oil_x2 | 5 (8,5,6,7,8) over two rounds | 0 | exact | round 1 = the v18_oil before 22 December; 5 is optimal |
+| 3way/v24_oil_x2 | 5 (11,6,8,10,11) | 0 | exact | round 1 = the v24_oil before 22 December; optimal (Astra) |
+| 3way/v30_oil_x2 | 5 (14,9,8,13,14) | 0 | exact | round 1 = the v30_oil before 22 December; optimal (Astra) |
 | 3way/v36_oil_x2 | 5 (16,10,12,16,16) | 0 | exact | round 1 = the earlier v36_oil (same groups per pattern, older lanes); optimal (Astra) |
 | 4way/v24_oil_x2 | 8 (6,5,6,6,6,5,6,6) | 0 | exact | round 1 = v24_oil; optimal (Astra) |
 | 4way/v32_oil_x2 | 8 (8,7,8,8,8,7,8,8) | 0 | exact | round 1 = v32_oil; optimal (Astra) |
@@ -95,20 +95,16 @@ For leagues that change oil pattern in blocks, the aim is that no couple meets t
 
 **Lane balance within a pattern.** Within each oil pattern, a bowler would ideally visit every lane pair ⌊b/n⌋ or ⌈b/n⌉ times. The web page counts the visits off that share ("Lane balance per pattern"). Zero is out of reach in most cases: it is impossible for 12 trios on any design and for more than one pattern of 20 in fours, and with exact season lanes it is impossible for the current groups at 18 trios ([trios](contrib/pattern-lanes-2026-12-13/trios/README.md), [fours](contrib/pattern-lanes-2026-12-13/fours/README.md)). The 13 December files cut it by about a quarter overall.
 
-**Two versions where it pays: exact season lanes, or evener lanes within each pattern.** Exact season lanes and even lanes within each pattern pull against each other. League nights rarely keep to the draw's lanes anyway (people move for lane breakdowns, and groups close up when someone is absent), so for eight sizes there is also a `_oil_lanes` file. It has the same groups, weeks, patterns and positions, with lanes evener within each pattern, but some bowlers end the season one visit off even on a lane pair (never more). Use the exact file when season lanes matter most.
+**Two versions where it pays: exact season lanes, or evener lanes within each pattern.** Exact season lanes and even lanes within each pattern pull against each other. League nights rarely keep to the draw's lanes anyway (people move for lane breakdowns, and groups close up when someone is absent), so for four sizes there is also a `_oil_lanes` file. It has the same groups, weeks, patterns and positions, with lanes evener within each pattern, but some bowlers end the season one visit off even on a lane pair (never more). Use the exact file when season lanes matter most.
 
 | Exact file | `_oil_lanes` file: visits off even within patterns (exact) | Bowlers one off over the season |
 |---|---|---|
 | 3way/v12 | 24 (40) | 2 of 12 |
-| 3way/v18_oil | 0 (53) | none |
-| 3way/v24_oil | 0 (24) | none |
-| 3way/v30_oil | 0 (80) | none |
-| 3way/v36_oil | 0 (200) | none |
 | 4way/v20_oil | 96 (120) | 6 of 20 |
 | 4way/v24_oil | 152 (306) | 20 of 24 |
 | 4way/v32_oil | 350 (539) | 31 of 32 |
 
-For 18 to 36 bowlers in threes, the `_oil_lanes` files are new designs since 22 December 2026: different groups and pattern lengths, with lanes even within every pattern and exact over the season. The cost is one repeated trio at 24, 30 and 36 ([method](contrib/issues-2026-12-22/05-pattern-lanes-trios/README.md)). The rest of this section describes the other four.
+For 18, 24, 30 and 36 bowlers in threes no choice is needed: since 22 December 2026 the `_oil` files have lanes even within every pattern and exact over the season ([method](contrib/issues-2026-12-22/05-pattern-lanes-trios/README.md)). One trio bowls together twice at 24, 30 and 36.
 
 No version is offered for 36 in fours (the search didn't beat the exact file) or for 12 in fours (67 → 55, with four bowlers off instead of one). [Method and figures](contrib/pattern-lanes-2026-12-13/season-one-off/README.md)
 
@@ -133,8 +129,7 @@ A `-vacant` schedule is for N−1 bowlers. The table is written by `tools/build_
 | `3w18` | 18 | 17 | 2× | exact |  | [3way/v18.toml](3way/v18.toml) |
 | `3w18-vacant` | 17 (slot 18 empty) | 17 | 2× | exact |  | [3way/v18_vacant.toml](3way/v18_vacant.toml) |
 | `3w18-x2` | 18 | 34 | 4× | exact | 4+3+2+3+4+3+7+8 | [3way/v18_x2.toml](3way/v18_x2.toml) |
-| `3w18-oil` | 18 | 17 | 2× | exact | 8+5+4 | [3way/v18_oil.toml](3way/v18_oil.toml) |
-| `3w18-oil-lanes` | 18 | 17 | 2× | exact | 7+5+5 | [3way/v18_oil_lanes.toml](3way/v18_oil_lanes.toml) |
+| `3w18-oil` | 18 | 17 | 2× | exact | 7+5+5 | [3way/v18_oil.toml](3way/v18_oil.toml) |
 | `3w18-oil-x2` | 18 | 34 | 4× | exact | 8+5+6+7+8 | [3way/v18_oil_x2.toml](3way/v18_oil_x2.toml) |
 | `3w21` | 21 | 10 | 1× | exact |  | [3way/v21.toml](3way/v21.toml) |
 | `3w21-vacant` | 20 (slot 21 empty) | 10 | 1× | exact |  | [3way/v21_vacant.toml](3way/v21_vacant.toml) |
@@ -142,8 +137,7 @@ A `-vacant` schedule is for N−1 bowlers. The table is written by `tools/build_
 | `3w24` | 24 | 23 | 2× | exact |  | [3way/v24.toml](3way/v24.toml) |
 | `3w24-vacant` | 23 (slot 24 empty) | 23 | 2× | exact |  | [3way/v24_vacant.toml](3way/v24_vacant.toml) |
 | `3w24-x2` | 24 | 46 | 4× | exact | 2+3+2+1+2+2+2+2+2+2+2+3+4+6+11 | [3way/v24_x2.toml](3way/v24_x2.toml) |
-| `3w24-oil` | 24 | 23 | 2× | exact | 11+6+6 | [3way/v24_oil.toml](3way/v24_oil.toml) |
-| `3w24-oil-lanes` | 24 | 23 | 2× | exact | 8+8+7 | [3way/v24_oil_lanes.toml](3way/v24_oil_lanes.toml) |
+| `3w24-oil` | 24 | 23 | 2× | exact | 8+8+7 | [3way/v24_oil.toml](3way/v24_oil.toml) |
 | `3w24-oil-x2` | 24 | 46 | 4× | exact | 11+6+8+10+11 | [3way/v24_oil_x2.toml](3way/v24_oil_x2.toml) |
 | `3w27` | 27 | 13 | 1× | exact |  | [3way/v27.toml](3way/v27.toml) |
 | `3w27-vacant` | 26 (slot 27 empty) | 13 | 1× | exact |  | [3way/v27_vacant.toml](3way/v27_vacant.toml) |
@@ -151,8 +145,7 @@ A `-vacant` schedule is for N−1 bowlers. The table is written by `tools/build_
 | `3w30` | 30 | 29 | 2× | exact |  | [3way/v30.toml](3way/v30.toml) |
 | `3w30-vacant` | 29 (slot 30 empty) | 29 | 2× | exact |  | [3way/v30_vacant.toml](3way/v30_vacant.toml) |
 | `3w30-x2` | 30 | 58 | 4× | exact | 3+3+2+1+1+1+2+2+1+1+2+1+1+1+2+2+1+7+10+14 | [3way/v30_x2.toml](3way/v30_x2.toml) |
-| `3w30-oil` | 30 | 29 | 2× | exact | 14+9+6 | [3way/v30_oil.toml](3way/v30_oil.toml) |
-| `3w30-oil-lanes` | 30 | 29 | 2× | exact | 10+9+10 | [3way/v30_oil_lanes.toml](3way/v30_oil_lanes.toml) |
+| `3w30-oil` | 30 | 29 | 2× | exact | 10+9+10 | [3way/v30_oil.toml](3way/v30_oil.toml) |
 | `3w30-oil-x2` | 30 | 58 | 4× | exact | 14+9+8+13+14 | [3way/v30_oil_x2.toml](3way/v30_oil_x2.toml) |
 | `3w33` | 33 | 16 | 1× | exact |  | [3way/v33.toml](3way/v33.toml) |
 | `3w33-vacant` | 32 (slot 33 empty) | 16 | 1× | exact |  | [3way/v33_vacant.toml](3way/v33_vacant.toml) |
@@ -160,8 +153,7 @@ A `-vacant` schedule is for N−1 bowlers. The table is written by `tools/build_
 | `3w36` | 36 | 35 | 2× | exact |  | [3way/v36.toml](3way/v36.toml) |
 | `3w36-vacant` | 35 (slot 36 empty) | 35 | 2× | exact |  | [3way/v36_vacant.toml](3way/v36_vacant.toml) |
 | `3w36-x2` | 36 | 70 | 4× | exact | 2+2+2+2+3+3+2+2+2+2+2+2+1+2+2+2+2+8+16+11 | [3way/v36_x2.toml](3way/v36_x2.toml) |
-| `3w36-oil` | 36 | 35 | 2× | exact | 16+10+9 | [3way/v36_oil.toml](3way/v36_oil.toml) |
-| `3w36-oil-lanes` | 36 | 35 | 2× | exact | 12+11+12 | [3way/v36_oil_lanes.toml](3way/v36_oil_lanes.toml) |
+| `3w36-oil` | 36 | 35 | 2× | exact | 12+11+12 | [3way/v36_oil.toml](3way/v36_oil.toml) |
 | `3w36-oil-x2` | 36 | 70 | 4× | exact | 16+10+12+16+16 | [3way/v36_oil_x2.toml](3way/v36_oil_x2.toml) |
 | `3w39` | 39 | 19 | 1× | exact |  | [3way/v39.toml](3way/v39.toml) |
 | `3w39-vacant` | 38 (slot 39 empty) | 19 | 1× | exact |  | [3way/v39_vacant.toml](3way/v39_vacant.toml) |

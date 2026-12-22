@@ -72,14 +72,18 @@ NOTES = {
     "4w36-oil": ["4 patterns, the fewest possible (a clash-free run has at most 11 weeks); no foursome repeats, and no couple is ever more than 2 meetings ahead of another. "
                  "Astra's GF(9) design, formerly 4w36-even; it replaced the earlier 4w36-oil, which repeated 72 foursomes, on 13 Dec 2026 (see archive/2026-12-13)."],
     "4w36-oil-x2": ["Round 1 is 4w36-oil unchanged; round 2 renames its bowlers so no group repeats. 8 patterns over two rounds, against a lower bound of 7."],
-    "3w30-oil-x2": ["Round 1 is 3w30-oil unchanged; 5 patterns over two rounds is the fewest possible (Astra)."],
+    "3w30-oil-x2": ["Round 1 is the earlier 3w30-oil (archive/2026-12-22); 5 patterns over two rounds is the fewest possible (Astra)."],
     "4w24-oil-x2": ["Round 1 is 4w24-oil unchanged; 8 patterns over two rounds is the fewest possible (Astra)."],
     "4w32-oil-x2": ["Round 1 is 4w32-oil unchanged; 8 patterns over two rounds is the fewest possible (Astra)."],
-    "3w36-oil-x2": ["Round 1 is 3w36-oil unchanged; 5 patterns over two rounds is the fewest possible (Astra)."],
-    "3w24-oil-x2": ["Round 1 is 3w24-oil unchanged; 5 patterns over two rounds is the fewest possible (Astra)."],
+    "3w36-oil-x2": ["Round 1 is the earlier 3w36-oil (archive/2026-12-13); 5 patterns over two rounds is the fewest possible (Astra)."],
+    "3w24-oil-x2": ["Round 1 is the earlier 3w24-oil (archive/2026-12-22); 5 patterns over two rounds is the fewest possible (Astra)."],
     "3w24-x2": ["Round 1 is 3w24 unchanged; 18 patterns over two rounds is the fewest possible for this round 1 (Astra)."],
     "4w40": ["The first known 40-bowler schedule in fours with exact lane balance (built from the geometry PG(3,3))."],
-    "3w18-oil-x2": ["Round 1 is the one-round oil schedule 3w18-oil unchanged; 5 patterns over the two rounds is the fewest possible."],
+    "3w18-oil-x2": ["Round 1 is the earlier 3w18-oil (archive/2026-12-22); 5 patterns over the two rounds is the fewest possible."],
+    "3w18-oil": ["Lanes are even within every oil pattern as well as over the season, and bowlers stay on the same lane pair only once all season. New design on 22 December 2026."],
+    "3w24-oil": ["Lanes are even within every oil pattern as well as over the season, and bowlers stay on the same lane pair only once all season. New design on 22 December 2026; one trio bowls together twice."],
+    "3w30-oil": ["Lanes are even within every oil pattern as well as over the season, and bowlers stay on the same lane pair only once all season. New design on 22 December 2026; one trio bowls together twice."],
+    "3w36-oil": ["Lanes are even within every oil pattern as well as over the season, and bowlers stay on the same lane pair only once all season. New design on 22 December 2026; one trio bowls together twice."],
     "3w12": ["The oil-pattern split (4, 4 and 3 weeks) is built in, and 3 patterns is the fewest possible."],
 }
 ANCHOR = {  # which METHODS.md section explains the hard part of each schedule
@@ -540,12 +544,6 @@ def main():
             continue
         x = byid[e["id"].replace("-lanes", "")] if e["id"].replace("-lanes", "") in byid else byid[e["id"].replace("-oil-lanes", "")]
         off = len(e["lane_off"])
-        if not off:      # new designs, exact over the season as well (22 December 2026)
-            e["notes"].append(f"Lanes are even within every oil pattern and exact over the season. {x['id']} is a different design with lanes "
-                              f"{x['pattern_lane_excess']} visits off even within patterns. Same lane pair next week: {e['same_lane']} (against {x['same_lane']}).")
-            x["notes"].append(f"{e['id']} is a different design with lanes even within every oil pattern ({x['pattern_lane_excess']} visits off here). "
-                              "The two-round file is built from this one.")
-            continue
         e["notes"].append(f"Trade-off against {x['id']}: lanes within each oil pattern are {e['pattern_lane_excess']} visits off even "
                           f"(against {x['pattern_lane_excess']}), but over the season {off} of {e['bowlers']} bowlers are one visit "
                           f"off even on some lane pair ({x['id']} is exact). Same lane pair next week: {e['same_lane']} (against {x['same_lane']}). "
