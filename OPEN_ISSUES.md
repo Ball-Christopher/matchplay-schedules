@@ -47,7 +47,6 @@ Each round is one oil pattern, so two meetings need only two patterns and three 
 | Exact lanes, two meetings | Every season is exact except regular 24 in 16 weeks (7 off) and 36 in 24 (17 off), which can't be exact on 8 and 12 lane pairs (proven). Both are exact on fewer: 7 and 10 lane pairs, with mixed weeks | [Method](contrib/issues-2026-12-22/13-round-lanes/README.md) |
 | Exact lanes, three meetings | Exact everywhere except regular 24 in 24 weeks on 8 lane pairs, where it is [proved impossible](contrib/issues-2026-12-22/17-lanes-three-meeting/README.md): 6 off in the library, 2 off found (two bowlers who never play one lane pair). Seven lane pairs is exact. | Whether 8 lane pairs can reach 1 off |
 | Shorter regular seasons, two meetings | Now 28 weeks for 37, 30 for 38, 19 for 23 and 18 for 17. Still open: 17 in 16 or 17 weeks (15 is ruled out by a computer search), 23 in 17 or 18, and 26 in 19. Some symmetries are ruled out for 23 and 26. | [What was tried](contrib/issues-2026-12-22/18-short-two-meeting/README.md), `race.py` there |
-| Regular 13 in 19 weeks, three meetings | Nine sets of week shapes annealed, none solved | `f-multi-round/joint.cpp` |
 
 ## Lane-exact one-meeting fours (λ = 1)
 
@@ -95,6 +94,7 @@ Full results and proofs: [hybrid/README.md](hybrid/README.md).
 
 ## Settled on 22 December 2026
 
+- **Regular 13 with three meetings:** 19 weeks (6/9/4), proved the shortest possible by counting, with two separate programs. Exact lanes on 5 lane pairs (even within every round, 2 shared) or on 4 (15 shared). The mix evens out over the season, not within a round. [Method](contrib/issues-2026-12-22/19-regular-13/README.md)
 - **Even lanes within each round of the multi-meeting seasons:** 23 seasons improved. 18 in 24 and in 18 weeks, asymmetric 14 in 12 and 36 in 26 are now exact over the season. [Method](contrib/issues-2026-12-22/13-round-lanes/README.md)
 - **Regular hybrid for 38 in 15 weeks** (1/6/8): exact lanes on 11 lane pairs, six shared. The 16-week one stays, because it has none. [Method](contrib/issues-2026-12-22/22-hybrid-38/README.md)
 - **Qualifying takeovers, five blocks and up:** 166 draws re-laid. Worst gap of 5 or more in 28 draws (was 52), takeover totals down 10%, links up, no ten-field score worse in any draw and better in 8. Total walking rose 0.6%. [What changed](contrib/issues-2026-12-22/41-takeovers/README.md)

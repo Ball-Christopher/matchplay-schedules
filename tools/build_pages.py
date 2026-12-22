@@ -439,6 +439,8 @@ def analyse_season(path):
                      f"with mixed weeks, is exact on {({24: 7, 36: 10})[v]}.")
     if e["id"] in ("hy24-0-2-14-x2-7lanes", "hy36-0-2-22-x2-10lanes"):
         notes.append(f"The same season mix as {e['id'].rsplit('-', 1)[0]} on fewer lane pairs, with exact lanes, but some weeks mix trios and foursomes.")
+    if e["id"].startswith("hy13-6-9-4-x3"):
+        notes.append("19 weeks is the shortest possible for 13 bowlers with three meetings when everyone in a group scores.")
     if e["id"] == "hy24-0-3-21-x3-7lanes":
         notes.append("Exact over the season, where hy24-0-3-21-x3 on 8 lane pairs has 6 bowlers off.")
     starts = list(itertools.accumulate([0] + blocks))
