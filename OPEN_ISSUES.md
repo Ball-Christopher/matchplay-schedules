@@ -10,7 +10,7 @@ Status as of 22 December 2026. Contributions are welcome: open a GitHub issue or
 |---|---|---|---|
 | Evener lanes during a 4-way round | A lane gap of 2 or less all season, with spread 2, exact lanes and no repeated foursome, is reached at 20 (`4w20-even-lanes`, 5 oil patterns), 24 (`4w24-even`) and, since 22 December, 36 (`4w36`, 4 patterns). At 20, no draw of the Z_5 family has both this and 4 patterns. | Lane gap 2 and 4 patterns at 20, from new groups | `contrib/issues-2026-12-22/01-lane-gap/` |
 | A 24-bowler round that is best at everything | [One round](contrib/issues-2026-12-22/02-best-24/README.md) now has 4 oil patterns, lane gap 2, spread 2 and no repeated foursome, but 14 bowlers are off exact season lanes and bowlers stay on a lane pair 48 times (in the library as `4w24-oil-even`). Another has 10 off, with gap 3 in two bowler-weeks. The library rounds (`4w24-oil`, `4w24-even`) keep exact lanes. | The same with exact season lanes: neither found nor ruled out. A season-lane solver should first solve the groups of `4w24-oil` | `contrib/issues-2026-12-22/02-best-24/` |
-| Prefix order searched jointly with lanes | Order tuned after lanes are fixed | A joint search | METHODS 11 |
+| Week order and lanes chosen together | 40 files improved on 22 December. Weeks at the worst spread are still above the bound at `3w18` (8 against 6), `3w30` (17 against 15) and `3w36` (23 against 22) | New exact lanes for 18; more random exact lanes for 30 and 36 | [Method and bounds](contrib/issues-2026-12-22/04-order-and-lanes/README.md) |
 
 These are impossible and can't be fixed: exact lanes for 3-way 15, 4-way 12 and 4-way 16, and a rotating vacancy for 14 in trios and for 11 or 15 in fours.
 
@@ -88,6 +88,7 @@ Full results and proofs: [hybrid/README.md](hybrid/README.md).
 
 ## Settled on 22 December 2026
 
+- **Week order and lanes chosen together:** 40 files in threes and fours improve on the same groups. In the main trios rounds, weeks at spread 2 fall from 19 to 13 at 24, 23 to 17 at 30 and 30 to 23 at 36, and their two-round files need fewer patterns (15 to 12, 20 to 16 and 20 to 17). [Method](contrib/issues-2026-12-22/04-order-and-lanes/README.md)
 - **Files left on 13 December:** same-lane weeks fall from 7 to 2 in `hy24-0-1-7`, 13 to 0 in `hy36-0-1-11`, 3 to 0 in `hy36-0-1-11-mixed` and 17 to 0 in `hy36-1-2-10-mixed`, with nothing worse. For `4w16`, 16 same-lane moves can't be avoided. [Method and proofs](contrib/issues-2026-12-22/11-left-files/README.md)
 - **Better lanes in three short asymmetric seasons:** 20 bowlers in 7 weeks has 3 bowlers off (was 4); 23 and 24 in 8 stay at 2 and 3 off, but by one visit each instead of one bowler staying on a lane pair all season. Same-lane moves fall 9 → 4, 11 → 5 and 25 → 9. [Method](contrib/issues-2026-12-22/38-asym-lanes/README.md)
 - **38 bowlers, longer seasons:** two meetings in 26 weeks (30 before for a regular season, 27 for an asymmetric one) and three in 39 (40 asymmetric; the first regular one), the fewest possible. Season lanes are exact on ten lane pairs, with two matches sharing one 6 and 9 times, or on eleven with no sharing. [Method](contrib/issues-2026-12-22/35-asym-38/season/README.md)

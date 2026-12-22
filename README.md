@@ -132,7 +132,7 @@ A `-vacant` schedule is for N−1 bowlers. The table is written by `tools/build_
 | `3w15-x2` | 15 | 14 | 2× | exact | 7+7 | [3way/v15_x2.toml](3way/v15_x2.toml) |
 | `3w18` | 18 | 17 | 2× | exact |  | [3way/v18.toml](3way/v18.toml) |
 | `3w18-vacant` | 17 (slot 18 empty) | 17 | 2× | exact |  | [3way/v18_vacant.toml](3way/v18_vacant.toml) |
-| `3w18-x2` | 18 | 34 | 4× | exact | 4+3+2+3+4+3+7+8 | [3way/v18_x2.toml](3way/v18_x2.toml) |
+| `3w18-x2` | 18 | 34 | 4× | exact | 4+3+2+4+4+6+3+8 | [3way/v18_x2.toml](3way/v18_x2.toml) |
 | `3w18-oil` | 18 | 17 | 2× | exact | 7+5+5 | [3way/v18_oil.toml](3way/v18_oil.toml) |
 | `3w18-oil-x2` | 18 | 34 | 4× | exact | 7+5+5+5+5+7 | [3way/v18_oil_x2.toml](3way/v18_oil_x2.toml) |
 | `3w18-oil-x2-5pat` | 18 | 34 | 4× | exact | 7+5+7+7+8 | [3way/v18_oil_x2_5pat.toml](3way/v18_oil_x2_5pat.toml) |
@@ -141,7 +141,7 @@ A `-vacant` schedule is for N−1 bowlers. The table is written by `tools/build_
 | `3w21-x2` | 21 | 20 | 2× | exact | 10+10 | [3way/v21_x2.toml](3way/v21_x2.toml) |
 | `3w24` | 24 | 23 | 2× | exact |  | [3way/v24.toml](3way/v24.toml) |
 | `3w24-vacant` | 23 (slot 24 empty) | 23 | 2× | exact |  | [3way/v24_vacant.toml](3way/v24_vacant.toml) |
-| `3w24-x2` | 24 | 46 | 4× | exact | 2+3+2+1+2+2+2+2+2+2+2+3+4+6+11 | [3way/v24_x2.toml](3way/v24_x2.toml) |
+| `3w24-x2` | 24 | 46 | 4× | exact | 4+2+2+2+2+2+2+2+5+6+6+11 | [3way/v24_x2.toml](3way/v24_x2.toml) |
 | `3w24-oil` | 24 | 23 | 2× | exact | 8+8+7 | [3way/v24_oil.toml](3way/v24_oil.toml) |
 | `3w24-oil-x2` | 24 | 46 | 4× | exact | 8+8+7+8+7+8 | [3way/v24_oil_x2.toml](3way/v24_oil_x2.toml) |
 | `3w27` | 27 | 13 | 1× | exact |  | [3way/v27.toml](3way/v27.toml) |
@@ -149,7 +149,7 @@ A `-vacant` schedule is for N−1 bowlers. The table is written by `tools/build_
 | `3w27-x2` | 27 | 26 | 2× | exact | 13+13 | [3way/v27_x2.toml](3way/v27_x2.toml) |
 | `3w30` | 30 | 29 | 2× | exact |  | [3way/v30.toml](3way/v30.toml) |
 | `3w30-vacant` | 29 (slot 30 empty) | 29 | 2× | exact |  | [3way/v30_vacant.toml](3way/v30_vacant.toml) |
-| `3w30-x2` | 30 | 58 | 4× | exact | 3+3+2+1+1+1+2+2+1+1+2+1+1+1+2+2+1+7+10+14 | [3way/v30_x2.toml](3way/v30_x2.toml) |
+| `3w30-x2` | 30 | 58 | 4× | exact | 8+2+2+2+2+1+2+1+2+1+2+1+3+13+2+14 | [3way/v30_x2.toml](3way/v30_x2.toml) |
 | `3w30-oil` | 30 | 29 | 2× | exact | 10+9+10 | [3way/v30_oil.toml](3way/v30_oil.toml) |
 | `3w30-oil-x2` | 30 | 58 | 4× | exact | 10+9+10+9+10+10 | [3way/v30_oil_x2.toml](3way/v30_oil_x2.toml) |
 | `3w33` | 33 | 16 | 1× | exact |  | [3way/v33.toml](3way/v33.toml) |
@@ -157,7 +157,7 @@ A `-vacant` schedule is for N−1 bowlers. The table is written by `tools/build_
 | `3w33-x2` | 33 | 32 | 2× | exact | 16+16 | [3way/v33_x2.toml](3way/v33_x2.toml) |
 | `3w36` | 36 | 35 | 2× | exact |  | [3way/v36.toml](3way/v36.toml) |
 | `3w36-vacant` | 35 (slot 36 empty) | 35 | 2× | exact |  | [3way/v36_vacant.toml](3way/v36_vacant.toml) |
-| `3w36-x2` | 36 | 70 | 4× | exact | 2+2+2+2+3+3+2+2+2+2+2+2+1+2+2+2+2+8+16+11 | [3way/v36_x2.toml](3way/v36_x2.toml) |
+| `3w36-x2` | 36 | 70 | 4× | exact | 5+2+2+2+2+2+2+2+2+2+2+2+3+5+8+16+11 | [3way/v36_x2.toml](3way/v36_x2.toml) |
 | `3w36-oil` | 36 | 35 | 2× | exact | 12+11+12 | [3way/v36_oil.toml](3way/v36_oil.toml) |
 | `3w36-oil-x2` | 36 | 70 | 4× | exact | 12+11+12+12+11+12 | [3way/v36_oil_x2.toml](3way/v36_oil_x2.toml) |
 | `3w39` | 39 | 19 | 1× | exact |  | [3way/v39.toml](3way/v39.toml) |

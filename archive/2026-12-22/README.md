@@ -73,5 +73,6 @@
 | `hy36-0-1-11` | [draw](hybrid/files/v36_0-1-11.json) | new groups: bowlers off 19 → 18, visits out 96 → 92, same lane next week 13 → 0 | nothing |
 | `hy36-0-1-11-mixed` | [draw](hybrid/files/v36_0-1-11_mixed.json) | same lane next week 3 → 0 | nothing |
 | `hy36-1-2-10-mixed` | [draw](hybrid/files/v36_1-2-10_mixed.json) | new groups: visits out 8 → 6, same lane next week 17 → 0 | nothing |
+| 40 files in `3way/` and `4way/` | same names | same groups, with week order and lanes chosen together: evener lanes and meetings during the season ([table](../../contrib/issues-2026-12-22/04-order-and-lanes/README.md)) | lane visits off within clash-free runs: `3w18-x2` 90 → 126, `3w24-x2` 108 → 115, `3w36-x2` 301 → 319 |
 
 Season lanes (except where the table says better), positions and couple counts are unchanged, and no file needs more oil patterns. [Proofs and checks](../../contrib/issues-2026-12-22/10-same-lane-12/README.md)
