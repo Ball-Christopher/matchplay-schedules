@@ -62,3 +62,7 @@ The scoring structure is the same: with no stars, full fours plus a set of doubl
 
 - One same-lane week. Freeing three to five weeks at a time with CP-SAT (384 steps) didn't remove it.
 - 11 lane pairs with no wraps, using the second draw.
+
+## Seasons
+
+The two- and three-meeting seasons built from this round (26 and 39 weeks) are in [`season/`](season/README.md). A longer lane search for this round gave 41 more exact lane sets, all with exactly one same-lane move.
