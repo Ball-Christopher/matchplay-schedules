@@ -62,7 +62,6 @@ Nothing is open below 160 bowlers: every size from 28 to 148 is solved, the last
 | Mixed sizes not found | 26 in nine weeks (1/0/8), the same problem as the asymmetric 26 row below. For 34 and 39, counting shows no other mix can beat the files in the library on weeks, lane pairs or shared lane pairs, except perhaps 34 on 11 lane pairs with none shared (3/0/10 or 3/3/8). | [22 December](contrib/issues-2026-12-22/27-mixed-sizes/README.md) |
 | Exact lanes for 24 in 9 weeks on 1/2/6 | Found on 22 December with mixed weeks on 7 lane pairs, one bowler off lane balance by one visit. None of the 21 seasons found can be exact on 7 or 8. | [Method and what is undecided](contrib/issues-2026-12-22/28-hybrid-24/README.md): Z4 and Z2×Z2 symmetries. Low odds |
 | 20 in 8 weeks with no wrapped lanes | One wrap with exact lanes on seven lane pairs, or two on six (the minimum there). The groups known, all the same 50 up to renaming, can't do without wraps and keep exact lanes: 3 bowlers off is the best. New groups would have a symmetry of order two at most. | [What was tried](contrib/issues-2026-12-22/29-hybrid-20/README.md): finish order two, starting with the 0/4 layout |
-| Citations | Some entries in `hybrid/LITERATURE.md` came from search snippets and are marked as such; they need confirming against the papers | `hybrid/LITERATURE.md` |
 
 ## Asymmetric seasons (only some head-to-heads in a group count)
 
@@ -91,6 +90,7 @@ Full results and proofs: [hybrid/README.md](hybrid/README.md).
 
 ## Settled on 22 December 2026
 
+- **Citations** in `hybrid/LITERATURE.md` checked against publisher records and papers. One claim is still marked (snippet); it doesn't matter for 40 bowlers or fewer. [What was checked](contrib/issues-2026-12-22/30-citations/README.md)
 - **88 bowlers in fours, every couple once, exact lanes** on 22 lane pairs in 29 weeks: the last open size below 160. [Method](contrib/issues-2026-12-22/20-lane-88/README.md)
 - **Qualifying, sharing a pair:** 48 better draws. The worst couple is at most 2 above the even share in every draw (3 in four draws before), and six draws also score better on repeated meetings or follows. [Method and proofs](contrib/issues-2026-12-22/42-sharing/README.md)
 - **Qualifying, 40 bowlers on ten lane pairs for eleven blocks:** nobody meets twice (was ten repeated meetings), and all ten scores are at their bounds. [Method](contrib/issues-2026-12-22/40-qual-40x11/README.md)

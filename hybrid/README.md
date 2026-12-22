@@ -293,4 +293,4 @@ python3 hybrid/verify.py hybrid/files/v28_6-0-7.json hybrid/files/v36_3-1-10.jso
 - `profiles.py`: which format mixes are possible for each size, by counting.
 - `files/`: the schedules.
 - `tools/uniform/`, `tools/mixed/`: the search code.
-- `LITERATURE.md`: the literature check. Some citations came from search snippets and need confirming before anything is published.
+- `LITERATURE.md`: the literature check. Citations checked on 22 December 2026; one claim is still marked (snippet).

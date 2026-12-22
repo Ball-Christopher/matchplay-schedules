@@ -33,11 +33,11 @@ Next in line: 33 and 34 bowlers on nine lane pairs in 12 weeks (level 4; every s
 
 ## Qualifying: the five hardest
 
-Every one of these is a "never meet twice" target: no repeat couple, which is the social golfer problem with lane balance added. The best known social golfer lengths come from Miller, Valkov and Abel (2025), Tables B4–B5.
+Every one of these is a "never meet twice" target: no repeat couple, which is the social golfer problem with lane balance added. The best known social golfer lengths come from Miller, Valkov and Abel (2025), Tables B4–B7.
 
 | Rank | M×K, blocks | Level | Why it is hard |
 |---:|---|:-:|---|
-| 1 | **9×5, 11 blocks** (45 bowlers) | 5 | With no repeats, every couple meets exactly once. That is a resolvable 2-(45, 5, 1) design. 45 is the smallest value for which the existence of such a design is still open, and it is a long-standing case in the literature. The lane balance comes on top. The best social golfer solution for 45 in fives has 9 rounds. |
+| 1 | **9×5, 11 blocks** (45 bowlers) | 5 | With no repeats, every couple meets exactly once. That is a resolvable 2-(45, 5, 1) design. 45 was listed as open in 2013 (Huber), and it is a long-standing case in the literature. The lane balance comes on top. The best social golfer solution for 45 in fives has 9 rounds. |
 | 2 | **10×5, 12 blocks** (50) | 5 | Each bowler would meet 48 of the other 49, three rounds past the best known social golfer solution (9 rounds, from RITD(10,2;5) + G(1)). |
 | 3 | **10×5, 10 and 11 blocks** | 4–5 | One and two rounds past the literature at 50 bowlers. A draw would be a new social golfer record before lanes are even considered. |
 | 4 | **9×5, 10 blocks** | 4–5 | One round past the literature: the best known for 45 in fives is 9, from RTD(5,9). |
@@ -57,7 +57,7 @@ These look harder than they used to:
 | 4 | Asymmetric 37 and 38 in 13 weeks · regular hybrid 31 in 11 · 33 and 34 on nine lane pairs · a proof that 0 off within patterns is impossible (trios 18–36, fours 36) |
 | 3 | Hybrid 38 in 14 weeks (15 found; most larger symmetries ruled out) · exact lanes in two- and three-meeting seasons · hybrid 37 with exact lanes in 14 weeks (needs new groups) · lane gap 2 all season at 20 and 36 (at 20, new groups) · a 24 round with 4 patterns, gap 2 and no repeated foursome · two rounds at 4-way 36 (8 against bound 7) · trios oil round 2s with no repeated trio, or a proof · an exact-lane round 2 for `3w36-oil-x2` · better hybrid and asymmetric lanes (36 at 12–14 weeks, 24 at 8, new coverings for 20, 23 and 24) · 16 in 6 weeks on 4 lane pairs · 20 in 8 with no wraps on 7 lane pairs · same-lane-pair bounds once groups are free · better within-pattern counts and the season-lanes trade-off curve · within-round lanes for multi-meeting seasons |
 | 2 | Hybrid 26 in 12 weeks (barely searched) · shorter two-meeting seasons (17 in 15, 23 in 17, 26 in 19: not searched) · fewer wrapped lanes at 26 and 30 · a same-lane-pair bound with fixed groups (small exhaustive search) · oil patterns and positions in the two-round files · regrouping the files left as they were · joint search of prefix order and lanes |
-| 1 | Vacancy and two-round files for 24 · confirming citations in `hybrid/LITERATURE.md` |
+| 1 | Vacancy and two-round files for 24 |
 
 ### Qualifying
 

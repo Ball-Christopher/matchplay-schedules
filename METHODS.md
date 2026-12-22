@@ -258,16 +258,16 @@ A literature check on 21 November 2026 found that lane balance is an established
 
 **References**
 
-1. Y. M. Chee, H. M. Kiah, A. C. H. Ling, C. Wang, "Generalized balanced tournament packings and optimal equitable symbol weight codes for power line communications", *J. Combin. Des.* 22 (2014). [doi:10.1002/jcd.21398](https://doi.org/10.1002/jcd.21398), [arXiv:1304.0278](https://arxiv.org/abs/1304.0278).
+1. Y. M. Chee, H. M. Kiah, A. C. H. Ling, C. Wang, "Generalized balanced tournament packings and optimal equitable symbol weight codes for power line communications", *J. Combin. Des.* 23(4) (2015) 151–182. [doi:10.1002/jcd.21398](https://doi.org/10.1002/jcd.21398), [arXiv:1304.0278](https://arxiv.org/abs/1304.0278).
 2. Y. M. Chee, H. M. Kiah, C. Wang, "Generalized balanced tournament designs with block size four", *Electron. J. Combin.* 20(2) (2013) #P51. [doi:10.37236/2717](https://doi.org/10.37236/2717). Proposition 2.1 is the 12-bowler nonexistence.
-3. E. R. Lamken, "Existence results for generalized balanced tournament designs with block size 3", *Des. Codes Cryptogr.* 3 (1992) 33–61.
+3. E. R. Lamken, "Existence results for generalized balanced tournament designs with block size 3", *Des. Codes Cryptogr.* 3(1) (1993) 33–61. [doi:10.1007/BF01389354](https://doi.org/10.1007/BF01389354).
 4. J. Yin, J. Yan, C. Wang, "Generalized balanced tournament designs and related codes", *Des. Codes Cryptogr.* 46 (2008) 211–230.
-5. D. Miller, I. Valkov, R. J. R. Abel, "Combinatorial solutions to the Social Golfer Problem and Social Golfer Problem with Adjacent Group Sizes", [arXiv:2507.23376](https://arxiv.org/abs/2507.23376) (2025).
+5. A. Miller, I. Valkov, R. J. R. Abel, "Combinatorial solutions to the Social Golfer Problem and Social Golfer Problem with Adjacent Group Sizes", [arXiv:2507.23376](https://arxiv.org/abs/2507.23376) (2025), the version read; published in *Symmetry* 18(2) (2026) 269, [doi:10.3390/sym18020269](https://doi.org/10.3390/sym18020269).
 6. G. Ge, C. W. H. Lam, A. C. H. Ling, H. Shen, "Resolvable maximum packings with quadruples", *Des. Codes Cryptogr.* 35 (2005) 287–302. [doi:10.1007/s10623-003-6739-6](https://doi.org/10.1007/s10623-003-6739-6).
-7. M. Schüler, A. Schürmann, "Sailing league problems", *J. Combin. Des.* 32 (2024) 171–189. [arXiv:2212.02865](https://arxiv.org/abs/2212.02865).
-8. K. Bhandari, "A software solution to the unsolved problem of scheduling bowling tournaments", McKendree University Scholars, issue 13.
+7. R. Schüler, A. Schürmann, "Sailing league problems", *J. Combin. Des.* 32 (2024) 171–189. [doi:10.1002/jcd.21929](https://doi.org/10.1002/jcd.21929), [arXiv:2212.02865](https://arxiv.org/abs/2212.02865).
+8. K. Bhandari, "A software solution to the unsolved problem of scheduling bowling tournaments", [McKendree University Scholars, issue 13](https://www.mckendree.edu/academics/scholars/issue13/bhandari.htm).
 
-References 3, 4 and 6 were seen only as cited by the others; 1, 2 and 5 were read in full.
+References 1, 2 and 5 were read in full. The results quoted from 3 and 4 were confirmed on 22 December 2026 from a zbMATH review and from reference 2. Only the publication details of 6 were confirmed; the facts it is cited for are in 5. [What was checked](contrib/issues-2026-12-22/30-citations/README.md).
 
 ## 13. Extension to 40 bowlers
 

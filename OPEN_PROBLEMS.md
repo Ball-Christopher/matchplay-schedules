@@ -23,7 +23,7 @@ Status as of 1 December 2026. The evidence for each claim is in [METHODS.md](MET
 - What is the minimum total number of repeats over all such designs and splits, for *b* = 4 and for *b* = 3?
 
 **Answer: 27 for 4 blocks and 40 for 3 blocks** (Astra, checked here; [contrib/astra-2026-11-24](contrib/astra-2026-11-24/README.md)).
-- Morales and Velarde (*J. Combin. Des.* 9 (2001), [doi:10.1002/jcd.1019](https://doi.org/10.1002/jcd.1019)) classified the resolvable 2-(12,4,3) designs: there are exactly five. Krčadinac's S(2,4,37) paper cites the same count.
+- Morales and Velarde (*J. Combin. Des.* 9(6) (2001) 385–400, [doi:10.1002/jcd.1019](https://doi.org/10.1002/jcd.1019)) classified the resolvable 2-(12,4,3) designs: there are exactly five. Krčadinac's S(2,4,37) paper cites the same count.
 - Repeated foursomes are impossible. Four bowlers who shared a group twice would have only 6 meetings left among their 6 couples, but they need at least one meeting in each of the other 9 weeks.
 - Each of the five designs has a unique resolution. An exhaustive check over every split into 3 or 4 blocks gives these minima:
 
@@ -46,7 +46,7 @@ Status as of 1 December 2026. The evidence for each claim is in [METHODS.md](MET
 - This is a GBTD with k = 4 and λ = 1.
 
 **Known.**
-- *v* = 16 is **impossible**. In the affine plane AG(2,4), the 5 lines on one lane pair pairwise intersect, so they form a pencil (all 5 through one point). A short proof is in section 4; it is also implied by a code bound of Chee et al. (2014).
+- *v* = 16 is **impossible**. In the affine plane AG(2,4), the 5 lines on one lane pair pairwise intersect, so they form a pencil (all 5 through one point). A short proof is in section 4; it is also implied by a code bound of Chee et al. (2015).
 - *v* = 28 **exists**: a Z₉ × 3 ∪ {∞} construction.
 - *v* = 40 **exists**: the lines of PG(3,3) with an order-5 Singer subgroup (METHODS section 13).
 - **Quadrupling (Astra, checked here).** If a lane-exact design on *m* bowlers has a suitable 4-colouring of each lane's groups, and an orthogonal array OA(6, *m*) exists, then one exists on 4*m* bowlers, and the colouring condition carries over to the result.
@@ -194,5 +194,5 @@ A round of b weeks on n lane pairs is split into oil patterns. Can every bowler 
 - **Qualifying:** all of Astra's 33 draws are now proven optimal on meetings and follows (3×4 at B = 11 closed in the third batch). 6×4 at B = 6 and 6×5 at B = 4–6 are proven to need 2 meetings (problem 7).
 
 - **4-way 12, lane-exact, is impossible.** No GBTD(4,3) exists: Chee, Kiah and Wang, *Electron. J. Combin.* 20(2) (2013) #P51. So 1 bowler off is the best possible.
-- **3-way 15, lane-exact, is impossible.** We checked all 7 KTS(15); this agrees with Chee, Kiah, Ling and Wang, *J. Combin. Des.* 22 (2014).
+- **3-way 15, lane-exact, is impossible.** We checked all 7 KTS(15); this agrees with Chee, Kiah, Ling and Wang, *J. Combin. Des.* 23 (2015).
 - **4-way 16, lane-exact, is impossible** (problem 2).
