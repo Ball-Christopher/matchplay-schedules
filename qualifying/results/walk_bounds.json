@@ -649,6 +649,16 @@
 "total_walk": 910,
 "worst_walk": 19
 },
+"M10_K5_B9_r0_s0": {
+"key": [
+26,
+21,
+1040
+],
+"longest_move": 5,
+"total_walk": 1040,
+"worst_walk": 21
+},
 "M10_K5_B9_r80_s0": {
 "key": [
 17,

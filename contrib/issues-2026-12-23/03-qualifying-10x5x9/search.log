@@ -1,0 +1,16 @@
+BASE | 0 1 10 20 30 | 12 24 36 40 43 | 6 9 13 31 32 | 19 25 28 45 46 | 3 5 18 42 48 | 11 14 15 22 37 | 7 34 38 47 49 | 4 8 16 21 29 | 26 27 33 35 41
+END K 5 fixed 0 swapped 2 five 1 part 0/2: leaves 127106 groups 63252306 nodes 456964502 solutions 1  93 s
+BASE | 0 1 10 13 20 | 22 30 31 40 43 | 8 14 15 29 45 | 6 23 33 36 47 | 2 25 26 28 48 | 3 9 21 35 37 | 11 19 27 32 38 | 12 16 34 41 49 | 4 7 18 42 46
+BASE | 0 1 10 13 20 | 22 30 31 40 43 | 5 8 16 29 35 | 18 23 33 48 49 | 3 9 25 42 44 | 4 6 21 32 38 | 15 24 26 27 39 | 11 17 34 37 45 | 7 12 14 41 47
+END K 5 fixed 0 swapped 2 five 1 part 1/2: leaves 127105 groups 63297156 nodes 457390051 solutions 2  90 s
+END K 5 fixed 4 swapped 0 five 1 part 0/1: leaves 1119592 groups 459472071 nodes 2539803721 solutions 0  282 s
+END K 5 fixed 2 swapped 1 five 1 part 0/4: leaves 457781 groups 207569165 nodes 1548135617 solutions 0  209 s
+END K 5 fixed 2 swapped 1 five 1 part 1/4: leaves 459131 groups 208063502 nodes 1554525955 solutions 0  221 s
+END K 5 fixed 2 swapped 1 five 1 part 2/4: leaves 456448 groups 206918036 nodes 1544055429 solutions 0  202 s
+END K 5 fixed 2 swapped 1 five 1 part 3/4: leaves 457928 groups 207625932 nodes 1551554509 solutions 0  215 s
+END K 5 fixed 9 swapped 0 five 0 part 0/1: leaves 0 groups 0 nodes 0 solutions 0  6 s
+END K 5 fixed 7 swapped 1 five 0 part 0/1: leaves 0 groups 0 nodes 0 solutions 0  20 s
+END K 5 fixed 5 swapped 2 five 0 part 0/1: leaves 0 groups 0 nodes 0 solutions 0  21 s
+END K 5 fixed 3 swapped 3 five 0 part 0/1: leaves 0 groups 0 nodes 0 solutions 0  30 s
+END K 5 fixed 1 swapped 4 five 0 part 0/1: leaves 0 groups 0 nodes 0 solutions 0  51 s
+done

@@ -52780,9 +52780,9 @@
 "type": "draw",
 "score": {
 "pair_spread": 1,
-"max_meet": 2,
+"max_meet": 1,
 "max_follow": 1,
-"repeats": 80,
+"repeats": 0,
 "follow_repeats": 0,
 "max_ufollow": 1,
 "ufollow_repeats": 0,
@@ -52792,7 +52792,7 @@
 },
 "extra": {
 "min_meet": 0,
-"never_met": 405,
+"never_met": 325,
 "min_distinct_followed": 9,
 "min_distinct_followers": 9
 },
@@ -52808,9 +52808,9 @@
 1,
 1
 ],
-"proven_fields": 1,
-"optimal": false,
-"mixing_optimal": false,
+"proven_fields": 10,
+"optimal": true,
+"mixing_optimal": true,
 "sgp_rounds_known": 9,
 "sgp_rounds_max": 12,
 "rule": null,
@@ -52859,26 +52859,26 @@
 9
 ],
 "unconstrained_mixing": [
-2,
 1,
-10,
+1,
+0,
 0,
 1,
 0,
 0
 ],
-"balance_costs_mixing": true,
+"balance_costs_mixing": false,
 "walk": {
-"worst_walk": 33,
+"worst_walk": 34,
 "longest_move": 9,
-"total_walk": 1436,
+"total_walk": 1384,
 "stays": 0,
 "quick_returns": 0
 },
 "succession": {
-"succ_max": 3,
-"succ_sum": 1280,
-"succ_odd": 660
+"succ_max": 4,
+"succ_sum": 1542,
+"succ_odd": 800
 },
 "sharing": {
 "share_max": 8,
@@ -52892,12 +52892,12 @@
 "max_link": 40,
 "link_spread": 0,
 "far": 0,
-"lambda2": 27.962
+"lambda2": 30.813
 },
 "walk_lower_bound": {
-"worst_walk": 14,
-"longest_move": 3,
-"total_walk": 662
+"worst_walk": 21,
+"longest_move": 5,
+"total_walk": 1040
 },
 "walk_optimal": false
 },

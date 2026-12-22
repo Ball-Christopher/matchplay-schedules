@@ -391,7 +391,7 @@ counting, social golfer, z3). All entries are lane-pair balanced.
   B ≤ M when K + 1 ≤ smallest prime factor of M (M = 5, 7, and 9 for K = 2).
   Explicit draws extend it, e.g. 4×3 B≤4, 6×3 B≤6, 6×4 B≤5, 8×4 B≤8, 9×4 B≤9,
   8×5 B≤8, 9×5 B≤9 (see the zero-repeat table). Since 22 December 2026 nobody meets twice
-  at 6×4 B=7 and 9×4 B=11 either.
+  at 6×4 B=7 and 9×4 B=11 either, nor at 10×5 B=9 since 23 December.
 * **The NZ rule** is perfect only for K = 2 with odd M (and for B ≤ M/2 with
   even M). For every K ≥ 3 the same-lane bowlers are together all session, so
   `max_meet` = `max_follow` = B. For 6 pairs of 4 bowling 12 games, that is 6/6
@@ -645,7 +645,9 @@ Number bowlers 1–50 in first-block seating order. Each cell gives the playing 
 
 The [construction](constructions.py) puts the ten bowlers who start in the same position into one row. Each row moves around the ten lane pairs using its own list of eight distinct offsets. Two bowlers meet when the difference between their initial lane indices equals the difference between their rows’ offsets modulo ten. For every pair of rows, those differences are all distinct. Rotating the playing order one seat per block balances positions.
 
-**Nine blocks remain open.** Even if the lanes are reassigned, each lane must see eight different bowlers from each row in the first eight blocks. That leaves room for only two more from each row. Every repeat-free group of five containing one particular bowler would need at least three from that bowler’s row.
+**Nine blocks were solved on 23 December 2026** by a different draw, in which nobody meets twice either ([method](../contrib/issues-2026-12-23/03-qualifying-10x5x9/README.md)). Each bowler meets 36 opponents and visits nine lane pairs. It attains all ten bounds, but its takeovers are less even than the draw it replaced, so the page offers both. A complete search shows it is the only nine-block draw with a symmetry of order ten; draws with less symmetry aren't ruled out.
+
+The eight-block draw above can't be extended to nine. Even if the lanes are reassigned, each lane must see eight different bowlers from each row in the first eight blocks. That leaves room for only two more from each row. Every repeat-free group of five containing one particular bowler would need at least three from that bowler’s row.
 
 A different choice of cyclic offsets also fails for nine blocks. Shift the first row’s offsets to omit 9 and order the blocks so that row reads 0 through 8. Shift each other row to start at 0. Of the 928 rows compatible with the first, no four are mutually compatible. Run `python3 qualifying/check_draw50.py` to [verify both draws and both nine-block restrictions](check_draw50.py).
 
@@ -684,7 +686,7 @@ A different choice of cyclic offsets also fails for nine blocks. Shift the first
 | 7×5 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 2/1 D? | 2/1 D | 2/1 D | 2/1 D | 2/1 D |
 | 8×5 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 R | 1/1 D | 1/1 D | 1/1 D | 2/1 D? | 2/1 D | 2/1 D | 2/1 D |
 | 9×5 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 R | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 2/1 D? | 2/1 D? | 2/1 D |
-| 10×5 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 R | 1/1 D | 1/1 D | 1/1 D | 2/1 D? | 2/1 D? | 2/1 D? | 2/1 D? |
+| 10×5 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 R | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 2/1 D? | 2/1 D? | 2/1 D? |
 
 ### Walking: worst bowler's total / longest single move (pairs, no wrap-around)
 
@@ -723,7 +725,7 @@ A different choice of cyclic offsets also fails for nine blocks. Shift the first
 | 7×5 | 6/6? | 7/6? | 11/6? | 14/6? | 16/6? | 18/6? | 20/6? | 24/6? | 26/6? | 30/6? | 33/6? |
 | 8×5 | 7/7? | 9/7? | 12/7? | 15/7? | 18/7? | 19/7? | 22/7? | 27/7? | 31/7? | 33/7? | 37/7? |
 | 9×5 | 8/8? | 9/8? | 14/8? | 18/8? | 21/8? | 25/8? | 27/8? | 31/8? | 34/8? | 38/8? | 40/8? |
-| 10×5 | 9/9? | 11/9? | 15/9? | 20/9? | 23/9? | 23/9? | 30/9? | 33/9? | 37/9? | 42/9? | 45/9? |
+| 10×5 | 9/9? | 11/9? | 15/9? | 20/9? | 23/9? | 23/9? | 30/9? | 34/9? | 37/9? | 42/9? | 45/9? |
 
 ### Zero-repeat horizon: largest B with nobody sharing a pair twice
 
@@ -760,7 +762,7 @@ A different choice of cyclic offsets also fails for nine blocks. Shift the first
 | 7×5 | 1 | 7 | 7 | 7 / 8 |
 | 8×5 | 1 | 5 | 8 | 8 / 9 |
 | 9×5 | 1 | 5 | 9 | 9 / 11 |
-| 10×5 | 1 | 5 | 8 | 9 / 12 |
+| 10×5 | 1 | 5 | 9 | 9 / 12 |
 
 ### NZ rule versus best, g=2 (B = 3, 4, 5, 6 ⇒ N = 6, 8, 10, 12 games)
 
@@ -949,7 +951,6 @@ Mixing tuple = (max meet, max follow, repeats, follow repeats, max unordered fol
 - 9×5 B=10: balanced [2, 1, 119, 0, 1, 0, 0] vs unconstrained [2, 1, 52, 0, 1, 0, 0]
 - 9×5 B=11: balanced [2, 1, 130, 0, 1, 0, 0] vs unconstrained [2, 1, 92, 0, 1, 0, 0]
 - 9×5 B=12: balanced [2, 1, 186, 0, 1, 0, 0] vs unconstrained [2, 1, 141, 0, 1, 0, 0]
-- 10×5 B=9: balanced [2, 1, 80, 0, 1, 0, 0] vs unconstrained [2, 1, 10, 0, 1, 0, 0]
 - 10×5 B=10: balanced [2, 1, 139, 0, 1, 0, 0] vs unconstrained [2, 1, 30, 0, 1, 0, 0]
 - 10×5 B=11: balanced [2, 1, 145, 0, 1, 0, 0] vs unconstrained [2, 1, 59, 0, 1, 0, 0]
 - 10×5 B=12: balanced [2, 1, 167, 0, 1, 0, 0] vs unconstrained [2, 1, 101, 0, 1, 0, 0]
@@ -963,7 +964,6 @@ Tuple = (pair_spread, max_meet, max_follow, repeats, follow_repeats, max_ufollow
 - 8×5 B=9: best [1, 2, 1, 96, 0, 1, 0, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
 - 9×5 B=10: best [1, 2, 1, 119, 0, 1, 0, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
 - 9×5 B=11: best [1, 2, 1, 130, 0, 1, 0, 0] vs bound [1, 1, 1, 0, 0, 1, 0, -1] (first gap: max_meet)
-- 10×5 B=9: best [1, 2, 1, 80, 0, 1, 0, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
 - 10×5 B=10: best [0, 2, 1, 139, 0, 1, 0, 0] vs bound [0, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
 - 10×5 B=11: best [1, 2, 1, 145, 0, 1, 0, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
 - 10×5 B=12: best [1, 2, 1, 167, 0, 1, 0, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
@@ -999,7 +999,8 @@ Tuple = (pair_spread, max_meet, max_follow, repeats, follow_repeats, max_ufollow
 * `baselines.py`: NZ rule, move-pairs, single-lane and NZ-without-wrap, all
   scored (`results/baselines.json`).
 * `build_options.py` writes `options.json`: second versions of draws where the choice is a real trade-off, from `results/options/`.
-  The page offers both. So far there is one, 8 × 4 at 6 blocks: evener takeovers (recommended) or evener links.
+  The page offers both. So far there are two: 8 × 4 at 6 blocks, evener takeovers (recommended) or evener links; and
+  10 × 5 at 9 blocks, no repeat meetings (recommended) or evener takeovers with 80 repeat meetings.
 * `build_schemes.py` writes `schemes.json` (the recommended scheme for every
   (M, K, B) with explicit draw, rule parameters if it is a rule, score, lower
   bounds and the NZ score). `report.py` writes the tables above
@@ -1049,7 +1050,7 @@ python3 exact.py 3,3,3 4,4,4 ... --timeout 90  # z3 bounds + designs for small /
 # takeover-balanced draws: see contrib/succession-2026-12-14/README.md (writes results/succession/)
 # sharing a pair: see contrib/sharing-2026-12-15/README.md (writes results/sharing/)
 # links, no separate subgroups: see contrib/qualifying-subgroups-2026-12-20/README.md (writes results/links/)
-uv run --with ortools python build_schemes.py && python3 verify.py && uv run --with numpy python build_options.py && python3 verify.py options.json && python3 report.py > results/tables.md && python3 sync_readme.py
+uv run --with ortools python build_schemes.py && python3 verify.py && uv run --with numpy --with ortools python build_options.py && python3 verify.py options.json && python3 report.py > results/tables.md && python3 sync_readme.py
 python3 test_walk.py && python3 check_walk.py
 ```
 

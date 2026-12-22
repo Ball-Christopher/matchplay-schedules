@@ -1,0 +1,19 @@
+Positive controls for z10 (z10 K fixed swapped five). "valid" = tables that pass gen8.py, which shares no code with the search.
+50 bowlers, eight blocks
+  8 0 0  ended   99 listed, 99 valid
+  6 1 0  ended   68 listed, 68 valid
+  4 2 0  ended   223 listed, 223 valid
+  2 3 0  stopped 41 valid
+  0 4 0  stopped none found before the 60 s limit
+  3 0 1  1% of the cases, stopped  63 valid
+  1 1 1  1% of the cases, stopped  6 valid
+40 bowlers, nine blocks
+  9 0 0  ended   12 listed, 12 valid
+  7 1 0  ended   32 listed, 32 valid
+  5 2 0  ended   693 listed, 693 valid
+  3 3 0  stopped 1229 valid
+  1 4 0  stopped 798 valid
+  4 0 1  ended   15,482 lines, 7,077 different draws. Annealed separately (offs.c): 40 + 400 draws, 40 and 383 different; all in the list
+  2 1 1  ended   21,274 lines, 8,976 different draws. Annealed separately: 40 + 400 draws, 40 and 383 different; all in the list
+50 bowlers, nine blocks
+  0 2 1  ended   3 lines, 1 draw; all 11 annealed draws are that one

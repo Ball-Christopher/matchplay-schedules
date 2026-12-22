@@ -33,7 +33,7 @@
 | 7×5 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 2/1 D? | 2/1 D | 2/1 D | 2/1 D | 2/1 D |
 | 8×5 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 R | 1/1 D | 1/1 D | 1/1 D | 2/1 D? | 2/1 D | 2/1 D | 2/1 D |
 | 9×5 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 R | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 2/1 D? | 2/1 D? | 2/1 D |
-| 10×5 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 R | 1/1 D | 1/1 D | 1/1 D | 2/1 D? | 2/1 D? | 2/1 D? | 2/1 D? |
+| 10×5 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 R | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 2/1 D? | 2/1 D? | 2/1 D? |
 
 ### Walking: worst bowler's total / longest single move (pairs, no wrap-around)
 
@@ -72,7 +72,7 @@
 | 7×5 | 6/6? | 7/6? | 11/6? | 14/6? | 16/6? | 18/6? | 20/6? | 24/6? | 26/6? | 30/6? | 33/6? |
 | 8×5 | 7/7? | 9/7? | 12/7? | 15/7? | 18/7? | 19/7? | 22/7? | 27/7? | 31/7? | 33/7? | 37/7? |
 | 9×5 | 8/8? | 9/8? | 14/8? | 18/8? | 21/8? | 25/8? | 27/8? | 31/8? | 34/8? | 38/8? | 40/8? |
-| 10×5 | 9/9? | 11/9? | 15/9? | 20/9? | 23/9? | 23/9? | 30/9? | 33/9? | 37/9? | 42/9? | 45/9? |
+| 10×5 | 9/9? | 11/9? | 15/9? | 20/9? | 23/9? | 23/9? | 30/9? | 34/9? | 37/9? | 42/9? | 45/9? |
 
 ### Zero-repeat horizon: largest B with nobody sharing a pair twice
 
@@ -109,7 +109,7 @@
 | 7×5 | 1 | 7 | 7 | 7 / 8 |
 | 8×5 | 1 | 5 | 8 | 8 / 9 |
 | 9×5 | 1 | 5 | 9 | 9 / 11 |
-| 10×5 | 1 | 5 | 8 | 9 / 12 |
+| 10×5 | 1 | 5 | 9 | 9 / 12 |
 
 ### NZ rule versus best, g=2 (B = 3, 4, 5, 6 ⇒ N = 6, 8, 10, 12 games)
 
@@ -298,7 +298,6 @@ Mixing tuple = (max meet, max follow, repeats, follow repeats, max unordered fol
 - 9×5 B=10: balanced [2, 1, 119, 0, 1, 0, 0] vs unconstrained [2, 1, 52, 0, 1, 0, 0]
 - 9×5 B=11: balanced [2, 1, 130, 0, 1, 0, 0] vs unconstrained [2, 1, 92, 0, 1, 0, 0]
 - 9×5 B=12: balanced [2, 1, 186, 0, 1, 0, 0] vs unconstrained [2, 1, 141, 0, 1, 0, 0]
-- 10×5 B=9: balanced [2, 1, 80, 0, 1, 0, 0] vs unconstrained [2, 1, 10, 0, 1, 0, 0]
 - 10×5 B=10: balanced [2, 1, 139, 0, 1, 0, 0] vs unconstrained [2, 1, 30, 0, 1, 0, 0]
 - 10×5 B=11: balanced [2, 1, 145, 0, 1, 0, 0] vs unconstrained [2, 1, 59, 0, 1, 0, 0]
 - 10×5 B=12: balanced [2, 1, 167, 0, 1, 0, 0] vs unconstrained [2, 1, 101, 0, 1, 0, 0]
@@ -312,7 +311,6 @@ Tuple = (pair_spread, max_meet, max_follow, repeats, follow_repeats, max_ufollow
 - 8×5 B=9: best [1, 2, 1, 96, 0, 1, 0, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
 - 9×5 B=10: best [1, 2, 1, 119, 0, 1, 0, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
 - 9×5 B=11: best [1, 2, 1, 130, 0, 1, 0, 0] vs bound [1, 1, 1, 0, 0, 1, 0, -1] (first gap: max_meet)
-- 10×5 B=9: best [1, 2, 1, 80, 0, 1, 0, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
 - 10×5 B=10: best [0, 2, 1, 139, 0, 1, 0, 0] vs bound [0, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
 - 10×5 B=11: best [1, 2, 1, 145, 0, 1, 0, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
 - 10×5 B=12: best [1, 2, 1, 167, 0, 1, 0, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)

@@ -356,7 +356,12 @@ function render() {
   ];
   $("#summary").innerHTML = tiles.map(([a, b, w]) => `<div class="tile"><div class="k">${a}</div><div class="v${w ? " warn" : ""}">${b}</div></div>`).join("");
   const notes = [];
-  for (const o of versions(e)) if (o !== e) notes.push(`There are two draws for this size, equal on meetings, following, sides and positions. ${esc(e.version)} (this one): every two pairs share ${e.links[2]}–${e.links[3]} bowlers, the worst takeover gap is ${e.succ[0]}, and takeovers are ${e.succ[1]} out over all couples. ${esc(o.version)}: ${o.links[2]}–${o.links[3]} bowlers, ${o.succ[0]}, and ${o.succ[1]}.`);
+  for (const o of versions(e)) if (o !== e) {
+    const same = e.score.every((v, i) => v === o.score[i]);
+    const say = x => same ? `every two pairs share ${x.links[2]}–${x.links[3]} bowlers, the worst takeover gap is ${x.succ[0]}, and the gaps add up to ${x.succ[1]}`
+      : `${x.score[3] ? `${x.score[3]} repeated meetings` : "nobody meets twice"}, the worst takeover gap is ${x.succ[0]}, and the gaps add up to ${x.succ[1]}`;
+    notes.push(`There are two draws for this size${same ? ", equal on meetings, following, sides and positions" : ""}. ${esc(e.version)} (this one): ${say(e)}. ${esc(o.version)}: ${say(o)}.`);
+  }
   if (e.rule) notes.push(`This draw is a movement rule, so it can be run from memory: ${esc(e.rule)}. Pairs wrap round (left from pair 1 is pair ${M}).`);
   if (!e.optimal) notes.push(`▲ marks a figure above the best proven possible; it may still be the true best (see the write-up's open cases).`);
   if (B > 1 && links[1]) notes.push(`Linking the lane pairs: ${links[1]} couple${links[1] > 1 ? "s" : ""} of pairs have nobody who bowls on both. In ${B} blocks each bowler links only one couple of pairs, and ${N} bowlers can't cover all ${M * (M - 1) / 2}. The squad is still one field: everyone is connected through the people they meet.`);

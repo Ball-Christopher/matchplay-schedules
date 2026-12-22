@@ -159,7 +159,7 @@ The main-round column is for the main rounds as they were before 13 December 202
 - **10×4 at B = 10 reaches all ten bounds.** Soicher’s SOMA(4,10) gives exact lanes and 30 distinct opponents per bowler. [Playable draw and extension check](qualifying/README.md#ten-block-draw-for-40-bowlers)
 - **8×4 at B = 10 reaches all ten bounds.** Everyone meets 30 different opponents. The same draw reaches all ten bounds at 11 and 12 blocks with 32 and 80 repeated meetings respectively. [Draw and construction](qualifying/README.md#ten-block-draw-for-32-bowlers)
 - **9×4 at B = 10 reaches all ten lower bounds.** Each bowler meets 30 distinct opponents and visits all nine lane pairs. A repeat-free eleven-block draw could retain at most eight of these blocks. [Draw and extension check](qualifying/README.md#ten-block-draw-for-36-bowlers)
-- **10×5 at B = 7 and 8 reaches all ten lower bounds.** The same draw gives 28 or 32 distinct opponents per bowler. Nine blocks remain open outside the cyclic offset construction. [Draw and checks](qualifying/README.md#seven-and-eight-blocks-for-50-bowlers)
+- **10×5 at B = 7 and 8 reaches all ten lower bounds.** The same draw gives 28 or 32 distinct opponents per bowler. At B = 9 another draw reaches all ten since 23 December 2026 ([method](contrib/issues-2026-12-23/03-qualifying-10x5x9/README.md)). [Seven- and eight-block draw and checks](qualifying/README.md#seven-and-eight-blocks-for-50-bowlers)
 - **Open:** the remaining cases marked `?` in the qualifying tables.
 - **Library:** the new draws are in `qualifying/schemes.json` wherever they score better (`qualifying/results/astra/`).
 

@@ -30,7 +30,7 @@ Here M×K means M lane pairs of K bowlers. B counts blocks. Ranks compare the li
 | 1 | 10×4 | 11 | Develop ten mixed weeks and search for a final transversal, as at 9×4. The published opening cannot extend. |
 | 2 | 3×4 | 10 | Enumerate groupings with a three-meeting cap before solving follow directions. The 56 archived candidates all fail. |
 | 3 | 6×4 | 7 | **Solved 22 December 2026** ([method](contrib/issues-2026-12-22/45-other-entries/README.md)). |
-| 4 | 10×5 | 9 | Try two orbits of five lanes. Five cyclic rows modulo ten are excluded. |
+| 4 | 10×5 | 9 | **Solved 23 December 2026** ([method](contrib/issues-2026-12-23/03-qualifying-10x5x9/README.md)). |
 | 5 | 4×5 | 9 | Seek or exclude 20 balanced quaternary words at distance at least seven. |
 | 6 | 5×4 | 12 | **Solved 22 December 2026** ([method](contrib/issues-2026-12-22/45-other-entries/README.md)). |
 | 7 | 6×5 | 11 | **Solved 22 December 2026** ([method](contrib/issues-2026-12-22/45-other-entries/README.md)). |
