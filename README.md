@@ -93,6 +93,7 @@ For leagues that change oil pattern in blocks, the aim is that no couple meets t
 | 4way/v32_oil | 4 (8,8,7,8) | 0 | exact | lower bound reached |
 | 4way/v36_oil | 4 (9,9,9,8) | 0 | exact | lower bound reached; prefix spread 2; no foursome repeats (Astra; formerly v36_even) |
 | 4way/v24_oil | 4 (6,5,6,6) | 0 | exact | lower bound reached; prefix spread 2 |
+| 4way/v24_oil_even | 4 (5,6,6,6) | 0 | 14 bowlers off | lane gap 2 all season, no foursome repeats, prefix spread 2 ([method](contrib/issues-2026-12-22/02-best-24/README.md)) |
 | two-round files for 3way 15/21/27/33/39 and 4way 16/28/40 | 2 (one per round) | 0 | exact | each couple meets once on each pattern |
 
 The earlier two-round trios oil files for 24, 30 and 36 needed only 5 patterns, with lanes 199 to 977 visits off within them and 12 to 22 trios coming back in round 2. They are in [archive/2026-12-22](archive/2026-12-22/README.md).
@@ -185,6 +186,7 @@ A `-vacant` schedule is for N−1 bowlers. The table is written by `tools/build_
 | `4w24-even-x2` | 24 | 46 | 6× | exact | 4+1+1+1+1+1+1+1+1+1+1+1+1+5+1+1+6+5+6+6 | [4way/v24_even_x2.toml](4way/v24_even_x2.toml) |
 | `4w24-oil` | 24 | 23 | 3× | exact | 6+5+6+6 | [4way/v24_oil.toml](4way/v24_oil.toml) |
 | `4w24-oil-lanes` | 24 | 23 | 3× | 20 bowler(s) off | 6+5+6+6 | [4way/v24_oil_lanes.toml](4way/v24_oil_lanes.toml) |
+| `4w24-oil-even` | 24 | 23 | 3× | 14 bowler(s) off | 5+6+6+6 | [4way/v24_oil_even.toml](4way/v24_oil_even.toml) |
 | `4w24-oil-x2` | 24 | 46 | 6× | exact | 6+5+6+6+6+5+6+6 | [4way/v24_oil_x2.toml](4way/v24_oil_x2.toml) |
 | `4w28` | 28 | 9 | 1× | exact |  | [4way/v28.toml](4way/v28.toml) |
 | `4w28-vacant` | 27 (slot 28 empty) | 9 | 1× | exact |  | [4way/v28_vacant.toml](4way/v28_vacant.toml) |

@@ -20,10 +20,10 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-KINDS = {"": "single", "_even": "even", "_vacant": "vacant", "_x2": "x2", "_oil": "oil", "_oil_x2": "oilx2", "_oil_x2_5pat": "oilx2five", "_oil_x2_7pat": "oilx2seven", "_oil_lanes": "oillanes",
+KINDS = {"": "single", "_even": "even", "_vacant": "vacant", "_x2": "x2", "_oil": "oil", "_oil_x2": "oilx2", "_oil_x2_5pat": "oilx2five", "_oil_x2_7pat": "oilx2seven", "_oil_lanes": "oillanes", "_oil_even": "oileven",
          "_moves": "moves", "_moves_x2": "movesx2",
          "_even_vacant": "evenvacant", "_even_x2": "evenx2", "_even_lanes": "evenlanes"}
-SUFFIX = {"single": "", "even": "-even", "vacant": "-vacant", "x2": "-x2", "oil": "-oil", "oilx2": "-oil-x2", "oilx2five": "-oil-x2-5pat", "oilx2seven": "-oil-x2-7pat", "oillanes": "-oil-lanes",
+SUFFIX = {"single": "", "even": "-even", "vacant": "-vacant", "x2": "-x2", "oil": "-oil", "oilx2": "-oil-x2", "oilx2five": "-oil-x2-5pat", "oilx2seven": "-oil-x2-7pat", "oillanes": "-oil-lanes", "oileven": "-oil-even",
           "moves": "-moves", "movesx2": "-moves-x2", "evenvacant": "-even-vacant", "evenx2": "-even-x2", "evenlanes": "-even-lanes"}
 LABEL = {
     "single": "One round",
@@ -40,6 +40,7 @@ LABEL = {
     "oilx2five": "Two rounds on five oil patterns",
     "oilx2seven": "Two rounds on seven oil patterns",
     "oillanes": "One round in oil-pattern blocks, lanes even per pattern",
+    "oileven": "One round in oil-pattern blocks, lanes kept close all season",
 }
 
 # Hand-written context the figures alone can't give.  Keyed by schedule ID.
@@ -70,7 +71,10 @@ NOTES = {
     "4w12-oil": ["With 12 bowlers in fours, any two weeks share a couple, so some couples must meet "
                  "twice on one pattern. 27 extra meetings is the minimum for 4 patterns (40 for 3), "
                  "proven by checking all five possible designs."],
-    "4w24-oil": ["4 patterns, the fewest possible; every couple meets on 3 different patterns."],
+    "4w24-oil": ["4 patterns, the fewest possible; every couple meets on 3 different patterns.",
+                 "4w24-oil-even keeps everyone's lane pairs closer together during the season and repeats no foursome, but 14 bowlers end it with uneven lanes."],
+    "4w24-oil-even": ["4 patterns, the fewest possible. Nobody's lane pairs are ever more than 2 visits apart (4 in 4w24-oil), and no foursome bowls together twice (3 do in 4w24-oil). "
+                      "In exchange, 14 of 24 bowlers visit one lane pair 5 times instead of 3 or 4 (4w24-oil is exact), and bowlers stay on the same lane pair 48 times (32)."],
     "4w36-oil": ["4 patterns, the fewest possible (a clash-free run has at most 11 weeks); no foursome repeats, and no couple is ever more than 2 meetings ahead of another. "
                  "Astra's GF(9) design, formerly 4w36-even; it replaced the earlier 4w36-oil, which repeated 72 foursomes, on 13 Dec 2026 (see archive/2026-12-13)."],
     "4w36-oil-x2": ["Round 1 is 4w36-oil unchanged; round 2 renames its bowlers so no group repeats. 8 patterns over two rounds is the fewest with this round 1; 4w36-oil-x2-7pat has seven, with a round 1 of its own."],
@@ -106,6 +110,7 @@ ANCHOR = {  # which METHODS.md section explains the hard part of each schedule
     "oilx2": "10-oil-pattern-blocks",
     "oilx2five": "10-oil-pattern-blocks",
     "oilx2seven": "10-oil-pattern-blocks",
+    "oileven": "10-oil-pattern-blocks",
     "oillanes": "18-lanes-from-week-to-week-and-within-each-pattern-13-december-2026",
 }
 
@@ -557,7 +562,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--site", type=Path)
     a = ap.parse_args()
-    order = {"single": 0, "even": 1, "evenlanes": 1.2, "moves": 1.5, "vacant": 2, "evenvacant": 2.5, "x2": 3, "evenx2": 3.3, "movesx2": 3.5, "oil": 4, "oillanes": 4.5, "oilx2": 5, "oilx2five": 5.5, "oilx2seven": 5.5}
+    order = {"single": 0, "even": 1, "evenlanes": 1.2, "moves": 1.5, "vacant": 2, "evenvacant": 2.5, "x2": 3, "evenx2": 3.3, "movesx2": 3.5, "oil": 4, "oillanes": 4.5, "oileven": 4.6, "oilx2": 5, "oilx2five": 5.5, "oilx2seven": 5.5}
     entries = sorted((analyse(p) for f in ("3way", "4way") for p in (ROOT / f).glob("v*.json")),
                      key=lambda e: (e["k"], e["slots"], order[e["kind"]]))
     seasons = [analyse_season(p) for p in (ROOT / "hybrid" / "seasons").glob("v*.json")]
