@@ -325,7 +325,8 @@ def analyse_asym(path):
     lo, hi = r // n, -(-r // n)
     off = {p: [lane[p, g] for g in range(n)] for p in range(1, v + 1)
            if any(not lo <= lane[p, g] <= hi for g in range(n))}
-    sid = f"as{v}-" + "-".join(map(str, mix))
+    variant = re.search(r"_(\d+)lanes$", path.stem)   # the same mix on fewer or more lane pairs
+    sid = f"as{v}-" + "-".join(map(str, mix)) + (f"-{variant[1]}lanes" if variant else "")
     words = [f"{a} night{'s' if a > 1 else ''} scoring {k} opponent{'s' if k > 1 else ''}"
              for k, a in ((3, mix[2]), (2, mix[1]), (1, mix[0])) if a]
     allfours = sizes == {4}
@@ -370,6 +371,9 @@ ASYM_NOTES = {
     "as24-0-1-7": ["8 weeks on 6 lane pairs, every night in foursomes. 3 bowlers off is the best possible for these foursomes, however they are arranged into weeks (proven)."],
     "as25-1-4-5": ["10 weeks; 9 would need the 1/1/7 mix and remains open."],
     "as26-1-3-6": ["10 weeks; 9 would need the 1/0/8 mix and remains open."],
+    "as33-0-4-8": ["12 weeks on 9 lane pairs: both are the fewest possible for 33 bowlers."],
+    "as34-0-3-9": ["12 weeks, the shortest possible for 34 bowlers. as34-0-3-9-9lanes needs one lane pair fewer and has exact season lanes, but bowlers stay on the same lane pair twice instead of once."],
+    "as34-0-3-9-9lanes": ["12 weeks on 9 lane pairs: both are the fewest possible for 34 bowlers. Season lanes are exact (6 bowlers off in as34-0-3-9), but bowlers stay on the same lane pair twice instead of once, and 15 couples share a lane pair on a night when they don't score against each other (3)."],
     "as37-1-4-9": ["14 weeks, the same as the shortest hybrid. 13 weeks remains open."],
     "as23-0-2-6": ["8 weeks, the shortest possible for 23 bowlers."],
     "as15-0-4-2": ["One week longer than the shortest (4w16-vacant), in exchange for exact lanes."],

@@ -40,9 +40,11 @@ They're on the web page under **Asymmetric** (bowling.collapse.nz/schedules). Th
 | 31 | 12 | 0/6/6 | 8 | exact | [v31_12w_0-6-6](draws/v31_12w_0-6-6.json) | no one-opponent nights |
 | 31 | 12 | 1/4/7 | 8 | exact | [v31_12w_1-4-7](draws/v31_12w_1-4-7.json) | |
 | 32 | 11 | 0/2/9 | 8 | exact | [v32_11w_0-2-9](draws/v32_11w_0-2-9.json) | shortest possible; no one-opponent nights (Claude) |
+| 33 | 12 | 0/4/8 | 9 | exact | [v33_12w_0-4-8](draws/v33_12w_0-4-8.json) | shortest possible, and fewest lane pairs; symmetry of order nine ([method](../../contrib/issues-2026-12-22/36-lanes-33-34/README.md)) |
 | 33 | 13 | 2/3/8 | 9 | exact | [v33_13w_2-3-8](draws/v33_13w_2-3-8.json) | 36 in 12 minus 3, plus a transfer week (Astra) |
 | 33 | 14 | 3/4/7 | 10 | exact | [v33_14w_3-4-7](draws/v33_14w_3-4-7.json) | 40-bowler round minus 7 (Astra) |
 | 34 | 12 | 0/3/9 | 10 | 6 off | [v34_12w_0-3-9](draws/v34_12w_0-3-9.json) | shortest possible; add bowler 34 to the ten-lane 33-bowler hybrid |
+| 34 | 12 | 0/3/9 | 9 | exact | [v34_12w_0-3-9_9lanes](draws/v34_12w_0-3-9_9lanes.json) | shortest possible, and fewest lane pairs; symmetry of order nine ([method](../../contrib/issues-2026-12-22/36-lanes-33-34/README.md)) |
 | 34 | 13 | 1/4/8 | 9 | exact | [v34_13w_1-4-8](draws/v34_13w_1-4-8.json) | 36 in 12 minus 2, plus a transfer week (Astra) |
 | 34 | 14 | 3/3/8 | 10 | exact | [v34_14w_3-3-8](draws/v34_14w_3-3-8.json) | 40-bowler round minus 6 (Astra) |
 | 35 | 12 | 0/2/10 | 9 | exact | [v35_12w_0-2-10](draws/v35_12w_0-2-10.json) | shortest possible; 36 in 12 minus 1 (Claude) |

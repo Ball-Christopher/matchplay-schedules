@@ -29,7 +29,7 @@ Difficulty is not the same as value. Several of the hardest items would change n
 | 2 | **Asymmetric 37 bowlers in 13 weeks** | 4 | There is no 13-week draw yet, and 14 scoring patterns are possible. Symmetries that keep the weeks can't have prime order 5 or more, and removing bowlers from the 40-bowler round fails by at least five intact foursomes. 38 in 13 was found on 22 December 2026 with a symmetry of order nine ([method](contrib/issues-2026-12-22/35-asym-38/README.md)). |
 | 4 | **Regular hybrid: 31 in 11 weeks** | 4 | 25 in 10 and 31 in 13 were found on 22 December 2026 with symmetries that also move the weeks. For 31 in 11, every symmetry group of more than three elements is ruled out ([cases](contrib/issues-2026-12-22/23-hybrid-25-31/README.md)), which leaves order two, order three, or none. |
 
-Next in line: 33 and 34 bowlers on nine lane pairs in 12 weeks (level 4; every small repair is excluded), and a proof that perfect lane balance within each pattern is impossible for trios at 18–36 or fours at 36 (level 4 as a proof, but improving the counts is only level 3).
+Next in line: a proof that perfect lane balance within each pattern is impossible for trios at 18–36 or fours at 36 (level 4 as a proof, but improving the counts is only level 3).
 
 ## Qualifying: the five hardest
 
@@ -54,7 +54,7 @@ These look harder than they used to:
 | Level | Issues |
 |:-:|---|
 | 4–5 | Asymmetric 25 and 26 in 9 weeks |
-| 4 | Asymmetric 37 in 13 weeks · regular hybrid 31 in 11 · 33 and 34 on nine lane pairs · a proof that 0 off within patterns is impossible (trios 18–36, fours 36) |
+| 4 | Asymmetric 37 in 13 weeks · regular hybrid 31 in 11 · a proof that 0 off within patterns is impossible (trios 18–36, fours 36) |
 | 3 | exact lanes in two- and three-meeting seasons · hybrid 37 with exact lanes in 14 weeks (needs new groups) · lane gap 2 all season at 20 and 36 (at 20, new groups) · a 24 round with 4 patterns, gap 2 and no repeated foursome · trios oil round 2s with no repeated trio, or a proof · an exact-lane round 2 for `3w36-oil-x2` · better hybrid and asymmetric lanes (36 at 12–14 weeks, 24 at 8, new coverings for 20, 23 and 24) · 16 in 6 weeks on 4 lane pairs · 20 in 8 with no wraps on 7 lane pairs · same-lane-pair bounds once groups are free · better within-pattern counts and the season-lanes trade-off curve · within-round lanes for multi-meeting seasons |
 | 2 | Hybrid 26 in 12 weeks (barely searched) · shorter two-meeting seasons (17 in 15, 23 in 17, 26 in 19: not searched) · fewer wrapped lanes at 26 and 30 · a same-lane-pair bound with fixed groups (small exhaustive search) · oil patterns and positions in the two-round files · regrouping the files left as they were · joint search of prefix order and lanes |
 | 1 | Vacancy and two-round files for 24 |
