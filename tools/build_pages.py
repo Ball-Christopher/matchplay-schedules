@@ -417,7 +417,7 @@ def analyse_season(path):
     many = {2: "Two", 3: "Three"}[lam]
     wrapped, empty = sum(len(x) == 2 for wk in W for x in wk), sum(not x for wk in W for x in wk)
     e = {
-        "id": f"{'as' if asym else 'hy'}{v}-" + "-".join(map(str, mix)) + f"-x{lam}",
+        "id": f"{'as' if asym else 'hy'}{v}-" + "-".join(map(str, mix)) + f"-x{lam}" + (f"-{n}lanes" if re.search(r"_\d+lanes$", path.stem) else ""),
         "file": f"hybrid/seasons/{path.stem}", "k": "a" if asym else "h", "slots": v, "bowlers": v,
         "kind": f"season{lam}", "label": f"{many} meetings, {n} lane pairs", "weeks": W, "lanes": n,
         "lambda": lam, "rounds": lam, "vacant": None, "blocks": blocks, "block_repeats": 0,
@@ -432,6 +432,10 @@ def analyse_season(path):
     notes = e["notes"]
     notes.append(f"Every couple {'is scored' if asym else 'meets'} exactly {'twice' if lam == 2 else 'three times'}, once on each oil pattern. "
                  f"Over the season every bowler has {e['mix_text']}.")
+    if e["id"] == "hy24-0-3-21-x3":
+        notes.append("Exact lanes are impossible for this mix on 8 lane pairs. hy24-0-3-21-x3-7lanes is exact on 7.")
+    if e["id"] == "hy24-0-3-21-x3-7lanes":
+        notes.append("Exact over the season, where hy24-0-3-21-x3 on 8 lane pairs has 6 bowlers off.")
     starts = list(itertools.accumulate([0] + blocks))
     even = all(len({tuple(sum(1 for i in range(a, b) for gs, ss in zip(W[i], S[i]) for g in gs if p in g
                               and (sum(g.index(p) in c for c in ss) if ss else len(g) - 1) == k) for k in (1, 2, 3))

@@ -44,7 +44,7 @@ Each round is one oil pattern, so two meetings need only two patterns and three 
 | Issue | Best so far | Start from |
 |---|---|---|
 | Exact lanes, two meetings | 37 regular in 34 weeks is 4 off. Regular 24 in 16 and 36 in 24 can't be exact on 8 and 12 lane pairs (proven). | `contrib/issues-2026-12-22/16-lanes-two-meeting/` |
-| Exact lanes, three meetings | 13 in 16 weeks (2 off), 14 in 16 (1), 20 regular in 24 (3), 23 in 24 (3), 24 in 24 (6), 25 and 26 in 28 (1 each), 37 and 38 in 40 (12 and 8) | `f-multi-round/season.cpp` |
+| Exact lanes, three meetings | Exact everywhere except regular 24 in 24 weeks on 8 lane pairs, where it is [proved impossible](contrib/issues-2026-12-22/17-lanes-three-meeting/README.md): 6 off in the library, 2 off found (two bowlers who never play one lane pair). Seven lane pairs is exact. | Whether 8 lane pairs can reach 1 off |
 | Shorter regular seasons, two meetings | 17 in 15 weeks, 23 in 17 and 26 in 19 pass the counting conditions and have not been searched. 37 and 38 can be rebuilt from the new 14- and 16-week rounds: 28 weeks for 37 (now 34) and 32 for 38. | `f-multi-round/joint.py`, `build_season.py` |
 | Regular 13 in 19 weeks, three meetings | Nine sets of week shapes annealed, none solved | `f-multi-round/joint.cpp` |
 
@@ -94,6 +94,7 @@ Full results and proofs: [hybrid/README.md](hybrid/README.md).
 
 ## Settled on 22 December 2026
 
+- **Exact lanes in three-meeting seasons:** 13, 14, regular 20, 23, asymmetric 24, 25, 26, 37 and 38 are now exact, and regular 24 has an exact version on 7 lane pairs. [Method](contrib/issues-2026-12-22/17-lanes-three-meeting/README.md)
 - **Lane balance within each pattern, trios:** 18, 24, 30 and 36 now have designs with lanes even within every pattern and exact over the season (the main `-oil` files). For 12, 27 visits off is proved the best with exact season lanes; that draw is in the folder. [Method and proof](contrib/issues-2026-12-22/05-pattern-lanes-trios/README.md)
 - **Exact lanes in two-meeting seasons:** 22 in 18 weeks, 29 in 28 and 14 in 11 are now exact on the same lane pairs, with the same groups in each round. [Method](contrib/issues-2026-12-22/16-lanes-two-meeting/README.md)
 - **Qualifying links after the rebuild:** the 31 draws at two to four blocks were searched again in the final order. 24 are better, and the other 7 are proved best on the whole order. [Field by field](contrib/issues-2026-12-22/44-links/README.md)

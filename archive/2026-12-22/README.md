@@ -13,5 +13,14 @@
 | `hy14-2-3-6-x2` | [season](hybrid/seasons/v14_11w_2-3-6.json) | bowlers off 1 → 0; same lane next week 23 → 17 | lane visits off even within rounds 21 → 22 |
 | `3w18-oil`, `3w24-oil`, `3w30-oil`, `3w36-oil` | same names in `3way/` | new designs: lane visits off within patterns 53, 24, 80, 200 → 0; same lane next week 15, 2, 5, 17 → 1 each | a repeated trio at 24, 30 and 36; walking 3–9% more |
 | `3w18-oil-lanes`, `3w24-oil-lanes`, `3w30-oil-lanes`, `3w36-oil-lanes` | same names in `3way/` | removed: the new `-oil` files are better on both lane measures | |
+| `as13-2-8-6-x3` | [season](hybrid/seasons/v13_16w_2-8-6_asym.json) | bowlers off lane balance 2 → 0; same lane next week 29 → 25 | nothing scored |
+| `as14-1-7-8-x3` | [season](hybrid/seasons/v14_16w_1-7-8_asym.json) | bowlers off lane balance 1 → 0; same lane next week 36 → 34 | lane visits off even within rounds 49 → 52 |
+| `hy20-3-9-12-x3` | [season](hybrid/seasons/v20_24w_3-9-12.json) | bowlers off lane balance 3 → 0; same lane next week 42 → 7 | nothing scored |
+| `as23-0-6-18-x3` | [season](hybrid/seasons/v23_24w_0-6-18_asym.json) | bowlers off lane balance 3 → 0; same lane next week 24 → 18 | nothing scored |
+| `as24-0-3-21-x3` | [season](hybrid/seasons/v24_24w_0-3-21_asym.json) | bowlers off lane balance 6 → 0; same lane next week 34 → 27 | nothing scored |
+| `as25-2-8-18-x3` | [season](hybrid/seasons/v25_28w_2-8-18_asym.json) | bowlers off lane balance 1 → 0; same lane next week 25 → 13 | nothing scored |
+| `as26-1-7-20-x3` | [season](hybrid/seasons/v26_28w_1-7-20_asym.json) | bowlers off lane balance 1 → 0; same lane next week 21 → 15 | nothing scored |
+| `as37-1-10-29-x3` | [season](hybrid/seasons/v37_40w_1-10-29_asym.json) | bowlers off lane balance 12 → 0; same lane next week 14 → 5; shared lane pairs 2 → 0 | couples in a group unscored 43 → 51 |
+| `as38-1-7-32-x3` | [season](hybrid/seasons/v38_40w_1-7-32_asym.json) | bowlers off lane balance 8 → 0; same lane next week 12 → 7; shared lane pairs 5 → 0 | couples in a group unscored 35 → 54 |
 
 Season lanes (except where the table says better), positions and couple counts are unchanged, and no file needs more oil patterns. [Proofs and checks](../../contrib/issues-2026-12-22/10-same-lane-12/README.md)
