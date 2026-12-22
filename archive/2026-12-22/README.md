@@ -30,5 +30,26 @@
 | `4w32-oil` | `4way/v32_oil` | new design: lane visits off within patterns 539 → 252; same lane next week 61 → 31; couples in consecutive weeks 7 → 4 | walking 2580 → 2666 |
 | `4w32-oil-lanes` | `4way/v32_oil_lanes` | removed: the new `4w32-oil` is better on both lane measures (350 → 252, and 31 bowlers off → 0) | |
 | `hy38-7-0-10` | [draw](hybrid/files/v38_7-0-10_mixed.json) | replaced by `hy38-1-6-8`: 17 weeks → 15; lane pairs 12 → 11; shared lane pairs 24 → 6; same lane next week 2 → 1 | nothing scored |
+| `v13_11w_2-5-4_asym` | [season](hybrid/seasons/v13_11w_2-5-4_asym.json) | same lane next week 17 → 12 | nothing scored |
+| `v14_11w_1-5-5_asym` | [season](hybrid/seasons/v14_11w_1-5-5_asym.json) | visits out within rounds 18 → 17; same lane next week 16 → 13 | nothing scored |
+| `v14_12w_2-6-4_asym` | [season](hybrid/seasons/v14_12w_2-6-4_asym.json) | bowlers off 1 → 0; same lane next week 10 → 4; repeated groups 1 → 0 | nothing scored |
+| `v14_18w_3-9-6_asym` | [season](hybrid/seasons/v14_18w_3-9-6_asym.json) | visits out within rounds 63 → 0; same lane next week 42 → 7 | nothing scored |
+| `v15_15w_0-3-12` | [season](hybrid/seasons/v15_15w_0-3-12.json) | visits out within rounds 42 → 40; same lane next week 38 → 36 | nothing scored |
+| `v16_15w_0-0-15` | [season](hybrid/seasons/v16_15w_0-0-15.json) | same lane next week 50 → 48 | nothing scored |
+| `v18_18w_2-16-0` | [season](hybrid/seasons/v18_18w_2-16-0.json) | bowlers off 2 → 0; visits out within rounds 54 → 0; same lane next week 18 → 3 | nothing scored |
+| `v18_24w_3-15-6` | [season](hybrid/seasons/v18_24w_3-15-6.json) | bowlers off 6 → 0; visits out within rounds 82 → 0; same lane next week 32 → 5 | nothing scored |
+| `v18_27w_3-24-0` | [season](hybrid/seasons/v18_27w_3-24-0.json) | visits out within rounds 21 → 0; same lane next week 12 → 1 | nothing scored |
+| `v22_27w_9-0-18` | [season](hybrid/seasons/v22_27w_9-0-18.json) | visits out within rounds 32 → 0; same lane next week 28 → 5 | nothing scored |
+| `v23_16w_0-4-12_asym` | [season](hybrid/seasons/v23_16w_0-4-12_asym.json) | same lane next week 14 → 8 | nothing scored |
+| `v24_16w_0-2-14` | [season](hybrid/seasons/v24_16w_0-2-14.json) | bowlers off 8 → 7; visits out within rounds 80 → 72 | nothing scored |
+| `v24_16w_0-2-14_asym` | [season](hybrid/seasons/v24_16w_0-2-14_asym.json) | same lane next week 15 → 12 | nothing scored |
+| `v24_17w_0-5-12` | [season](hybrid/seasons/v24_17w_0-5-12.json) | visits out within rounds 67 → 36; same lane next week 1 → 0 | nothing scored |
+| `v24_24w_0-3-21_7lanes` | [season](hybrid/seasons/v24_24w_0-3-21_7lanes.json) | visits out within rounds 45 → 42; same lane next week 2 → 0 | nothing scored |
+| `v33_24w_0-8-16` | [season](hybrid/seasons/v33_24w_0-8-16.json) | visits out within rounds 36 → 12; same lane next week 4 → 0 | nothing scored |
+| `v33_36w_0-12-24` | [season](hybrid/seasons/v33_36w_0-12-24.json) | visits out within rounds 99 → 19; same lane next week 3 → 0 | nothing scored |
+| `v34_24w_0-6-18_asym` | [season](hybrid/seasons/v34_24w_0-6-18_asym.json) | visits out within rounds 48 → 17; same lane next week 4 → 0 | nothing scored |
+| `v34_36w_0-9-27_asym` | [season](hybrid/seasons/v34_36w_0-9-27_asym.json) | visits out within rounds 72 → 27; same lane next week 6 → 0 | nothing scored |
+| `v36_24w_0-2-22` | [season](hybrid/seasons/v36_24w_0-2-22.json) | bowlers off 22 → 17; visits out within rounds 272 → 174; same lane next week 2 → 0 | nothing scored |
+| `v36_26w_4-0-22` | [season](hybrid/seasons/v36_26w_4-0-22.json) | bowlers off 8 → 0; visits out within rounds 42 → 0; same lane next week 21 → 7 | nothing scored |
 
 Season lanes (except where the table says better), positions and couple counts are unchanged, and no file needs more oil patterns. [Proofs and checks](../../contrib/issues-2026-12-22/10-same-lane-12/README.md)

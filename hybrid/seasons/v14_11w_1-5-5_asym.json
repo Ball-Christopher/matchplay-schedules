@@ -4,18 +4,18 @@
  "lambda": 2,
  "blocks": [5, 6],
  "rounds": ["contrib/mixed-weeks-2026-12-13/f-multi-round/rounds/v14_5w_unfair_class1of1.json", "contrib/mixed-weeks-2026-12-13/f-multi-round/rounds/v14_6w_compensating_for1.json"],
- "method": "Season-fair seasons for V-2 and V-3 bowlers, V = 16, 28, 40: L rounds in L*(V-1)/3 + 1 weeks.  Rounds 1..L-1 are the one-meeting fours round on V bowlers without 2 (or 3, not from one foursome) of them: (V-1)/3 weeks, every couple once, every couple in a group scores. They are not fair: the few bowlers who once play 2-way (class A: 2 bowlers for V-2, 6 for V-3) have one more 1-opponent night and two fewer 2-opponent nights than the rest. The A sets of these rounds are made disjoint. The last round is an asymmetric draw of (V-1)/3 + 1 weeks whose scoring nights are chosen again (rescore.py) so that exactly the former A bowlers have one 1-opponent night fewer. Lane pairs: annealed (build_season.py). Lanes and week order re-laid on 13 December 2026 (tools/polish) to avoid the same lane pair two weeks running.",
+ "method": "Season-fair seasons for V-2 and V-3 bowlers, V = 16, 28, 40: L rounds in L*(V-1)/3 + 1 weeks.  Rounds 1..L-1 are the one-meeting fours round on V bowlers without 2 (or 3, not from one foursome) of them: (V-1)/3 weeks, every couple once, every couple in a group scores. They are not fair: the few bowlers who once play 2-way (class A: 2 bowlers for V-2, 6 for V-3) have one more 1-opponent night and two fewer 2-opponent nights than the rest. The A sets of these rounds are made disjoint. The last round is an asymmetric draw of (V-1)/3 + 1 weeks whose scoring nights are chosen again (rescore.py) so that exactly the former A bowlers have one 1-opponent night fewer. Lane pairs: annealed (build_season.py). Lanes and week order re-laid on 13 December 2026 (tools/polish) to avoid the same lane pair two weeks running. On 22 December 2026 lane pairs, week order inside each round and the bowlers' names in the later rounds were chosen again for even lanes within every round (contrib/issues-2026-12-22/13-round-lanes/rounds.cpp).",
  "weeks": [
-  [[6, 1, 11], [2, 5, 12], [7, 13, 10, 4], [3, 9, 8, 14]],
-  [[10, 3, 5], [4, 9, 6], [13, 2, 11, 8], [1, 12, 14, 7]],
-  [[8, 12, 4], [11, 7, 3], [6, 14, 2, 10], [9, 5, 13, 1]],
-  [[7, 2, 9], [1, 8, 10], [12, 6, 3, 13], [14, 11, 4, 5]],
-  [[14, 13], [11, 10, 12, 9], [5, 8, 7, 6], [2, 4, 1, 3]],
-  [{"group": [6, 4, 5, 11], "scored": [[5, 6], [4, 5], [6, 11], [4, 11], [4, 6]]}, {"group": [7, 14, 1, 13], "scored": [[7, 14], [13, 14], [1, 13], [7, 13]]}, [12, 3, 10, 9], [2, 8]],
-  [{"group": [8, 1, 13, 2], "scored": [[1, 2], [2, 13], [1, 8], [8, 13]]}, {"group": [4, 3, 6, 14], "scored": [[6, 14], [4, 14], [3, 14]]}, [5, 11], {"group": [10, 7, 9, 12], "scored": [[7, 12], [7, 9], [7, 10]]}],
-  [{"group": [14, 2, 5, 12], "scored": [[2, 5], [2, 12], [2, 14], [5, 12], [5, 14]]}, [11, 8, 3, 7], [9, 4, 1], [13, 10, 6]],
-  [{"group": [7, 1, 3, 6], "scored": [[1, 6], [1, 7], [1, 3], [6, 7], [3, 6]]}, [4, 13, 12], {"group": [9, 5, 14, 8], "scored": [[5, 9], [5, 8], [9, 14], [8, 14], [8, 9]]}, [11, 2, 10]],
-  [[9, 11, 13], {"group": [1, 10, 14, 5], "scored": [[1, 5], [5, 10], [1, 14], [10, 14], [1, 10]]}, {"group": [3, 7, 4, 2], "scored": [[2, 7], [2, 4], [2, 3], [4, 7], [3, 4]]}, [12, 6, 8]],
-  [[8, 10, 4], [6, 9, 2], {"group": [14, 12, 11, 1], "scored": [[12, 14], [1, 12], [11, 12], [11, 14], [1, 11]]}, {"group": [5, 13, 7, 3], "scored": [[5, 7], [5, 13], [3, 5], [3, 13]]}]
+  [[4, 12, 8], [3, 7, 11], [6, 14, 2, 10], [13, 5, 9, 1]],
+  [[10, 3, 5], [6, 4, 9], [11, 8, 13, 2], [1, 12, 14, 7]],
+  [[1, 11, 6], [12, 5, 2], [10, 4, 7, 13], [8, 9, 3, 14]],
+  [[2, 9, 7], [8, 10, 1], [3, 13, 12, 6], [14, 11, 4, 5]],
+  [[12, 10, 11, 9], [14, 13], [7, 6, 5, 8], [2, 3, 1, 4]],
+  [{"group": [4, 14, 8, 13], "scored": [[4, 13], [8, 13], [8, 14], [13, 14]]}, [9, 2, 6, 12], [1, 3], {"group": [5, 7, 10, 11], "scored": [[5, 10], [5, 11], [7, 10], [7, 11], [10, 11]]}],
+  [[7, 5], {"group": [13, 1, 4, 3], "scored": [[1, 4], [1, 13], [3, 4], [3, 13]]}, {"group": [10, 9, 11, 14], "scored": [[9, 14], [10, 14], [11, 14]]}, {"group": [6, 8, 2, 12], "scored": [[2, 8], [6, 8], [8, 12]]}],
+  [{"group": [9, 4, 8, 11], "scored": [[4, 8], [4, 9], [4, 11], [8, 11], [9, 11]]}, {"group": [2, 7, 14, 3], "scored": [[2, 3], [2, 7], [2, 14], [3, 7], [3, 14]]}, [5, 1, 12], [13, 6, 10]],
+  [{"group": [14, 1, 7, 6], "scored": [[1, 6], [1, 7], [1, 14], [6, 7], [7, 14]]}, [11, 13, 12], [5, 3, 9, 8], [10, 2, 4]],
+  [[2, 5, 13], {"group": [8, 10, 1, 9], "scored": [[1, 8], [1, 9], [1, 10], [8, 10], [9, 10]]}, {"group": [4, 12, 14, 7], "scored": [[4, 7], [4, 12], [4, 14], [7, 12], [12, 14]]}, [6, 11, 3]],
+  [[3, 12, 10], {"group": [14, 6, 5, 4], "scored": [[4, 5], [4, 6], [5, 6], [5, 14], [6, 14]]}, [11, 2, 1], {"group": [7, 13, 8, 9], "scored": [[7, 8], [7, 9], [7, 13], [9, 13]]}]
  ]
 }

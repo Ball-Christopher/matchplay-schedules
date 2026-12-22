@@ -434,6 +434,11 @@ def analyse_season(path):
                  f"Over the season every bowler has {e['mix_text']}.")
     if e["id"] == "hy24-0-3-21-x3":
         notes.append("Exact lanes are impossible for this mix on 8 lane pairs. hy24-0-3-21-x3-7lanes is exact on 7.")
+    if e["id"] in ("hy24-0-2-14-x2", "hy36-0-2-22-x2"):
+        notes.append(f"Exact lanes are impossible for this mix on {n} lane pairs with every week in one format. {e['id']}-{ {24: 7, 36: 10}[v] }lanes, "
+                     f"with mixed weeks, is exact on {({24: 7, 36: 10})[v]}.")
+    if e["id"] in ("hy24-0-2-14-x2-7lanes", "hy36-0-2-22-x2-10lanes"):
+        notes.append(f"The same season mix as {e['id'].rsplit('-', 1)[0]} on fewer lane pairs, with exact lanes, but some weeks mix trios and foursomes.")
     if e["id"] == "hy24-0-3-21-x3-7lanes":
         notes.append("Exact over the season, where hy24-0-3-21-x3 on 8 lane pairs has 6 bowlers off.")
     starts = list(itertools.accumulate([0] + blocks))

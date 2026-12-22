@@ -239,8 +239,8 @@ A `-vacant` schedule is for N−1 bowlers. The table is written by `tools/build_
 | `hy18-11-3-0` | 18 | 14 | 1× | exact | 3 weeks 3-way, 11 weeks 2-way | [hybrid/files/v18_11-3-0.json](hybrid/files/v18_11-3-0.json) |
 | `hy18-2-10-4-x2` | 18 | 16 | 2× | exact | 10 weeks 3-way, 4 weeks 4-way, 2 weeks 2-way; patterns 8+8 | [hybrid/seasons/v18_16w_2-10-4.json](hybrid/seasons/v18_16w_2-10-4.json) |
 | `hy18-6-2-8-x2` | 18 | 16 | 2× | exact | 2 weeks 3-way, 8 weeks 4-way, 6 weeks 2-way; patterns 8+8 | [hybrid/seasons/v18_16w_6-2-8.json](hybrid/seasons/v18_16w_6-2-8.json) |
-| `hy18-2-16-0-x2` | 18 | 18 | 2× | 2 bowler(s) off | 16 weeks 3-way, 2 weeks 2-way; patterns 9+9 | [hybrid/seasons/v18_18w_2-16-0.json](hybrid/seasons/v18_18w_2-16-0.json) |
-| `hy18-3-15-6-x3` | 18 | 24 | 3× | 6 bowler(s) off | 15 weeks 3-way, 6 weeks 4-way, 3 weeks 2-way; patterns 8+8+8 | [hybrid/seasons/v18_24w_3-15-6.json](hybrid/seasons/v18_24w_3-15-6.json) |
+| `hy18-2-16-0-x2` | 18 | 18 | 2× | exact | 16 weeks 3-way, 2 weeks 2-way; patterns 9+9 | [hybrid/seasons/v18_18w_2-16-0.json](hybrid/seasons/v18_18w_2-16-0.json) |
+| `hy18-3-15-6-x3` | 18 | 24 | 3× | exact | 15 weeks 3-way, 6 weeks 4-way, 3 weeks 2-way; patterns 8+8+8 | [hybrid/seasons/v18_24w_3-15-6.json](hybrid/seasons/v18_24w_3-15-6.json) |
 | `hy18-9-3-12-x3` | 18 | 24 | 3× | exact | 3 weeks 3-way, 12 weeks 4-way, 9 weeks 2-way; patterns 8+8+8 | [hybrid/seasons/v18_24w_9-3-12.json](hybrid/seasons/v18_24w_9-3-12.json) |
 | `hy18-3-24-0-x3` | 18 | 27 | 3× | exact | 24 weeks 3-way, 3 weeks 2-way; patterns 9+9+9 | [hybrid/seasons/v18_27w_3-24-0.json](hybrid/seasons/v18_27w_3-24-0.json) |
 | `hy19-6-6-0` | 19 | 12 | 1× | exact | 6 weeks 3-way, 6 weeks 2-way | [hybrid/files/v19_6-6-0_mixed.json](hybrid/files/v19_6-6-0_mixed.json) |
@@ -298,7 +298,8 @@ A `-vacant` schedule is for N−1 bowlers. The table is written by `tools/build_
 | `hy24-7-5-2` | 24 | 14 | 1× | exact | 5 weeks 3-way, 2 weeks 4-way, 7 weeks 2-way | [hybrid/files/v24_7-5-2.json](hybrid/files/v24_7-5-2.json) |
 | `hy24-8-3-3` | 24 | 14 | 1× | exact | 3 weeks 3-way, 3 weeks 4-way, 8 weeks 2-way | [hybrid/files/v24_8-3-3.json](hybrid/files/v24_8-3-3.json) |
 | `hy24-9-1-4` | 24 | 14 | 1× | exact | 1 week 3-way, 4 weeks 4-way, 9 weeks 2-way | [hybrid/files/v24_9-1-4.json](hybrid/files/v24_9-1-4.json) |
-| `hy24-0-2-14-x2` | 24 | 16 | 2× | 8 bowler(s) off | 2 weeks 3-way, 14 weeks 4-way; patterns 8+8 | [hybrid/seasons/v24_16w_0-2-14.json](hybrid/seasons/v24_16w_0-2-14.json) |
+| `hy24-0-2-14-x2` | 24 | 16 | 2× | 7 bowler(s) off | 2 weeks 3-way, 14 weeks 4-way; patterns 8+8 | [hybrid/seasons/v24_16w_0-2-14.json](hybrid/seasons/v24_16w_0-2-14.json) |
+| `hy24-0-2-14-x2-7lanes` | 24 | 16 | 2× | exact | 2 weeks 3-way, 14 weeks 4-way; patterns 8+8 | [hybrid/seasons/v24_16w_0-2-14_7lanes.json](hybrid/seasons/v24_16w_0-2-14_7lanes.json) |
 | `hy24-0-5-12-x2` | 24 | 17 | 2× | exact | 5 weeks 3-way, 12 weeks 4-way; patterns 8+9 | [hybrid/seasons/v24_17w_0-5-12.json](hybrid/seasons/v24_17w_0-5-12.json) |
 | `hy24-0-8-10-x2` | 24 | 18 | 2× | exact | 8 weeks 3-way, 10 weeks 4-way; patterns 9+9 | [hybrid/seasons/v24_18w_0-8-10.json](hybrid/seasons/v24_18w_0-8-10.json) |
 | `hy24-4-0-14-x2` | 24 | 18 | 2× | exact | 14 weeks 4-way, 4 weeks 2-way; patterns 9+9 | [hybrid/seasons/v24_18w_4-0-14.json](hybrid/seasons/v24_18w_4-0-14.json) |
@@ -361,9 +362,10 @@ A `-vacant` schedule is for N−1 bowlers. The table is written by `tools/build_
 | `hy36-3-1-10` | 36 | 14 | 1× | exact | 1 week 3-way, 10 weeks 4-way, 3 weeks 2-way | [hybrid/files/v36_3-1-10.json](hybrid/files/v36_3-1-10.json) |
 | `hy36-2-3-9-mixed` | 36 | 14 | 1× | exact | 3 weeks 3-way, 9 weeks 4-way, 2 weeks 2-way | [hybrid/files/v36_2-3-9_mixed.json](hybrid/files/v36_2-3-9_mixed.json) |
 | `hy36-1-17-0` | 36 | 18 | 1× | exact | 17 weeks 3-way, 1 week 2-way | [hybrid/files/v36_1-17-0.json](hybrid/files/v36_1-17-0.json) |
-| `hy36-0-2-22-x2` | 36 | 24 | 2× | 22 bowler(s) off | 2 weeks 3-way, 22 weeks 4-way; patterns 12+12 | [hybrid/seasons/v36_24w_0-2-22.json](hybrid/seasons/v36_24w_0-2-22.json) |
+| `hy36-0-2-22-x2` | 36 | 24 | 2× | 17 bowler(s) off | 2 weeks 3-way, 22 weeks 4-way; patterns 12+12 | [hybrid/seasons/v36_24w_0-2-22.json](hybrid/seasons/v36_24w_0-2-22.json) |
+| `hy36-0-2-22-x2-10lanes` | 36 | 24 | 2× | exact | 2 weeks 3-way, 22 weeks 4-way; patterns 12+12 | [hybrid/seasons/v36_24w_0-2-22_10lanes.json](hybrid/seasons/v36_24w_0-2-22_10lanes.json) |
 | `hy36-0-8-18-x2` | 36 | 26 | 2× | exact | 8 weeks 3-way, 18 weeks 4-way; patterns 13+13 | [hybrid/seasons/v36_26w_0-8-18.json](hybrid/seasons/v36_26w_0-8-18.json) |
-| `hy36-4-0-22-x2` | 36 | 26 | 2× | 8 bowler(s) off | 22 weeks 4-way, 4 weeks 2-way; patterns 13+13 | [hybrid/seasons/v36_26w_4-0-22.json](hybrid/seasons/v36_26w_4-0-22.json) |
+| `hy36-4-0-22-x2` | 36 | 26 | 2× | exact | 22 weeks 4-way, 4 weeks 2-way; patterns 13+13 | [hybrid/seasons/v36_26w_4-0-22.json](hybrid/seasons/v36_26w_4-0-22.json) |
 | `hy37-0-6-8` | 37 | 14 | 1× | 3 bowler(s) off | 6 weeks 3-way, 8 weeks 4-way | [hybrid/files/v37_0-6-8_mixed.json](hybrid/files/v37_0-6-8_mixed.json) |
 | `hy37-6-3-8` | 37 | 17 | 1× | exact | 3 weeks 3-way, 8 weeks 4-way, 6 weeks 2-way | [hybrid/files/v37_6-3-8_mixed.json](hybrid/files/v37_6-3-8_mixed.json) |
 | `hy37-0-12-16-x2` | 37 | 28 | 2× | exact | 12 weeks 3-way, 16 weeks 4-way; patterns 14+14 | [hybrid/seasons/v37_28w_0-12-16.json](hybrid/seasons/v37_28w_0-12-16.json) |
@@ -395,7 +397,7 @@ A `-vacant` schedule is for N−1 bowlers. The table is written by `tools/build_
 | `as14-1-3-2` | 14 | 6 | 1× | exact | asymmetric: 2 nights scoring 3 opponents, 3 nights scoring 2 opponents, 1 night scoring 1 opponent | [hybrid/asymmetric/draws/v14_6w_1-3-2.json](hybrid/asymmetric/draws/v14_6w_1-3-2.json) |
 | `as14-1-5-5-x2` | 14 | 11 | 2× | exact | asymmetric: 5 nights scoring 3 opponents, 5 nights scoring 2 opponents, 1 night scoring 1 opponent; patterns 5+6 | [hybrid/seasons/v14_11w_1-5-5_asym.json](hybrid/seasons/v14_11w_1-5-5_asym.json) |
 | `as14-0-10-2-x2` | 14 | 12 | 2× | exact | asymmetric: 2 nights scoring 3 opponents, 10 nights scoring 2 opponents; patterns 6+6 | [hybrid/seasons/v14_12w_0-10-2_asym.json](hybrid/seasons/v14_12w_0-10-2_asym.json) |
-| `as14-2-6-4-x2` | 14 | 12 | 2× | 1 bowler(s) off | asymmetric: 4 nights scoring 3 opponents, 6 nights scoring 2 opponents, 2 nights scoring 1 opponent; patterns 6+6 | [hybrid/seasons/v14_12w_2-6-4_asym.json](hybrid/seasons/v14_12w_2-6-4_asym.json) |
+| `as14-2-6-4-x2` | 14 | 12 | 2× | exact | asymmetric: 4 nights scoring 3 opponents, 6 nights scoring 2 opponents, 2 nights scoring 1 opponent; patterns 6+6 | [hybrid/seasons/v14_12w_2-6-4_asym.json](hybrid/seasons/v14_12w_2-6-4_asym.json) |
 | `as14-1-7-8-x3` | 14 | 16 | 3× | exact | asymmetric: 8 nights scoring 3 opponents, 7 nights scoring 2 opponents, 1 night scoring 1 opponent; patterns 5+5+6 | [hybrid/seasons/v14_16w_1-7-8_asym.json](hybrid/seasons/v14_16w_1-7-8_asym.json) |
 | `as14-0-15-3-x3` | 14 | 18 | 3× | exact | asymmetric: 3 nights scoring 3 opponents, 15 nights scoring 2 opponents; patterns 6+6+6 | [hybrid/seasons/v14_18w_0-15-3_asym.json](hybrid/seasons/v14_18w_0-15-3_asym.json) |
 | `as14-3-9-6-x3` | 14 | 18 | 3× | exact | asymmetric: 6 nights scoring 3 opponents, 9 nights scoring 2 opponents, 3 nights scoring 1 opponent; patterns 6+6+6 | [hybrid/seasons/v14_18w_3-9-6_asym.json](hybrid/seasons/v14_18w_3-9-6_asym.json) |
