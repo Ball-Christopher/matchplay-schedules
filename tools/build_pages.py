@@ -257,7 +257,8 @@ HYBRID_NOTES = {
     "hy16-3-0-4": ["3 bowlers off is the best possible for this mix with one format a week (proven). hy16-3-0-4-mixed has 2 off."],
     "hy18-1-5-2": ["8 weeks is the shortest possible for 18 bowlers when everyone in a group plays everyone."],
     "hy18-3-1-4": ["8 weeks, the shortest possible, on 5 lane pairs instead of 6."],
-    "hy20-1-3-4": ["8 weeks is the shortest possible for 20 bowlers when everyone in a group plays everyone."],
+    "hy20-1-3-4": ["8 weeks is the shortest possible for 20 bowlers when everyone in a group plays everyone. hy20-1-3-4-7lanes shares a lane pair only once, on seven lane pairs."],
+    "hy20-1-3-4-7lanes": ["The same length as hy20-1-3-4, with one shared lane pair instead of two, for one more lane pair."],
     "hy20-4-0-5": ["9 weeks is the shortest possible for 20 bowlers with one format a week. hy20-1-3-4 takes 8 by mixing group sizes."],
     "hy24-0-1-7": ["Exact lanes are impossible for this mix on 8 lane pairs: each lane pair gets 3 + 4x visits, never the 24 needed. "
                    "hy24-0-1-7-mixed is closer, on 7 lane pairs."],

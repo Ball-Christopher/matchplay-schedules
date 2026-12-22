@@ -1,0 +1,24 @@
+Final lines of the runs the README relies on (f = fixed bowlers, r = fixed weeks)
+== order three, grp (rerun 19:22 after the first run was lost)
+options 11558 items 128 | kinds 495307 | COMPLETE kinds done 495307 nodes 44881594 sols 8 usable 8 distinct 2 SOLVED 0
+== order three, z3cases
+F2 82 classes 4 F1 2223 pairs 1134 cases 8
+END cases 8 complete 8 nodes 40072604 sols 24
+== order five and other order-three layouts
+Z5 0,0,0,0 0,1,1,1 options 5940 items 74 | 7 choices made, kinds 0, 0s | COMPLETE kinds done 0 nodes 0 sols 0 usable 0 distinct 0 SOLVED 0 0s
+Z5 0,0,0,1,1,1,1,1 0,1,1,1 options 2595 items 98 | 3 choices made, kinds 0, 0s | COMPLETE kinds done 0 nodes 0 sols 0 usable 0 distinct 0 SOLVED 0 0s
+Z5 0,0,1,1,1,1,1,1,1,1,1,1 0,1,1,1 options 1565 items 142 | 1 choices made, kinds 0, 0s | COMPLETE kinds done 0 nodes 0 sols 0 usable 0 distinct 0 SOLVED 0 0s
+Z5 0,0,0,0 1,1,1,1,1,1,1,1 options 2040 items 74 | 1 choices made, kinds 0, 0s | COMPLETE kinds done 0 nodes 0 sols 0 usable 0 distinct 0 SOLVED 0 0s
+Z5 0,0,0,1,1,1,1,1 1,1,1,1,1,1,1,1 options 520 items 118 | 1 choices made, kinds 0, 0s | COMPLETE kinds done 0 nodes 0 sols 0 usable 0 distinct 0 SOLVED 0 0s
+Z3 0,0,0,0,0,0,1,1 0,1,1,1,1,1 options 8375 items 132 | 8 choices made, kinds 0, 0s | COMPLETE kinds done 0 nodes 0 sols 0 usable 0 distinct 0 SOLVED 0 0s
+Z3 0,0,0,0,0,0,1,1 1,1,1,1,1,1,1,1 options 5192 items 136 | 3 choices made, kinds 0, 0s | COMPLETE kinds done 0 nodes 0 sols 0 usable 0 distinct 0 SOLVED 0 0s
+Z3 0,0,0,0,0,1,1,1,1,1 0,0,1,1 options 7730 items 140 | 3 choices made, kinds 0, 0s | COMPLETE kinds done 0 nodes 0 sols 0 usable 0 distinct 0 SOLVED 0 0s
+Z3 0,0,0,0,0,1,1,1,1,1 0,1,1,1,1,1 options 5105 items 150 | 9 choices made, kinds 0, 0s | COMPLETE kinds done 0 nodes 0 sols 0 usable 0 distinct 0 SOLVED 0 0s
+Z3 0,0,0,0,0,1,1,1,1,1 1,1,1,1,1,1,1,1 options 2480 items 160 | 2 choices made, kinds 0, 0s | COMPLETE kinds done 0 nodes 0 sols 0 usable 0 distinct 0 SOLVED 0 0s
+== order two
+f4 r4 options 11708 items 202 | 19 choices made, kinds 1595517, 119s | COMPLETE kinds done 1595517 nodes 22680745 sols 0 usable 0 distinct 0 SOLVED 0 204s
+f0 r2 options 18110 items 190 | 16 choices made, kinds 3345318, 399s | COMPLETE kinds done 3345318 nodes 293165070 sols 3 usable 3 distinct 1 SOLVED 0 1273s
+f2 r2 STOPPED by me:   720s done 192090 of 2002363 nodes 3.44e+08 sols 0 distinct 0 solved 0
+f2 r4 STOPPED by me:   840s done 1027101 of 5741572 nodes 1.88e+08 sols 0 distinct 0 solved 0
+f0 r4 options 18220 items 190 | 15 choices made, kinds 7303563, 437s | STOPPED kinds done 3910094 nodes 2339373056 sols 4 usable 2 distinct 2 SOLVED 0 3301s
+exit 0

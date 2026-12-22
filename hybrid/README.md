@@ -56,6 +56,7 @@ For leagues scoring individual head-to-head comparisons within a foursome, the [
 | 18 | 11 / 3 / 0 | 14 | 6 | exact | 35 | uniform |  | `v18_11-3-0` |
 | 19 | 6 / 6 / 0 | 12 | 8 | exact |  | mixed |  | `v19_6-6-0_mixed` |
 | 20 | 1 / 3 / 4 | 8 | 6 | exact | 2 | mixed | shortest possible | `v20_1-3-4_mixed` |
+| 20 | 1 / 3 / 4 | 8 | 7 | exact | 1 | mixed | one shared lane pair fewer | `v20_1-3-4_mixed_7lanes` |
 | 20 | 4 / 0 / 5 | 9 | 5 | exact | 20 | uniform | shortest possible with uniform weeks | `v20_4-0-5` |
 | 20 | 7 / 0 / 4 | 11 | 5 | exact | 35 | uniform |  | `v20_7-0-4` |
 | 20 | 10 / 0 / 3 | 13 | 5 | exact | 50 | uniform |  | `v20_10-0-3` |

@@ -251,6 +251,7 @@ A `-vacant` schedule is for N−1 bowlers. The table is written by `tools/build_
 | `hy18-3-24-0-x3` | 18 | 27 | 3× | exact | 24 weeks 3-way, 3 weeks 2-way; patterns 9+9+9 | [hybrid/seasons/v18_27w_3-24-0.json](hybrid/seasons/v18_27w_3-24-0.json) |
 | `hy19-6-6-0` | 19 | 12 | 1× | exact | 6 weeks 3-way, 6 weeks 2-way | [hybrid/files/v19_6-6-0_mixed.json](hybrid/files/v19_6-6-0_mixed.json) |
 | `hy20-1-3-4` | 20 | 8 | 1× | exact | 3 weeks 3-way, 4 weeks 4-way, 1 week 2-way | [hybrid/files/v20_1-3-4_mixed.json](hybrid/files/v20_1-3-4_mixed.json) |
+| `hy20-1-3-4-7lanes` | 20 | 8 | 1× | exact | 3 weeks 3-way, 4 weeks 4-way, 1 week 2-way | [hybrid/files/v20_1-3-4_mixed_7lanes.json](hybrid/files/v20_1-3-4_mixed_7lanes.json) |
 | `hy20-4-0-5` | 20 | 9 | 1× | exact | 5 weeks 4-way, 4 weeks 2-way | [hybrid/files/v20_4-0-5.json](hybrid/files/v20_4-0-5.json) |
 | `hy20-7-0-4` | 20 | 11 | 1× | exact | 4 weeks 4-way, 7 weeks 2-way | [hybrid/files/v20_7-0-4.json](hybrid/files/v20_7-0-4.json) |
 | `hy20-10-0-3` | 20 | 13 | 1× | exact | 3 weeks 4-way, 10 weeks 2-way | [hybrid/files/v20_10-0-3.json](hybrid/files/v20_10-0-3.json) |

@@ -1,0 +1,69 @@
+[resort]
+  12 parallel classes 51 sortings 46
+exit 0
+[lanes7_0w_7]
+grouping 1 (groups 6 6 6 6 7 7 6 6) | 0 wraps (1 ways): 4 off lanes 
+grouping 2 (groups 6 6 6 6 6 6 8 6) | 0 wraps: no room
+grouping 3 (groups 6 6 6 6 6 6 8 6) | 0 wraps: no room
+grouping 4 (groups 6 6 6 7 7 6 6 6) | 0 wraps (1 ways): 4 off lanes 
+grouping 5 (groups 6 6 6 7 7 6 6 6) | 0 wraps (1 ways): 3 off lanes 
+grouping 6 (groups 6 6 6 6 6 7 7 6) | 0 wraps (1 ways): 3 off lanes 
+grouping 7 (groups 6 6 6 6 6 6 8 6) | 0 wraps: no room
+grouping 8 (groups 6 6 6 6 6 6 7 7) | 0 wraps (1 ways): 3 off lanes 
+grouping 9 (groups 6 6 6 6 7 7 6 6) | 0 wraps (1 ways): 3 off lanes 
+grouping 10 (groups 6 6 6 6 6 6 8 6) | 0 wraps: no room
+exit 0
+[lanes7_wraps_7]
+grouping 1 (groups 6 6 6 6 7 7 6 6) | 0 wraps (1 ways): more than 0 off | 1 wraps (8 ways): more than 0 off | 2 wraps (22 ways): more than 0 off
+grouping 2 (groups 6 6 6 6 6 6 8 6) | 0 wraps: no room | 1 wraps (9 ways): more than 0 off | 2 wraps (24 ways): more than 0 off
+grouping 3 (groups 6 6 6 6 6 6 8 6) | 0 wraps: no room | 1 wraps (9 ways): more than 0 off | 2 wraps (24 ways): 0 off 
+grouping 4 (groups 6 6 6 7 7 6 6 6) | 0 wraps (1 ways): more than 0 off | 1 wraps (6 ways): more than 0 off | 2 wraps (12 ways): more than 0 off
+grouping 5 (groups 6 6 6 7 7 6 6 6) | 0 wraps (1 ways): more than 0 off | 1 wraps (6 ways): more than 0 off | 2 wraps (12 ways): more than 0 off
+grouping 6 (groups 6 6 6 6 6 7 7 6) | 0 wraps (1 ways): more than 0 off | 1 wraps (7 ways): more than 0 off | 2 wraps (15 ways): more than 0 off
+grouping 7 (groups 6 6 6 6 6 6 8 6) | 0 wraps: no room | 1 wraps (8 ways): more than 0 off | 2 wraps (16 ways): more than 0 off
+grouping 8 (groups 6 6 6 6 6 6 7 7) | 0 wraps (1 ways): more than 0 off | 1 wraps (7 ways): more than 0 off | 2 wraps (15 ways): more than 0 off
+grouping 9 (groups 6 6 6 6 7 7 6 6) | 0 wraps (1 ways): more than 0 off | 1 wraps (5 ways): more than 0 off | 2 wraps (7 ways): more than 0 off
+grouping 10 (groups 6 6 6 6 6 6 8 6) | 0 wraps: no room | 1 wraps (7 ways): 0 off | 2 wraps (9 ways): 0 off 
+exit 0
+[lanes7_wraps_6]
+grouping 1 (groups 6 6 6 6 7 7 6 6) | 0 wraps: no room | 1 wraps: no room | 2 wraps (22 ways): more than 0 off
+grouping 2 (groups 6 6 6 6 6 6 8 6) | 0 wraps: no room | 1 wraps: no room | 2 wraps (24 ways): more than 0 off
+grouping 3 (groups 6 6 6 6 6 6 8 6) | 0 wraps: no room | 1 wraps: no room | 2 wraps (24 ways): 0 off 
+grouping 4 (groups 6 6 6 7 7 6 6 6) | 0 wraps: no room | 1 wraps: no room | 2 wraps (12 ways): more than 0 off
+grouping 5 (groups 6 6 6 7 7 6 6 6) | 0 wraps: no room | 1 wraps: no room | 2 wraps (12 ways): more than 0 off
+grouping 6 (groups 6 6 6 6 6 7 7 6) | 0 wraps: no room | 1 wraps: no room | 2 wraps (15 ways): more than 0 off
+grouping 7 (groups 6 6 6 6 6 6 8 6) | 0 wraps: no room | 1 wraps: no room | 2 wraps (16 ways): more than 0 off
+grouping 8 (groups 6 6 6 6 6 6 7 7) | 0 wraps: no room | 1 wraps: no room | 2 wraps (15 ways): more than 0 off
+grouping 9 (groups 6 6 6 6 7 7 6 6) | 0 wraps: no room | 1 wraps: no room | 2 wraps (7 ways): more than 0 off
+grouping 10 (groups 6 6 6 6 6 6 8 6) | 0 wraps: no room | 1 wraps: no room | 2 wraps (9 ways): 0 off 
+exit 0
+[lanes7_8pairs]
+10
+exit 0
+[Z2 0,0,0,0,0,0,0,0,0,1,1 0,1,1,1,1,1,1]
+options 13398 items 197 | 11 choices made, kinds 0, 0s | COMPLETE kinds done 0 nodes 0 sols 0 usable 0 distinct 0 SOLVED 0 0s
+exit 0
+[Z2 0,0,0,0,0,0,0,0,1,1,1,1 0,0,0,1,1]
+options 13694 items 198 | 4 choices made, kinds 0, 0s | COMPLETE kinds done 0 nodes 0 sols 0 usable 0 distinct 0 SOLVED 0 0s
+exit 0
+[Z2 0,0,0,0,0,0,0,0,1,1,1,1 0,1,1,1,1,1,1]
+options 9722 items 206 | 11 choices made, kinds 0, 0s | COMPLETE kinds done 0 nodes 0 sols 0 usable 0 distinct 0 SOLVED 0 0s
+exit 0
+[Z2 0,0,0,0,0,0,0,1,1,1,1,1,1 0,0,0,1,1]
+options 10698 items 205 | 5 choices made, kinds 0, 0s | COMPLETE kinds done 0 nodes 0 sols 0 usable 0 distinct 0 SOLVED 0 0s
+exit 0
+[Z2 0,0,0,0,0,0,0,1,1,1,1,1,1 0,0,1,1,1,1]
+options 8964 items 211 | 27 choices made, kinds 0, 3s | COMPLETE kinds done 0 nodes 0 sols 0 usable 0 distinct 0 SOLVED 0 0s
+exit 0
+[Z2 0,0,0,0,0,0,0,1,1,1,1,1,1 0,1,1,1,1,1,1]
+options 7230 items 217 | 14 choices made, kinds 0, 0s | COMPLETE kinds done 0 nodes 0 sols 0 usable 0 distinct 0 SOLVED 0 0s
+exit 0
+[Z7 0,0,1,1,1,1,1,1 0,1]
+options 1212 items 76 | 2 choices made, kinds 0, 0s | COMPLETE kinds done 0 nodes 0 sols 0 usable 0 distinct 0 SOLVED 0 0s
+exit 0
+[Z7 0,1,1,1,1,1,1,1,1,1,1,1,1,1 0,1]
+options 1093 items 142 | 1 choices made, kinds 0, 0s | COMPLETE kinds done 0 nodes 0 sols 0 usable 0 distinct 0 SOLVED 0 0s
+exit 0
+[Z7 0,0,1,1,1,1,1,1 1,1,1,1,1,1,1,1]
+options 456 items 112 | 1 choices made, kinds 0, 0s | COMPLETE kinds done 0 nodes 0 sols 0 usable 0 distinct 0 SOLVED 0 0s
+exit 0

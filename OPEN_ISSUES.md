@@ -61,7 +61,7 @@ Each round is one oil pattern, so two meetings need only two patterns and three 
 | Better lanes | Still not exact: 36 in 12 weeks (0/1/11) is 5 off on 10 lane pairs, and 36 in 13 (1/2/10) is 3 off on 11. 24 in 8 (0/1/7) is 6 off on 7 and 16 in 7 (3/0/4) is 2 off on 4; both are proved the fewest for any draw on those lane pairs. | [22 December](contrib/issues-2026-12-22/26-hybrid-lanes/README.md): run `z9.cpp` longer on 36 in 13, where three sets of groups came close. [Earlier work](contrib/mixed-weeks-2026-12-13/e-lanes/README.md) |
 | Mixed sizes not found | 26 1/0/8 (nine weeks); 34 3/3/8, 3/6/6 and 3/9/4 (14 to 16 weeks, not searched now that 13 is found); other mixes for 39 | `hybrid/tools/mixed/`, `contrib/mixed-weeks-2026-12-13/d-hybrid-34-38/` |
 | Exact lanes for 24 in 9 weeks on 1/2/6 | Found on 22 December with mixed weeks on 7 lane pairs, one bowler off lane balance by one visit. None of the 21 seasons found can be exact on 7 or 8. | [Method and what is undecided](contrib/issues-2026-12-22/28-hybrid-24/README.md): Z4 and Z2×Z2 symmetries. Low odds |
-| 20 in 8 weeks with no wrapped lanes | Exact lanes on six lane pairs with two wraps, the minimum. Exact lanes on seven lane pairs were infeasible for about a dozen groupings. | `b-hybrid-12-24/lanes.py` |
+| 20 in 8 weeks with no wrapped lanes | One wrap with exact lanes on seven lane pairs, or two on six (the minimum there). The groups known, all the same 50 up to renaming, can't do without wraps and keep exact lanes: 3 bowlers off is the best. New groups would have a symmetry of order two at most. | [What was tried](contrib/issues-2026-12-22/29-hybrid-20/README.md): finish order two, starting with the 0/4 layout |
 | Citations | Some entries in `hybrid/LITERATURE.md` came from search snippets and are marked as such; they need confirming against the papers | `hybrid/LITERATURE.md` |
 
 ## Asymmetric seasons (only some head-to-heads in a group count)
@@ -92,6 +92,7 @@ Full results and proofs: [hybrid/README.md](hybrid/README.md).
 
 ## Settled on 22 December 2026
 
+- **20 bowlers in 8 weeks:** a version with one shared lane pair (was two), on seven lane pairs, and no same-lane weeks on six or seven. [Method](contrib/issues-2026-12-22/29-hybrid-20/README.md)
 - **24 bowlers in 9 weeks on 1/2/6:** exists with mixed weeks, 7 lane pairs, one bowler off lane balance. [Method](contrib/issues-2026-12-22/28-hybrid-24/README.md)
 - **4-way 36 over two rounds on 7 oil patterns** (was 8; bound 7), with a new round 1. The 8-pattern file stays, because its round 1 is `4w36-oil`. [Method](contrib/issues-2026-12-22/15-v36-x2/README.md)
 - **Better hybrid lanes:** 24 in 10 weeks (0/7/3) is exact, and 36 in 14 has exact versions on 11 lane pairs for 0/7/7 and 1/5/8, with mixed weeks. [Method and proofs](contrib/issues-2026-12-22/26-hybrid-lanes/README.md)
