@@ -10,7 +10,7 @@
 | 6×5 at 11 | **Solved**: nobody meets more than twice (was three), and every couple meets |
 | 6×5 at 12 | **Solved**: nobody meets more than twice (was three), and every couple meets |
 | 4×5 at 9 | **"At most twice" ruled out** by a published result, so three is optimal. Seating improved |
-| 10×5 at 9 | Undecided: one couple orbit short |
+| 10×5 at 9 | One couple orbit short here; solved on 23 December with blocks 5+2+2 ([method](../../issues-2026-12-23/03-qualifying-10x5x9/README.md)) |
 | 6×5 at 7, 7×5 at 8, 8×5 at 9 | Undecided: short sweeps only, nothing close |
 
 9×5 at 10 and 11 and 10×5 at 10 to 12 were left alone, as asked.
