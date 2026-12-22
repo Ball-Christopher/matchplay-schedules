@@ -38,3 +38,4 @@ if __name__ == "__main__":
     for f in ("v20_x2", "v20_oil_x2"): put("4way/" + f, "draws/4way_v20_x2.json")
     put("4way/v32_x2", "draws/4way_v32_x2.json"); put("4way/v32_oil_x2", "other/4way_v32_oil_x2.json")
     put("4way/v36_x2", "other/4way_v36_x2.json"); put("4way/v36_oil_x2", "other/4way_v36_oil_x2.json"); put("3way/v36_x2", "other/3way_v36_x2.json")
+    put("4way/v24_x2", "other/4way_v24_x2.json")

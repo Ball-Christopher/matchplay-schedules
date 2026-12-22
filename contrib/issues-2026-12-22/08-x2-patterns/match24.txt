@@ -1,0 +1,3 @@
+six-week packings read 20981 | different leaves 3317 | leaves needed 13
+matches by nauty certificate 0 | matches by closed-walk counts 0
+controls: known 6-week packings whose leave is in the list (must be all): 19 of 19 | by walks 19

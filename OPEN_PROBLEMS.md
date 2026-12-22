@@ -105,6 +105,7 @@ Status as of 1 December 2026. The evidence for each claim is in [METHODS.md](MET
 The main-round column is for the main rounds as they were before 13 December 2026. The main 20 and 36 files now use their oil rounds, so their two-round files reach 8.
 
 - **Proofs beyond the simple bound.**
+  - Main-first figures here are for round 1 as it was before 13 December 2026. For the re-laid rounds the fewest are 8 for 3-way 18, 20 for 3-way 30 and 22 for 4-way 24, all reached ([bounds](contrib/issues-2026-12-22/08-x2-patterns/README.md); the 22 relies on the packing24 list of week sets being complete).
   - 4-way 24 main: the groups that avoid every couple in round 1's last block (5 weeks) contain no complete week, so that block can't be extended at all. That forces 12 + ⌈23/7⌉ = 16.
   - 4-way 32 (either round 1): only 7 groups avoid round 1's last 8-week block, and a week needs 8, so the cut is forced. That gives 4 + ⌈31/10⌉ = 8.
 - **3-way 36 oil (Astra, third batch):** round 2 is three 12-bowler layers plus two transversal systems, and its first 3 weeks join round 1's 9-week tail, giving 16+10+12+16+16.

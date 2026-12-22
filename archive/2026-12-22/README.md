@@ -5,5 +5,8 @@
 | `4w12-oil` | [4way/v12_oil](4way/v12_oil.toml) | same lane next week 37 → 27; lane visits off within patterns 67 → 57 | walking 114 → 124 |
 | `4w12-x2` | [4way/v12_x2](4way/v12_x2.toml) | same lane next week 57 → 54 | walking 260 → 264 |
 | `3w12-x2`, `3w36-x2`, `4w20-x2`, `4w20-oil-x2`, `4w32-x2`, `4w32-oil-x2`, `4w36-x2`, `4w36-oil-x2` | same names in `3way/` and `4way/` | running position counts within 1 of even, not 2 ([checks](../../contrib/issues-2026-12-22/09-x2-positions/README.md)); `3w12-x2` also same lane next week 13 → 12 | nothing scored |
+| `3w18-x2` | `3way/v18_x2` | oil patterns 12 → 8; same lane next week 31 → 30; consecutive-week meetings 10 → 4 | lane visits off even in round 2 alone 8 → 12 |
+| `3w30-x2` | `3way/v30_x2` | oil patterns 21 → 20; same lane next week 36 → 7 | walking 5876 → 5910 |
+| `4w24-x2` | `4way/v24_x2` | running position counts within 1 of even, not 2 | nothing scored |
 
-Season lanes, positions, couple counts and the number of oil patterns are unchanged. [Proofs and checks](../../contrib/issues-2026-12-22/10-same-lane-12/README.md)
+Season lanes, positions and couple counts are unchanged, and no file needs more oil patterns. [Proofs and checks](../../contrib/issues-2026-12-22/10-same-lane-12/README.md)
