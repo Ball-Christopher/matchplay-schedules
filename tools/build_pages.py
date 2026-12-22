@@ -540,6 +540,12 @@ def main():
             continue
         x = byid[e["id"].replace("-lanes", "")] if e["id"].replace("-lanes", "") in byid else byid[e["id"].replace("-oil-lanes", "")]
         off = len(e["lane_off"])
+        if not off:      # new designs, exact over the season as well (22 December 2026)
+            e["notes"].append(f"Lanes are even within every oil pattern and exact over the season. {x['id']} is a different design with lanes "
+                              f"{x['pattern_lane_excess']} visits off even within patterns. Same lane pair next week: {e['same_lane']} (against {x['same_lane']}).")
+            x["notes"].append(f"{e['id']} is a different design with lanes even within every oil pattern ({x['pattern_lane_excess']} visits off here). "
+                              "The two-round file is built from this one.")
+            continue
         e["notes"].append(f"Trade-off against {x['id']}: lanes within each oil pattern are {e['pattern_lane_excess']} visits off even "
                           f"(against {x['pattern_lane_excess']}), but over the season {off} of {e['bowlers']} bowlers are one visit "
                           f"off even on some lane pair ({x['id']} is exact). Same lane pair next week: {e['same_lane']} (against {x['same_lane']}). "

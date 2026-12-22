@@ -1,0 +1,18 @@
+base weeks 20586960, |N| 1049760 (6s)
+types of base week 34 (29s)
+signatures with a representative base week: (1,3) 3, (2,0) 0 (from 31191 disjoint pairs) (29s)
+6-week signatures: 3 types, 121500 in all (29s)
+pairs of 6-week patterns 530, base weeks tried for the third 55188, rounds FOUND 0 (30s)
+with a (0,6) pattern: 0 types, 3645 5-week signatures, 0 pairs, rounds FOUND 0 (464s)
+--- control
+base weeks 20586960, |N| 1049760 (8s)
+types of base week 34 (53s)
+signatures with a representative base week: (1,3) 3, (2,0) 0 (from 31191 disjoint pairs) (54s)
+6-week signatures: 3 types, 121500 in all (55s)
+FOUND 6f6baf7d6736f 56bd7bb6dfdb6 39d6d4cbb8ed9
+FOUND 6f6baf7d6736f 5abd7afbbdeb3 35d6d586daddc
+FOUND 6f6baf7d6736f 5abdfbabddd9b 35d654d6baef4
+FOUND 6f6baf7d6736f 5df676d7dadd7 329dd9aabdeb8
+FOUND 6f6baf7d6736f 5eb57bafbafd9 31ded4d2ddcb6
+pairs of 6-week patterns 530, base weeks tried for the third 53863, rounds FOUND 12 (55s)
+with a (0,6) pattern: 0 types, 3645 5-week signatures, 0 pairs, rounds FOUND 0 (546s)
