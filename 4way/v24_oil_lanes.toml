@@ -4,10 +4,10 @@
 #   block 2: weeks 7-11
 #   block 3: weeks 12-17
 #   block 4: weeks 18-23
-# Lanes evener within each pattern (152 visits off even, against 306 in v24_oil), but season lanes are NOT exact:
+# Lanes evener within each pattern (152 visits off even, against 306 for the same groups with exact season lanes, archive/2026-12-22/4way/v24_oil), but season lanes are NOT exact:
 # 20 of 24 bowlers are one visit away from floor/ceil on some lane pair (never more than one).
 # Use v24_oil if exact season lanes matter more than balance within each pattern.
-# Same groups and weeks as v24_oil; positions balanced; worst prefix spread 2.
+# Same groups and weeks as the v24_oil of 13 December 2026; since 22 December v24_oil is a different round (213 visits off). Positions balanced; worst prefix spread 2.
 # Groups of 4 in lane-pair order from first_lane up; within a group: left lane 1st, right lane 1st, left lane 2nd, right lane 2nd.
 [schedule]
 weeks = [

@@ -76,7 +76,7 @@ Status as of 1 December 2026. The evidence for each claim is in [METHODS.md](MET
 - **4-way 24 has minimum spread 2.** After seven weeks there have been 252 meetings for 276 couples, so spread 1 requires no repeats. By week eight there have been 288 meetings, so all couples must have met. As [Astra observed](contrib/astra-2026-11-24/README.md), both remaining opponents of every bowler must share their week-eight quartet. This would require six disjoint 4-cycles of unmet couples. The [exhaustive packing check](hybrid/tools/uniform/check017/packing24/README.md) proves every seven-week packing leaves eight triangles instead. The [lane-exact oil round](4way/v24_oil.json) attains 2.
 - **4-way 20, joint order and lane search.** A [revised standalone round](contrib/prefix-2026-12-12/README.md) keeps opponent spread at most 2 and lane gap at most 3, with exact final lanes. It reduces bowler-weeks at gap 3 from 39 to 25. Exhausting all 100 exact lane assignments for the oil groups and 137 for the revised groups rules out both limits of 2 for either set of foursomes. Other group sets remain open.
 - **Lane-exact 4-way 36 reaches spread 2** (Astra's four-pattern round, problem 6).
-- **The earlier main 4-way 20, 24 and 36 files can't reach spread 2 by reordering** (Astra, checked here with a direct z3 model): every order of their weeks has a prefix where one couple has met 3 times and another 0. The [new standalone rounds for 24 and 36](contrib/prefix-2026-12-13/README.md) use different groups and reach 2 with exact lanes and all 138 and 315 foursomes distinct respectively. The 24-bowler round also keeps lane gaps at most 2 throughout. The 36-bowler round uses four clash-free blocks. Since 13 December 2026 the main 20 and 36 files use the spread-2 oil weeks, so only the main 24 is still at 3.
+- **The earlier main 4-way 20, 24 and 36 files can't reach spread 2 by reordering** (Astra, checked here with a direct z3 model): every order of their weeks has a prefix where one couple has met 3 times and another 0. The [new standalone rounds for 24 and 36](contrib/prefix-2026-12-13/README.md) use different groups and reach 2 with exact lanes and all 138 and 315 foursomes distinct respectively. The 24-bowler round also keeps lane gaps at most 2 throughout. The 36-bowler round uses four clash-free blocks. Since 13 December 2026 the main 20 and 36 files use spread-2 oil weeks (36 has a new round since 22 December), so only the main 24 is still at 3.
 - **Open.** Find a general rule for the least possible spread.
 
 ## 4. Oil patterns over two rounds
@@ -102,7 +102,7 @@ Status as of 1 December 2026. The evidence for each claim is in [METHODS.md](MET
 | 4-way 32 | **8**, optimal | **8**, optimal |
 | 4-way 36 | 7–8 (with the new 4-pattern oil round) | 29–30 |
 
-The main-round column is for the main rounds as they were before 13 December 2026. The main 20 and 36 files now use their oil rounds, so their two-round files reach 8.
+The main-round column is for the main rounds as they were before 13 December 2026. The main 20 and 36 files now use their oil rounds, so their two-round files reach 8 (7 at 36 since 22 December).
 
 - **Proofs beyond the simple bound.**
   - Main-first figures here are for round 1 as it was before 13 December 2026. For the re-laid rounds the fewest are 8 for 3-way 18, 20 for 3-way 30 and 22 for 4-way 24, all reached ([bounds](contrib/issues-2026-12-22/08-x2-patterns/README.md); the 22 relies on the packing24 list of week sets being complete).

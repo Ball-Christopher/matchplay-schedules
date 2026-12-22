@@ -274,7 +274,7 @@ const POS_TEXT = { 3: "L1 left lane first · R1 right lane first · L2 left lane
   h: "Groups of 2, 3 or 4 · L / R left or right lane in 2-way · L1 left lane first · R1 right lane first · L2 left lane second · R2 right lane second · — empty lane pair",
   a: "Groups of 2, 3 or 4 · L1 left lane first · R1 right lane first · L2 left lane second · R2 right lane second · symbols show which head-to-heads count (key below) · — empty lane pair" };
 // hybrid and asymmetric entries keep the builder's order: meetings per couple, then weeks
-const KIND_ORDER = { single: 0, even: 1, evenlanes: 1.2, moves: 1.5, vacant: 2, evenvacant: 2.5, x2: 3, evenx2: 3.3, movesx2: 3.5, oil: 4, oillanes: 4.5, oileven: 4.6, oilx2: 5, oilx2five: 5.5, oilx2seven: 5.5, uniform: 6, mixed: 6, season2: 7, season3: 8 };
+const KIND_ORDER = { single: 0, even: 1, evenlanes: 1.2, moves: 1.5, vacant: 2, evenvacant: 2.5, x2: 3, evenx2: 3.3, movesx2: 3.5, oil: 4, oillanes: 4.5, oileven: 4.6, oilnine: 4.7, oilvacant: 4.8, oilx2: 5, oilx2five: 5.5, oilx2seven: 5.5, uniform: 6, mixed: 6, season2: 7, season3: 8 };
 const TIMES = { 1: "once", 2: "twice", 3: "three times" };
 // the groups on lane pair g in week w (hybrid entries store them directly; a wrapped pair holds two 2-way groups)
 const isH = k => k === "h" || k === "a";

@@ -20,10 +20,10 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-KINDS = {"": "single", "_even": "even", "_vacant": "vacant", "_x2": "x2", "_oil": "oil", "_oil_x2": "oilx2", "_oil_x2_5pat": "oilx2five", "_oil_x2_7pat": "oilx2seven", "_oil_lanes": "oillanes", "_oil_even": "oileven",
+KINDS = {"": "single", "_even": "even", "_vacant": "vacant", "_x2": "x2", "_oil": "oil", "_oil_x2": "oilx2", "_oil_x2_5pat": "oilx2five", "_oil_x2_7pat": "oilx2seven", "_oil_lanes": "oillanes", "_oil_even": "oileven", "_oil_9wk": "oilnine", "_oil_vacant": "oilvacant",
          "_moves": "moves", "_moves_x2": "movesx2",
          "_even_vacant": "evenvacant", "_even_x2": "evenx2", "_even_lanes": "evenlanes"}
-SUFFIX = {"single": "", "even": "-even", "vacant": "-vacant", "x2": "-x2", "oil": "-oil", "oilx2": "-oil-x2", "oilx2five": "-oil-x2-5pat", "oilx2seven": "-oil-x2-7pat", "oillanes": "-oil-lanes", "oileven": "-oil-even",
+SUFFIX = {"single": "", "even": "-even", "vacant": "-vacant", "x2": "-x2", "oil": "-oil", "oilx2": "-oil-x2", "oilx2five": "-oil-x2-5pat", "oilx2seven": "-oil-x2-7pat", "oillanes": "-oil-lanes", "oileven": "-oil-even", "oilnine": "-oil-9wk", "oilvacant": "-oil-vacant",
           "moves": "-moves", "movesx2": "-moves-x2", "evenvacant": "-even-vacant", "evenx2": "-even-x2", "evenlanes": "-even-lanes"}
 LABEL = {
     "single": "One round",
@@ -40,6 +40,8 @@ LABEL = {
     "oilx2five": "Two rounds on five oil patterns",
     "oilx2seven": "Two rounds on seven oil patterns",
     "oillanes": "One round in oil-pattern blocks, lanes even per pattern",
+    "oilnine": "One round in oil-pattern blocks of 8 or 9 weeks",
+    "oilvacant": "One round in oil-pattern blocks, one slot empty",
     "oileven": "One round in oil-pattern blocks, lanes kept close all season",
 }
 
@@ -60,29 +62,31 @@ NOTES = {
                  "At most one of the 5-week patterns could ever give every bowler each lane pair once (proof in contrib/pattern-lanes-2026-12-13/fours). "
                  "Replaces both the earlier 4w20-oil and 4w20-even (13 Dec 2026; see archive/2026-12-13)."],
     "4w20": ["Since 13 Dec 2026 the same weeks as 4w20-oil, which beat the earlier main round on every measure (spread 2 instead of 3, fewer same-lane weeks and consecutive-week meetings). The oil patterns can be ignored."],
-    "4w36": ["Since 13 Dec 2026 the same weeks as 4w36-oil, which beat the earlier main round on every measure (spread 2 instead of 3, fewer same-lane weeks and consecutive-week meetings). The oil patterns can be ignored."],
+    "4w36": ["Since 22 Dec 2026 the same weeks as 4w36-oil: nobody stays on a lane pair two weeks running and no couple meets two weeks running. The oil patterns can be ignored."],
     "4w20-x2": ["Since 13 Dec 2026 the same as 4w20-oil-x2: round 1 is 4w20 (the 4w20-oil weeks), and round 2 renames its bowlers so no group repeats. 8 patterns over two rounds, the fewest possible."],
-    "4w36-x2": ["Since 13 Dec 2026 the same as 4w36-oil-x2: round 1 is 4w36 (the 4w36-oil weeks), and round 2 renames its bowlers so no group repeats. 8 patterns over two rounds is the fewest with this round 1; 4w36-oil-x2-7pat has seven, with a round 1 of its own."],
+    "4w36-x2": ["Since 22 Dec 2026 the same as 4w36-oil-x2: round 1 is 4w36 (the 4w36-oil weeks), and round 2 renames its bowlers so no group repeats. Seven patterns over two rounds is the fewest possible."],
     "4w20-oil-x2": ["Round 1 is 4w20-oil unchanged; round 2 renames its bowlers so no group repeats. 8 patterns over two rounds, the fewest possible."],
     "4w24-even": ["No couple is ever more than 2 meetings ahead of another (3 in 4w24), which is the fewest possible, and nobody's lane pairs get more than 2 visits apart (Astra)."],
     "4w20-even-lanes": ["Nobody's lane pairs ever get more than 2 visits apart, so lanes stay even if the season stops early (4 in 4w20). It needs 5 oil patterns where 4w20 needs 4, with slightly more weeks on the same lane pair (23 against 21)."],
     "4w24-even-vacant": ["4w24-even with one slot empty. No couple is ever more than 2 meetings ahead of another (3 in 4w24-vacant), and nobody's lane pairs get more than 2 visits apart (4)."],
-    "4w24-even-x2": ["Round 1 is 4w24-even. No couple is ever more than 2 meetings ahead of another (3 in 4w24-x2). Round 2 uses the 4w24-oil foursomes with the bowlers renamed, so no foursome from round 1 meets again."],
+    "4w24-even-x2": ["Round 1 is 4w24-even. No couple is ever more than 2 meetings ahead of another (3 in 4w24-x2). Round 2 uses the foursomes of the earlier 4w24-oil (before 22 Dec 2026) with the bowlers renamed, so no foursome from round 1 meets again."],
     "4w12-oil": ["With 12 bowlers in fours, any two weeks share a couple, so some couples must meet "
                  "twice on one pattern. 27 extra meetings is the minimum for 4 patterns (40 for 3), "
                  "proven by checking all five possible designs."],
-    "4w24-oil": ["4 patterns, the fewest possible; every couple meets on 3 different patterns.",
-                 "4w24-oil-even keeps everyone's lane pairs closer together during the season and repeats no foursome, but 14 bowlers end it with uneven lanes."],
-    "4w24-oil-even": ["4 patterns, the fewest possible. Nobody's lane pairs are ever more than 2 visits apart (4 in 4w24-oil), and no foursome bowls together twice (3 do in 4w24-oil). "
-                      "In exchange, 14 of 24 bowlers visit one lane pair 5 times instead of 3 or 4 (4w24-oil is exact), and bowlers stay on the same lane pair 48 times (32)."],
-    "4w36-oil": ["4 patterns, the fewest possible (a clash-free run has at most 11 weeks); no foursome repeats, and no couple is ever more than 2 meetings ahead of another. "
-                 "Astra's GF(9) design, formerly 4w36-even; it replaced the earlier 4w36-oil, which repeated 72 foursomes, on 13 Dec 2026 (see archive/2026-12-13)."],
-    "4w36-oil-x2": ["Round 1 is 4w36-oil unchanged; round 2 renames its bowlers so no group repeats. 8 patterns over two rounds is the fewest with this round 1; 4w36-oil-x2-7pat has seven, with a round 1 of its own."],
+    "4w24-oil": ["4 patterns, the fewest possible; every couple meets on 3 different patterns, no foursome repeats and no couple meets two weeks running. New on 22 Dec 2026.",
+                 "4w24-oil-even keeps everyone's lane pairs closer together during the season, but 14 bowlers end it with uneven lanes."],
+    "4w24-oil-vacant": ["4w24-oil with one slot empty: no couple is ever more than 2 meetings ahead of another and none meets two weeks running. 4w24-even-vacant has fewer weeks on the same lane pair (8 against 19) but no oil patterns."],
+    "4w24-oil-even": ["4 patterns, the fewest possible. Nobody's lane pairs are ever more than 2 visits apart (4 in 4w24-oil), and no foursome bowls together twice. "
+                      "In exchange, 14 of 24 bowlers visit one lane pair 5 times instead of 3 or 4 (4w24-oil is exact), and bowlers stay on the same lane pair 48 times (22)."],
+    "4w36-oil": ["4 patterns, the fewest possible (a clash-free run has at most 11 weeks). Lanes are as even as they can be inside every pattern and exact over the season, no foursome repeats, nobody stays on a lane pair two weeks running and no couple meets two weeks running. "
+                 "The last pattern has only two weeks; 4w36-oil-9wk has patterns of 9, 9, 9 and 8 weeks instead."],
+    "4w36-oil-9wk": ["Patterns of 9, 9, 9 and 8 weeks, against 11, 11, 11 and 2 in 4w36-oil. No foursome repeats and no couple is ever more than 2 meetings ahead of another. Lanes are less even inside each pattern than in 4w36-oil. "
+                     "Astra's GF(9) design, the main round from 13 to 22 Dec 2026."],
+    "4w36-oil-x2": ["Round 1 is 4w36-oil unchanged; round 2 renames its bowlers so no group repeats. Seven oil patterns, the fewest possible for two rounds: the short pattern of round 1 carries on into round 2. Lanes are as even as they can be inside every pattern."],
     "3w30-oil-x2": ["Round 1 is 3w30-oil unchanged, and none of its trios comes back in round 2. Lanes are even within all 6 oil patterns and exact over the season. 6 is the fewest possible with this round 1."],
-    "4w24-oil-x2": ["Round 1 is 4w24-oil unchanged; 8 patterns over two rounds is the fewest possible (Astra)."],
+    "4w24-oil-x2": ["Round 1 is 4w24-oil unchanged, and no foursome bowls together twice in either round or across them. 8 patterns over two rounds is the fewest possible."],
     "4w32": ["Since 22 Dec 2026 the same weeks as 4w32-oil: evener lanes through the season than the earlier main round, and bowlers seldom stay on a lane pair two weeks running. The oil patterns can be ignored."],
     "4w32-x2": ["The same as 4w32-oil-x2: round 1 is 4w32 (the 4w32-oil weeks), and none of its foursomes comes back in round 2."],
-    "4w36-oil-x2-7pat": ["Seven oil patterns, the fewest possible for two rounds, against eight in 4w36-oil-x2. Its round 1 is a different draw from 4w36-oil, on patterns of 11, 11, 11 and 2 weeks; the fourth pattern carries on into round 2. Lanes are evener within each pattern, for about 5% more walking."],
     "4w32-oil-x2": ["Round 1 is 4w32-oil unchanged, and none of its foursomes comes back in round 2. 8 patterns over two rounds is the fewest possible."],
     "3w36-oil-x2": ["Round 1 is 3w36-oil unchanged, and none of its trios comes back in round 2. Lanes are even within all 6 oil patterns and exact over the season."],
     "3w24-oil-x2": ["Round 1 is 3w24-oil unchanged, and none of its trios comes back in round 2. Lanes are even within all 6 oil patterns and exact over the season. 6 is the fewest possible with this round 1."],
@@ -110,6 +114,8 @@ ANCHOR = {  # which METHODS.md section explains the hard part of each schedule
     "oilx2": "10-oil-pattern-blocks",
     "oilx2five": "10-oil-pattern-blocks",
     "oilx2seven": "10-oil-pattern-blocks",
+    "oilnine": "10-oil-pattern-blocks",
+    "oilvacant": "10-oil-pattern-blocks",
     "oileven": "10-oil-pattern-blocks",
     "oillanes": "18-lanes-from-week-to-week-and-within-each-pattern-13-december-2026",
 }
@@ -566,7 +572,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--site", type=Path)
     a = ap.parse_args()
-    order = {"single": 0, "even": 1, "evenlanes": 1.2, "moves": 1.5, "vacant": 2, "evenvacant": 2.5, "x2": 3, "evenx2": 3.3, "movesx2": 3.5, "oil": 4, "oillanes": 4.5, "oileven": 4.6, "oilx2": 5, "oilx2five": 5.5, "oilx2seven": 5.5}
+    order = {"single": 0, "even": 1, "evenlanes": 1.2, "moves": 1.5, "vacant": 2, "evenvacant": 2.5, "x2": 3, "evenx2": 3.3, "movesx2": 3.5, "oil": 4, "oillanes": 4.5, "oileven": 4.6, "oilnine": 4.7, "oilvacant": 4.8, "oilx2": 5, "oilx2five": 5.5, "oilx2seven": 5.5}
     entries = sorted((analyse(p) for f in ("3way", "4way") for p in (ROOT / f).glob("v*.json")),
                      key=lambda e: (e["k"], e["slots"], order[e["kind"]]))
     seasons = [analyse_season(p) for p in (ROOT / "hybrid" / "seasons").glob("v*.json")]
@@ -580,7 +586,7 @@ def main():
     for e in entries:   # the two lane trade-offs, side by side
         if e["kind"] != "oillanes":
             continue
-        x = byid[e["id"].replace("-lanes", "")] if e["id"].replace("-lanes", "") in byid else byid[e["id"].replace("-oil-lanes", "")]
+        x = byid["4w36-oil-9wk"] if e["id"] == "4w36-oil-lanes" else byid[e["id"].replace("-lanes", "")] if e["id"].replace("-lanes", "") in byid else byid[e["id"].replace("-oil-lanes", "")]
         off = len(e["lane_off"])
         groups = lambda s: sorted(tuple(sorted(w[i:i + s["k"]])) for w in s["weeks"] for i in range(0, len(w), s["k"])) if isinstance(s["weeks"][0][0], int) \
             else sorted(tuple(sorted(g)) for w in s["weeks"] for g in w)

@@ -63,5 +63,8 @@
 | `hy20-2-6-8-x2` | [season](hybrid/seasons/v20_16w_2-6-8.json) | shared lane pairs 8 → 4; same lane next week 14 → 0 | nothing scored |
 | `hy37-0-6-8` | [draw](hybrid/files/v37_0-6-8_mixed.json) | bowlers off season lanes 3 → 1; same lane next week 1 → 0 | nothing measured |
 | `hy37-0-12-16-x2` | [season](hybrid/seasons/v37_28w_0-12-16.json) | visits out within rounds 6 → 2; same lane next week 3 → 0; couples meeting two weeks running 2 → 0 | nothing measured |
+| `4w36`, `4w36-oil`, `4w36-x2`, `4w36-oil-x2`, `4w36-vacant` | same names in `4way/` | new round with nothing off within oil patterns (216 before); same lane next week 5 → 0, consecutive meetings 9 → 0; two rounds on 7 patterns (was 8) | patterns 9, 9, 9, 8 → 11, 11, 11, 2; weeks at spread 2 16 → 19; walk 3.05 → 3.25. The old round stays as `4w36-oil-9wk` |
+| `4w36-oil-x2-7pat` | `4way/v36_oil_x2_7pat` | retired: `4w36-oil-x2` now has 7 patterns, 0 visits off (162) and no same-lane weeks (10) | walk 3.21 → 3.29 |
+| `4w24-oil`, `4w24-oil-x2` | same names in `4way/` | new round: visits off within patterns 306 → 213, same lane next week 32 → 22, no repeated foursome (3) | weeks at spread 2 9 → 10; walk 2.18 → 2.20 |
 
 Season lanes (except where the table says better), positions and couple counts are unchanged, and no file needs more oil patterns. [Proofs and checks](../../contrib/issues-2026-12-22/10-same-lane-12/README.md)

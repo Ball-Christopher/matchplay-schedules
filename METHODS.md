@@ -230,6 +230,7 @@ Lane-rotating symmetric designs, good for lanes, are poor for blocks because the
   - In the file, 42 couples meet on 3 patterns, 21 on 2 and 3 on 1.
 
 - **4-way 36: [9, 9, 9, 8], exact lanes, prefix spread 2** (Astra, section 14). Four layers of GF(9); each Hamilton cycle of K_4 on the layers gives a 9-week pattern, and 8 transversal weeks finish the round. It replaced the 11-block Z_9 × 4 file. On 13 December 2026 `v36_oil` took the weeks of `v36_even` instead: the same 9 + 9 + 9 + 8 patterns with no repeated foursomes (the earlier file repeated 72) and better lanes.
+- **4-way 36 since 22 December 2026: [11, 11, 11, 2]**, with lanes exact over the season and as even as they can be inside every pattern, spread 2, lane gap 2, no same-lane weeks and no couple meeting two weeks running. Four layers of Z_3 × Z_3 with lane pairs moving with the nine translations; each 11-week pattern is three sets of three weeks plus two transversal weeks. Two rounds take 7 patterns. The 9 + 9 + 9 + 8 round is now `v36_oil_9wk`. The same work gave a new `v24_oil` ([5, 6, 6, 6], no repeated foursome) and `v24_oil_vacant`. [Method](contrib/issues-2026-12-22/12-exact-and-even/README.md)
 
 The search code is in `3way/tools/oil_search/` and `4way/tools/oil_search/`.
 
