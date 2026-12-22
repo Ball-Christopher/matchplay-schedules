@@ -61,7 +61,7 @@ NOTES = {
     "4w20": ["Since 13 Dec 2026 the same weeks as 4w20-oil, which beat the earlier main round on every measure (spread 2 instead of 3, fewer same-lane weeks and consecutive-week meetings). The oil patterns can be ignored."],
     "4w36": ["Since 13 Dec 2026 the same weeks as 4w36-oil, which beat the earlier main round on every measure (spread 2 instead of 3, fewer same-lane weeks and consecutive-week meetings). The oil patterns can be ignored."],
     "4w20-x2": ["Since 13 Dec 2026 the same as 4w20-oil-x2: round 1 is 4w20 (the 4w20-oil weeks), and round 2 renames its bowlers so no group repeats. 8 patterns over two rounds, the fewest possible."],
-    "4w36-x2": ["Since 13 Dec 2026 the same as 4w36-oil-x2: round 1 is 4w36 (the 4w36-oil weeks), and round 2 renames its bowlers so no group repeats. 8 patterns over two rounds, against a lower bound of 7."],
+    "4w36-x2": ["Since 13 Dec 2026 the same as 4w36-oil-x2: round 1 is 4w36 (the 4w36-oil weeks), and round 2 renames its bowlers so no group repeats. 8 patterns over two rounds is the fewest with this round 1; 4w36-oil-x2-7pat has seven, with a round 1 of its own."],
     "4w20-oil-x2": ["Round 1 is 4w20-oil unchanged; round 2 renames its bowlers so no group repeats. 8 patterns over two rounds, the fewest possible."],
     "4w24-even": ["No couple is ever more than 2 meetings ahead of another (3 in 4w24), which is the fewest possible, and nobody's lane pairs get more than 2 visits apart (Astra)."],
     "4w20-even-lanes": ["Nobody's lane pairs ever get more than 2 visits apart, so lanes stay even if the season stops early (4 in 4w20). It needs 5 oil patterns where 4w20 needs 4, with slightly more weeks on the same lane pair (23 against 21)."],
@@ -73,7 +73,7 @@ NOTES = {
     "4w24-oil": ["4 patterns, the fewest possible; every couple meets on 3 different patterns."],
     "4w36-oil": ["4 patterns, the fewest possible (a clash-free run has at most 11 weeks); no foursome repeats, and no couple is ever more than 2 meetings ahead of another. "
                  "Astra's GF(9) design, formerly 4w36-even; it replaced the earlier 4w36-oil, which repeated 72 foursomes, on 13 Dec 2026 (see archive/2026-12-13)."],
-    "4w36-oil-x2": ["Round 1 is 4w36-oil unchanged; round 2 renames its bowlers so no group repeats. 8 patterns over two rounds, against a lower bound of 7."],
+    "4w36-oil-x2": ["Round 1 is 4w36-oil unchanged; round 2 renames its bowlers so no group repeats. 8 patterns over two rounds is the fewest with this round 1; 4w36-oil-x2-7pat has seven, with a round 1 of its own."],
     "3w30-oil-x2": ["Round 1 is 3w30-oil unchanged, and none of its trios comes back in round 2. Lanes are even within all 6 oil patterns and exact over the season. 6 is the fewest possible with this round 1."],
     "4w24-oil-x2": ["Round 1 is 4w24-oil unchanged; 8 patterns over two rounds is the fewest possible (Astra)."],
     "4w32": ["Since 22 Dec 2026 the same weeks as 4w32-oil: evener lanes through the season than the earlier main round, and bowlers seldom stay on a lane pair two weeks running. The oil patterns can be ignored."],

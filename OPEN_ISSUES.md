@@ -34,7 +34,7 @@ Measures and method are in METHODS section 18; the replaced files and what chang
 |---|---|---|---|
 | 4-way 36 | 7, the fewest possible, in `4w36-oil-x2-7pat`. 8 in `4w36-oil-x2`, proved the fewest with its round 1 | Same as oil first: since 13 December the main round is the oil round | Settled. [Method and bound](contrib/issues-2026-12-22/15-v36-x2/README.md) |
 
-All other sizes are optimal, including 3-way 36 oil (5 patterns, Astra's third batch) and 3-way 24 (5 oil first, 18 main first, Astra's fourth batch). The main-first counts were for the old week order of round 1; see the table above for the files as they are now. See OPEN_PROBLEMS 4.
+The trios oil files at 24, 30 and 36 were rebuilt on new round 1s on 22 December and use 6 patterns: the fewest with those round 1s at 24 and 30, while 36 has a lower bound of 5 (see the repeated-groups row above). The five-pattern files (Astra) are in `archive/2026-12-22/`. All other sizes are optimal. The main-first counts were for the old week order of round 1; see the table above for the files as they are now. See OPEN_PROBLEMS 4.
 
 ## Two- and three-meeting seasons built from one-meeting rounds
 
