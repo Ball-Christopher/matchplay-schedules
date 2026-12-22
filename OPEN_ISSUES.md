@@ -8,7 +8,7 @@ Status as of 22 December 2026. Contributions are welcome: open a GitHub issue or
 
 | Issue | Best so far | Closed by | Start from |
 |---|---|---|---|
-| Evener lanes during a 4-way round | Spread 2 is now reached with no repeated foursome at [20](contrib/prefix-2026-12-12/README.md), [24](contrib/prefix-2026-12-13/v24.json) and [36](contrib/prefix-2026-12-13/v36.json), all lane-exact. The largest lane gap at any point is 2 for 24, but 3 for 20 (8 weeks) and 36 (4 weeks). | Lane gap 2 all season at 20 and 36. At 20, both current sets of foursomes are ruled out, so it needs new groups. | `contrib/prefix-2026-12-12/exhaustive.py` |
+| Evener lanes during a 4-way round | A lane gap of 2 or less all season, with spread 2, exact lanes and no repeated foursome, is reached at 20 (`4w20-even-lanes`, 5 oil patterns) and 24 (`4w24-even`). The [36](contrib/prefix-2026-12-13/v36.json) has 10 bowler-weeks at gap 3. Mixing its patterns gave 8, and [longer lane searches on its groups were undecided](contrib/issues-2026-12-22/01-lane-gap/README.md). At 20, no draw of the Z_5 family has both this and 4 patterns. | Lane gap 2 all season at 36, probably from new groups: two halves around a central week, as at 24 | `contrib/issues-2026-12-22/01-lane-gap/` |
 | A 24-bowler round that is best at everything | The [new 24](contrib/prefix-2026-12-13/README.md) has spread 2, lane gap 2 and no repeated foursome, but needs 15 oil patterns. The oil round needs 4, with a lane gap of 4 and three repeated foursomes. | One round with 4 patterns, lane gap 2 and no repeated foursome, as the new 36 nearly manages | `contrib/prefix-2026-12-13` |
 | Prefix order searched jointly with lanes | Order tuned after lanes are fixed | A joint search | METHODS 11 |
 
@@ -97,6 +97,7 @@ Full results and proofs: [hybrid/README.md](hybrid/README.md).
 
 ## Settled on 22 December 2026
 
+- **Evener lanes for 20 in fours:** `4w20-even-lanes` never lets a bowler's lane pairs get more than 2 visits apart. [Search](contrib/issues-2026-12-22/01-lane-gap/README.md)
 - **16 bowlers in 6 weeks on 4 lane pairs with exact lanes: impossible**, whatever scoring mix is used. Three separately written complete searches agree. The closest are three missed couples, or everyone met with four bowlers off lane balance. [Proof and draws](contrib/issues-2026-12-22/37-asym-16/README.md)
 - **Qualifying, 12 bowlers on three lane pairs, ten blocks:** a draw where nobody follows the same bowler twice, best possible on all ten score fields. [Draw and method](contrib/issues-2026-12-22/39-qual-12x10/README.md)
 - **Positions in two-round files:** running counts now stay within 1 of even in ten files, with nothing scored worse. [Method and proofs](contrib/issues-2026-12-22/09-x2-positions/README.md)

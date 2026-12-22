@@ -174,6 +174,7 @@ A `-vacant` schedule is for N−1 bowlers. The table is written by `tools/build_
 | `4w16-vacant` | 15 (slot 16 empty) | 5 | 1× | 3 bowler(s) off |  | [4way/v16_vacant.toml](4way/v16_vacant.toml) |
 | `4w16-x2` | 16 | 10 | 2× | exact | 5+5 | [4way/v16_x2.toml](4way/v16_x2.toml) |
 | `4w20` | 20 | 19 | 3× | exact |  | [4way/v20.toml](4way/v20.toml) |
+| `4w20-even-lanes` | 20 | 19 | 3× | exact |  | [4way/v20_even_lanes.toml](4way/v20_even_lanes.toml) |
 | `4w20-vacant` | 19 (slot 20 empty) | 19 | 3× | exact |  | [4way/v20_vacant.toml](4way/v20_vacant.toml) |
 | `4w20-x2` | 20 | 38 | 6× | exact | 5+5+4+5+5+5+4+5 | [4way/v20_x2.toml](4way/v20_x2.toml) |
 | `4w20-oil` | 20 | 19 | 3× | exact | 5+5+4+5 | [4way/v20_oil.toml](4way/v20_oil.toml) |
