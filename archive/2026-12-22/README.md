@@ -8,5 +8,8 @@
 | `3w18-x2` | `3way/v18_x2` | oil patterns 12 → 8; same lane next week 31 → 30; consecutive-week meetings 10 → 4 | lane visits off even in round 2 alone 8 → 12 |
 | `3w30-x2` | `3way/v30_x2` | oil patterns 21 → 20; same lane next week 36 → 7 | walking 5876 → 5910 |
 | `4w24-x2` | `4way/v24_x2` | running position counts within 1 of even, not 2 | nothing scored |
+| `hy22-6-0-12-x2` | [season](hybrid/seasons/v22_18w_6-0-12.json) | bowlers off lane balance 8 → 0; same lane next week 16 → 2 | nothing scored |
+| `hy29-8-12-8-x2` | [season](hybrid/seasons/v29_28w_8-12-8.json) | bowlers off 2 → 0; same lane next week 17 → 0 | nothing scored |
+| `hy14-2-3-6-x2` | [season](hybrid/seasons/v14_11w_2-3-6.json) | bowlers off 1 → 0; same lane next week 23 → 17 | lane visits off even within rounds 21 → 22 |
 
-Season lanes, positions and couple counts are unchanged, and no file needs more oil patterns. [Proofs and checks](../../contrib/issues-2026-12-22/10-same-lane-12/README.md)
+Season lanes (except where the table says better), positions and couple counts are unchanged, and no file needs more oil patterns. [Proofs and checks](../../contrib/issues-2026-12-22/10-same-lane-12/README.md)

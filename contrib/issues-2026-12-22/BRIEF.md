@@ -20,6 +20,13 @@ Each agent takes one row of [OPEN_ISSUES.md](../../OPEN_ISSUES.md), up to ten at
 - Test every solver model or proof program with a positive control: a relaxed or known-solvable case it must solve.
 - Check any draw with code written separately from the search, and with the library's own verifier where one exists. Compare it with the current file on every measure the library scores, including the ones that got worse.
 
+**Make searches fast**
+- Write any search that runs longer than a minute in C or C++ (`-O3 -march=native`), not Python. macOS clang has no `bits/stdc++.h`.
+- Use bitmasks for sets of bowlers, couples and lane pairs, with popcount and precomputed compatibility tables. Update scores incrementally, never from scratch, after each move.
+- For exact searches: branch on the most constrained choice, break symmetry, and once a case is ruled out, remove every equivalent case. Prune with a counting bound early.
+- For annealing: check that the starting temperature fits the size of a typical move, watch the acceptance rate, and prefer several independent restarts to one long run.
+- Profile for a few seconds before a long run, and note moves or nodes per second in the README. Keep a slow, simple version to check the fast one against on a small case.
+
 **What to leave behind**
 - `README.md` in your folder: the result first, then method, checks, what was tried and failed, and what is left. Plain English, exact numbers.
 - Any draws as JSON in the library's format, the scripts, and the checker. No logs over 1 MB, no binaries.

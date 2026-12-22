@@ -1,0 +1,21 @@
+{
+ "players": 14,
+ "lane_pairs": 4,
+ "lambda": 2,
+ "blocks": [5, 6],
+ "rounds": ["contrib/mixed-weeks-2026-12-13/f-multi-round/rounds/v14_5w_joint11w_round1.json", "contrib/mixed-weeks-2026-12-13/f-multi-round/rounds/v14_6w_joint11w_round2.json"],
+ "method": "The published two rounds with round 2's bowlers renamed (only among bowlers with the same nights in 2s, 3s and 4s in that round, so the season mix holds). Lanes, renaming and week order from a complete search (exact14.cpp): fewest visits out of place within the rounds for exact season lanes, then fewest same-lane moves. Positions by equitable edge-colouring (tools/positions.py).",
+ "weeks": [
+  [[11, 10, 7], [4, 1, 6], [5, 14, 9, 12], [13, 3, 2, 8]],
+  [[8, 5], [11, 12, 3, 1], [2, 4, 7, 14], [10, 6, 13, 9]],
+  [[9, 2, 1], [8, 7, 12, 6], [3, 10, 4, 5], [14, 13, 11]],
+  [[12, 4, 13], [6, 5, 11, 2], [14, 8, 1, 10], [7, 3, 9]],
+  [[3, 6, 14], [1, 13, 5, 7], [4, 9, 8, 11], [10, 12, 2]],
+  [{"wrapped": [[1, 10], [7, 13]]}, [9, 11, 14, 4], [2, 5, 12], [6, 8, 3]],
+  [{"wrapped": [[4, 6], [5, 8]]}, [12, 9, 10, 13], [7, 1, 11, 3], [2, 14]],
+  [{"wrapped": [[9, 3], [12, 11]]}, [8, 14, 10], [13, 2, 6, 1], [5, 7, 4]],
+  [{"wrapped": [[13, 4], [14, 1]]}, [8, 2, 9, 7], [3, 12], [6, 5, 10, 11]],
+  [[11, 2], [3, 13, 5, 14], {"wrapped": [[6, 9], [10, 7]]}, [4, 12, 1, 8]],
+  [[12, 7, 14, 6], [2, 10, 3, 4], [13, 11, 8], [1, 9, 5]]
+ ]
+}

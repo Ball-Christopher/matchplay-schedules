@@ -221,7 +221,7 @@ A `-vacant` schedule is for N−1 bowlers. The table is written by `tools/build_
 | `hy13-6-3-0` | 13 | 9 | 1× | exact | 3 weeks 3-way, 6 weeks 2-way | [hybrid/files/v13_6-3-0_mixed.json](hybrid/files/v13_6-3-0_mixed.json) |
 | `hy14-1-6-0` | 14 | 7 | 1× | exact | 6 weeks 3-way, 1 week 2-way | [hybrid/files/v14_1-6-0_mixed.json](hybrid/files/v14_1-6-0_mixed.json) |
 | `hy14-7-0-2` | 14 | 9 | 1× | exact | 2 weeks 4-way, 7 weeks 2-way | [hybrid/files/v14_7-0-2_mixed.json](hybrid/files/v14_7-0-2_mixed.json) |
-| `hy14-2-3-6-x2` | 14 | 11 | 2× | 1 bowler(s) off | 3 weeks 3-way, 6 weeks 4-way, 2 weeks 2-way; patterns 5+6 | [hybrid/seasons/v14_11w_2-3-6.json](hybrid/seasons/v14_11w_2-3-6.json) |
+| `hy14-2-3-6-x2` | 14 | 11 | 2× | exact | 3 weeks 3-way, 6 weeks 4-way, 2 weeks 2-way; patterns 5+6 | [hybrid/seasons/v14_11w_2-3-6.json](hybrid/seasons/v14_11w_2-3-6.json) |
 | `hy15-0-1-4` | 15 | 5 | 1× | 3 bowler(s) off | 1 week 3-way, 4 weeks 4-way | [hybrid/files/v15_0-1-4_mixed.json](hybrid/files/v15_0-1-4_mixed.json) |
 | `hy15-4-5-0` | 15 | 9 | 1× | exact | 5 weeks 3-way, 4 weeks 2-way | [hybrid/files/v15_4-5-0_mixed.json](hybrid/files/v15_4-5-0_mixed.json) |
 | `hy15-0-3-12-x3` | 15 | 15 | 3× | exact | 3 weeks 3-way, 12 weeks 4-way; patterns 5+5+5 | [hybrid/seasons/v15_15w_0-3-12.json](hybrid/seasons/v15_15w_0-3-12.json) |
@@ -264,7 +264,7 @@ A `-vacant` schedule is for N−1 bowlers. The table is written by `tools/build_
 | `hy21-0-12-12-x3` | 21 | 24 | 3× | exact | 12 weeks 3-way, 12 weeks 4-way; patterns 8+8+8 | [hybrid/seasons/v21_24w_0-12-12.json](hybrid/seasons/v21_24w_0-12-12.json) |
 | `hy22-3-0-6` | 22 | 9 | 1× | exact | 6 weeks 4-way, 3 weeks 2-way | [hybrid/files/v22_3-0-6_mixed.json](hybrid/files/v22_3-0-6_mixed.json) |
 | `hy22-9-3-2` | 22 | 14 | 1× | exact | 3 weeks 3-way, 2 weeks 4-way, 9 weeks 2-way | [hybrid/files/v22_9-3-2_mixed.json](hybrid/files/v22_9-3-2_mixed.json) |
-| `hy22-6-0-12-x2` | 22 | 18 | 2× | 8 bowler(s) off | 12 weeks 4-way, 6 weeks 2-way; patterns 9+9 | [hybrid/seasons/v22_18w_6-0-12.json](hybrid/seasons/v22_18w_6-0-12.json) |
+| `hy22-6-0-12-x2` | 22 | 18 | 2× | exact | 12 weeks 4-way, 6 weeks 2-way; patterns 9+9 | [hybrid/seasons/v22_18w_6-0-12.json](hybrid/seasons/v22_18w_6-0-12.json) |
 | `hy22-9-0-18-x3` | 22 | 27 | 3× | exact | 18 weeks 4-way, 9 weeks 2-way; patterns 9+9+9 | [hybrid/seasons/v22_27w_9-0-18.json](hybrid/seasons/v22_27w_9-0-18.json) |
 | `hy23-4-3-4` | 23 | 11 | 1× | exact | 3 weeks 3-way, 4 weeks 4-way, 4 weeks 2-way | [hybrid/files/v23_4-3-4_mixed.json](hybrid/files/v23_4-3-4_mixed.json) |
 | `hy23-4-9-0` | 23 | 13 | 1× | exact | 9 weeks 3-way, 4 weeks 2-way | [hybrid/files/v23_4-9-0_mixed.json](hybrid/files/v23_4-9-0_mixed.json) |
@@ -329,7 +329,7 @@ A `-vacant` schedule is for N−1 bowlers. The table is written by `tools/build_
 | `hy28-6-0-7` | 28 | 13 | 1× | exact | 7 weeks 4-way, 6 weeks 2-way | [hybrid/files/v28_6-0-7.json](hybrid/files/v28_6-0-7.json) |
 | `hy28-0-0-27-x3` | 28 | 27 | 3× | exact | 27 weeks 4-way; patterns 9+9+9 | [hybrid/seasons/v28_27w_0-0-27.json](hybrid/seasons/v28_27w_0-0-27.json) |
 | `hy29-4-6-4` | 29 | 14 | 1× | exact | 6 weeks 3-way, 4 weeks 4-way, 4 weeks 2-way | [hybrid/files/v29_4-6-4_mixed.json](hybrid/files/v29_4-6-4_mixed.json) |
-| `hy29-8-12-8-x2` | 29 | 28 | 2× | 2 bowler(s) off | 12 weeks 3-way, 8 weeks 4-way, 8 weeks 2-way; patterns 14+14 | [hybrid/seasons/v29_28w_8-12-8.json](hybrid/seasons/v29_28w_8-12-8.json) |
+| `hy29-8-12-8-x2` | 29 | 28 | 2× | exact | 12 weeks 3-way, 8 weeks 4-way, 8 weeks 2-way; patterns 14+14 | [hybrid/seasons/v29_28w_8-12-8.json](hybrid/seasons/v29_28w_8-12-8.json) |
 | `hy30-1-2-8` | 30 | 11 | 1× | exact | 2 weeks 3-way, 8 weeks 4-way, 1 week 2-way | [hybrid/files/v30_1-2-8_mixed.json](hybrid/files/v30_1-2-8_mixed.json) |
 | `hy30-1-2-8-9lanes` | 30 | 11 | 1× | 2 bowler(s) off | 2 weeks 3-way, 8 weeks 4-way, 1 week 2-way | [hybrid/files/v30_1-2-8_mixed_9lanes.json](hybrid/files/v30_1-2-8_mixed_9lanes.json) |
 | `hy30-1-14-0` | 30 | 15 | 1× | exact | 14 weeks 3-way, 1 week 2-way | [hybrid/files/v30_1-14-0.json](hybrid/files/v30_1-14-0.json) |

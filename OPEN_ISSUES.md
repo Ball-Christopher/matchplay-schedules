@@ -44,7 +44,7 @@ Each round is one oil pattern, so two meetings need only two patterns and three 
 
 | Issue | Best so far | Start from |
 |---|---|---|
-| Exact lanes, two meetings | 22 regular in 18 weeks is 8 off, 14 regular in 11 is 1 off (best for those groups), 29 regular in 28 is 2 off, 37 regular in 34 is 4 off. Regular 24 in 16 and 36 in 24 can't be exact on 8 and 12 lane pairs (proven). | `f-multi-round/season.cpp` |
+| Exact lanes, two meetings | 37 regular in 34 weeks is 4 off. Regular 24 in 16 and 36 in 24 can't be exact on 8 and 12 lane pairs (proven). | `contrib/issues-2026-12-22/16-lanes-two-meeting/` |
 | Exact lanes, three meetings | 13 in 16 weeks (2 off), 14 in 16 (1), 20 regular in 24 (3), 23 in 24 (3), 24 in 24 (6), 25 and 26 in 28 (1 each), 37 and 38 in 40 (12 and 8) | `f-multi-round/season.cpp` |
 | Shorter regular seasons, two meetings | 17 in 15 weeks, 23 in 17 and 26 in 19 pass the counting conditions and have not been searched. 37 and 38 can be rebuilt from the new 14- and 16-week rounds: 28 weeks for 37 (now 34) and 32 for 38. | `f-multi-round/joint.py`, `build_season.py` |
 | Regular 13 in 19 weeks, three meetings | Nine sets of week shapes annealed, none solved | `f-multi-round/joint.cpp` |
@@ -95,6 +95,7 @@ Full results and proofs: [hybrid/README.md](hybrid/README.md).
 
 ## Settled on 22 December 2026
 
+- **Exact lanes in two-meeting seasons:** 22 in 18 weeks, 29 in 28 and 14 in 11 are now exact on the same lane pairs, with the same groups in each round. [Method](contrib/issues-2026-12-22/16-lanes-two-meeting/README.md)
 - **Qualifying links after the rebuild:** the 31 draws at two to four blocks were searched again in the final order. 24 are better, and the other 7 are proved best on the whole order. [Field by field](contrib/issues-2026-12-22/44-links/README.md)
 - **Oil patterns in the main two-round files:** `3w18-x2` now needs 8 (was 12) and `3w30-x2` 20 (was 21), each the fewest possible after its round 1. `4w24-x2` stays at 22, proved the fewest. [Bounds and draws](contrib/issues-2026-12-22/08-x2-patterns/README.md)
 - **Evener lanes for 20 in fours:** `4w20-even-lanes` never lets a bowler's lane pairs get more than 2 visits apart. [Search](contrib/issues-2026-12-22/01-lane-gap/README.md)

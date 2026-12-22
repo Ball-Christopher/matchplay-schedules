@@ -1,0 +1,21 @@
+{
+ "players": 14,
+ "lane_pairs": 4,
+ "lambda": 2,
+ "blocks": [5, 6],
+ "rounds": ["contrib/mixed-weeks-2026-12-13/f-multi-round/rounds/v14_5w_joint11w_round1.json", "contrib/mixed-weeks-2026-12-13/f-multi-round/rounds/v14_6w_joint11w_round2.json"],
+ "method": "Regular groups, every couple in a group scores. Both rounds annealed at once (joint.cpp): each couple once in each round and the same number of 2-, 3- and 4-way nights over the season for everyone, though not inside each round. Lane pairs and labels (within a class of equal round mixes) annealed by season.cpp; positions by equitable edge-colouring. Lanes and week order re-laid on 13 December 2026 (tools/polish) to avoid the same lane pair two weeks running.",
+ "weeks": [
+  [[14, 6, 3], [5, 13, 1, 7], [8, 4, 11, 9], [12, 10, 2]],
+  [[9, 2, 1], [12, 7, 8, 6], [4, 5, 10, 3], [13, 11, 14]],
+  [[4, 13, 12], [11, 2, 6, 5], [1, 10, 14, 8], [7, 3, 9]],
+  [[10, 7, 11], [9, 12, 5, 14], [2, 8, 3, 13], [1, 4, 6]],
+  [[7, 14, 4, 2], [3, 11, 12, 1], [13, 6, 9, 10], [8, 5]],
+  [[6, 5, 13], [10, 3, 2, 11], [14, 9, 7, 12], [8, 1, 4]],
+  [[8, 3, 13, 12], [4, 14], [5, 1, 7, 2], {"wrapped": [[11, 6], [9, 10]]}],
+  [[11, 8, 7], {"wrapped": [[13, 9], [10, 1]]}, [6, 12, 2, 4], [3, 14, 5]],
+  [[11, 5, 9, 4], [10, 14, 6, 8], [7, 3], {"wrapped": [[1, 12], [2, 13]]}],
+  [[1, 9, 3, 6], [4, 13, 10, 7], [12, 11], {"wrapped": [[14, 2], [5, 8]]}],
+  [[5, 12, 10], [2, 9, 8], [13, 1, 14, 11], {"wrapped": [[6, 7], [3, 4]]}]
+ ]
+}
