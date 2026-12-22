@@ -1,0 +1,178 @@
+== cases.py
+23 kinds of component that a symmetry can keep
+3 3 OPTIMAL
+5 3 OPTIMAL
+5 5 OPTIMAL
+7 3 OPTIMAL
+7 5 OPTIMAL
+left by counting: [(3, 3), (5, 3), (5, 5), (7, 3), (7, 5)]
+
+== v4count.py: [ordinary weeks, one (0,3,7) week, one (3,1,7) week]
+component kinds {(0,): 371, (0, 1): 75, (0, 2): 75, (0, 3): 75, (0, 1, 2, 3): 67}
+fixed by all: bowlers 1 weeks 1  swaps (f,F) ((3, 3), (3, 3), (5, 5)) ['INFEASIBLE', 'INFEASIBLE', 'INFEASIBLE']
+fixed by all: bowlers 1 weeks 1  swaps (f,F) ((3, 3), (5, 3), (7, 5)) ['INFEASIBLE', 'INFEASIBLE', 'INFEASIBLE']
+fixed by all: bowlers 1 weeks 1  swaps (f,F) ((5, 3), (5, 3), (5, 5)) ['INFEASIBLE', 'INFEASIBLE', 'INFEASIBLE']
+fixed by all: bowlers 1 weeks 1  swaps (f,F) ((5, 5), (5, 5), (5, 5)) ['INFEASIBLE', 'INFEASIBLE', 'INFEASIBLE']
+fixed by all: bowlers 1 weeks 1  swaps (f,F) ((5, 5), (7, 5), (7, 5)) ['INFEASIBLE', 'INFEASIBLE', 'INFEASIBLE']
+fixed by all: bowlers 1 weeks 3  swaps (f,F) ((3, 3), (3, 3), (5, 5)) ['INFEASIBLE', 'INFEASIBLE', 'INFEASIBLE']
+fixed by all: bowlers 1 weeks 3  swaps (f,F) ((3, 3), (5, 3), (7, 5)) ['INFEASIBLE', 'INFEASIBLE', 'INFEASIBLE']
+fixed by all: bowlers 1 weeks 3  swaps (f,F) ((5, 3), (5, 3), (5, 5)) ['INFEASIBLE', 'INFEASIBLE', 'INFEASIBLE']
+fixed by all: bowlers 1 weeks 3  swaps (f,F) ((5, 5), (5, 5), (5, 5)) ['INFEASIBLE', 'INFEASIBLE', 'INFEASIBLE']
+fixed by all: bowlers 1 weeks 3  swaps (f,F) ((5, 5), (7, 5), (7, 5)) ['INFEASIBLE', 'INFEASIBLE', 'INFEASIBLE']
+fixed by all: bowlers 1 weeks 5  swaps (f,F) ((5, 5), (5, 5), (5, 5)) ['INFEASIBLE', 'INFEASIBLE', 'INFEASIBLE']
+fixed by all: bowlers 1 weeks 5  swaps (f,F) ((5, 5), (7, 5), (7, 5)) ['INFEASIBLE', 'INFEASIBLE', 'INFEASIBLE']
+fixed by all: bowlers 3 weeks 1  swaps (f,F) ((3, 3), (3, 3), (5, 5)) ['INFEASIBLE', 'INFEASIBLE', 'INFEASIBLE']
+fixed by all: bowlers 3 weeks 1  swaps (f,F) ((3, 3), (5, 3), (7, 5)) ['INFEASIBLE', 'INFEASIBLE', 'INFEASIBLE']
+fixed by all: bowlers 3 weeks 1  swaps (f,F) ((5, 3), (5, 3), (5, 5)) ['INFEASIBLE', 'INFEASIBLE', 'INFEASIBLE']
+fixed by all: bowlers 3 weeks 1  swaps (f,F) ((5, 5), (5, 5), (5, 5)) ['INFEASIBLE', 'INFEASIBLE', 'INFEASIBLE']
+fixed by all: bowlers 3 weeks 1  swaps (f,F) ((5, 5), (7, 5), (7, 5)) ['INFEASIBLE', 'INFEASIBLE', 'INFEASIBLE']
+fixed by all: bowlers 3 weeks 3  swaps (f,F) ((3, 3), (3, 3), (5, 5)) ['INFEASIBLE', 'INFEASIBLE', 'INFEASIBLE']
+fixed by all: bowlers 3 weeks 3  swaps (f,F) ((3, 3), (5, 3), (7, 5)) ['INFEASIBLE', 'INFEASIBLE', 'INFEASIBLE']
+fixed by all: bowlers 3 weeks 3  swaps (f,F) ((5, 3), (5, 3), (5, 5)) ['INFEASIBLE', 'INFEASIBLE', 'INFEASIBLE']
+fixed by all: bowlers 3 weeks 3  swaps (f,F) ((5, 5), (5, 5), (5, 5)) ['INFEASIBLE', 'INFEASIBLE', 'INFEASIBLE']
+fixed by all: bowlers 3 weeks 3  swaps (f,F) ((5, 5), (7, 5), (7, 5)) ['INFEASIBLE', 'INFEASIBLE', 'INFEASIBLE']
+fixed by all: bowlers 3 weeks 5  swaps (f,F) ((5, 5), (5, 5), (5, 5)) ['INFEASIBLE', 'INFEASIBLE', 'INFEASIBLE']
+fixed by all: bowlers 3 weeks 5  swaps (f,F) ((5, 5), (7, 5), (7, 5)) ['INFEASIBLE', 'INFEASIBLE', 'INFEASIBLE']
+fixed by all: bowlers 5 weeks 1  swaps (f,F) ((5, 3), (5, 3), (5, 5)) ['INFEASIBLE', 'INFEASIBLE', 'INFEASIBLE']
+fixed by all: bowlers 5 weeks 1  swaps (f,F) ((5, 5), (5, 5), (5, 5)) ['INFEASIBLE', 'INFEASIBLE', 'INFEASIBLE']
+fixed by all: bowlers 5 weeks 1  swaps (f,F) ((5, 5), (7, 5), (7, 5)) ['INFEASIBLE', 'INFEASIBLE', 'INFEASIBLE']
+fixed by all: bowlers 5 weeks 3  swaps (f,F) ((5, 3), (5, 3), (5, 5)) ['INFEASIBLE', 'INFEASIBLE', 'INFEASIBLE']
+fixed by all: bowlers 5 weeks 3  swaps (f,F) ((5, 5), (5, 5), (5, 5)) ['INFEASIBLE', 'INFEASIBLE', 'INFEASIBLE']
+fixed by all: bowlers 5 weeks 3  swaps (f,F) ((5, 5), (7, 5), (7, 5)) ['INFEASIBLE', 'INFEASIBLE', 'INFEASIBLE']
+fixed by all: bowlers 5 weeks 5  swaps (f,F) ((5, 5), (5, 5), (5, 5)) ['INFEASIBLE', 'INFEASIBLE', 'INFEASIBLE']
+fixed by all: bowlers 5 weeks 5  swaps (f,F) ((5, 5), (7, 5), (7, 5)) ['INFEASIBLE', 'INFEASIBLE', 'INFEASIBLE']
+
+== seat.cpp (7,5), full list
+found 35496 seatings (raw 4834944, nodes 10493742)
+exit 0 largest footprint 255 MB
+
+== est.sh, case 75: nodes a job
+job 902 routes 2792484 first 480 total 6.74e+17 peak at 8 deepest 9 sec 4
+job 2708 routes 3363120 first 2001 total 9.88e+19 peak at 8 deepest 9 sec 4
+job 4514 routes 2874582 first 1647 total 7.11e+18 peak at 8 deepest 9 sec 4
+job 6319 routes 3596400 first 561 total 1.09e+20 peak at 8 deepest 9 sec 5
+job 8125 routes 3293784 first 492 total 1.05e+19 peak at 8 deepest 9 sec 4
+job 9931 routes 2970864 first 549 total 5.40e+18 peak at 8 deepest 9 sec 4
+job 11736 routes 2793492 first 474 total 1.63e+18 peak at 8 deepest 9 sec 4
+job 13542 routes 2342952 first 492 total 3.71e+18 peak at 8 deepest 9 sec 3
+job 15348 routes 2463624 first 71 total 1.45e+17 peak at 8 deepest 9 sec 3
+job 17153 routes 2433672 first 59 total 1.76e+17 peak at 8 deepest 9 sec 3
+job 18959 routes 2777436 first 945 total 7.93e+17 peak at 8 deepest 9 sec 4
+job 20765 routes 2446488 first 165 total 1.17e+18 peak at 8 deepest 8 sec 3
+
+== est.sh, case 55: nodes a job
+job 903 routes 18067536 first 134 total 8.68e+23 peak at 10 deepest 11
+job 2709 routes 18298872 first 100 total 1.37e+23 peak at 9 deepest 10
+job 4515 routes 20775285 first 192 total 3.81e+24 peak at 10 deepest 10
+job 6321 routes 17994150 first 140 total 6.48e+23 peak at 10 deepest 10
+job 8127 routes 14658732 first 26 total 1.34e+22 peak at 9 deepest 10
+job 9933 routes 17902296 first 384 total 4.09e+23 peak at 9 deepest 10
+job 11740 routes 15717240 first 88 total 1.19e+23 peak at 9 deepest 10
+job 13546 routes 15131691 first 37 total 1.19e+22 peak at 9 deepest 10
+job 15352 routes 17677764 first 354 total 6.96e+23 peak at 9 deepest 10
+job 17158 routes 14264829 first 39 total 1.43e+23 peak at 10 deepest 10
+job 18964 routes 13396509 first 37 total 2.95e+22 peak at 9 deepest 10
+job 20770 routes 14582916 first 24 total 3.79e+22 peak at 9 deepest 10
+
+== est.sh, case 53: nodes a job
+job 49 routes 37485909 first 593 total 6.96e+26 peak at 9 deepest 10 sec 27
+job 148 routes 33159861 first 192 total 3.17e+24 peak at 10 deepest 10 sec 25
+job 247 routes 30842613 first 167 total 8.90e+25 peak at 9 deepest 10 sec 22
+job 346 routes 42391026 first 132 total 2.48e+24 peak at 10 deepest 10 sec 31
+job 445 routes 31213917 first 203 total 7.79e+25 peak at 10 deepest 10 sec 22
+job 544 routes 47507553 first 251 total 7.58e+25 peak at 10 deepest 10 sec 35
+job 643 routes 29364120 first 44 total 7.49e+25 peak at 10 deepest 10 sec 23
+job 742 routes 34159401 first 167 total 7.53e+25 peak at 10 deepest 10 sec 22
+
+== est.sh, case 33: nodes a job
+job 492 routes 155880000 first 12 total 5.35e+26 peak at 10 deepest 11 sec 30
+job 1478 routes 319428000 first 23 total 1.12e+29 peak at 11 deepest 12 sec 60
+job 2464 routes 314562000 first 21 total 8.88e+26 peak at 11 deepest 11 sec 61
+job 3450 routes 272433000 first 44 total 5.45e+28 peak at 9 deepest 10 sec 53
+
+== many.sh, case 3_3 (1/T = 1.8)
+job 2.69 mean cost 61.2 entropy 168.6 ln(draws) at decay 1.0, 1.15, 1.3: -2.76 5.22261 11.3631
+job 24.121 mean cost 60.0 entropy 165.8 ln(draws) at decay 1.0, 1.15, 1.3: -2.2 5.62609 11.6462
+job 53.20 mean cost 61.1 entropy 162.0 ln(draws) at decay 1.0, 1.15, 1.3: -9.08 -1.11043 5.02
+job 82.34 mean cost 56.9 entropy 157.4 ln(draws) at decay 1.0, 1.15, 1.3: -1.92 5.50174 11.2108
+job 109.9 mean cost 61.4 entropy 162.9 ln(draws) at decay 1.0, 1.15, 1.3: -9.02 -1.0113 5.14923
+job 134.24 mean cost 60.9 entropy 158.3 ln(draws) at decay 1.0, 1.15, 1.3: -12.22 -4.27652 1.83385
+
+== many.sh, case 5_3 (1/T = 1.8)
+job 4.0 mean cost 57.4 entropy 154.1 ln(draws) at decay 1.0, 1.15, 1.3: -6.62 0.866957 6.62615
+job 20.19 mean cost 59.1 entropy 160.6 ln(draws) at decay 1.0, 1.15, 1.3: -4.88 2.8287 8.75846
+job 43.0 mean cost 56.7 entropy 151.7 ln(draws) at decay 1.0, 1.15, 1.3: -7.06 0.335652 6.02462
+job 54.33 mean cost 61.3 entropy 162.1 ln(draws) at decay 1.0, 1.15, 1.3: -9.54 -1.54435 4.60615
+job 72.9 mean cost 56.6 entropy 151.6 ln(draws) at decay 1.0, 1.15, 1.3: -6.88 0.502609 6.18154
+job 89.12 mean cost 60.6 entropy 159.7 ln(draws) at decay 1.0, 1.15, 1.3: -9.98 -2.07565 4.00462
+
+== many.sh, case 5_5 (1/T = 1.8)
+job 2797.1 mean cost 58.4 entropy 154.9 ln(draws) at decay 1.0, 1.15, 1.3: -8.62 -1.00261 4.85692
+job 5265.10 mean cost 60.5 entropy 156.6 ln(draws) at decay 1.0, 1.15, 1.3: -12.8 -4.9087 1.16154
+job 9049.1 mean cost 57.8 entropy 153.6 ln(draws) at decay 1.0, 1.15, 1.3: -8.24 -0.70087 5.09846
+job 11416.2 mean cost 61.5 entropy 154.4 ln(draws) at decay 1.0, 1.15, 1.3: -17.8 -9.77826 -3.60769
+job 12885.8 mean cost 59.2 entropy 156.0 ln(draws) at decay 1.0, 1.15, 1.3: -9.76 -2.03826 3.90154
+job 15391.0 mean cost 60.3 entropy 154.7 ln(draws) at decay 1.0, 1.15, 1.3: -14.14 -6.27478 -0.224615
+
+== many.sh, case 7_5 (1/T = 1.8)
+job 1822.0 mean cost 55.1 entropy 140.3 ln(draws) at decay 1.0, 1.15, 1.3: -13.98 -6.79304 -1.26462
+job 4107.0 mean cost 54.6 entropy 139.0 ln(draws) at decay 1.0, 1.15, 1.3: -13.88 -6.75826 -1.28
+job 6952.1 mean cost 57.2 entropy 138.9 ln(draws) at decay 1.0, 1.15, 1.3: -21.26 -13.7991 -8.06
+job 9543.25 mean cost 56.7 entropy 139.6 ln(draws) at decay 1.0, 1.15, 1.3: -19.16 -11.7643 -6.07538
+job 12225.9 mean cost 55.8 entropy 141.4 ln(draws) at decay 1.0, 1.15, 1.3: -14.84 -7.56174 -1.96308
+job 14476.2 mean cost 56.4 entropy 135.6 ln(draws) at decay 1.0, 1.15, 1.3: -22.32 -14.9635 -9.30462
+
+== entropy.cpp on the 28- and 40-bowler controls (their cost has a constant 24 and 40 added)
+job control cells 216 ln(states) 247.4 ln(copies of a draw) 127.3
+  1/T 0.00 mean cost 205.7 entropy 120.2 accepted 0.9558
+  1/T 0.20 mean cost 151.4 entropy 115.7 accepted 0.6006
+  1/T 0.40 mean cost 124.8 entropy 107.9 accepted 0.3943
+  1/T 0.60 mean cost 106.5 entropy 98.8 accepted 0.2740
+  1/T 0.80 mean cost 92.9 entropy 89.3 accepted 0.2062
+  1/T 1.00 mean cost 81.9 entropy 79.5 accepted 0.1691
+  1/T 1.20 mean cost 72.5 entropy 69.2 accepted 0.1483
+  1/T 1.40 mean cost 64.9 entropy 59.3 accepted 0.1377
+  1/T 1.60 mean cost 57.9 entropy 49.0 accepted 0.1324
+  1/T 1.80 mean cost 52.8 entropy 40.5 accepted 0.1297
+  1/T 2.00 mean cost 48.1 entropy 31.8 accepted 0.1289
+  1/T 2.20 mean cost 42.2 entropy 19.3 accepted 0.1273
+job control cells 440 ln(states) 722.3 ln(copies of a draw) 372.1
+  1/T 0.00 mean cost 432.3 entropy 350.2 accepted 0.9703
+  1/T 0.20 mean cost 325.2 entropy 341.1 accepted 0.6105
+  1/T 0.40 mean cost 268.6 entropy 324.6 accepted 0.3971
+  1/T 0.60 mean cost 229.8 entropy 305.3 accepted 0.2707
+  1/T 0.80 mean cost 200.1 entropy 284.7 accepted 0.1973
+  1/T 1.00 mean cost 176.2 entropy 263.2 accepted 0.1555
+  1/T 1.20 mean cost 156.1 entropy 241.1 accepted 0.1317
+  1/T 1.40 mean cost 137.5 entropy 216.9 accepted 0.1181
+  1/T 1.60 mean cost 122.2 entropy 194.0 accepted 0.1112
+  1/T 1.80 mean cost 110.1 entropy 173.8 accepted 0.1074
+  1/T 2.00 mean cost 100.2 entropy 155.1 accepted 0.1052
+  1/T 2.20 mean cost 91.5 entropy 137.4 accepted 0.1044
+
+== symwalk.cpp (stopped by hand after 5 finished passes each; best so far)
+w33_11
+run 0 job 2778 98.18 best 31 sec 210
+run 3 job 2040 80.68 best 30 sec 843
+run 4 job 99 1.46 best 28 sec 1041
+w33_12
+run 0 job 2514 85.43 best 32 sec 211
+run 1 job 1508 45.99 best 31 sec 431
+run 3 job 412 2.129 best 30 sec 843
+w53_13
+run 0 job 104 7.35 best 30 sec 210
+
+== route.cpp controls
+job 0 control COMPLETE routes 36936 nodes 1936991 leaves 564 maxlist 36936 sec 12.4 levels 1 10 519 17427 273072 669435 918632 49505 5247 1024 991 564 564
+  10 couples from the known draw, 10868 routes left
+job 0 control COMPLETE routes 10868 nodes 30814 leaves 1 maxlist 10868 sec 4.9 levels 0 0 0 0 0 0 0 0 0 0 1 277 11763 17016 1750 2 1 1 1 1 1
+exit 0 largest footprint 5 MB
+  11 couples from the known draw, 2505 routes left
+job 0 control COMPLETE routes 2505 nodes 99 leaves 1 maxlist 2505 sec 0.2 levels 0 0 0 0 0 0 0 0 0 0 0 1 35 51 6 1 1 1 1 1 1
+exit 0 largest footprint 1 MB
+  12 couples from the known draw, 417 routes left
+job 0 control COMPLETE routes 417 nodes 12 leaves 1 maxlist 417 sec 0.1 levels 0 0 0 0 0 0 0 0 0 0 0 0 1 3 2 1 1 1 1 1 1
+exit 0 largest footprint 1 MB
+  13 couples from the known draw, 94 routes left
+job 0 control COMPLETE routes 94 nodes 8 leaves 1 maxlist 94 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1
+exit 0 largest footprint 1 MB

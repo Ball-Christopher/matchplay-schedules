@@ -85,7 +85,7 @@ Most layouts end in under a second. The hardest V4 layout (number 28) took 813,0
   My first version of this control failed: the random share left out relabelled copies that the shortcuts rely on. With whole classes kept, or the shortcuts off, it succeeds.
 - [`controls.py`](controls.py) compares `exact37` with and without its shortcuts, and with a CP-SAT model built from the definition. For 4 and 7 bowlers, all 147 layouts agree, 22 of them solvable. For 10 and 19 bowlers there was no disagreement, but only 39 layouts were run and none is known to be solvable.
 - `refit` finds the published 19 in 7 (1/1/5) again for all 21, 35 and 35 choices of two, three and four weeks.
-- **Not checked:** the rule in `exact37` that every ordinary week has one pair and one trio has no solvable control, because no draw of that shape is known. The counts for order two have no second derivation. The V4 and Z4 results have no second program.
+- **Not checked:** the rule in `exact37` that every ordinary week has one pair and one trio has no solvable control, because no draw of that shape is known. The counts for order two have no second derivation. The V4 and Z4 results had no second program; both were ruled out again by other methods on 23 December ([proofs](../../issues-2026-12-23/02-asym-37/README.md)).
 
 ## Tried without success
 
