@@ -1,0 +1,56 @@
+actions passing the counts of orders 2 and 3: 58 of 19565
+S3 order 6 subgroup orders [1, 2, 3, 6] configs 58
+2 points (5, 0, 0, 1) weeks [(2, (0, 1, 7)), (2, (0, 1, 7)), (2, (0, 5, 4)), (3, (0, 5, 4))] UNSAT 3s 0 conflicts {'noweek': 2, 'UNSAT': 1} 5s
+8 points (4, 1, 0, 4) weeks [(1, (0, 1, 7)), (2, (0, 5, 4)), (6, (0, 1, 7)), (6, (0, 9, 1))] UNSAT 1s 0 conflicts {'noweek': 6, 'UNSAT': 2, 'COUNT': 1} 9s
+9 points (4, 1, 0, 4) weeks [(1, (0, 1, 7)), (2, (0, 5, 4)), (6, (0, 5, 4)), (6, (0, 5, 4))] UNSAT 1s 0 conflicts {'noweek': 6, 'UNSAT': 3, 'COUNT': 1} 11s
+10 points (4, 1, 1, 2) weeks [(2, (0, 1, 7)), (2, (0, 1, 7)), (2, (0, 5, 4)), (6, (0, 1, 7)), (6, (0, 9, 1))] UNSAT 0s 0 conflicts {'noweek': 6, 'UNSAT': 4, 'COUNT': 1} 13s
+11 points (4, 1, 1, 2) weeks [(2, (0, 1, 7)), (2, (0, 1, 7)), (2, (0, 5, 4)), (6, (0, 5, 4)), (6, (0, 5, 4))] UNSAT 0s 0 conflicts {'noweek': 6, 'UNSAT': 5, 'COUNT': 1} 14s
+12 points (4, 1, 1, 2) weeks [(1, (0, 1, 7)), (2, (0, 5, 4)), (6, (0, 1, 7)), (6, (0, 9, 1))] UNSAT 0s 0 conflicts {'noweek': 6, 'UNSAT': 6, 'COUNT': 1} 15s
+13 points (4, 1, 1, 2) weeks [(1, (0, 1, 7)), (2, (0, 5, 4)), (6, (0, 5, 4)), (6, (0, 5, 4))] UNSAT 0s 0 conflicts {'noweek': 6, 'UNSAT': 7, 'COUNT': 1} 16s
+15 points (4, 1, 2, 0) weeks [(1, (0, 1, 7)), (2, (0, 5, 4)), (6, (0, 1, 7)), (6, (0, 9, 1))] UNSAT 16s 12502 conflicts {'noweek': 6, 'UNSAT': 8, 'COUNT': 2} 34s
+16 points (4, 1, 2, 0) weeks [(1, (0, 1, 7)), (2, (0, 5, 4)), (6, (0, 5, 4)), (6, (0, 5, 4))] timeout {'noweek': 6, 'UNSAT': 8, 'COUNT': 2, 'timeout': 1} 338s
+17 points (4, 2, 0, 1) weeks [(2, (0, 1, 7)), (2, (0, 1, 7)), (3, (0, 1, 7)), (6, (0, 5, 4)), (6, (0, 9, 1)), (6, (0, 9, 1))] UNSAT 2s 0 conflicts {'noweek': 6, 'UNSAT': 9, 'COUNT': 2, 'timeout': 1} 342s
+18 points (4, 2, 0, 1) weeks [(2, (0, 1, 7)), (2, (0, 5, 4)), (3, (0, 1, 7)), (6, (0, 1, 7)), (6, (0, 1, 7)), (6, (0, 9, 1))] UNSAT 2s 0 conflicts {'noweek': 6, 'UNSAT': 10, 'COUNT': 2, 'timeout': 1} 344s
+19 points (4, 2, 0, 1) weeks [(2, (0, 1, 7)), (2, (0, 5, 4)), (3, (0, 1, 7)), (3, (0, 1, 7)), (6, (0, 9, 1))] timeout {'noweek': 6, 'UNSAT': 10, 'COUNT': 2, 'timeout': 2} 645s
+20 points (4, 2, 0, 1) weeks [(2, (0, 1, 7)), (2, (0, 1, 7)), (2, (0, 5, 4)), (6, (0, 1, 7)), (6, (0, 9, 1))] UNSAT 2s 0 conflicts {'noweek': 6, 'UNSAT': 11, 'COUNT': 2, 'timeout': 2} 648s
+21 points (4, 2, 0, 1) weeks [(2, (0, 1, 7)), (2, (0, 1, 7)), (2, (0, 5, 4)), (6, (0, 5, 4)), (6, (0, 5, 4))] UNSAT 2s 0 conflicts {'noweek': 6, 'UNSAT': 12, 'COUNT': 2, 'timeout': 2} 651s
+22 points (4, 2, 0, 1) weeks [(1, (0, 1, 7)), (6, (0, 1, 7)), (6, (0, 1, 7)), (6, (0, 5, 4)), (6, (0, 9, 1)), (6, (0, 9, 1))] UNSAT 0s 0 conflicts {'noweek': 6, 'UNSAT': 13, 'COUNT': 2, 'timeout': 2} 652s
+23 points (4, 2, 0, 1) weeks [(1, (0, 1, 7)), (3, (0, 1, 7)), (6, (0, 5, 4)), (6, (0, 9, 1)), (6, (0, 9, 1))] UNSAT 0s 0 conflicts {'noweek': 6, 'UNSAT': 14, 'COUNT': 2, 'timeout': 2} 653s
+24 points (4, 2, 0, 1) weeks [(1, (0, 1, 7)), (2, (0, 5, 4)), (6, (0, 1, 7)), (6, (0, 9, 1))] UNSAT 1s 0 conflicts {'noweek': 6, 'UNSAT': 15, 'COUNT': 2, 'timeout': 2} 654s
+25 points (4, 2, 0, 1) weeks [(1, (0, 1, 7)), (2, (0, 5, 4)), (6, (0, 5, 4)), (6, (0, 5, 4))] timeout {'noweek': 6, 'UNSAT': 15, 'COUNT': 2, 'timeout': 3} 955s
+27 points (3, 3, 0, 4) weeks [(1, (0, 1, 7)), (2, (0, 5, 4)), (6, (0, 1, 7)), (6, (0, 9, 1))] UNSAT 4s 12 conflicts {'noweek': 6, 'UNSAT': 16, 'COUNT': 3, 'timeout': 3} 960s
+28 points (3, 3, 0, 4) weeks [(1, (0, 1, 7)), (2, (0, 5, 4)), (6, (0, 5, 4)), (6, (0, 5, 4))] UNSAT 4s 11 conflicts {'noweek': 6, 'UNSAT': 17, 'COUNT': 3, 'timeout': 3} 964s
+30 points (3, 3, 1, 2) weeks [(1, (0, 1, 7)), (2, (0, 5, 4)), (6, (0, 1, 7)), (6, (0, 9, 1))] UNSAT 4s 38 conflicts {'noweek': 6, 'UNSAT': 18, 'COUNT': 4, 'timeout': 3} 970s
+31 points (3, 3, 1, 2) weeks [(1, (0, 1, 7)), (2, (0, 5, 4)), (6, (0, 5, 4)), (6, (0, 5, 4))] UNSAT 6s 51 conflicts {'noweek': 6, 'UNSAT': 19, 'COUNT': 4, 'timeout': 3} 976s
+32 points (3, 3, 2, 0) weeks [(2, (0, 1, 7)), (2, (0, 1, 7)), (2, (0, 5, 4)), (6, (0, 1, 7)), (6, (0, 9, 1))] UNSAT 157s 72694 conflicts {'noweek': 6, 'UNSAT': 20, 'COUNT': 4, 'timeout': 3} 1134s
+33 points (3, 3, 2, 0) weeks [(2, (0, 1, 7)), (2, (0, 1, 7)), (2, (0, 5, 4)), (6, (0, 5, 4)), (6, (0, 5, 4))] timeout {'noweek': 6, 'UNSAT': 20, 'COUNT': 4, 'timeout': 4} 1435s
+34 points (3, 3, 2, 0) weeks [(1, (0, 1, 7)), (2, (0, 5, 4)), (6, (0, 1, 7)), (6, (0, 9, 1))] UNSAT 7s 84 conflicts {'noweek': 6, 'UNSAT': 21, 'COUNT': 4, 'timeout': 4} 1443s
+35 points (3, 3, 2, 0) weeks [(1, (0, 1, 7)), (2, (0, 5, 4)), (6, (0, 5, 4)), (6, (0, 5, 4))] timeout {'noweek': 6, 'UNSAT': 21, 'COUNT': 4, 'timeout': 5} 1743s
+36 points (3, 4, 0, 1) weeks [(2, (0, 1, 7)), (2, (0, 1, 7)), (3, (0, 1, 7)), (3, (0, 9, 1)), (6, (0, 5, 4))] UNSAT 13s 1412 conflicts {'noweek': 6, 'UNSAT': 22, 'COUNT': 4, 'timeout': 5} 1758s
+37 points (3, 4, 0, 1) weeks [(2, (0, 1, 7)), (2, (0, 5, 4)), (3, (0, 1, 7)), (3, (0, 1, 7)), (6, (0, 9, 1))] UNSAT 50s 3068 conflicts {'noweek': 6, 'UNSAT': 23, 'COUNT': 4, 'timeout': 5} 1808s
+38 points (3, 4, 0, 1) weeks [(2, (0, 1, 7)), (2, (0, 1, 7)), (2, (0, 5, 4)), (3, (0, 5, 4))] UNSAT 29s 7482 conflicts {'noweek': 6, 'UNSAT': 24, 'COUNT': 4, 'timeout': 5} 1838s
+39 points (3, 4, 0, 1) weeks [(1, (0, 1, 7)), (3, (0, 9, 1)), (6, (0, 1, 7)), (6, (0, 1, 7)), (6, (0, 5, 4))] UNSAT 1s 0 conflicts {'noweek': 6, 'UNSAT': 25, 'COUNT': 4, 'timeout': 5} 1840s
+40 points (3, 4, 0, 1) weeks [(1, (0, 1, 7)), (2, (0, 5, 4)), (6, (0, 1, 7)), (6, (0, 9, 1))] UNSAT 5s 16 conflicts {'noweek': 6, 'UNSAT': 26, 'COUNT': 4, 'timeout': 5} 1845s
+41 points (3, 4, 0, 1) weeks [(1, (0, 1, 7)), (2, (0, 5, 4)), (6, (0, 5, 4)), (6, (0, 5, 4))] UNSAT 8s 239 conflicts {'noweek': 6, 'UNSAT': 27, 'COUNT': 4, 'timeout': 5} 1854s
+43 points (2, 5, 1, 2) weeks [(1, (0, 1, 7)), (2, (0, 5, 4)), (6, (0, 1, 7)), (6, (0, 9, 1))] UNSAT 0s 0 conflicts {'noweek': 6, 'UNSAT': 28, 'COUNT': 5, 'timeout': 5} 1855s
+44 points (2, 5, 1, 2) weeks [(1, (0, 1, 7)), (2, (0, 5, 4)), (6, (0, 5, 4)), (6, (0, 5, 4))] UNSAT 0s 0 conflicts {'noweek': 6, 'UNSAT': 29, 'COUNT': 5, 'timeout': 5} 1855s
+46 points (2, 5, 2, 0) weeks [(1, (0, 1, 7)), (2, (0, 5, 4)), (6, (0, 1, 7)), (6, (0, 9, 1))] UNSAT 4s 249 conflicts {'noweek': 6, 'UNSAT': 30, 'COUNT': 6, 'timeout': 5} 1860s
+47 points (2, 5, 2, 0) weeks [(1, (0, 1, 7)), (2, (0, 5, 4)), (6, (0, 5, 4)), (6, (0, 5, 4))] UNSAT 4s 69 conflicts {'noweek': 6, 'UNSAT': 31, 'COUNT': 6, 'timeout': 5} 1865s
+48 points (2, 6, 0, 1) weeks [(2, (0, 1, 7)), (2, (0, 1, 7)), (3, (0, 1, 7)), (3, (0, 9, 1)), (6, (0, 5, 4))] UNSAT 3s 10 conflicts {'noweek': 6, 'UNSAT': 32, 'COUNT': 6, 'timeout': 5} 1868s
+49 points (2, 6, 0, 1) weeks [(2, (0, 1, 7)), (2, (0, 5, 4)), (3, (0, 1, 7)), (3, (0, 1, 7)), (6, (0, 9, 1))] UNSAT 5s 337 conflicts {'noweek': 6, 'UNSAT': 33, 'COUNT': 6, 'timeout': 5} 1874s
+50 points (2, 6, 0, 1) weeks [(2, (0, 1, 7)), (2, (0, 1, 7)), (2, (0, 5, 4)), (3, (0, 5, 4))] UNSAT 1s 0 conflicts {'noweek': 6, 'UNSAT': 34, 'COUNT': 6, 'timeout': 5} 1875s
+51 points (2, 6, 0, 1) weeks [(1, (0, 1, 7)), (3, (0, 1, 7)), (6, (0, 5, 4)), (6, (0, 9, 1)), (6, (0, 9, 1))] UNSAT 0s 0 conflicts {'noweek': 6, 'UNSAT': 35, 'COUNT': 6, 'timeout': 5} 1876s
+52 points (2, 6, 0, 1) weeks [(1, (0, 1, 7)), (3, (0, 9, 1)), (6, (0, 1, 7)), (6, (0, 1, 7)), (6, (0, 5, 4))] UNSAT 0s 0 conflicts {'noweek': 6, 'UNSAT': 36, 'COUNT': 6, 'timeout': 5} 1877s
+53 points (2, 6, 0, 1) weeks [(1, (0, 1, 7)), (2, (0, 5, 4)), (6, (0, 1, 7)), (6, (0, 9, 1))] UNSAT 1s 0 conflicts {'noweek': 6, 'UNSAT': 37, 'COUNT': 6, 'timeout': 5} 1878s
+54 points (2, 6, 0, 1) weeks [(1, (0, 1, 7)), (2, (0, 5, 4)), (6, (0, 5, 4)), (6, (0, 5, 4))] UNSAT 1s 0 conflicts {'noweek': 6, 'UNSAT': 38, 'COUNT': 6, 'timeout': 5} 1879s
+56 points (1, 7, 2, 0) weeks [(1, (0, 1, 7)), (2, (0, 5, 4)), (6, (0, 1, 7)), (6, (0, 9, 1))] UNSAT 0s 0 conflicts {'noweek': 7, 'UNSAT': 39, 'COUNT': 6, 'timeout': 5} 1880s
+57 points (1, 7, 2, 0) weeks [(1, (0, 1, 7)), (2, (0, 5, 4)), (6, (0, 5, 4)), (6, (0, 5, 4))] UNSAT 1s 0 conflicts {'noweek': 7, 'UNSAT': 40, 'COUNT': 6, 'timeout': 5} 1882s
+S3 end {'noweek': 7, 'UNSAT': 40, 'COUNT': 6, 'timeout': 5} 1882s
+actions passing the counts of orders 2 and 3: 10 of 18655
+Z6 order 6 subgroup orders [1, 2, 3, 6] configs 10
+2 points (5, 0, 0, 1) weeks [(1, (0, 1, 7)), (2, (0, 5, 4)), (3, (0, 5, 4))] timeout {'noweek': 2, 'timeout': 1} 301s
+5 points (4, 1, 2, 0) weeks [(1, (0, 1, 7)), (2, (0, 5, 4)), (6, (0, 1, 7)), (6, (0, 9, 1))] UNSAT 1s 0 conflicts {'noweek': 2, 'timeout': 1, 'COUNT': 2, 'UNSAT': 1} 303s
+7 points (4, 2, 0, 1) weeks [(1, (0, 1, 7)), (3, (0, 1, 7)), (6, (0, 5, 4)), (6, (0, 9, 1)), (6, (0, 9, 1))] UNSAT 0s 0 conflicts {'noweek': 2, 'timeout': 1, 'COUNT': 3, 'UNSAT': 2} 304s
+8 points (4, 2, 0, 1) weeks [(1, (0, 1, 7)), (3, (0, 9, 1)), (6, (0, 1, 7)), (6, (0, 1, 7)), (6, (0, 5, 4))] UNSAT 0s 0 conflicts {'noweek': 2, 'timeout': 1, 'COUNT': 3, 'UNSAT': 3} 304s
+9 points (4, 2, 0, 1) weeks [(1, (0, 1, 7)), (2, (0, 5, 4)), (3, (0, 5, 4))] UNSAT 4s 39 conflicts {'noweek': 2, 'timeout': 1, 'COUNT': 3, 'UNSAT': 4} 309s
+Z6 end {'noweek': 2, 'timeout': 1, 'COUNT': 3, 'UNSAT': 4} 309s

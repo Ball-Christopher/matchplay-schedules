@@ -98,7 +98,7 @@ For leagues scoring individual head-to-head comparisons within a foursome, the [
 | 24 | 7 / 5 / 2 | 14 | 8 | exact | 29 | uniform |  | `v24_7-5-2` |
 | 24 | 8 / 3 / 3 | 14 | 8 | exact | 33 | uniform |  | `v24_8-3-3` |
 | 24 | 9 / 1 / 4 | 14 | 8 | exact | 40 | uniform |  | `v24_9-1-4` |
-| 25 | 6 / 3 / 4 | 13 | 8 | exact | 24 | mixed |  | `v25_6-3-4_mixed` |
+| 25 | 0 / 6 / 4 | 10 | 8 | exact |  | mixed | shortest possible | `v25_0-6-4_mixed` |
 | 26 | 1 / 3 / 6 | 10 | 9 | exact |  | mixed |  | `v26_1-3-6_mixed` |
 | 26 | 1 / 3 / 6 | 10 | 8 | exact |  | mixed |  | `v26_1-3-6_mixed_8lanes` |
 | 26 | 1 / 6 / 4 | 11 | 9 | exact |  | mixed |  | `v26_1-6-4_mixed` |
@@ -116,7 +116,7 @@ For leagues scoring individual head-to-head comparisons within a foursome, the [
 | 30 | 1 / 2 / 8 | 11 | 8 | exact | 7 | mixed | shortest possible; 32-bowler hybrid minus 2 (Astra) | `v30_1-2-8_mixed` |
 | 30 | 1 / 2 / 8 | 11 | 9 | exact | 3 | mixed |  | `v30_1-2-8_mixed_9lanes` |
 | 30 | 1 / 14 / 0 | 15 | 10 | exact | 6 | uniform | NKTS | `v30_1-14-0` |
-| 31 | 6 / 6 / 4 | 16 | 10 | exact | 27 | mixed |  | `v31_6-6-4_mixed` |
+| 31 | 0 / 9 / 4 | 13 | 10 | exact |  | mixed |  | `v31_0-9-4_mixed` |
 | 32 | 1 / 0 / 10 | 11 | 8 | exact | 8 | uniform | shortest for 32 | `v32_1-0-10` |
 | 32 | 4 / 0 / 9 | 13 | 8 | exact | 32 | uniform | RTD(4,8) | `v32_4-0-9` |
 | 33 | 0 / 4 / 8 | 12 | 10 | **5 off** |  | mixed | shortest season and minimum lanes for a regular hybrid in 12 weeks | `v33_0-4-8_mixed` |
@@ -273,13 +273,13 @@ python3 hybrid/verify.py hybrid/files/v28_6-0-7.json hybrid/files/v36_3-1-10.jso
 
 - **Uniform lanes.** Seek better lanes for the 36-bowler files that are not exact.
 - **37:** 0/6/8 in 14 weeks has 3 bowlers off on lanes, and 0/12/4 in 16 has not been found.
-- **Mixed, only 3-way and 4-way groups:** 25 in 10 weeks (0/6/4), and 31 in 11 or 13 (0/3/8, 0/9/4).
+- **Mixed, only 3-way and 4-way groups:** 31 in 11 weeks (0/3/8). Any symmetry group of more than three elements is ruled out ([cases](../contrib/issues-2026-12-22/23-hybrid-25-31/README.md)).
 - **Other mixed options not found:** 24 1/2/6, 26 1/0/8, 34 3/3/8, 38 1/3/10 and 1/6/8. (27 0/1/8 and 39 0/1/12 were found by Astra: delete one bowler from the 28- or 40-bowler one-meeting fours round. The same trick gives a hybrid for v − 1 whenever a one-meeting fours round on v exists; these are the library's `4way/v{v}_vacant` files seen as hybrids, and `v15_0-1-4_mixed` is the same idea for 16.) 26 1/9/2 was found on 22 December 2026 ([method](../contrib/issues-2026-12-22/24-hybrid-26/README.md)).
 
 ## Practical caveats
 
 - In a mixed week some bowlers play 1 opponent, others 2 or 3. Format fairness evens this out over the season, but week-by-week points aren't comparable across groups of different sizes.
-- Several mixed files have a lot of 2-way matches in one week, so they need wrapped lane pairs to stay lane-exact. For 25, 29, 31 and 35 the wrap counts are the minimum those weeks allow at their lane-pair counts (`tools/mixed/lanes_anneal.py`). No-wrap versions on more lane pairs are in `tools/mixed/raw/nowrap/` (29 on 11, 31 on 12).
+- Several mixed files have a lot of 2-way matches in one week, so they need wrapped lane pairs to stay lane-exact. For 29 and 35 the wrap counts are the minimum those weeks allow at their lane-pair counts (`tools/mixed/lanes_anneal.py`). No-wrap versions on more lane pairs are in `tools/mixed/raw/nowrap/` (29 on 11).
 - In a λ = 1 round the couple counts after any week are 0 or 1, so a season stopped early is as even as it can be (prefix spread 1).
 
 ## Files

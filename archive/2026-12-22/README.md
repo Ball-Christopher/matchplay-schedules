@@ -25,5 +25,7 @@
 | `hy26-1-3-6-8lanes` | [draw](hybrid/files/v26_1-3-6_mixed_8lanes.json) | new groups: wrapped lanes 1 → 0; same lane next week 1 → 0 | nothing scored |
 | `hy30-1-2-8-9lanes` | [draw](hybrid/files/v30_1-2-8_mixed_9lanes.json) | bowlers off lane balance 2 → 0; same lane next week 4 → 0 | nothing scored |
 | `hy37-12-6-16-x2` | [season](hybrid/seasons/v37_34w_12-6-16.json) | replaced by `hy37-0-12-16-x2`: 34 weeks → 28; bowlers off 4 → 0; shared lane pairs 72 → 0 | nothing scored |
+| `hy25-6-3-4` | [draw](hybrid/files/v25_6-3-4_mixed.json) | replaced by `hy25-0-6-4`: 13 weeks → 10; shared lane pairs 24 → 0; same lane next week 11 → 2 | nothing scored |
+| `hy31-6-6-4` | [draw](hybrid/files/v31_6-6-4_mixed.json) | replaced by `hy31-0-9-4`: 16 weeks → 13; shared lane pairs 27 → 0; same lane next week 8 → 1 | nothing scored |
 
 Season lanes (except where the table says better), positions and couple counts are unchanged, and no file needs more oil patterns. [Proofs and checks](../../contrib/issues-2026-12-22/10-same-lane-12/README.md)

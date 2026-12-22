@@ -1,0 +1,365 @@
+cases/S3/S3_000 orbits 85 items 144 options 24095 relabellings 15552 (23 of 33 generators) 1s levels 1 3 9 18 18 UNSAT nodes 49 starts 0 1.5s 
+cases/S3/S3_001 orbits 91 items 158 options 12970 relabellings 15552 (23 of 30 generators) 1s levels 1 UNSAT nodes 1 starts 0 1.1s 
+cases/S3/S3_002 orbits 91 items 158 options 18864 relabellings 15552 (23 of 31 generators) 1s levels 1 4 4 UNSAT nodes 9 starts 0 1.3s 
+cases/S3/S3_003 orbits 91 items 158 options 18574 relabellings 15552 (23 of 32 generators) 1s levels 1 5 2 UNSAT nodes 8 starts 0 1.4s 
+cases/S3/S3_004 orbits 88 items 155 options 15588 relabellings 15552 (23 of 26 generators) 1s levels 1 2 1 UNSAT nodes 4 starts 0 0.7s 
+cases/S3/S3_005 orbits 88 items 155 options 15306 relabellings 15552 (23 of 27 generators) 1s levels 1 2 2 UNSAT nodes 5 starts 0 0.9s 
+cases/S3/S3_006 orbits 88 items 152 options 21816 relabellings 15552 (23 of 30 generators) 1s levels 1 2 1 UNSAT nodes 4 starts 0 1.2s 
+cases/S3/S3_007 orbits 88 items 152 options 21534 relabellings 15552 (23 of 31 generators) 1s levels 1 2 2 UNSAT nodes 5 starts 0 1.2s 
+cases/S3/S3_008 orbits 87 items 148 options 20986 relabellings 15552 (23 of 30 generators) 1s levels 1 UNSAT nodes 1 starts 0 1.1s 
+cases/S3/S3_009 orbits 87 items 148 options 24768 relabellings 15552 (23 of 31 generators) 1s levels 1 1 1 1 1 1 1 3 7 15 7 TIME nodes 19275776 starts 17 40.0s 
+cases/S3/S3_010 orbits 87 items 148 options 24494 relabellings 15552 (23 of 32 generators) 1s levels 1 1 1 2 4 5 16 50 198 543 1229 1224 469 TIME nodes 23650304 starts 974 40.0s 
+cases/S3/S3_011 orbits 86 items 152 options 12916 relabellings 15552 (23 of 29 generators) 1s levels 1 1 1 UNSAT nodes 3 starts 0 1.1s 
+cases/S3/S3_012 orbits 86 items 152 options 14366 relabellings 15552 (23 of 28 generators) 1s levels 1 1 1 UNSAT nodes 3 starts 0 1.0s 
+cases/S3/S3_013 orbits 86 items 149 options 16402 relabellings 15552 (23 of 31 generators) 1s levels 1 1 1 1 2 2 6 32 171 935 3712 7072 TIME nodes 19197952 starts 8803 40.0s 
+cases/S3/S3_014 orbits 86 items 151 options 16401 relabellings 15552 (23 of 25 generators) 1s levels 1 1 1 UNSAT nodes 3 starts 0 0.9s 
+cases/S3/S3_015 orbits 86 items 151 options 16135 relabellings 15552 (23 of 26 generators) 1s levels 1 1 1 3 6 6 UNSAT nodes 18 starts 0 1.1s 
+cases/S3/S3_016 orbits 86 items 152 options 18086 relabellings 15552 (23 of 31 generators) 2s levels 1 1 1 UNSAT nodes 3 starts 0 1.8s 
+cases/S3/S3_017 orbits 86 items 149 options 20122 relabellings 15552 (23 of 33 generators) 2s levels 1 1 UNSAT nodes 2 starts 0 2.3s 
+cases/S3/S3_018 orbits 86 items 148 options 23607 relabellings 15552 (23 of 29 generators) 2s levels 1 1 1 UNSAT nodes 3 starts 0 1.5s 
+cases/S3/S3_019 orbits 86 items 148 options 23341 relabellings 15552 (23 of 30 generators) 2s levels 1 1 1 2 5 15 45 110 154 341 444 338 UNSAT nodes 42651 starts 416 3.4s 
+cases/S3/S3_020 orbits 96 items 166 options 9343 relabellings 15552 (20 of 26 generators) 1s levels 1 UNSAT nodes 1 starts 0 1.3s 
+cases/S3/S3_021 orbits 96 items 166 options 13189 relabellings 15552 (20 of 27 generators) 1s levels 1 6 2 1 1 UNSAT nodes 11 starts 0 1.4s 
+cases/S3/S3_022 orbits 96 items 166 options 13238 relabellings 15552 (20 of 28 generators) 1s levels 1 6 2 2 2 UNSAT nodes 13 starts 0 1.5s 
+cases/S3/S3_023 orbits 91 items 158 options 12238 relabellings 15552 (20 of 25 generators) 1s levels 1 UNSAT nodes 1 starts 0 1.0s 
+cases/S3/S3_024 orbits 91 items 158 options 17254 relabellings 15552 (20 of 26 generators) 1s levels 1 2 1 1 1 1 1 4 UNSAT nodes 12 starts 0 1.1s 
+cases/S3/S3_025 orbits 91 items 158 options 17309 relabellings 15552 (20 of 27 generators) 1s levels 1 2 2 2 6 10 14 44 16 UNSAT nodes 97 starts 0 1.3s 
+cases/Z6/Z6_001 UNSAT nodes 1 starts 0 0.1s
+cases/Z6/Z6_002 UNSAT nodes 1 starts 0 0.2s
+cases/Z6/Z6_003 UNSAT nodes 10 starts 0 0.2s
+cases/Z6/Z6_004 UNSAT nodes 1 starts 0 0.2s
+cases/Z6/Z6_005 UNSAT nodes 3 starts 0 0.2s
+cases/Z6/Z6_006 UNSAT nodes 5 starts 0 0.2s
+cases/Z6/Z6_007 UNSAT nodes 32 starts 0 0.2s
+cases/S3/S3_026 UNSAT nodes 2254706 starts 3932 9.7s
+cases/S3/S3_027 UNSAT nodes 6528927 starts 21120 30.9s
+cases/S3/S3_028 UNSAT nodes 163 starts 9 0.1s
+cases/S3/S3_030 UNSAT nodes 86 starts 4 0.1s
+cases/S3/S3_031 UNSAT nodes 258 starts 32 0.1s
+cases/S3/S3_032 UNSAT nodes 507 starts 0 0.1s
+cases/S3/S3_033 UNSAT nodes 16 starts 0 0.1s
+cases/S3/S3_034 UNSAT nodes 5 starts 0 0.1s
+cases/S3/S3_035 UNSAT nodes 6 starts 0 0.1s
+cases/S3/S3_036 UNSAT nodes 1 starts 0 0.1s
+cases/S3/S3_037 UNSAT nodes 20 starts 0 0.1s
+cases/S3/S3_038 UNSAT nodes 103 starts 0 0.1s
+cases/S3/S3_039 UNSAT nodes 1 starts 0 0.1s
+cases/S3/S3_040 UNSAT nodes 96 starts 0 0.1s
+cases/S3/S3_041 UNSAT nodes 409 starts 4 0.2s
+cases/S3/S3_042 UNSAT nodes 22 starts 0 0.2s
+cases/S3/S3_043 UNSAT nodes 1189 starts 35 0.2s
+cases/S3/S3_044 UNSAT nodes 329 starts 0 0.1s
+cases/S3/S3_045 UNSAT nodes 16 starts 0 0.2s
+cases/S3/S3_046 UNSAT nodes 16 starts 0 0.3s
+cases/S3/S3_047 UNSAT nodes 6 starts 0 0.1s
+cases/S3/S3_048 UNSAT nodes 6 starts 0 0.1s
+cases/S3/S3_049 UNSAT nodes 3 starts 0 0.1s
+cases/S3/S3_050 UNSAT nodes 5 starts 0 0.1s
+cases/S3/S3_009 TIME nodes 25776128 starts 21 60.0s
+cases/V4/V4_001 UNSAT nodes 2 starts 0 0.1s
+cases/V4/V4_003 UNSAT nodes 2 starts 0 0.1s
+cases/V4/V4_005 UNSAT nodes 2 starts 0 0.1s
+cases/V4/V4_007 UNSAT nodes 2 starts 0 0.2s
+cases/V4/V4_009 UNSAT nodes 2 starts 0 0.1s
+cases/V4/V4_011 TIME nodes 782336 starts 1 6.0s
+cases/V4/V4_013 UNSAT nodes 2 starts 0 0.1s
+cases/V4/V4_015 TIME nodes 237568 starts 1 6.1s
+cases/V4/V4_017 UNSAT nodes 2 starts 0 0.1s
+cases/V4/V4_019 TIME nodes 544768 starts 1 6.1s
+cases/V4/V4_021 UNSAT nodes 2 starts 0 0.1s
+cases/V4/V4_023 UNSAT nodes 21319 starts 0 7.2s
+cases/V4/V4_025 UNSAT nodes 16 starts 0 0.1s
+cases/V4/V4_027 UNSAT nodes 10 starts 0 0.1s
+cases/V4/V4_029 UNSAT nodes 10 starts 0 0.1s
+cases/V4/V4_031 TIME nodes 172032 starts 2617 22.8s
+cases/V4/V4_033 UNSAT nodes 226 starts 0 0.2s
+cases/V4/V4_035 UNSAT nodes 226 starts 0 0.2s
+cases/V4/V4_037 UNSAT nodes 226 starts 0 0.2s
+cases/V4/V4_039 UNSAT nodes 226 starts 0 0.2s
+cases/V4/V4_041 UNSAT nodes 40 starts 0 0.1s
+cases/V4/V4_043 UNSAT nodes 16 starts 0 0.1s
+cases/V4/V4_045 UNSAT nodes 9411 starts 0 1.9s
+cases/V4/V4_047 UNSAT nodes 183778 starts 1612 26.4s
+cases/V4/V4_049 UNSAT nodes 183778 starts 1612 25.2s
+cases/V4/V4_051 UNSAT nodes 10 starts 0 0.1s
+cases/V4/V4_053 UNSAT nodes 10 starts 0 0.1s
+cases/V4/V4_055 TIME nodes 172032 starts 2617 23.6s
+cases/V4/V4_057 UNSAT nodes 178282 starts 1612 25.0s
+cases/V4/V4_059 UNSAT nodes 178282 starts 1612 38.7s
+cases/V4/V4_061 UNSAT nodes 226 starts 0 0.5s
+cases/V4/V4_063 UNSAT nodes 226 starts 0 0.4s
+cases/V4/V4_065 UNSAT nodes 226 starts 0 0.3s
+cases/V4/V4_067 UNSAT nodes 16 starts 0 0.2s
+cases/V4/V4_069 UNSAT nodes 8 starts 0 0.2s
+cases/V4/V4_071 UNSAT nodes 6714 starts 0 2.8s
+cases/V4/V4_073 UNSAT nodes 6714 starts 0 2.9s
+cases/V4/V4_075 TIME nodes 57344 starts 1228 14.6s
+cases/V4/V4_077 UNSAT nodes 6714 starts 0 1.3s
+cases/V4/V4_079 UNSAT nodes 6714 starts 0 1.4s
+cases/V4/V4_081 UNSAT nodes 5 starts 0 0.1s
+cases/V4/V4_083 UNSAT nodes 46 starts 0 0.2s
+cases/V4/V4_085 UNSAT nodes 5 starts 0 0.1s
+cases/V4/V4_087 UNSAT nodes 5 starts 0 0.1s
+cases/V4/V4_089 UNSAT nodes 20894 starts 0 7.4s
+cases/V4/V4_091 TIME nodes 57344 starts 1228 8.2s
+cases/V4/V4_093 UNSAT nodes 9 starts 0 0.1s
+cases/V4/V4_095 UNSAT nodes 10 starts 0 0.1s
+cases/V4/V4_097 UNSAT nodes 10 starts 0 0.1s
+cases/V4/V4_099 UNSAT nodes 10 starts 0 0.1s
+cases/V4/V4_101 UNSAT nodes 172062 starts 1398 22.1s
+cases/V4/V4_103 UNSAT nodes 172044 starts 1398 19.1s
+cases/V4/V4_105 UNSAT nodes 172044 starts 1398 22.0s
+cases/V4/V4_107 UNSAT nodes 214 starts 0 0.2s
+cases/V4/V4_109 UNSAT nodes 214 starts 0 0.2s
+cases/V4/V4_111 UNSAT nodes 214 starts 0 0.2s
+cases/V4/V4_113 UNSAT nodes 16 starts 0 0.1s
+cases/V4/V4_115 UNSAT nodes 1324 starts 0 0.3s
+cases/V4/V4_117 UNSAT nodes 1324 starts 0 0.2s
+cases/V4/V4_119 UNSAT nodes 4095 starts 0 0.7s
+cases/V4/V4_121 UNSAT nodes 4095 starts 0 0.7s
+cases/V4/V4_123 UNSAT nodes 3627 starts 0 0.6s
+cases/V4/V4_125 UNSAT nodes 10 starts 0 0.1s
+cases/V4/V4_127 UNSAT nodes 4095 starts 0 0.7s
+cases/V4/V4_129 UNSAT nodes 4095 starts 0 0.9s
+cases/V4/V4_131 UNSAT nodes 4095 starts 0 0.8s
+cases/V4/V4_133 UNSAT nodes 10 starts 0 0.1s
+cases/V4/V4_135 UNSAT nodes 10 starts 0 0.1s
+cases/V4/V4_137 UNSAT nodes 10 starts 0 0.1s
+cases/V4/V4_139 UNSAT nodes 10 starts 0 0.1s
+cases/V4/V4_141 UNSAT nodes 16 starts 0 0.1s
+cases/V4/V4_143 UNSAT nodes 60 starts 0 0.1s
+cases/V4/V4_145 UNSAT nodes 60 starts 0 0.1s
+cases/V4/V4_147 UNSAT nodes 10 starts 0 0.1s
+cases/V4/V4_149 UNSAT nodes 16 starts 0 0.1s
+cases/V4/V4_151 UNSAT nodes 16 starts 0 0.1s
+cases/V4/V4_153 UNSAT nodes 60471 starts 210 7.9s
+cases/V4/V4_155 UNSAT nodes 60 starts 0 0.1s
+cases/V4/V4_157 UNSAT nodes 60 starts 0 0.1s
+cases/V4/V4_159 UNSAT nodes 60 starts 0 0.1s
+cases/V4/V4_161 UNSAT nodes 8956 starts 0 1.8s
+cases/V4/V4_163 UNSAT nodes 1924 starts 0 0.5s
+cases/V4/V4_165 UNSAT nodes 16 starts 0 0.1s
+cases/V4/V4_167 UNSAT nodes 16 starts 0 0.1s
+cases/V4/V4_169 UNSAT nodes 47991 starts 210 6.4s
+cases/V4/V4_171 UNSAT nodes 891 starts 0 0.2s
+cases/V4/V4_173 UNSAT nodes 891 starts 0 0.2s
+cases/V4/V4_175 UNSAT nodes 3036 starts 0 0.5s
+cases/V4/V4_177 UNSAT nodes 2778 starts 0 0.5s
+cases/V4/V4_179 UNSAT nodes 3036 starts 0 0.6s
+cases/V4/V4_181 UNSAT nodes 10 starts 0 0.1s
+cases/V4/V4_183 UNSAT nodes 38 starts 0 0.1s
+cases/V4/V4_185 UNSAT nodes 38 starts 0 0.1s
+cases/V4/V4_187 UNSAT nodes 10 starts 0 0.1s
+cases/V4/V4_189 UNSAT nodes 1083 starts 0 0.3s
+cases/V4/V4_191 UNSAT nodes 891 starts 0 0.2s
+cases/V4/V4_193 UNSAT nodes 891 starts 0 0.2s
+cases/V4/V4_195 UNSAT nodes 979 starts 0 0.3s
+cases/V4/V4_197 UNSAT nodes 979 starts 0 0.3s
+cases/V4/V4_199 UNSAT nodes 3036 starts 0 0.6s
+cases/V4/V4_201 UNSAT nodes 3036 starts 0 0.6s
+cases/V4/V4_203 UNSAT nodes 3036 starts 0 0.5s
+cases/V4/V4_205 UNSAT nodes 2988 starts 0 0.6s
+cases/V4/V4_207 UNSAT nodes 2988 starts 0 0.6s
+cases/V4/V4_209 UNSAT nodes 2988 starts 0 0.6s
+cases/V4/V4_211 UNSAT nodes 16 starts 0 0.1s
+cases/V4/V4_213 UNSAT nodes 16 starts 0 0.1s
+cases/V4/V4_215 UNSAT nodes 16 starts 0 0.1s
+cases/V4/V4_217 UNSAT nodes 44496 starts 420 6.1s
+cases/V4/V4_219 UNSAT nodes 2730 starts 0 0.5s
+cases/V4/V4_221 UNSAT nodes 2988 starts 0 0.6s
+cases/V4/V4_223 UNSAT nodes 2988 starts 0 0.5s
+cases/V4/V4_225 UNSAT nodes 16 starts 0 0.1s
+cases/V4/V4_227 UNSAT nodes 1981 starts 0 0.6s
+cases/V4/V4_229 UNSAT nodes 16 starts 0 0.1s
+cases/V4/V4_231 UNSAT nodes 78 starts 0 0.1s
+cases/V4/V4_233 UNSAT nodes 78 starts 0 0.1s
+cases/V4/V4_235 UNSAT nodes 78 starts 0 0.1s
+cases/V4/V4_237 UNSAT nodes 10 starts 0 0.1s
+cases/V4/V4_239 UNSAT nodes 496 starts 0 0.3s
+cases/V4/V4_241 UNSAT nodes 496 starts 0 0.3s
+cases/V4/V4_243 UNSAT nodes 496 starts 0 0.3s
+cases/V4/V4_245 UNSAT nodes 496 starts 0 0.4s
+cases/V4/V4_247 UNSAT nodes 496 starts 0 0.4s
+cases/V4/V4_249 UNSAT nodes 496 starts 0 0.3s
+cases/V4/V4_251 UNSAT nodes 2593 starts 0 0.9s
+cases/V4/V4_253 UNSAT nodes 2593 starts 0 0.8s
+cases/V4/V4_255 UNSAT nodes 511 starts 0 0.4s
+cases/V4/V4_257 UNSAT nodes 511 starts 0 0.4s
+cases/V4/V4_259 UNSAT nodes 511 starts 0 0.4s
+cases/V4/V4_261 UNSAT nodes 1519 starts 0 0.5s
+cases/V4/V4_263 UNSAT nodes 2431 starts 0 0.8s
+cases/V4/V4_265 UNSAT nodes 5079 starts 0 1.3s
+cases/V4/V4_267 UNSAT nodes 5079 starts 0 1.3s
+cases/V4/V4_269 UNSAT nodes 5079 starts 0 1.4s
+cases/V4/V4_271 UNSAT nodes 5079 starts 0 1.4s
+cases/V4/V4_273 UNSAT nodes 16 starts 0 0.1s
+cases/Z4/Z4_001 TIME nodes 32768 starts 4002 6.2s
+cases/Z4/Z4_003 TIME nodes 28672 starts 3629 6.0s
+cases/Z4/Z4_005 TIME nodes 32768 starts 515 6.4s
+cases/Z4/Z4_007 UNSAT nodes 16 starts 0 0.1s
+cases/Z4/Z4_009 UNSAT nodes 8 starts 0 0.1s
+cases/Z4/Z4_011 UNSAT nodes 10 starts 0 0.1s
+cases/Z4/Z4_013 UNSAT nodes 15 starts 0 0.1s
+cases/Z4/Z4_015 UNSAT nodes 16 starts 0 0.2s
+cases/Z4/Z4_017 UNSAT nodes 37 starts 0 0.1s
+cases/V4/V4_000 UNSAT nodes 2 starts 0 0.1s
+cases/V4/V4_002 UNSAT nodes 2 starts 0 0.1s
+cases/V4/V4_004 UNSAT nodes 2 starts 0 0.1s
+cases/V4/V4_006 UNSAT nodes 2 starts 0 0.1s
+cases/V4/V4_008 UNSAT nodes 2 starts 0 0.1s
+cases/V4/V4_010 TIME nodes 229376 starts 1 6.1s
+cases/V4/V4_012 TIME nodes 503808 starts 1 6.1s
+cases/V4/V4_014 TIME nodes 1093632 starts 1 6.0s
+cases/V4/V4_016 TIME nodes 311296 starts 1 6.0s
+cases/V4/V4_018 TIME nodes 761856 starts 1 6.0s
+cases/V4/V4_020 TIME nodes 225280 starts 1 6.0s
+cases/V4/V4_022 UNSAT nodes 174 starts 0 0.2s
+cases/V4/V4_024 UNSAT nodes 8 starts 0 0.1s
+cases/V4/V4_026 UNSAT nodes 10 starts 0 0.1s
+cases/V4/V4_028 UNSAT nodes 10 starts 0 0.1s
+cases/V4/V4_030 UNSAT nodes 10 starts 0 0.1s
+cases/V4/V4_032 UNSAT nodes 10 starts 0 0.1s
+cases/V4/V4_034 UNSAT nodes 226 starts 0 0.2s
+cases/V4/V4_036 UNSAT nodes 226 starts 0 0.2s
+cases/V4/V4_038 UNSAT nodes 226 starts 0 0.2s
+cases/V4/V4_040 UNSAT nodes 16 starts 0 0.1s
+cases/V4/V4_042 UNSAT nodes 8 starts 0 0.1s
+cases/V4/V4_044 UNSAT nodes 9411 starts 0 2.0s
+cases/V4/V4_046 UNSAT nodes 9411 starts 0 1.8s
+cases/V4/V4_048 UNSAT nodes 179194 starts 1612 24.0s
+cases/V4/V4_050 UNSAT nodes 10 starts 0 0.1s
+cases/V4/V4_052 UNSAT nodes 10 starts 0 0.1s
+cases/V4/V4_054 UNSAT nodes 10 starts 0 0.1s
+cases/V4/V4_056 UNSAT nodes 10 starts 0 0.1s
+cases/V4/V4_058 UNSAT nodes 178282 starts 1612 23.3s
+cases/V4/V4_060 UNSAT nodes 226 starts 0 0.2s
+cases/V4/V4_062 UNSAT nodes 226 starts 0 0.2s
+cases/V4/V4_064 UNSAT nodes 226 starts 0 0.2s
+cases/V4/V4_066 UNSAT nodes 226 starts 0 0.2s
+cases/V4/V4_068 UNSAT nodes 40 starts 0 0.1s
+cases/V4/V4_070 UNSAT nodes 16 starts 0 0.1s
+cases/V4/V4_072 UNSAT nodes 6714 starts 0 1.1s
+cases/V4/V4_074 TIME nodes 57344 starts 1228 7.5s
+cases/V4/V4_076 TIME nodes 57344 starts 1228 8.1s
+cases/V4/V4_078 UNSAT nodes 6714 starts 0 1.4s
+cases/V4/V4_080 UNSAT nodes 40 starts 0 0.1s
+cases/V4/V4_082 UNSAT nodes 5 starts 0 0.1s
+cases/V4/V4_084 UNSAT nodes 5 starts 0 0.1s
+cases/V4/V4_086 UNSAT nodes 46 starts 0 0.1s
+cases/V4/V4_088 UNSAT nodes 5 starts 0 0.1s
+cases/V4/V4_090 TIME nodes 57344 starts 1228 8.8s
+cases/V4/V4_092 TIME nodes 57344 starts 1228 8.1s
+cases/V4/V4_094 UNSAT nodes 10 starts 0 0.1s
+cases/V4/V4_096 UNSAT nodes 10 starts 0 0.1s
+cases/V4/V4_098 UNSAT nodes 218037 starts 2106 30.2s
+cases/V4/V4_100 UNSAT nodes 172062 starts 1398 37.6s
+cases/V4/V4_102 TIME nodes 24576 starts 402 7.3s
+cases/V4/V4_104 TIME nodes 40960 starts 673 10.1s
+cases/V4/V4_106 UNSAT nodes 214 starts 0 0.3s
+cases/V4/V4_108 UNSAT nodes 214 starts 0 0.2s
+cases/V4/V4_110 UNSAT nodes 214 starts 0 0.2s
+cases/V4/V4_112 UNSAT nodes 214 starts 0 0.2s
+cases/V4/V4_114 UNSAT nodes 46 starts 0 0.1s
+cases/V4/V4_116 UNSAT nodes 1324 starts 0 0.3s
+cases/V4/V4_118 UNSAT nodes 10 starts 0 0.1s
+cases/V4/V4_120 UNSAT nodes 4095 starts 0 0.8s
+cases/V4/V4_122 UNSAT nodes 4095 starts 0 0.8s
+cases/V4/V4_124 UNSAT nodes 4095 starts 0 0.8s
+cases/V4/V4_126 UNSAT nodes 4095 starts 0 0.9s
+cases/V4/V4_128 UNSAT nodes 4095 starts 0 0.9s
+cases/V4/V4_130 UNSAT nodes 3627 starts 0 0.7s
+cases/V4/V4_132 UNSAT nodes 16 starts 0 0.1s
+cases/V4/V4_134 UNSAT nodes 10 starts 0 0.1s
+cases/V4/V4_136 UNSAT nodes 10 starts 0 0.1s
+cases/V4/V4_138 UNSAT nodes 10 starts 0 0.1s
+cases/V4/V4_140 UNSAT nodes 16 starts 0 0.1s
+cases/V4/V4_142 UNSAT nodes 60 starts 0 0.1s
+cases/V4/V4_144 UNSAT nodes 60 starts 0 0.1s
+cases/V4/V4_146 UNSAT nodes 60 starts 0 0.1s
+cases/V4/V4_148 UNSAT nodes 1671 starts 0 0.4s
+cases/V4/V4_150 UNSAT nodes 16 starts 0 0.1s
+cases/V4/V4_152 UNSAT nodes 22 starts 0 0.1s
+cases/V4/V4_154 UNSAT nodes 16 starts 0 0.1s
+cases/V4/V4_156 UNSAT nodes 60 starts 0 0.1s
+cases/V4/V4_158 UNSAT nodes 60 starts 0 0.1s
+cases/V4/V4_160 UNSAT nodes 10 starts 0 0.1s
+cases/V4/V4_162 UNSAT nodes 8956 starts 0 1.9s
+cases/V4/V4_164 UNSAT nodes 1671 starts 0 0.4s
+cases/V4/V4_166 UNSAT nodes 16 starts 0 0.1s
+cases/V4/V4_168 UNSAT nodes 22 starts 0 0.1s
+cases/V4/V4_170 UNSAT nodes 16 starts 0 0.1s
+cases/V4/V4_172 UNSAT nodes 891 starts 0 0.2s
+cases/V4/V4_174 UNSAT nodes 10 starts 0 0.1s
+cases/V4/V4_176 UNSAT nodes 3036 starts 0 0.6s
+cases/V4/V4_178 UNSAT nodes 3036 starts 0 0.6s
+cases/V4/V4_180 UNSAT nodes 3036 starts 0 0.6s
+cases/V4/V4_182 UNSAT nodes 38 starts 0 0.1s
+cases/V4/V4_184 UNSAT nodes 38 starts 0 0.1s
+cases/V4/V4_186 UNSAT nodes 38 starts 0 0.1s
+cases/V4/V4_188 UNSAT nodes 2995 starts 0 0.6s
+cases/V4/V4_190 UNSAT nodes 2995 starts 0 0.7s
+cases/V4/V4_192 UNSAT nodes 891 starts 0 0.2s
+cases/V4/V4_194 UNSAT nodes 10 starts 0 0.1s
+cases/V4/V4_196 UNSAT nodes 979 starts 0 0.3s
+cases/V4/V4_198 UNSAT nodes 2778 starts 0 0.5s
+cases/V4/V4_200 UNSAT nodes 3036 starts 0 0.6s
+cases/V4/V4_202 UNSAT nodes 3036 starts 0 0.6s
+cases/V4/V4_204 UNSAT nodes 10 starts 0 0.1s
+cases/V4/V4_206 UNSAT nodes 2730 starts 0 0.5s
+cases/V4/V4_208 UNSAT nodes 2988 starts 0 0.6s
+cases/V4/V4_210 UNSAT nodes 2988 starts 0 0.6s
+cases/V4/V4_212 UNSAT nodes 966 starts 0 0.3s
+cases/V4/V4_214 UNSAT nodes 16 starts 0 0.1s
+cases/V4/V4_216 UNSAT nodes 22 starts 0 0.1s
+cases/V4/V4_218 UNSAT nodes 16 starts 0 0.1s
+cases/V4/V4_220 UNSAT nodes 2988 starts 0 0.6s
+cases/V4/V4_222 UNSAT nodes 2988 starts 0 0.6s
+cases/V4/V4_224 UNSAT nodes 2988 starts 0 0.5s
+cases/V4/V4_226 UNSAT nodes 1981 starts 0 0.5s
+cases/V4/V4_228 UNSAT nodes 1243 starts 0 0.4s
+cases/V4/V4_230 UNSAT nodes 78 starts 0 0.1s
+cases/V4/V4_232 UNSAT nodes 78 starts 0 0.1s
+cases/V4/V4_234 UNSAT nodes 78 starts 0 0.1s
+cases/V4/V4_236 UNSAT nodes 78 starts 0 0.1s
+cases/V4/V4_238 UNSAT nodes 10 starts 0 0.1s
+cases/V4/V4_240 UNSAT nodes 496 starts 0 0.3s
+cases/V4/V4_242 UNSAT nodes 496 starts 0 0.3s
+cases/V4/V4_244 UNSAT nodes 10 starts 0 0.1s
+cases/V4/V4_246 UNSAT nodes 496 starts 0 0.3s
+cases/V4/V4_248 UNSAT nodes 496 starts 0 0.3s
+cases/V4/V4_250 UNSAT nodes 10 starts 0 0.1s
+cases/V4/V4_252 UNSAT nodes 1591 starts 0 0.4s
+cases/V4/V4_254 UNSAT nodes 16 starts 0 0.1s
+cases/V4/V4_256 UNSAT nodes 511 starts 0 0.3s
+cases/V4/V4_258 UNSAT nodes 511 starts 0 0.3s
+cases/V4/V4_260 UNSAT nodes 16 starts 0 0.1s
+cases/V4/V4_262 UNSAT nodes 2431 starts 0 0.6s
+cases/V4/V4_264 UNSAT nodes 16 starts 0 0.1s
+cases/V4/V4_266 UNSAT nodes 5079 starts 0 1.3s
+cases/V4/V4_268 UNSAT nodes 5079 starts 0 1.3s
+cases/V4/V4_270 UNSAT nodes 5079 starts 0 1.2s
+cases/V4/V4_272 UNSAT nodes 16 starts 0 0.1s
+cases/Z4/Z4_000 UNSAT nodes 2 starts 0 0.1s
+cases/Z4/Z4_002 UNSAT nodes 2 starts 0 0.1s
+cases/Z4/Z4_004 UNSAT nodes 436 starts 0 0.2s
+cases/Z4/Z4_006 UNSAT nodes 345 starts 0 0.2s
+cases/Z4/Z4_008 UNSAT nodes 16 starts 0 0.1s
+cases/Z4/Z4_010 UNSAT nodes 8 starts 0 0.1s
+cases/Z4/Z4_012 UNSAT nodes 10 starts 0 0.1s
+cases/Z4/Z4_014 UNSAT nodes 15 starts 0 0.1s
+cases/Z4/Z4_016 UNSAT nodes 46 starts 0 0.1s
+cases/Z4/Z4_018 UNSAT nodes 37 starts 0 0.1s
+S3/S3_010 orbits 87 items 148 options 24494 relabellings 62208 (24 of 32 generators) 12s levels 1 2 2 6 10 14 44 146 598 1606 3554 3790 1298 UNSAT nodes 63872245 starts 2654 179.6s 
+S3/S3_013 orbits 86 items 149 options 16402 relabellings 62208 (24 of 31 generators) 16s levels 1 1 1 1 4 4 16 88 464 2608 9920 17408 UNSAT nodes 55474665 starts 22448 173.7s 
+S3/S3_019 orbits 86 items 148 options 23341 relabellings 62208 (24 of 30 generators) 16s levels 1 1 1 1 2 5 13 29 41 89 114 85 UNSAT nodes 10985 starts 100 16.8s 
+S3/S3_027 orbits 88 items 155 options 13468 relabellings 62208 (22 of 24 generators) 6s levels 1 2 2 2 6 8 16 76 260 1524 3402 5304 10536 14760 11376 7872 UNSAT nodes 6528927 starts 21120 53.5s 
+S3/S3_029 orbits 88 items 152 options 21380 relabellings 62208 (22 of 28 generators) 13s levels 1 2 2 2 6 8 16 52 220 330 462 1200 1802 1510 UNSAT nodes 189711429 starts 1570 635.4s 
+Z6/Z6_000 orbits 80 items 138 options 43565 relabellings 62208 (24 of 41 generators) 28s levels 1 1 1 1 1 16 14 474 368 TIME nodes 413360128 starts 732 1500.0s 
+Z4/Z4_001 orbits 122 items 211 options 57072 relabellings 98304 (21 of 38 generators) 26s 
+Z4/Z4_003 orbits 121 items 209 options 59914 relabellings 98304 (21 of 37 generators) 24s levels 1 1 3 12 38 212 639 4266 15186 220766 1942832 2118852 146568 TIME nodes 5386240 starts 2581039 1500.3s 
+orbits 80 items 138 options 43565 relabellings 11197440 (9 of 42 generators) 28s
+levels 1 1 1 1 1 6 335 5119 3045 5904 2532
+UNSAT nodes 2075306890 starts 15097 2466.5s
+orbits 80 items 138 options 43565 relabellings 11197440 (9 of 42 generators) 28s
+levels 1 1 1 1 1 6 335 5119 3045 5904 2532
+UNSAT nodes 2156275206 starts 15097 2550.2s
