@@ -48,7 +48,7 @@ Each round is one oil pattern, so two meetings need only two patterns and three 
 
 ## Lane-exact one-meeting fours (λ = 1)
 
-- **88 bowlers:** open. It is the only open size below 160. Astra's Z_21 × 4 + 4 search found nothing. Everything else from 28 to 148 is solved (OPEN_PROBLEMS 2).
+Nothing is open below 160 bowlers: every size from 28 to 148 is solved, the last being 88 on 22 December 2026 ([method](contrib/issues-2026-12-22/20-lane-88/README.md), OPEN_PROBLEMS 2).
 
 ## Hybrid seasons (format changes so every couple meets once)
 
@@ -91,6 +91,7 @@ Full results and proofs: [hybrid/README.md](hybrid/README.md).
 
 ## Settled on 22 December 2026
 
+- **88 bowlers in fours, every couple once, exact lanes** on 22 lane pairs in 29 weeks: the last open size below 160. [Method](contrib/issues-2026-12-22/20-lane-88/README.md)
 - **Qualifying, sharing a pair:** 48 better draws. The worst couple is at most 2 above the even share in every draw (3 in four draws before), and six draws also score better on repeated meetings or follows. [Method and proofs](contrib/issues-2026-12-22/42-sharing/README.md)
 - **Qualifying, 40 bowlers on ten lane pairs for eleven blocks:** nobody meets twice (was ten repeated meetings), and all ten scores are at their bounds. [Method](contrib/issues-2026-12-22/40-qual-40x11/README.md)
 - **20 bowlers in 8 weeks:** a version with one shared lane pair (was two), on seven lane pairs, and no same-lane weeks on six or seven. The two-meeting season now shares a lane pair 4 times on six lane pairs, the minimum (was 8), or twice on seven. [Method](contrib/issues-2026-12-22/29-hybrid-20/README.md)

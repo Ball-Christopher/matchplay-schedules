@@ -58,7 +58,7 @@ Status as of 1 December 2026. The evidence for each claim is in [METHODS.md](MET
   - 52, 76, 100, 124, 148: four layers of Z_q (q = 13, 19, 25, 31, 37), one developed base week plus slope weeks *h* + *s_j a*.
   - 64: four copies of GF(16), 16 transversal weeks plus the affine plane AG(2,4) in each layer, with one week's lanes permuted to repair the lane counts.
   - 136: four layers of Z_33 plus 4 extra bowlers.
-- **Open below 160: only 88.** Astra's 88 search (Z_21 × 4 + 4) found nothing; that is not a proof.
+- **88 exists too** (22 December 2026, [method](contrib/issues-2026-12-22/20-lane-88/README.md)): Z_29 × 3 plus one fixed bowler. Weeks move by Z_29, and lanes follow only x → 7x, of order seven. The earlier Z_21 × 4 + 4 search had found nothing. No size below 160 is open.
 - The literature covers GBTDs with λ ≠ *k*−1 only for *k* = 3.
 
 ## 3. Short-season balance
@@ -185,7 +185,7 @@ A round of b weeks on n lane pairs is split into oil patterns. Can every bowler 
 - **Two-round oil: 4-way 20 reaches 8, optimal**; 3-way 18 reaches 5, optimal (problem 4).
 - **Four oil patterns for 24 bowlers in fours: yes**, as 6+5+6+6, lane-exact and with prefix spread 2 (METHODS section 13). Four is optimal: a clash-free set has at most 7 weeks, and 3 × 7 < 23. The design uses 6 super-points × Z₂² with an order-3 map cycling three blocks. Astra found an independent 6+6+6+5 design from an S₄ action; its lanes are not exact.
 - **Lane-exact 4-way 40 exists** (problem 2).
-- **Lane-exact one-meeting fours at 52, 64, 76, 100, 124, 136, 148**; below 160 only 88 is open (problem 2).
+- **Lane-exact one-meeting fours at 52, 64, 76, 88, 100, 124, 136, 148**; no size below 160 is open (problem 2).
 - **Four oil patterns for 36 in fours: yes**, 9+9+9+8, lane-exact, spread 2 (problem 6).
 - **Two-round oil, fixed round 1:** 4-way 24 (8 oil, 16 main), 4-way 32 (8, 8), 3-way 30 (5, 18) and 3-way 36 main (24) are optimal (problem 4).
 - **Two-round oil for 3-way 36: 5 patterns, optimal** (problem 4).

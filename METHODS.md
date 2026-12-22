@@ -316,7 +316,7 @@ The vacancy result is now used for the library's vacancy files (section 5). The 
 
 Checked in [contrib/astra-2026-11-24b](contrib/astra-2026-11-24b/README.md), against revision `33d41db`.
 
-- **Lane-exact one-meeting fours** at 52, 64, 76, 100, 124, 136 and 148 (layered cyclic and finite-field constructions). Below 160 only 88 remains open.
+- **Lane-exact one-meeting fours** at 52, 64, 76, 100, 124, 136 and 148 (layered cyclic and finite-field constructions). 88 followed on 22 December 2026: Z_29 on three layers plus one fixed bowler, with lanes following only the multiplier 7 of order seven ([method](contrib/issues-2026-12-22/20-lane-88/README.md)). No size below 160 remains open.
 - **36 in fours, four oil patterns** (9+9+9+8) from GF(9) layers on the Hamilton cycles of K_4, lane-exact with spread 2.
 - **Two-round oil with round 1 fixed:** 12 witnesses. Seven are proven optimal, including two by exhaustive boundary checks (4-way 24 main and 4-way 32).
 - **Qualifying:** 33 draws scored with our own `model.evaluate`. 24 improve the published draw, and new lower bounds come from permutation arrays, the non-existence of two orthogonal Latin squares of order 6, and the seven KTS(15).
