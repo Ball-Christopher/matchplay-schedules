@@ -1,0 +1,44 @@
+1080 words, 16 bowlers
+orbit of word 0: 1080 of 1080, stabiliser 16
+missing pair type 0: 110032 orbit 1 starts 43365 nodes 12218619 solutions 0
+missing pair type 1: 110230 orbit 8 starts 44040 nodes 15603466 solutions 0
+missing pair type 2: 110232 orbit 8 starts 42958 nodes 14291320 solutions 0
+missing pair type 3: 112230 orbit 4 starts 39344 nodes 13354347 solutions 0
+missing pair type 4: 112300 orbit 4 starts 38550 nodes 13637029 solutions 0
+missing pair type 5: 112302 orbit 8 starts 37599 nodes 12579698 solutions 0
+missing pair type 6: 120230 orbit 16 starts 34195 nodes 10969145 solutions 0
+missing pair type 7: 120301 orbit 8 starts 27835 nodes 9595394 solutions 0
+missing pair type 8: 120302 orbit 16 starts 25874 nodes 8278321 solutions 0
+missing pair type 9: 120310 orbit 8 starts 22569 nodes 7888701 solutions 0
+missing pair type 10: 120312 orbit 16 starts 20884 nodes 6554679 solutions 0
+missing pair type 11: 120332 orbit 8 starts 14396 nodes 4420353 solutions 0
+missing pair type 13: 122301 orbit 16 starts 12641 nodes 3952445 solutions 0
+missing pair type 15: 122330 orbit 16 starts 9220 nodes 2790419 solutions 0
+missing pair type 16: 123300 orbit 8 starts 5941 nodes 1713701 solutions 0
+missing pair type 18: 123302 orbit 8 starts 4282 nodes 1381986 solutions 0
+missing pair type 20: 223301 orbit 2 starts 2657 nodes 996276 solutions 0
+missing pair type 21: 223310 orbit 2 starts 2128 nodes 591170 solutions 0
+missing pair type 22: 232301 orbit 8 starts 1713 nodes 491752 solutions 0
+nodes 141308821 solutions 0
+1080 words, 16 bowlers
+orbit of word 0: 1080 of 1080, stabiliser 16
+missing pair type 0: 110032 orbit 1 starts 43365 nodes 12270728 solutions 0
+missing pair type 1: 110230 orbit 8 starts 44040 nodes 15679212 solutions 0
+missing pair type 2: 110232 orbit 8 starts 42958 nodes 14283313 solutions 0
+missing pair type 3: 112230 orbit 4 starts 39344 nodes 13474077 solutions 0
+missing pair type 4: 112300 orbit 4 starts 38550 nodes 13928034 solutions 0
+missing pair type 5: 112302 orbit 8 starts 37599 nodes 12714042 solutions 0
+missing pair type 6: 120230 orbit 16 starts 34195 nodes 10944854 solutions 0
+missing pair type 7: 120301 orbit 8 starts 27835 nodes 9509180 solutions 0
+missing pair type 8: 120302 orbit 16 starts 25874 nodes 8079844 solutions 0
+missing pair type 9: 120310 orbit 8 starts 22569 nodes 7846158 solutions 0
+missing pair type 10: 120312 orbit 16 starts 20884 nodes 6657804 solutions 0
+missing pair type 11: 120332 orbit 8 starts 14396 nodes 4454440 solutions 0
+missing pair type 13: 122301 orbit 16 starts 12641 nodes 4182169 solutions 0
+missing pair type 15: 122330 orbit 16 starts 9220 nodes 2754894 solutions 0
+missing pair type 16: 123300 orbit 8 starts 5941 nodes 1761693 solutions 0
+missing pair type 18: 123302 orbit 8 starts 4282 nodes 1324893 solutions 0
+missing pair type 20: 223301 orbit 2 starts 2657 nodes 1095195 solutions 0
+missing pair type 21: 223310 orbit 2 starts 2128 nodes 565289 solutions 0
+missing pair type 22: 232301 orbit 8 starts 1713 nodes 461983 solutions 0
+nodes 141987802 solutions 0
