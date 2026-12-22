@@ -84,7 +84,7 @@ For leagues that change oil pattern in blocks, the aim is that no couple meets t
 | 3way/v30_oil_x2 | 6 (10,9,10,9,10,10) | 0 | exact | round 1 = v30_oil; lanes even within every pattern; 6 is optimal for this round 1 |
 | 3way/v36_oil_x2 | 6 (12,11,12,12,11,12) | 0 | exact | round 1 = v36_oil; lanes even within every pattern; lower bound 5 |
 | 4way/v24_oil_x2 | 8 (6,5,6,6,6,5,6,6) | 0 | exact | round 1 = v24_oil; optimal (Astra) |
-| 4way/v32_oil_x2 | 8 (8,8,7,8,8,7,8,8) | 0 | exact | round 1 = v32_oil; optimal |
+| 4way/v32_oil_x2 | 8 (8,8,7,8,8,8,7,8) | 0 | exact | round 1 = v32_oil; optimal |
 | 4way/v20_oil_x2 | 8 (5,5,4,5,5,5,4,5) | 0 | exact | round 1 = v20_oil; optimal; no group repeated (13 Dec 2026) |
 | 4way/v36_oil_x2 | 8 (9,9,9,8,9,9,9,8) | 0 | exact | round 1 = v36_oil; lower bound 7 |
 | 4way/v12_oil | 4 (2,3,3,3) | 27 | 1 off | repeats unavoidable: any two weeks of 12 in fours share a couple |
@@ -108,9 +108,9 @@ The earlier two-round trios oil files for 24, 30 and 36 needed only 5 patterns, 
 
 For 18, 24, 30 and 36 bowlers in threes no choice is needed: since 22 December 2026 the `_oil` files have lanes even within every pattern and exact over the season ([method](contrib/issues-2026-12-22/05-pattern-lanes-trios/README.md)). One trio bowls together twice at 24, 30 and 36.
 
-The 36 file is a new design with its own groups ([method](contrib/issues-2026-12-22/06-pattern-lanes-fours/README.md)). For 32 in fours the main `4way/v32_oil` is also a new design since 22 December 2026, with 252 visits off within patterns (539 before) and exact season lanes. No version is offered for 12 in fours (67 → 55, with four bowlers off instead of one). [Method and figures](contrib/pattern-lanes-2026-12-13/season-one-off/README.md)
+The 36 file is a new design with its own groups ([method](contrib/issues-2026-12-22/06-pattern-lanes-fours/README.md)). For 32 in fours the main `4way/v32_oil` is also a new design since 22 December 2026, with 168 visits off within patterns (539 before) and exact season lanes ([method](contrib/issues-2026-12-22/46-v32-oil-x2/README.md)). No version is offered for 12 in fours (67 → 55, with four bowlers off instead of one). [Method and figures](contrib/pattern-lanes-2026-12-13/season-one-off/README.md)
 
-Since 13 December 2026 the main 4-way 20 and 36 files (`4way/v20`, `4way/v36`) have the same weeks as their oil files, which beat the earlier main rounds on every measure. Their two-round files are the oil two-round files.
+Since 13 December 2026 the main 4-way 20 and 36 files (`4way/v20`, `4way/v36`) have the same weeks as their oil files, which beat the earlier main rounds on every measure. Their two-round files are the oil two-round files. The same goes for 32 since 22 December 2026 (`4way/v32`).
 
 `prefix_spread` in each JSON is the max − min of couple meetings after each week. It tells you how even a season that stops early would be. For standalone rounds with exact lanes, no repeated foursomes and peak spread two, see [20 bowlers](contrib/prefix-2026-12-12/README.md) and [24 and 36 bowlers](contrib/prefix-2026-12-13/README.md).
 
@@ -189,10 +189,10 @@ A `-vacant` schedule is for N−1 bowlers. The table is written by `tools/build_
 | `4w28-vacant` | 27 (slot 28 empty) | 9 | 1× | exact |  | [4way/v28_vacant.toml](4way/v28_vacant.toml) |
 | `4w28-x2` | 28 | 18 | 2× | exact | 9+9 | [4way/v28_x2.toml](4way/v28_x2.toml) |
 | `4w32` | 32 | 31 | 3× | exact |  | [4way/v32.toml](4way/v32.toml) |
-| `4w32-vacant` | 31 (slot 32 empty) | 31 | 3× | exact |  | [4way/v32_vacant.toml](4way/v32_vacant.toml) |
-| `4w32-x2` | 32 | 62 | 6× | exact |  | [4way/v32_x2.toml](4way/v32_x2.toml) |
+| `4w32-vacant` | 31 (slot 32 empty) | 31 | 3× | exact | 8+8+7+8 | [4way/v32_vacant.toml](4way/v32_vacant.toml) |
+| `4w32-x2` | 32 | 62 | 6× | exact | 8+8+7+8+8+8+7+8 | [4way/v32_x2.toml](4way/v32_x2.toml) |
 | `4w32-oil` | 32 | 31 | 3× | exact | 8+8+7+8 | [4way/v32_oil.toml](4way/v32_oil.toml) |
-| `4w32-oil-x2` | 32 | 62 | 6× | exact | 8+8+7+8+8+7+8+8 | [4way/v32_oil_x2.toml](4way/v32_oil_x2.toml) |
+| `4w32-oil-x2` | 32 | 62 | 6× | exact | 8+8+7+8+8+8+7+8 | [4way/v32_oil_x2.toml](4way/v32_oil_x2.toml) |
 | `4w36` | 36 | 35 | 3× | exact |  | [4way/v36.toml](4way/v36.toml) |
 | `4w36-vacant` | 35 (slot 36 empty) | 35 | 3× | exact |  | [4way/v36_vacant.toml](4way/v36_vacant.toml) |
 | `4w36-x2` | 36 | 70 | 6× | exact | 9+9+9+8+9+9+9+8 | [4way/v36_x2.toml](4way/v36_x2.toml) |

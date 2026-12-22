@@ -27,8 +27,8 @@
 | `hy37-12-6-16-x2` | [season](hybrid/seasons/v37_34w_12-6-16.json) | replaced by `hy37-0-12-16-x2`: 34 weeks → 28; bowlers off 4 → 0; shared lane pairs 72 → 0 | nothing scored |
 | `hy25-6-3-4` | [draw](hybrid/files/v25_6-3-4_mixed.json) | replaced by `hy25-0-6-4`: 13 weeks → 10; shared lane pairs 24 → 0; same lane next week 11 → 2 | nothing scored |
 | `hy31-6-6-4` | [draw](hybrid/files/v31_6-6-4_mixed.json) | replaced by `hy31-0-9-4`: 16 weeks → 13; shared lane pairs 27 → 0; same lane next week 8 → 1 | nothing scored |
-| `4w32-oil` | `4way/v32_oil` | new design: lane visits off within patterns 539 → 252; same lane next week 61 → 31; couples in consecutive weeks 7 → 4 | walking 2580 → 2666 |
-| `4w32-oil-lanes` | `4way/v32_oil_lanes` | removed: the new `4w32-oil` is better on both lane measures (350 → 252, and 31 bowlers off → 0) | |
+| `4w32-oil` | `4way/v32_oil` | new design: lane visits off within patterns 539 → 168; same lane next week 61 → 20; lane gap 4 → 3 | walking 2580 → 2698 |
+| `4w32-oil-lanes` | `4way/v32_oil_lanes` | removed: the new `4w32-oil` is better on both lane measures (350 → 168, and 31 bowlers off → 0) | |
 | `hy38-7-0-10` | [draw](hybrid/files/v38_7-0-10_mixed.json) | replaced by `hy38-1-6-8`: 17 weeks → 15; lane pairs 12 → 11; shared lane pairs 24 → 6; same lane next week 2 → 1 | nothing scored |
 | `v13_11w_2-5-4_asym` | [season](hybrid/seasons/v13_11w_2-5-4_asym.json) | same lane next week 17 → 12 | nothing scored |
 | `v14_11w_1-5-5_asym` | [season](hybrid/seasons/v14_11w_1-5-5_asym.json) | visits out within rounds 18 → 17; same lane next week 16 → 13 | nothing scored |
@@ -55,6 +55,7 @@
 | `3w12-vacant`, `3w12-x2` | same names in `3way/` | rebuilt on the new `3w12` ([figures](../../contrib/issues-2026-12-22/14-repeated-groups/README.md)) | walking slightly longer |
 | `3w12-oil-lanes` | `3way/v12_oil_lanes` | removed: 24 visits off within patterns against 27 in the new `3w12`, but 2 bowlers off over the season and worse on everything else except walking | |
 | `3w18-oil-x2`, `3w24-oil-x2`, `3w30-oil-x2`, `3w36-oil-x2` | same names in `3way/` | rebuilt on the new round 1s: lane visits off within patterns 128, 199, 339, 977 → 0; round-1 trios in round 2 3, 12, 12, 21 → 0; same lane next week 46, 19, 30, 55 → 2, 1, 1, 1 | oil patterns 5 → 6 |
-| `4w32-oil-x2` | `4way/v32_oil_x2` | rebuilt on the new `4w32-oil`: lane visits off within patterns 1054 → 420; same lane next week 120 → 40; couples in consecutive weeks 14 → 8 | walking 5280 → 5558 |
+| `4w32-oil-x2` | `4way/v32_oil_x2` | rebuilt on the new `4w32-oil`: lane visits off within patterns 1054 → 336; same lane next week 120 → 29; couples in consecutive weeks 14 → 11 | walking 5280 → 5554 |
+| `4w32`, `4w32-x2`, `4w32-vacant` | same names in `4way/` | now the same round as the oil files: same lane next week 58, 114, 58 → 20, 29, 18; lane gap 4 → 3 in one round, 5 → 3 in two | couples in consecutive weeks 6 → 7 (one round) and 5 → 6 (31 bowlers); walking about 3–4% more |
 
 Season lanes (except where the table says better), positions and couple counts are unchanged, and no file needs more oil patterns. [Proofs and checks](../../contrib/issues-2026-12-22/10-same-lane-12/README.md)
