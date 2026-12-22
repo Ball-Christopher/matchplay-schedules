@@ -140,8 +140,8 @@ For leagues scoring individual head-to-head comparisons within a foursome, the [
 | 36 | 1 / 17 / 0 | 18 | 12 | exact | 6 | uniform | NKTS | `v36_1-17-0` |
 | 37 | 0 / 6 / 8 | 14 | 11 | **3 off** |  | mixed | shortest possible | `v37_0-6-8_mixed` |
 | 37 | 6 / 3 / 8 | 17 | 12 | exact | 36 | mixed |  | `v37_6-3-8_mixed` |
+| 38 | 1 / 6 / 8 | 15 | 11 | exact | 6 | mixed |  | `v38_1-6-8_mixed` |
 | 38 | 1 / 9 / 6 | 16 | 13 | exact |  | mixed |  | `v38_1-9-6_mixed` |
-| 38 | 7 / 0 / 10 | 17 | 12 | exact | 24 | mixed |  | `v38_7-0-10_mixed` |
 | 38 | 7 / 0 / 10 | 17 | 10 | exact | 58 | mixed |  | `v38_7-0-10_mixed_10lanes` |
 | 39 | 0 / 1 / 12 | 13 | 10 | exact |  | mixed | shortest possible; 40-bowler round minus one bowler (Astra) | `v39_0-1-12_mixed` |
 | 40 | 3 / 0 / 12 | 15 | 10 | exact | 30 | uniform |  | `v40_3-0-12` |
@@ -274,7 +274,7 @@ python3 hybrid/verify.py hybrid/files/v28_6-0-7.json hybrid/files/v36_3-1-10.jso
 - **Uniform lanes.** Seek better lanes for the 36-bowler files that are not exact.
 - **37:** 0/6/8 in 14 weeks has 3 bowlers off on lanes, and 0/12/4 in 16 has not been found.
 - **Mixed, only 3-way and 4-way groups:** 31 in 11 weeks (0/3/8). Any symmetry group of more than three elements is ruled out ([cases](../contrib/issues-2026-12-22/23-hybrid-25-31/README.md)).
-- **Other mixed options not found:** 24 1/2/6, 26 1/0/8, 34 3/3/8, 38 1/3/10 and 1/6/8. (27 0/1/8 and 39 0/1/12 were found by Astra: delete one bowler from the 28- or 40-bowler one-meeting fours round. The same trick gives a hybrid for v − 1 whenever a one-meeting fours round on v exists; these are the library's `4way/v{v}_vacant` files seen as hybrids, and `v15_0-1-4_mixed` is the same idea for 16.) 26 1/9/2 was found on 22 December 2026 ([method](../contrib/issues-2026-12-22/24-hybrid-26/README.md)).
+- **Other mixed options not found:** 24 1/2/6, 26 1/0/8, 34 3/3/8 and 38 1/3/10. (27 0/1/8 and 39 0/1/12 were found by Astra: delete one bowler from the 28- or 40-bowler one-meeting fours round. The same trick gives a hybrid for v − 1 whenever a one-meeting fours round on v exists; these are the library's `4way/v{v}_vacant` files seen as hybrids, and `v15_0-1-4_mixed` is the same idea for 16.) 26 1/9/2 was found on 22 December 2026 ([method](../contrib/issues-2026-12-22/24-hybrid-26/README.md)).
 
 ## Practical caveats
 

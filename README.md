@@ -367,8 +367,8 @@ A `-vacant` schedule is for N−1 bowlers. The table is written by `tools/build_
 | `hy37-0-6-8` | 37 | 14 | 1× | 3 bowler(s) off | 6 weeks 3-way, 8 weeks 4-way | [hybrid/files/v37_0-6-8_mixed.json](hybrid/files/v37_0-6-8_mixed.json) |
 | `hy37-6-3-8` | 37 | 17 | 1× | exact | 3 weeks 3-way, 8 weeks 4-way, 6 weeks 2-way | [hybrid/files/v37_6-3-8_mixed.json](hybrid/files/v37_6-3-8_mixed.json) |
 | `hy37-0-12-16-x2` | 37 | 28 | 2× | exact | 12 weeks 3-way, 16 weeks 4-way; patterns 14+14 | [hybrid/seasons/v37_28w_0-12-16.json](hybrid/seasons/v37_28w_0-12-16.json) |
+| `hy38-1-6-8` | 38 | 15 | 1× | exact | 6 weeks 3-way, 8 weeks 4-way, 1 week 2-way | [hybrid/files/v38_1-6-8_mixed.json](hybrid/files/v38_1-6-8_mixed.json) |
 | `hy38-1-9-6` | 38 | 16 | 1× | exact | 9 weeks 3-way, 6 weeks 4-way, 1 week 2-way | [hybrid/files/v38_1-9-6_mixed.json](hybrid/files/v38_1-9-6_mixed.json) |
-| `hy38-7-0-10` | 38 | 17 | 1× | exact | 10 weeks 4-way, 7 weeks 2-way | [hybrid/files/v38_7-0-10_mixed.json](hybrid/files/v38_7-0-10_mixed.json) |
 | `hy38-7-0-10-10lanes` | 38 | 17 | 1× | exact | 10 weeks 4-way, 7 weeks 2-way | [hybrid/files/v38_7-0-10_mixed_10lanes.json](hybrid/files/v38_7-0-10_mixed_10lanes.json) |
 | `hy38-2-12-16-x2` | 38 | 30 | 2× | exact | 12 weeks 3-way, 16 weeks 4-way, 2 weeks 2-way; patterns 15+15 | [hybrid/seasons/v38_30w_2-12-16.json](hybrid/seasons/v38_30w_2-12-16.json) |
 | `hy38-2-18-12-x2` | 38 | 32 | 2× | exact | 18 weeks 3-way, 12 weeks 4-way, 2 weeks 2-way; patterns 16+16 | [hybrid/seasons/v38_32w_2-18-12.json](hybrid/seasons/v38_32w_2-18-12.json) |

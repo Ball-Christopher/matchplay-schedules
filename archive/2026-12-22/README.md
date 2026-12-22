@@ -29,5 +29,6 @@
 | `hy31-6-6-4` | [draw](hybrid/files/v31_6-6-4_mixed.json) | replaced by `hy31-0-9-4`: 16 weeks → 13; shared lane pairs 27 → 0; same lane next week 8 → 1 | nothing scored |
 | `4w32-oil` | `4way/v32_oil` | new design: lane visits off within patterns 539 → 252; same lane next week 61 → 31; couples in consecutive weeks 7 → 4 | walking 2580 → 2666 |
 | `4w32-oil-lanes` | `4way/v32_oil_lanes` | removed: the new `4w32-oil` is better on both lane measures (350 → 252, and 31 bowlers off → 0) | |
+| `hy38-7-0-10` | [draw](hybrid/files/v38_7-0-10_mixed.json) | replaced by `hy38-1-6-8`: 17 weeks → 15; lane pairs 12 → 11; shared lane pairs 24 → 6; same lane next week 2 → 1 | nothing scored |
 
 Season lanes (except where the table says better), positions and couple counts are unchanged, and no file needs more oil patterns. [Proofs and checks](../../contrib/issues-2026-12-22/10-same-lane-12/README.md)
