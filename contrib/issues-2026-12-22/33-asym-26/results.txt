@@ -1,0 +1,509 @@
+# foursome sets: final line of every inv.cpp run
+c26_0_0.txt part 0/1 cases 2099 nodes 10446209 solutions 81 9s COMPLETE
+c26_0_2.txt part 0/1 cases 4620 nodes 12807109 solutions 28 12s COMPLETE
+d26_0_4.txt part 0/1 cases 61123 nodes 1113779057 solutions 751 1059s COMPLETE
+c26_4_0.txt part 0/60 cases 305 nodes 6928615 solutions 84 2s COMPLETE
+c26_4_0.txt part 1/60 cases 305 nodes 7637044 solutions 63 2s COMPLETE
+c26_4_0.txt part 2/60 cases 305 nodes 8003458 solutions 50 2s COMPLETE
+c26_4_0.txt part 3/60 cases 305 nodes 8877985 solutions 86 2s COMPLETE
+c26_4_0.txt part 4/60 cases 305 nodes 12004535 solutions 74 3s COMPLETE
+c26_4_0.txt part 5/60 cases 305 nodes 7780057 solutions 46 2s COMPLETE
+c26_4_0.txt part 6/60 cases 305 nodes 6897930 solutions 48 2s COMPLETE
+c26_4_0.txt part 7/60 cases 305 nodes 9905584 solutions 68 2s COMPLETE
+c26_4_0.txt part 8/60 cases 305 nodes 6763278 solutions 65 2s COMPLETE
+c26_4_0.txt part 9/60 cases 305 nodes 10026428 solutions 82 2s COMPLETE
+c26_4_0.txt part 10/60 cases 305 nodes 6128844 solutions 38 2s COMPLETE
+c26_4_0.txt part 11/60 cases 305 nodes 6174074 solutions 58 2s COMPLETE
+c26_4_0.txt part 12/60 cases 305 nodes 5877458 solutions 26 1s COMPLETE
+c26_4_0.txt part 13/60 cases 305 nodes 6079533 solutions 132 1s COMPLETE
+c26_4_0.txt part 14/60 cases 305 nodes 6458714 solutions 50 2s COMPLETE
+c26_4_0.txt part 15/60 cases 305 nodes 7255815 solutions 60 2s COMPLETE
+c26_4_0.txt part 16/60 cases 305 nodes 10968885 solutions 61 3s COMPLETE
+c26_4_0.txt part 17/60 cases 305 nodes 9979237 solutions 54 2s COMPLETE
+c26_4_0.txt part 18/60 cases 305 nodes 6274487 solutions 80 2s COMPLETE
+c26_4_0.txt part 19/60 cases 305 nodes 5540255 solutions 28 1s COMPLETE
+c26_4_0.txt part 20/60 cases 305 nodes 7420018 solutions 24 2s COMPLETE
+c26_4_0.txt part 21/60 cases 305 nodes 7034899 solutions 46 2s COMPLETE
+c26_4_0.txt part 22/60 cases 305 nodes 8465750 solutions 38 2s COMPLETE
+c26_4_0.txt part 23/60 cases 305 nodes 8939097 solutions 67 2s COMPLETE
+c26_4_0.txt part 24/60 cases 305 nodes 7746296 solutions 42 2s COMPLETE
+c26_4_0.txt part 25/60 cases 305 nodes 7533152 solutions 28 2s COMPLETE
+c26_4_0.txt part 26/60 cases 305 nodes 7485551 solutions 24 2s COMPLETE
+c26_4_0.txt part 27/60 cases 305 nodes 7917702 solutions 4 2s COMPLETE
+c26_4_0.txt part 28/60 cases 305 nodes 5321806 solutions 32 1s COMPLETE
+c26_4_0.txt part 29/60 cases 305 nodes 7573642 solutions 56 2s COMPLETE
+c26_4_0.txt part 30/60 cases 305 nodes 5106857 solutions 20 1s COMPLETE
+c26_4_0.txt part 31/60 cases 305 nodes 8598890 solutions 36 2s COMPLETE
+c26_4_0.txt part 32/60 cases 305 nodes 9232635 solutions 48 2s COMPLETE
+c26_4_0.txt part 33/60 cases 305 nodes 9000306 solutions 40 2s COMPLETE
+c26_4_0.txt part 34/60 cases 305 nodes 8123407 solutions 52 2s COMPLETE
+c26_4_0.txt part 35/60 cases 305 nodes 9872343 solutions 42 2s COMPLETE
+c26_4_0.txt part 36/60 cases 305 nodes 11804545 solutions 62 3s COMPLETE
+c26_4_0.txt part 37/60 cases 305 nodes 10649019 solutions 56 3s COMPLETE
+c26_4_0.txt part 38/60 cases 305 nodes 11468977 solutions 60 3s COMPLETE
+c26_4_0.txt part 39/60 cases 305 nodes 14106399 solutions 60 4s COMPLETE
+c26_4_0.txt part 40/60 cases 305 nodes 13880518 solutions 86 3s COMPLETE
+c26_4_0.txt part 41/60 cases 305 nodes 8518886 solutions 58 2s COMPLETE
+c26_4_0.txt part 42/60 cases 305 nodes 11620241 solutions 108 3s COMPLETE
+c26_4_0.txt part 43/60 cases 305 nodes 15282441 solutions 82 3s COMPLETE
+c26_4_0.txt part 44/60 cases 305 nodes 16091273 solutions 132 4s COMPLETE
+c26_4_0.txt part 45/60 cases 305 nodes 12665199 solutions 106 3s COMPLETE
+c26_4_0.txt part 46/60 cases 305 nodes 12385095 solutions 76 3s COMPLETE
+c26_4_0.txt part 47/60 cases 305 nodes 14243919 solutions 78 3s COMPLETE
+c26_4_0.txt part 48/60 cases 305 nodes 6755215 solutions 42 1s COMPLETE
+c26_4_0.txt part 49/60 cases 305 nodes 7574282 solutions 34 2s COMPLETE
+c26_4_0.txt part 50/60 cases 305 nodes 9478884 solutions 60 2s COMPLETE
+c26_4_0.txt part 51/60 cases 305 nodes 7532862 solutions 50 2s COMPLETE
+c26_4_0.txt part 52/60 cases 305 nodes 6827311 solutions 46 1s COMPLETE
+c26_4_0.txt part 53/60 cases 305 nodes 9402004 solutions 110 2s COMPLETE
+c26_4_0.txt part 54/60 cases 305 nodes 6670322 solutions 68 1s COMPLETE
+c26_4_0.txt part 55/60 cases 305 nodes 8687974 solutions 56 2s COMPLETE
+c26_4_0.txt part 56/60 cases 305 nodes 8134164 solutions 60 2s COMPLETE
+c26_4_0.txt part 57/60 cases 305 nodes 11560826 solutions 110 3s COMPLETE
+c26_4_0.txt part 58/60 cases 305 nodes 7351716 solutions 54 2s COMPLETE
+c26_4_0.txt part 59/60 cases 305 nodes 7326309 solutions 66 2s COMPLETE
+d26_0_6.txt part 0/60 cases 115947 nodes 150651385 solutions 30 123s COMPLETE
+d26_0_6.txt part 1/60 cases 115947 nodes 150960842 solutions 33 123s COMPLETE
+d26_0_6.txt part 2/60 cases 115947 nodes 151614163 solutions 49 114s COMPLETE
+d26_0_6.txt part 3/60 cases 115947 nodes 151742017 solutions 36 113s COMPLETE
+d26_0_6.txt part 4/60 cases 115947 nodes 151551355 solutions 53 121s COMPLETE
+d26_0_6.txt part 5/60 cases 115947 nodes 152550078 solutions 29 129s COMPLETE
+d26_0_6.txt part 6/60 cases 115947 nodes 151443321 solutions 43 132s COMPLETE
+d26_0_6.txt part 7/60 cases 115947 nodes 153900879 solutions 27 133s COMPLETE
+d26_0_6.txt part 8/60 cases 115947 nodes 152391635 solutions 38 142s COMPLETE
+d26_0_6.txt part 9/60 cases 115947 nodes 152788581 solutions 42 149s COMPLETE
+d26_0_6.txt part 10/60 cases 115947 nodes 152762878 solutions 60 147s COMPLETE
+d26_0_6.txt part 11/60 cases 115947 nodes 154719337 solutions 37 132s COMPLETE
+d26_0_6.txt part 12/60 cases 115947 nodes 151872623 solutions 50 129s COMPLETE
+d26_0_6.txt part 13/60 cases 115947 nodes 155967772 solutions 42 144s COMPLETE
+d26_0_6.txt part 14/60 cases 115947 nodes 152425110 solutions 37 118s COMPLETE
+d26_0_6.txt part 15/60 cases 115947 nodes 154211174 solutions 36 106s COMPLETE
+d26_0_6.txt part 16/60 cases 115947 nodes 152694395 solutions 42 96s COMPLETE
+d26_0_6.txt part 17/60 cases 115947 nodes 153717480 solutions 44 108s COMPLETE
+d26_0_6.txt part 18/60 cases 115947 nodes 156107672 solutions 27 96s COMPLETE
+d26_0_6.txt part 19/60 cases 115947 nodes 156025799 solutions 48 94s COMPLETE
+d26_0_6.txt part 20/60 cases 115947 nodes 154024832 solutions 38 87s COMPLETE
+d26_0_6.txt part 21/60 cases 115947 nodes 151875748 solutions 42 100s COMPLETE
+d26_0_6.txt part 22/60 cases 115947 nodes 156541191 solutions 40 98s COMPLETE
+d26_0_6.txt part 23/60 cases 115947 nodes 154462665 solutions 43 105s COMPLETE
+d26_0_6.txt part 24/60 cases 115947 nodes 152999467 solutions 30 126s COMPLETE
+d26_0_6.txt part 25/60 cases 115947 nodes 151425684 solutions 29 110s COMPLETE
+d26_0_6.txt part 26/60 cases 115947 nodes 151932858 solutions 47 110s COMPLETE
+d26_0_6.txt part 27/60 cases 115947 nodes 151254512 solutions 46 97s COMPLETE
+d26_0_6.txt part 28/60 cases 115947 nodes 152542986 solutions 30 96s COMPLETE
+d26_0_6.txt part 29/60 cases 115947 nodes 154637874 solutions 30 93s COMPLETE
+d26_0_6.txt part 30/60 cases 115947 nodes 153059578 solutions 35 82s COMPLETE
+d26_0_6.txt part 31/60 cases 115947 nodes 152997362 solutions 29 88s COMPLETE
+d26_0_6.txt part 32/60 cases 115947 nodes 151434297 solutions 51 94s COMPLETE
+d26_0_6.txt part 33/60 cases 115947 nodes 153954756 solutions 38 96s COMPLETE
+d26_0_6.txt part 34/60 cases 115947 nodes 155800768 solutions 37 130s COMPLETE
+d26_0_6.txt part 35/60 cases 115947 nodes 154269809 solutions 39 128s COMPLETE
+d26_0_6.txt part 36/60 cases 115947 nodes 153407987 solutions 21 114s COMPLETE
+d26_0_6.txt part 37/60 cases 115947 nodes 153811937 solutions 23 93s COMPLETE
+d26_0_6.txt part 38/60 cases 115947 nodes 152432777 solutions 43 130s COMPLETE
+d26_0_6.txt part 39/60 cases 115947 nodes 150467229 solutions 42 149s COMPLETE
+d26_0_6.txt part 40/60 cases 115947 nodes 149952306 solutions 38 127s COMPLETE
+d26_0_6.txt part 41/60 cases 115947 nodes 151795177 solutions 33 125s COMPLETE
+d26_0_6.txt part 42/60 cases 115947 nodes 151669759 solutions 40 109s COMPLETE
+d26_0_6.txt part 43/60 cases 115947 nodes 149734988 solutions 30 93s COMPLETE
+d26_0_6.txt part 44/60 cases 115947 nodes 150617171 solutions 35 86s COMPLETE
+d26_0_6.txt part 45/60 cases 115947 nodes 157137808 solutions 44 124s COMPLETE
+d26_0_6.txt part 46/60 cases 115947 nodes 153197054 solutions 30 122s COMPLETE
+d26_0_6.txt part 47/60 cases 115947 nodes 152062440 solutions 39 117s COMPLETE
+d26_0_6.txt part 48/60 cases 115947 nodes 153848345 solutions 42 100s COMPLETE
+d26_0_6.txt part 49/60 cases 115947 nodes 152474380 solutions 52 99s COMPLETE
+d26_0_6.txt part 50/60 cases 115947 nodes 153767126 solutions 45 121s COMPLETE
+d26_0_6.txt part 51/60 cases 115947 nodes 150504695 solutions 40 125s COMPLETE
+d26_0_6.txt part 52/60 cases 115947 nodes 152691689 solutions 37 131s COMPLETE
+d26_0_6.txt part 53/60 cases 115947 nodes 151858267 solutions 33 129s COMPLETE
+d26_0_6.txt part 54/60 cases 115947 nodes 152248869 solutions 25 129s COMPLETE
+d26_0_6.txt part 55/60 cases 115947 nodes 150907485 solutions 45 97s COMPLETE
+d26_0_6.txt part 56/60 cases 115947 nodes 153753249 solutions 26 96s COMPLETE
+d26_0_6.txt part 57/60 cases 115947 nodes 150442706 solutions 44 111s COMPLETE
+d26_0_6.txt part 58/60 cases 115947 nodes 150201610 solutions 29 91s COMPLETE
+d26_0_6.txt part 59/60 cases 115947 nodes 152731987 solutions 49 67s COMPLETE
+d26_2_0.txt part 0/60 cases 7716 nodes 17628773 solutions 87 4s COMPLETE
+d26_2_0.txt part 1/60 cases 7716 nodes 19275603 solutions 105 5s COMPLETE
+d26_2_0.txt part 2/60 cases 7716 nodes 19668632 solutions 75 5s COMPLETE
+d26_2_0.txt part 3/60 cases 7716 nodes 19542799 solutions 80 5s COMPLETE
+d26_2_0.txt part 4/60 cases 7716 nodes 20199881 solutions 114 5s COMPLETE
+d26_2_0.txt part 5/60 cases 7716 nodes 20545798 solutions 101 5s COMPLETE
+d26_2_0.txt part 6/60 cases 7716 nodes 18572875 solutions 86 4s COMPLETE
+d26_2_0.txt part 7/60 cases 7716 nodes 19638158 solutions 101 5s COMPLETE
+d26_2_0.txt part 8/60 cases 7716 nodes 20221922 solutions 84 5s COMPLETE
+d26_2_0.txt part 9/60 cases 7716 nodes 20528115 solutions 115 5s COMPLETE
+d26_2_0.txt part 10/60 cases 7716 nodes 18349468 solutions 72 4s COMPLETE
+d26_2_0.txt part 11/60 cases 7716 nodes 18965040 solutions 103 5s COMPLETE
+d26_2_0.txt part 12/60 cases 7716 nodes 20274063 solutions 277 5s COMPLETE
+d26_2_0.txt part 13/60 cases 7716 nodes 18786491 solutions 157 4s COMPLETE
+d26_2_0.txt part 14/60 cases 7716 nodes 19932692 solutions 129 5s COMPLETE
+d26_2_0.txt part 15/60 cases 7716 nodes 19898483 solutions 72 5s COMPLETE
+d26_2_0.txt part 16/60 cases 7716 nodes 20059071 solutions 153 5s COMPLETE
+d26_2_0.txt part 17/60 cases 7716 nodes 20814359 solutions 92 5s COMPLETE
+d26_2_0.txt part 18/60 cases 7716 nodes 19578572 solutions 114 5s COMPLETE
+d26_2_0.txt part 19/60 cases 7716 nodes 20931313 solutions 130 5s COMPLETE
+d26_2_0.txt part 20/60 cases 7716 nodes 14758128 solutions 66 4s COMPLETE
+d26_2_0.txt part 21/60 cases 7716 nodes 13342880 solutions 66 3s COMPLETE
+d26_2_0.txt part 22/60 cases 7716 nodes 12590547 solutions 65 3s COMPLETE
+d26_2_0.txt part 23/60 cases 7716 nodes 14804925 solutions 83 4s COMPLETE
+d26_2_0.txt part 24/60 cases 7716 nodes 14041261 solutions 62 3s COMPLETE
+d26_2_0.txt part 25/60 cases 7716 nodes 13794548 solutions 71 3s COMPLETE
+d26_2_0.txt part 26/60 cases 7716 nodes 14187943 solutions 63 3s COMPLETE
+d26_2_0.txt part 27/60 cases 7716 nodes 14611917 solutions 73 4s COMPLETE
+d26_2_0.txt part 28/60 cases 7716 nodes 14184061 solutions 60 3s COMPLETE
+d26_2_0.txt part 29/60 cases 7716 nodes 14146854 solutions 75 3s COMPLETE
+d26_2_0.txt part 30/60 cases 7716 nodes 14093388 solutions 83 3s COMPLETE
+d26_2_0.txt part 31/60 cases 7716 nodes 13856091 solutions 75 3s COMPLETE
+d26_2_0.txt part 32/60 cases 7716 nodes 13581123 solutions 85 3s COMPLETE
+d26_2_0.txt part 33/60 cases 7716 nodes 12740669 solutions 71 3s COMPLETE
+d26_2_0.txt part 34/60 cases 7716 nodes 14206098 solutions 77 3s COMPLETE
+d26_2_0.txt part 35/60 cases 7716 nodes 14064736 solutions 81 3s COMPLETE
+d26_2_0.txt part 36/60 cases 7716 nodes 13895680 solutions 53 3s COMPLETE
+d26_2_0.txt part 37/60 cases 7716 nodes 13829603 solutions 71 3s COMPLETE
+d26_2_0.txt part 38/60 cases 7716 nodes 14255670 solutions 77 3s COMPLETE
+d26_2_0.txt part 39/60 cases 7716 nodes 13937012 solutions 63 3s COMPLETE
+d26_2_0.txt part 40/60 cases 7716 nodes 13957309 solutions 52 3s COMPLETE
+d26_2_0.txt part 41/60 cases 7716 nodes 14776562 solutions 90 4s COMPLETE
+d26_2_0.txt part 42/60 cases 7716 nodes 14582598 solutions 100 4s COMPLETE
+d26_2_0.txt part 43/60 cases 7716 nodes 15071203 solutions 81 4s COMPLETE
+d26_2_0.txt part 44/60 cases 7716 nodes 14724319 solutions 71 4s COMPLETE
+d26_2_0.txt part 45/60 cases 7716 nodes 15361464 solutions 68 4s COMPLETE
+d26_2_0.txt part 46/60 cases 7716 nodes 14468546 solutions 50 3s COMPLETE
+d26_2_0.txt part 47/60 cases 7716 nodes 14205442 solutions 87 3s COMPLETE
+d26_2_0.txt part 48/60 cases 7716 nodes 14558994 solutions 61 4s COMPLETE
+d26_2_0.txt part 49/60 cases 7716 nodes 14816604 solutions 83 4s COMPLETE
+d26_2_0.txt part 50/60 cases 7716 nodes 16200174 solutions 69 4s COMPLETE
+d26_2_0.txt part 51/60 cases 7716 nodes 14825186 solutions 74 4s COMPLETE
+d26_2_0.txt part 52/60 cases 7716 nodes 14293076 solutions 53 3s COMPLETE
+d26_2_0.txt part 53/60 cases 7716 nodes 14594352 solutions 38 4s COMPLETE
+d26_2_0.txt part 54/60 cases 7716 nodes 14351062 solutions 70 3s COMPLETE
+d26_2_0.txt part 55/60 cases 7716 nodes 14789182 solutions 68 4s COMPLETE
+d26_2_0.txt part 56/60 cases 7716 nodes 15789580 solutions 75 4s COMPLETE
+d26_2_0.txt part 57/60 cases 7716 nodes 14688375 solutions 68 4s COMPLETE
+d26_2_0.txt part 58/60 cases 7716 nodes 14724589 solutions 60 4s COMPLETE
+d26_2_0.txt part 59/60 cases 7716 nodes 14986311 solutions 73 4s COMPLETE
+d26_2_2.txt part 0/60 cases 34649 nodes 2206346 solutions 8 1s COMPLETE
+d26_2_2.txt part 1/60 cases 34649 nodes 2117591 solutions 9 1s COMPLETE
+d26_2_2.txt part 2/60 cases 34649 nodes 2215992 solutions 8 1s COMPLETE
+d26_2_2.txt part 3/60 cases 34649 nodes 2374720 solutions 14 1s COMPLETE
+d26_2_2.txt part 4/60 cases 34649 nodes 2375245 solutions 13 1s COMPLETE
+d26_2_2.txt part 5/60 cases 34649 nodes 2147906 solutions 11 1s COMPLETE
+d26_2_2.txt part 6/60 cases 34649 nodes 2299052 solutions 15 1s COMPLETE
+d26_2_2.txt part 7/60 cases 34649 nodes 2174421 solutions 7 1s COMPLETE
+d26_2_2.txt part 8/60 cases 34649 nodes 2013988 solutions 10 1s COMPLETE
+d26_2_2.txt part 9/60 cases 34649 nodes 2063134 solutions 9 1s COMPLETE
+d26_2_2.txt part 10/60 cases 34649 nodes 2199556 solutions 10 1s COMPLETE
+d26_2_2.txt part 11/60 cases 34649 nodes 2090728 solutions 5 1s COMPLETE
+d26_2_2.txt part 12/60 cases 34649 nodes 2214196 solutions 10 1s COMPLETE
+d26_2_2.txt part 13/60 cases 34649 nodes 2261491 solutions 9 1s COMPLETE
+d26_2_2.txt part 14/60 cases 34649 nodes 2270491 solutions 6 1s COMPLETE
+d26_2_2.txt part 15/60 cases 34649 nodes 2182321 solutions 10 1s COMPLETE
+d26_2_2.txt part 16/60 cases 34649 nodes 2399027 solutions 9 1s COMPLETE
+d26_2_2.txt part 17/60 cases 34649 nodes 2148004 solutions 11 1s COMPLETE
+d26_2_2.txt part 18/60 cases 34649 nodes 2254770 solutions 8 1s COMPLETE
+d26_2_2.txt part 19/60 cases 34649 nodes 2260769 solutions 10 1s COMPLETE
+d26_2_2.txt part 20/60 cases 34649 nodes 2295946 solutions 14 1s COMPLETE
+d26_2_2.txt part 21/60 cases 34649 nodes 2366123 solutions 11 1s COMPLETE
+d26_2_2.txt part 22/60 cases 34649 nodes 2322878 solutions 8 1s COMPLETE
+d26_2_2.txt part 23/60 cases 34649 nodes 2125089 solutions 10 1s COMPLETE
+d26_2_2.txt part 24/60 cases 34649 nodes 2139941 solutions 5 1s COMPLETE
+d26_2_2.txt part 25/60 cases 34649 nodes 2291953 solutions 10 1s COMPLETE
+d26_2_2.txt part 26/60 cases 34649 nodes 2189862 solutions 5 1s COMPLETE
+d26_2_2.txt part 27/60 cases 34649 nodes 2055170 solutions 5 1s COMPLETE
+d26_2_2.txt part 28/60 cases 34649 nodes 2155225 solutions 10 1s COMPLETE
+d26_2_2.txt part 29/60 cases 34649 nodes 2385150 solutions 6 1s COMPLETE
+d26_2_2.txt part 30/60 cases 34649 nodes 2301950 solutions 8 1s COMPLETE
+d26_2_2.txt part 31/60 cases 34649 nodes 2429322 solutions 14 1s COMPLETE
+d26_2_2.txt part 32/60 cases 34649 nodes 2331345 solutions 9 1s COMPLETE
+d26_2_2.txt part 33/60 cases 34649 nodes 2100907 solutions 9 1s COMPLETE
+d26_2_2.txt part 34/60 cases 34649 nodes 2166649 solutions 9 1s COMPLETE
+d26_2_2.txt part 35/60 cases 34649 nodes 2161720 solutions 9 1s COMPLETE
+d26_2_2.txt part 36/60 cases 34649 nodes 2302094 solutions 4 1s COMPLETE
+d26_2_2.txt part 37/60 cases 34649 nodes 2283669 solutions 8 1s COMPLETE
+d26_2_2.txt part 38/60 cases 34649 nodes 2378281 solutions 7 1s COMPLETE
+d26_2_2.txt part 39/60 cases 34649 nodes 2347827 solutions 7 1s COMPLETE
+d26_2_2.txt part 40/60 cases 34649 nodes 2283956 solutions 5 1s COMPLETE
+d26_2_2.txt part 41/60 cases 34649 nodes 2175488 solutions 6 1s COMPLETE
+d26_2_2.txt part 42/60 cases 34649 nodes 2117076 solutions 14 1s COMPLETE
+d26_2_2.txt part 43/60 cases 34649 nodes 2232764 solutions 6 1s COMPLETE
+d26_2_2.txt part 44/60 cases 34649 nodes 2129186 solutions 12 1s COMPLETE
+d26_2_2.txt part 45/60 cases 34649 nodes 2227380 solutions 5 1s COMPLETE
+d26_2_2.txt part 46/60 cases 34649 nodes 2330225 solutions 13 1s COMPLETE
+d26_2_2.txt part 47/60 cases 34649 nodes 2439386 solutions 11 1s COMPLETE
+d26_2_2.txt part 48/60 cases 34649 nodes 2328875 solutions 10 1s COMPLETE
+d26_2_2.txt part 49/60 cases 34649 nodes 2387887 solutions 4 1s COMPLETE
+d26_2_2.txt part 50/60 cases 34649 nodes 2144475 solutions 9 1s COMPLETE
+d26_2_2.txt part 51/60 cases 34649 nodes 2358257 solutions 5 1s COMPLETE
+d26_2_2.txt part 52/60 cases 34649 nodes 2349015 solutions 6 1s COMPLETE
+d26_2_2.txt part 53/60 cases 34649 nodes 2369751 solutions 5 1s COMPLETE
+d26_2_2.txt part 54/60 cases 34649 nodes 2435070 solutions 6 1s COMPLETE
+d26_2_2.txt part 55/60 cases 34649 nodes 2459065 solutions 6 1s COMPLETE
+d26_2_2.txt part 56/60 cases 34649 nodes 2328759 solutions 8 1s COMPLETE
+d26_2_2.txt part 57/60 cases 34649 nodes 2233498 solutions 9 1s COMPLETE
+d26_2_2.txt part 58/60 cases 34649 nodes 2250919 solutions 9 1s COMPLETE
+d26_2_2.txt part 59/60 cases 34649 nodes 2057050 solutions 7 1s COMPLETE
+d26_2_4.txt part 0/60 cases 57824 nodes 167548031 solutions 246 153s COMPLETE
+d26_2_4.txt part 1/60 cases 57824 nodes 165158975 solutions 214 158s COMPLETE
+d26_2_4.txt part 2/60 cases 57824 nodes 159126052 solutions 214 148s COMPLETE
+d26_2_4.txt part 3/60 cases 57824 nodes 156374977 solutions 211 133s COMPLETE
+d26_2_4.txt part 4/60 cases 57824 nodes 160798882 solutions 231 138s COMPLETE
+d26_2_4.txt part 5/60 cases 57824 nodes 160342318 solutions 263 138s COMPLETE
+d26_2_4.txt part 6/60 cases 57824 nodes 155482702 solutions 228 117s COMPLETE
+d26_2_4.txt part 7/60 cases 57824 nodes 163431323 solutions 246 105s COMPLETE
+d26_2_4.txt part 8/60 cases 57824 nodes 166003285 solutions 267 104s COMPLETE
+d26_2_4.txt part 9/60 cases 57824 nodes 162696344 solutions 220 111s COMPLETE
+d26_2_4.txt part 10/60 cases 57824 nodes 160063159 solutions 250 96s COMPLETE
+d26_2_4.txt part 11/60 cases 57824 nodes 158080562 solutions 224 91s COMPLETE
+d26_2_4.txt part 12/60 cases 57824 nodes 158030233 solutions 275 89s COMPLETE
+d26_2_4.txt part 13/60 cases 57824 nodes 152942484 solutions 238 102s COMPLETE
+d26_2_4.txt part 14/60 cases 57824 nodes 158312330 solutions 249 100s COMPLETE
+d26_2_4.txt part 15/60 cases 57824 nodes 159990743 solutions 284 117s COMPLETE
+d26_2_4.txt part 16/60 cases 57824 nodes 158000227 solutions 199 117s COMPLETE
+d26_2_4.txt part 17/60 cases 57824 nodes 159834690 solutions 226 114s COMPLETE
+d26_2_4.txt part 18/60 cases 57824 nodes 151330971 solutions 187 106s COMPLETE
+d26_2_4.txt part 19/60 cases 57824 nodes 152076053 solutions 254 92s COMPLETE
+d26_2_4.txt part 20/60 cases 57824 nodes 158612263 solutions 181 97s COMPLETE
+d26_2_4.txt part 21/60 cases 57824 nodes 160685965 solutions 209 90s COMPLETE
+d26_2_4.txt part 22/60 cases 57824 nodes 162645525 solutions 250 86s COMPLETE
+d26_2_4.txt part 23/60 cases 57824 nodes 157570864 solutions 244 95s COMPLETE
+d26_2_4.txt part 24/60 cases 57824 nodes 159813849 solutions 245 93s COMPLETE
+d26_2_4.txt part 25/60 cases 57824 nodes 168348749 solutions 253 124s COMPLETE
+d26_2_4.txt part 26/60 cases 57824 nodes 161275595 solutions 224 135s COMPLETE
+d26_2_4.txt part 27/60 cases 57824 nodes 164341309 solutions 318 125s COMPLETE
+d26_2_4.txt part 28/60 cases 57824 nodes 164961961 solutions 287 105s COMPLETE
+d26_2_4.txt part 29/60 cases 57824 nodes 164941802 solutions 207 121s COMPLETE
+d26_2_4.txt part 30/60 cases 57824 nodes 158137336 solutions 312 149s COMPLETE
+d26_2_4.txt part 31/60 cases 57824 nodes 163038244 solutions 202 142s COMPLETE
+d26_2_4.txt part 32/60 cases 57824 nodes 166709790 solutions 215 135s COMPLETE
+d26_2_4.txt part 33/60 cases 57824 nodes 156582281 solutions 296 110s COMPLETE
+d26_2_4.txt part 34/60 cases 57824 nodes 157427839 solutions 242 97s COMPLETE
+d26_2_4.txt part 35/60 cases 57824 nodes 160729096 solutions 253 90s COMPLETE
+d26_2_4.txt part 36/60 cases 57824 nodes 161697508 solutions 269 123s COMPLETE
+d26_2_4.txt part 37/60 cases 57824 nodes 165707632 solutions 293 129s COMPLETE
+d26_2_4.txt part 38/60 cases 57824 nodes 162913856 solutions 237 122s COMPLETE
+d26_2_4.txt part 39/60 cases 57824 nodes 165456619 solutions 256 104s COMPLETE
+d26_2_4.txt part 40/60 cases 57824 nodes 159925508 solutions 288 105s COMPLETE
+d26_2_4.txt part 41/60 cases 57824 nodes 161164614 solutions 235 126s COMPLETE
+d26_2_4.txt part 42/60 cases 57824 nodes 158949130 solutions 204 126s COMPLETE
+d26_2_4.txt part 43/60 cases 57824 nodes 157783663 solutions 240 135s COMPLETE
+d26_2_4.txt part 44/60 cases 57824 nodes 157407980 solutions 222 133s COMPLETE
+d26_2_4.txt part 45/60 cases 57824 nodes 159376842 solutions 262 129s COMPLETE
+d26_2_4.txt part 46/60 cases 57824 nodes 162732520 solutions 241 94s COMPLETE
+d26_2_4.txt part 47/60 cases 57824 nodes 166569854 solutions 241 112s COMPLETE
+d26_2_4.txt part 48/60 cases 57824 nodes 161778458 solutions 233 113s COMPLETE
+d26_2_4.txt part 49/60 cases 57824 nodes 161735595 solutions 279 77s COMPLETE
+d26_2_4.txt part 50/60 cases 57824 nodes 163829159 solutions 257 71s COMPLETE
+d26_2_4.txt part 51/60 cases 57824 nodes 163496559 solutions 245 67s COMPLETE
+d26_2_4.txt part 52/60 cases 57824 nodes 156810230 solutions 283 64s COMPLETE
+d26_2_4.txt part 53/60 cases 57824 nodes 163468633 solutions 290 77s COMPLETE
+d26_2_4.txt part 54/60 cases 57824 nodes 167346307 solutions 235 77s COMPLETE
+d26_2_4.txt part 55/60 cases 57824 nodes 163578867 solutions 266 81s COMPLETE
+d26_2_4.txt part 56/60 cases 57824 nodes 160568023 solutions 237 76s COMPLETE
+d26_2_4.txt part 57/60 cases 57824 nodes 163602348 solutions 245 115s COMPLETE
+d26_2_4.txt part 58/60 cases 57824 nodes 162584857 solutions 262 100s COMPLETE
+d26_2_4.txt part 59/60 cases 57824 nodes 166461711 solutions 270 99s COMPLETE
+d26_2_6.txt part 0/60 cases 138215 nodes 178824783 solutions 165 79s COMPLETE
+d26_2_6.txt part 1/60 cases 138215 nodes 174032961 solutions 148 70s COMPLETE
+d26_2_6.txt part 2/60 cases 138215 nodes 180021840 solutions 165 87s COMPLETE
+d26_2_6.txt part 3/60 cases 138215 nodes 178672617 solutions 181 84s COMPLETE
+d26_2_6.txt part 4/60 cases 138215 nodes 178731076 solutions 128 90s COMPLETE
+d26_2_6.txt part 5/60 cases 138215 nodes 174944751 solutions 156 96s COMPLETE
+d26_2_6.txt part 6/60 cases 138215 nodes 178336808 solutions 131 123s COMPLETE
+d26_2_6.txt part 7/60 cases 138215 nodes 173439416 solutions 180 108s COMPLETE
+d26_2_6.txt part 8/60 cases 138215 nodes 172489968 solutions 140 103s COMPLETE
+d26_2_6.txt part 9/60 cases 138215 nodes 175098074 solutions 169 85s COMPLETE
+d26_2_6.txt part 10/60 cases 138215 nodes 177305396 solutions 174 83s COMPLETE
+d26_2_6.txt part 11/60 cases 138215 nodes 178108956 solutions 161 103s COMPLETE
+d26_2_6.txt part 12/60 cases 138215 nodes 175913676 solutions 112 101s COMPLETE
+d26_2_6.txt part 13/60 cases 138215 nodes 172388709 solutions 177 85s COMPLETE
+d26_2_6.txt part 14/60 cases 138215 nodes 172007032 solutions 112 76s COMPLETE
+d26_2_6.txt part 15/60 cases 138215 nodes 175561613 solutions 224 71s COMPLETE
+d26_2_6.txt part 16/60 cases 138215 nodes 176211494 solutions 172 67s COMPLETE
+d26_2_6.txt part 17/60 cases 138215 nodes 176534625 solutions 175 64s COMPLETE
+d26_2_6.txt part 18/60 cases 138215 nodes 178176813 solutions 179 62s COMPLETE
+d26_2_6.txt part 19/60 cases 138215 nodes 177339233 solutions 161 60s COMPLETE
+d26_2_6.txt part 20/60 cases 138215 nodes 178188770 solutions 173 60s COMPLETE
+d26_2_6.txt part 21/60 cases 138215 nodes 178845173 solutions 164 60s COMPLETE
+d26_2_6.txt part 22/60 cases 138215 nodes 180274654 solutions 161 59s COMPLETE
+d26_2_6.txt part 23/60 cases 138215 nodes 178912674 solutions 182 59s COMPLETE
+d26_2_6.txt part 24/60 cases 138215 nodes 179520488 solutions 151 59s COMPLETE
+d26_2_6.txt part 25/60 cases 138215 nodes 176848488 solutions 182 58s COMPLETE
+d26_2_6.txt part 26/60 cases 138215 nodes 177936948 solutions 175 58s COMPLETE
+d26_2_6.txt part 27/60 cases 138215 nodes 175568884 solutions 161 57s COMPLETE
+d26_2_6.txt part 28/60 cases 138215 nodes 174633071 solutions 149 56s COMPLETE
+d26_2_6.txt part 29/60 cases 138215 nodes 174134797 solutions 158 56s COMPLETE
+d26_2_6.txt part 30/60 cases 138215 nodes 175934084 solutions 157 56s COMPLETE
+d26_2_6.txt part 31/60 cases 138215 nodes 179286269 solutions 169 55s COMPLETE
+d26_2_6.txt part 32/60 cases 138215 nodes 176748762 solutions 165 56s COMPLETE
+d26_2_6.txt part 33/60 cases 138215 nodes 177849229 solutions 203 58s COMPLETE
+d26_2_6.txt part 34/60 cases 138215 nodes 180480201 solutions 163 60s COMPLETE
+d26_2_6.txt part 35/60 cases 138215 nodes 179078522 solutions 184 59s COMPLETE
+d26_2_6.txt part 36/60 cases 138215 nodes 177851420 solutions 169 58s COMPLETE
+d26_2_6.txt part 37/60 cases 138215 nodes 178581956 solutions 193 58s COMPLETE
+d26_2_6.txt part 38/60 cases 138215 nodes 179077760 solutions 156 58s COMPLETE
+d26_2_6.txt part 39/60 cases 138215 nodes 176101205 solutions 188 57s COMPLETE
+d26_2_6.txt part 40/60 cases 138215 nodes 179027863 solutions 160 57s COMPLETE
+d26_2_6.txt part 41/60 cases 138215 nodes 177498623 solutions 155 56s COMPLETE
+d26_2_6.txt part 42/60 cases 138215 nodes 178218433 solutions 125 58s COMPLETE
+d26_2_6.txt part 43/60 cases 138215 nodes 180866915 solutions 192 59s COMPLETE
+d26_2_6.txt part 44/60 cases 138215 nodes 178600708 solutions 166 57s COMPLETE
+d26_2_6.txt part 45/60 cases 138215 nodes 176488682 solutions 162 56s COMPLETE
+d26_2_6.txt part 46/60 cases 138215 nodes 176537549 solutions 151 56s COMPLETE
+d26_2_6.txt part 47/60 cases 138215 nodes 179805642 solutions 161 56s COMPLETE
+d26_2_6.txt part 48/60 cases 138215 nodes 177808178 solutions 164 56s COMPLETE
+d26_2_6.txt part 49/60 cases 138215 nodes 175666612 solutions 162 55s COMPLETE
+d26_2_6.txt part 50/60 cases 138215 nodes 175540491 solutions 146 54s COMPLETE
+d26_2_6.txt part 51/60 cases 138215 nodes 178077928 solutions 215 55s COMPLETE
+d26_2_6.txt part 52/60 cases 138215 nodes 174788295 solutions 201 54s COMPLETE
+d26_2_6.txt part 53/60 cases 138215 nodes 175158968 solutions 157 55s COMPLETE
+d26_2_6.txt part 54/60 cases 138215 nodes 178728682 solutions 173 56s COMPLETE
+d26_2_6.txt part 55/60 cases 138215 nodes 177756482 solutions 133 55s COMPLETE
+d26_2_6.txt part 56/60 cases 138215 nodes 178421734 solutions 186 55s COMPLETE
+d26_2_6.txt part 57/60 cases 138215 nodes 177288301 solutions 150 55s COMPLETE
+d26_2_6.txt part 58/60 cases 138215 nodes 176906058 solutions 161 54s COMPLETE
+d26_2_6.txt part 59/60 cases 138215 nodes 179194458 solutions 175 54s COMPLETE
+d26_4_2.txt part 0/60 cases 60756 nodes 87373476 solutions 212 64s COMPLETE
+d26_4_2.txt part 1/60 cases 60756 nodes 89213198 solutions 220 70s COMPLETE
+d26_4_2.txt part 2/60 cases 60756 nodes 89688139 solutions 205 65s COMPLETE
+d26_4_2.txt part 3/60 cases 60756 nodes 89803916 solutions 209 66s COMPLETE
+d26_4_2.txt part 4/60 cases 60756 nodes 93369075 solutions 239 75s COMPLETE
+d26_4_2.txt part 5/60 cases 60756 nodes 89560360 solutions 248 76s COMPLETE
+d26_4_2.txt part 6/60 cases 60756 nodes 87244957 solutions 245 21s COMPLETE
+d26_4_2.txt part 7/60 cases 60756 nodes 92409387 solutions 212 22s COMPLETE
+d26_4_2.txt part 8/60 cases 60756 nodes 89023354 solutions 210 21s COMPLETE
+d26_4_2.txt part 9/60 cases 60756 nodes 90430671 solutions 220 22s COMPLETE
+d26_4_2.txt part 10/60 cases 60756 nodes 89399164 solutions 186 21s COMPLETE
+d26_4_2.txt part 11/60 cases 60756 nodes 88832191 solutions 177 21s COMPLETE
+d26_4_2.txt part 12/60 cases 60756 nodes 89542578 solutions 236 21s COMPLETE
+d26_4_2.txt part 13/60 cases 60756 nodes 86914029 solutions 183 21s COMPLETE
+d26_4_2.txt part 14/60 cases 60756 nodes 86427937 solutions 228 21s COMPLETE
+d26_4_2.txt part 15/60 cases 60756 nodes 89163664 solutions 201 21s COMPLETE
+d26_4_2.txt part 16/60 cases 60756 nodes 87290601 solutions 207 21s COMPLETE
+d26_4_2.txt part 17/60 cases 60756 nodes 86473142 solutions 204 21s COMPLETE
+d26_4_2.txt part 18/60 cases 60756 nodes 89932353 solutions 211 22s COMPLETE
+d26_4_2.txt part 19/60 cases 60756 nodes 93224680 solutions 260 22s COMPLETE
+d26_4_2.txt part 20/60 cases 60756 nodes 91733607 solutions 223 24s COMPLETE
+d26_4_2.txt part 21/60 cases 60756 nodes 89560643 solutions 236 23s COMPLETE
+d26_4_2.txt part 22/60 cases 60756 nodes 87514696 solutions 222 21s COMPLETE
+d26_4_2.txt part 23/60 cases 60756 nodes 84210171 solutions 231 21s COMPLETE
+d26_4_2.txt part 24/60 cases 60756 nodes 86468152 solutions 208 21s COMPLETE
+d26_4_2.txt part 25/60 cases 60756 nodes 88543021 solutions 193 21s COMPLETE
+d26_4_2.txt part 26/60 cases 60756 nodes 91458664 solutions 185 22s COMPLETE
+d26_4_2.txt part 27/60 cases 60756 nodes 89960333 solutions 191 22s COMPLETE
+d26_4_2.txt part 28/60 cases 60756 nodes 88213324 solutions 179 21s COMPLETE
+d26_4_2.txt part 29/60 cases 60756 nodes 92365882 solutions 229 22s COMPLETE
+d26_4_2.txt part 30/60 cases 60756 nodes 90420129 solutions 186 22s COMPLETE
+d26_4_2.txt part 31/60 cases 60756 nodes 90103341 solutions 205 22s COMPLETE
+d26_4_2.txt part 32/60 cases 60756 nodes 91323065 solutions 210 22s COMPLETE
+d26_4_2.txt part 33/60 cases 60756 nodes 89455081 solutions 193 21s COMPLETE
+d26_4_2.txt part 34/60 cases 60756 nodes 91579303 solutions 213 22s COMPLETE
+d26_4_2.txt part 35/60 cases 60756 nodes 90747706 solutions 188 22s COMPLETE
+d26_4_2.txt part 36/60 cases 60756 nodes 90684398 solutions 206 22s COMPLETE
+d26_4_2.txt part 37/60 cases 60756 nodes 92400708 solutions 210 22s COMPLETE
+d26_4_2.txt part 38/60 cases 60756 nodes 92398385 solutions 224 22s COMPLETE
+d26_4_2.txt part 39/60 cases 60756 nodes 92068976 solutions 227 22s COMPLETE
+d26_4_2.txt part 40/60 cases 60756 nodes 92152797 solutions 209 22s COMPLETE
+d26_4_2.txt part 41/60 cases 60756 nodes 88105188 solutions 218 21s COMPLETE
+d26_4_2.txt part 42/60 cases 60756 nodes 90947950 solutions 217 22s COMPLETE
+d26_4_2.txt part 43/60 cases 60756 nodes 95672945 solutions 232 23s COMPLETE
+d26_4_2.txt part 44/60 cases 60756 nodes 91276414 solutions 194 22s COMPLETE
+d26_4_2.txt part 45/60 cases 60756 nodes 90082373 solutions 209 22s COMPLETE
+d26_4_2.txt part 46/60 cases 60756 nodes 92859966 solutions 218 22s COMPLETE
+d26_4_2.txt part 47/60 cases 60756 nodes 89594939 solutions 209 21s COMPLETE
+d26_4_2.txt part 48/60 cases 60756 nodes 89009820 solutions 197 21s COMPLETE
+d26_4_2.txt part 49/60 cases 60756 nodes 93249212 solutions 215 22s COMPLETE
+d26_4_2.txt part 50/60 cases 60756 nodes 92269961 solutions 239 22s COMPLETE
+d26_4_2.txt part 51/60 cases 60756 nodes 90455120 solutions 217 22s COMPLETE
+d26_4_2.txt part 52/60 cases 60756 nodes 88995342 solutions 224 21s COMPLETE
+d26_4_2.txt part 53/60 cases 60756 nodes 89971876 solutions 206 22s COMPLETE
+d26_4_2.txt part 54/60 cases 60756 nodes 90479604 solutions 212 22s COMPLETE
+d26_4_2.txt part 55/60 cases 60756 nodes 92655887 solutions 225 22s COMPLETE
+d26_4_2.txt part 56/60 cases 60756 nodes 91248033 solutions 210 22s COMPLETE
+d26_4_2.txt part 57/60 cases 60756 nodes 88720344 solutions 189 21s COMPLETE
+d26_4_2.txt part 58/60 cases 60756 nodes 88732030 solutions 244 21s COMPLETE
+d26_4_2.txt part 59/60 cases 60756 nodes 89376334 solutions 221 21s COMPLETE
+
+# week tests (weeks.py)
+26 bowlers, 0 fixed: 81 solutions, 3 different foursome sets, 3 different quotients; symmetry group orders {6: 2, 78: 1}; possible weeks 121, sets with every group in one 3, most weeks that fit together {2: 1, 3: 2}
+26 bowlers, 0 fixed: 28 solutions, 6 different foursome sets, 4 different quotients; symmetry group orders {2: 6}; possible weeks 120, sets with every group in one 1, most weeks that fit together {2: 3, 3: 3}
+26 bowlers, 0 fixed: 751 solutions, 87 different foursome sets, 87 different quotients; symmetry group orders {2: 86, 4: 1}; possible weeks 741, sets with every group in one 0, most weeks that fit together {1: 9, 2: 41, 3: 32, 4: 5}
+26 bowlers, 0 fixed: 2292 solutions, 156 different foursome sets, 155 different quotients; symmetry group orders {2: 153, 4: 1, 6: 2}; possible weeks 605, sets with every group in one 0, most weeks that fit together {1: 144, 2: 8, 3: 3, 4: 1}
+26 bowlers, 2 fixed: 5058 solutions, 25 different foursome sets, 21 different quotients; symmetry group orders {2: 11, 4: 6, 6: 1, 12: 7}; possible weeks 462, sets with every group in one 1, most weeks that fit together {1: 16, 2: 8, 3: 1}
+26 bowlers, 2 fixed: 516 solutions, 95 different foursome sets, 88 different quotients; symmetry group orders {2: 95}; possible weeks 808, sets with every group in one 0, most weeks that fit together {1: 79, 2: 15, 3: 1}
+26 bowlers, 2 fixed: 14754 solutions, 1154 different foursome sets, 1084 different quotients; symmetry group orders {2: 974, 4: 170, 8: 10}; possible weeks 5482, sets with every group in one 0, most weeks that fit together {1: 1072, 2: 68, 3: 14}
+26 bowlers, 2 fixed: 9908 solutions, 591 different foursome sets, 574 different quotients; symmetry group orders {2: 582, 4: 2, 6: 5, 8: 2}; possible weeks 2216, sets with every group in one 0, most weeks that fit together {1: 530, 2: 23, 3: 36, 4: 1, 5: 1}
+26 bowlers, 4 fixed: 3572 solutions, 219 different foursome sets, 202 different quotients; symmetry group orders {2: 219}; possible weeks 1186, sets with every group in one 0, most weeks that fit together {1: 119, 2: 98, 3: 2}
+26 bowlers, 4 fixed: 12777 solutions, 4159 different foursome sets, 3765 different quotients; symmetry group orders {2: 4159}; possible weeks 9042, sets with every group in one 0, most weeks that fit together {0: 488, 1: 2633, 2: 1002, 3: 36}
+
+# route jobs: f, fixed weeks, job, how the doubles and fixed foursomes are shared out, final line (corrected program; 0 1 job 1 ran before the fix, which can't change it)
+job 0: 4 3 [d: 1, e: 0, z: 1, d: 1, e: 0, z: 0, d: 1, e: 1, z: 1] moved (1, 1, 1)
+  COMPLETE special 1 nodes 67739 leaves 0 maxlist 3816 sec 0.1 levels 2 33 942 12516 26196 27030 1020 0 0 0 0 0
+job 1: 4 3 [d: 1, e: 1, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 2] moved (1, 1, 1)
+  COMPLETE special 1 nodes 27173 leaves 0 maxlist 4554 sec 0.1 levels 2 33 618 6180 8544 11412 384 0 0 0 0 0
+job 2: 4 3 [d: 1, e: 1, z: 2, d: 1, e: 0, z: 0, d: 1, e: 0, z: 0] moved (1, 1, 1)
+  COMPLETE special 1 nodes 38 leaves 0 maxlist 3624 sec 0.0 levels 2 36 0 0 0 0 0 0 0 0 0 0
+job 0: 2 1 [d: 0, e: 0, z: 6] moved (1, 1, 1, 3)
+  COMPLETE special 1 nodes 1336735 leaves 0 maxlist 94392 sec 55.7 levels 1 9 199 8774 54909 282606 799123 188728 2386 0 0 0 0
+job 1: 2 1 [d: 4, e: 0, z: 4] moved (1, 1, 1, 1)
+  COMPLETE special 1 nodes 8095034 leaves 0 maxlist 88704 sec 80.5 levels 1 2 106 12404 183186 1480952 5600473 810506 7352 48 4 0 0
+job 0: 0 1 [d: 1, e: 0, z: 6] moved (1, 1, 1, 3)
+  COMPLETE special 1 nodes 3575732 leaves 0 maxlist 580500 sec 129.7 levels 1 1 6 90 4952 47792 599097 2587514 329584 6695 0 0 0 0
+job 1: 0 1 [d: 5, e: 0, z: 4] moved (1, 1, 1, 1)
+  COMPLETE special 1 nodes 87148122 leaves 0 maxlist 577125 sec 1016.8 levels 1 1 6 318 48348 1883952 21266016 58756104 5124282 69094 0 0 0 0
+job 0: 0 3 [d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 3, e: 1, z: 4] moved (1, 1, 1)
+  COMPLETE special 1 nodes 1 leaves 0 maxlist 236925 sec 0.0 levels 1 0 0 0 0 0 0 0 0 0 0 0 0 0
+job 1: 0 3 [d: 1, e: 0, z: 0, d: 1, e: 0, z: 2, d: 3, e: 1, z: 2] moved (1, 1, 1)
+  COMPLETE special 1 nodes 118920 leaves 0 maxlist 170775 sec 6.8 levels 1 1 3 198 723 14874 12168 66822 24104 26 0 0 0 0
+job 2: 0 3 [d: 1, e: 0, z: 0, d: 1, e: 0, z: 4, d: 3, e: 1, z: 0] moved (1, 1, 1)
+  COMPLETE special 1 nodes 240042 leaves 0 maxlist 195075 sec 2.2 levels 1 1 3 36 180 4266 43452 177246 14809 48 0 0 0 0
+job 3: 0 3 [d: 1, e: 0, z: 0, d: 1, e: 1, z: 1, d: 3, e: 0, z: 3] moved (1, 1, 1)
+  COMPLETE special 1 nodes 104 leaves 0 maxlist 193050 sec 0.1 levels 1 1 3 99 0 0 0 0 0 0 0 0 0 0
+job 4: 0 3 [d: 1, e: 0, z: 0, d: 1, e: 1, z: 3, d: 3, e: 0, z: 1] moved (1, 1, 1)
+  COMPLETE special 1 nodes 3353 leaves 0 maxlist 152550 sec 2.0 levels 1 1 3 72 90 3186 0 0 0 0 0 0 0 0
+job 5: 0 3 [d: 1, e: 0, z: 2, d: 1, e: 0, z: 2, d: 3, e: 1, z: 0] moved (1, 1, 1)
+  COMPLETE special 1 nodes 5510190 leaves 0 maxlist 159300 sec 20.0 levels 1 1 6 588 13308 280728 2167256 2856072 192058 172 0 0 0 0
+job 6: 0 3 [d: 1, e: 0, z: 2, d: 1, e: 1, z: 1, d: 3, e: 0, z: 1] moved (1, 1, 1)
+  COMPLETE special 1 nodes 6084642 leaves 0 maxlist 152550 sec 19.6 levels 1 1 6 588 13134 265044 2487742 3028145 289562 419 0 0 0 0
+job 0: 0 5 [d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 4] moved (1, 3)
+  COMPLETE special 1 nodes 41985 leaves 0 maxlist 120690 sec 1.6 levels 1 1 4 72 111 4800 20040 16188 768 0 0 0 0 0
+job 1: 0 5 [d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 2, z: 4] moved (1, 1)
+  COMPLETE special 1 nodes 1 leaves 0 maxlist 76545 sec 0.0 levels 1 0 0 0 0 0 0 0 0 0 0 0 0 0
+job 2: 0 5 [d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 5, e: 0, z: 2] moved (1, 1)
+  COMPLETE special 1 nodes 1065068 leaves 0 maxlist 144585 sec 4.0 levels 1 1 4 120 498 33432 321288 649293 60399 32 0 0 0 0
+job 3: 0 5 [d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 2, d: 1, e: 0, z: 2] moved (1, 3)
+  COMPLETE special 1 nodes 1025943 leaves 0 maxlist 93960 sec 5.0 levels 1 1 10 420 8301 220200 558357 231897 6732 24 0 0 0 0
+job 4: 0 5 [d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 2, d: 1, e: 2, z: 2] moved (1, 1)
+  COMPLETE special 1 nodes 68278 leaves 0 maxlist 83835 sec 0.6 levels 1 1 4 54 192 6528 33006 27862 630 0 0 0 0 0
+job 5: 0 5 [d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 2, d: 5, e: 0, z: 0] moved (1, 1)
+  COMPLETE special 1 nodes 1237992 leaves 0 maxlist 116640 sec 6.3 levels 1 1 10 534 11736 179052 644092 396688 5878 0 0 0 0 0
+job 6: 0 5 [d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 4, d: 1, e: 2, z: 0] moved (1, 1)
+  COMPLETE special 1 nodes 104772 leaves 0 maxlist 117855 sec 1.3 levels 1 1 4 54 192 6828 35694 59136 2862 0 0 0 0 0
+job 7: 0 5 [d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 1, z: 1, d: 1, e: 1, z: 3] moved (1, 1)
+  COMPLETE special 1 nodes 101403 leaves 0 maxlist 88695 sec 0.7 levels 1 1 4 54 192 6828 58464 34432 1427 0 0 0 0 0
+job 8: 0 5 [d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 3, e: 0, z: 1, d: 3, e: 0, z: 1] moved (1, 1)
+  COMPLETE special 1 nodes 4361376 leaves 0 maxlist 116640 sec 9.3 levels 1 1 10 534 12660 302556 1812486 2158853 74241 34 0 0 0 0
+job 9: 0 5 [d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 2, d: 1, e: 0, z: 2, d: 1, e: 2, z: 0] moved (1, 1)
+  COMPLETE special 1 nodes 1527059 leaves 0 maxlist 93420 sec 5.8 levels 1 1 10 512 9554 204540 775336 522177 14928 0 0 0 0 0
+job 10: 0 5 [d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 2, d: 1, e: 1, z: 1, d: 1, e: 1, z: 1] moved (1, 1)
+  COMPLETE special 1 nodes 2722810 leaves 0 maxlist 85320 sec 5.4 levels 1 1 10 512 9558 217540 1304032 1140811 50331 14 0 0 0 0
+job 0: 0 7 [d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 3, e: 1, z: 2] moved (1,)
+  COMPLETE special 1 nodes 1 leaves 0 maxlist 63423 sec 0.0 levels 1 0 0 0 0 0 0 0 0 0 0 0 0 0
+job 1: 0 7 [d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 2, d: 3, e: 1, z: 0] moved (1,)
+  COMPLETE special 1 nodes 1177436 leaves 0 maxlist 66582 sec 2.0 levels 1 1 30 507 12944 187934 670820 301761 3418 20 0 0 0 0
+job 2: 0 7 [d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 1, z: 1, d: 3, e: 0, z: 1] moved (1,)
+  COMPLETE special 1 nodes 2 leaves 0 maxlist 62937 sec 0.0 levels 1 1 0 0 0 0 0 0 0 0 0 0 0 0
+job 0: 0 9 [d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 2, z: 2] moved ()
+  COMPLETE special 1 nodes 1 leaves 0 maxlist 24057 sec 0.0 levels 1 0 0 0 0 0 0 0 0 0 0 0 0 0
+job 1: 0 9 [d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 5, e: 0, z: 0] moved ()
+  COMPLETE special 1 nodes 6221796 leaves 0 maxlist 67797 sec 6.2 levels 1 1 42 1536 67410 1219896 3833176 1098176 1558 0 0 0 0 0
+job 2: 0 9 [d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 2, d: 1, e: 2, z: 0] moved ()
+  COMPLETE special 1 nodes 634466 leaves 0 maxlist 37908 sec 0.8 levels 1 1 42 1264 25932 230508 363634 13084 0 0 0 0 0 0
+job 3: 0 9 [d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 0, z: 0, d: 1, e: 1, z: 1, d: 1, e: 1, z: 1] moved ()
+  COMPLETE special 1 nodes 2 leaves 0 maxlist 33534 sec 0.0 levels 1 1 0 0 0 0 0 0 0 0 0 0 0 0
+
+# route control (32 bowlers): couples given, final line
+5   STOPPED special 0 nodes 163045376 leaves 48722336 maxlist 14509 sec 300.0 levels 0 0 0 0 0 1 210 8831 125828 393291 871951 2968252 6616999 19175044 32536041 51626592 48722336
+6   COMPLETE special 0 nodes 1173653 leaves 388800 maxlist 4180 sec 13.0 levels 0 0 0 0 0 0 2 165 6240 42728 38776 21492 44100 119010 123540 388800 388800
+7   COMPLETE special 0 nodes 2656 leaves 942 maxlist 900 sec 13.7 levels 0 0 0 0 0 0 0 2 9 21 26 63 93 215 343 942 942
+8   COMPLETE special 0 nodes 26745 leaves 10236 maxlist 352 sec 15.9 levels 0 0 0 0 0 0 0 0 2 12 70 172 575 1980 3462 10236 10236
+10   COMPLETE special 0 nodes 701 leaves 288 maxlist 84 sec 18.6 levels 0 0 0 0 0 0 0 0 0 0 2 4 13 34 72 288 288
