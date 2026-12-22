@@ -524,6 +524,9 @@ def methods_html():
     body = subprocess.run(["pandoc", "-f", "gfm", "-t", "html", str(ROOT / "METHODS.md")],
                           check=True, capture_output=True, text=True).stdout
     tpl = (ROOT / "site" / "methods.html.in").read_text()
+    # METHODS.md links to files in this repository; on the website they are only on GitHub
+    body = re.sub(r'(href=\s*")(?!https?:|#|mailto:)([^"]+")',
+                  r"\1https://github.com/Ball-Christopher/matchplay-schedules/blob/main/\2", body)
     return tpl.replace("<!--BODY-->", body)
 
 
