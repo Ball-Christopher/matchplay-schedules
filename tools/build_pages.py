@@ -548,6 +548,15 @@ def main():
             continue
         x = byid[e["id"].replace("-lanes", "")] if e["id"].replace("-lanes", "") in byid else byid[e["id"].replace("-oil-lanes", "")]
         off = len(e["lane_off"])
+        groups = lambda s: sorted(tuple(sorted(w[i:i + s["k"]])) for w in s["weeks"] for i in range(0, len(w), s["k"])) if isinstance(s["weeks"][0][0], int) \
+            else sorted(tuple(sorted(g)) for w in s["weeks"] for g in w)
+        if groups(e) != groups(x):      # a different design (22 December 2026)
+            season = "exact over the season" if not off else f"one visit off even on some lane pair for {off} of {e['bowlers']} bowlers"
+            e["notes"].append(f"A different design from {x['id']}: lanes within each oil pattern are {e['pattern_lane_excess']} visits off even "
+                              f"(against {x['pattern_lane_excess']}), and {season}. Same lane pair next week: {e['same_lane']} (against {x['same_lane']}).")
+            x["notes"].append(f"{e['id']} is a different design with lanes evener within each oil pattern ({e['pattern_lane_excess']} visits off even "
+                              f"against {x['pattern_lane_excess']}), and {season}.")
+            continue
         e["notes"].append(f"Trade-off against {x['id']}: lanes within each oil pattern are {e['pattern_lane_excess']} visits off even "
                           f"(against {x['pattern_lane_excess']}), but over the season {off} of {e['bowlers']} bowlers are one visit "
                           f"off even on some lane pair ({x['id']} is exact). Same lane pair next week: {e['same_lane']} (against {x['same_lane']}). "
