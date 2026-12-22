@@ -1,0 +1,597 @@
+# routes.cpp, final build. (1,1)
+job 0 case 7 routes 27360 77472 77472 83232
+  COMPLETE special 5349 nodes 3039722 leaves 0 maxlist 2454 sec 31.7 levels 0 0 0 10698 58878 453186 1567083 939232 10633 12 0 0 0
+job 1 case 7 routes 16416 49248 49248 54432
+  COMPLETE special 5349 nodes 10698 leaves 0 maxlist 1223 sec 5.7 levels 0 0 0 10698 0 0 0 0 0 0 0 0 0
+job 2 case 7 routes 5472 21024 21024 25632
+  COMPLETE special 168 nodes 336 leaves 0 maxlist 199 sec 0.0 levels 0 0 0 336 0 0 0 0 0 0 0 0 0
+job 0 case 49 routes 0 0 0 0 83232
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0 0
+job 1 case 49 routes 7104 18048 18048 18048 54432
+  COMPLETE special 2864 nodes 12764 leaves 0 maxlist 471 sec 0.8 levels 0 0 0 0 5728 3856 2606 560 14 0 0 0 0
+job 2 case 49 routes 14208 36096 36096 36096 25632
+  COMPLETE special 44746 nodes 89492 leaves 0 maxlist 292 sec 3.4 levels 0 0 0 0 89492 0 0 0 0 0 0 0 0
+job 0 case 63 routes 35136 40176 77472 83232
+  COMPLETE special 2118 nodes 6099547 leaves 0 maxlist 2280 sec 20.0 levels 0 0 0 4236 58350 800172 3768426 1450691 17666 6 0 0 0
+job 1 case 63 routes 22464 24624 49248 54432
+  COMPLETE special 2118 nodes 4236 leaves 0 maxlist 1232 sec 3.1 levels 0 0 0 4236 0 0 0 0 0 0 0 0 0
+job 2 case 63 routes 9792 9072 21024 25632
+  COMPLETE special 258 nodes 516 leaves 0 maxlist 199 sec 0.0 levels 0 0 0 516 0 0 0 0 0 0 0 0 0
+job 0 case 83 routes 35136 77472 77472 77472 83232
+  COMPLETE special 651468 nodes 56988398 leaves 0 maxlist 864 sec 351.6 levels 0 0 0 0 1302936 8131506 33052103 14397270 104490 93 0 0 0
+job 1 case 83 routes 22464 49248 49248 49248 54432
+  COMPLETE special 651468 nodes 1302936 leaves 0 maxlist 432 sec 43.7 levels 0 0 0 0 1302936 0 0 0 0 0 0 0 0
+job 2 case 83 routes 9792 21024 21024 21024 25632
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.1 levels 0 0 0 0 0 0 0 0 0 0 0 0 0
+# (3,1), all seatings
+job 0 case 4 routes 0 0 12991
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 1 case 4 routes 2118 2118 7831
+  COMPLETE special 75 nodes 150 leaves 0 maxlist 706 sec 0.1 levels 0 0 150 0 0 0 0 0 0 0 0 0
+job 2 case 4 routes 4236 4236 2671
+  COMPLETE special 134 nodes 268 leaves 0 maxlist 279 sec 0.0 levels 0 0 268 0 0 0 0 0 0 0 0 0
+job 3 case 4 routes 0 0 12294
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 4 case 4 routes 2241 2241 7506
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 5 case 4 routes 4482 4482 2718
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 6 case 6 routes 11498 11498 12991
+  COMPLETE special 1687 nodes 576081 leaves 0 maxlist 1354 sec 3.2 levels 0 0 3374 20620 148632 326919 75795 740 1 0 0 0
+job 7 case 6 routes 6564 6564 7831
+  COMPLETE special 1693 nodes 3386 leaves 0 maxlist 720 sec 0.6 levels 0 0 3386 0 0 0 0 0 0 0 0 0
+job 8 case 6 routes 1630 1630 2671
+  COMPLETE special 102 nodes 204 leaves 0 maxlist 114 sec 0.0 levels 0 0 204 0 0 0 0 0 0 0 0 0
+job 9 case 6 routes 10746 10746 12294
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 10 case 6 routes 6264 6264 7506
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 11 case 6 routes 1782 1782 2718
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 12 case 26 routes 0 0 14025
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 13 case 26 routes 909 2223 8859
+  COMPLETE special 275 nodes 550 leaves 0 maxlist 882 sec 0.2 levels 0 0 550 0 0 0 0 0 0 0 0 0
+job 14 case 26 routes 1818 4446 3693
+  COMPLETE special 530 nodes 1060 leaves 0 maxlist 434 sec 0.1 levels 0 0 1060 0 0 0 0 0 0 0 0 0
+job 15 case 70 routes 5655 11557 14025
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 16 case 70 routes 3393 7075 8859
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 17 case 70 routes 1131 2593 3693
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 18 case 109 routes 0 0 11756 13016
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 19 case 109 routes 1344 2278 7296 8052
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 20 case 109 routes 2688 4556 2836 3088
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 21 case 145 routes 7188 0 0 13016
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 22 case 145 routes 4500 2278 2278 8052
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 23 case 145 routes 1812 4556 4556 3088
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 24 case 146 routes 10107 0 0 14025
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 25 case 146 routes 6261 2223 2223 8859
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 26 case 146 routes 2415 4446 4446 3693
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 27 case 149 routes 7188 11756 11756 13016
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 28 case 149 routes 4500 7296 7296 8052
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 29 case 149 routes 1812 2836 2836 3088
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 30 case 150 routes 10107 11557 11557 14025
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 31 case 150 routes 6261 7075 7075 8859
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 32 case 150 routes 2415 2593 2593 3693
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 33 case 180 routes 0 0 0 0 13016
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 34 case 180 routes 2278 2278 2278 2278 8052
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 35 case 180 routes 4556 4556 4556 4556 3088
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 36 case 182 routes 0 0 11756 11756 13016
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 37 case 182 routes 2278 2278 7296 7296 8052
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 38 case 182 routes 4556 4556 2836 2836 3088
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 39 case 184 routes 11756 11756 11756 11756 13016
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 40 case 184 routes 7296 7296 7296 7296 8052
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 41 case 184 routes 2836 2836 2836 2836 3088
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+# (3,3)
+job 0 case 5 routes 835 3231 3231 3948
+  COMPLETE special 11048 nodes 44035 leaves 0 maxlist 130 sec 0.2 levels 0 0 0 22096 16125 5710 99 5 0 0 0 0
+job 1 case 5 routes 835 3231 3231 3948
+  COMPLETE special 11048 nodes 43807 leaves 0 maxlist 130 sec 0.2 levels 0 0 0 22096 16029 5580 102 0 0 0 0 0
+job 2 case 5 routes 747 3102 3102 3816
+  COMPLETE special 4000 nodes 16293 leaves 0 maxlist 114 sec 0.1 levels 0 0 0 8000 6388 1881 24 0 0 0 0 0
+job 3 case 5 routes 649 1560 1560 3696
+  COMPLETE special 4402 nodes 20784 leaves 0 maxlist 105 sec 0.1 levels 0 0 0 8804 8721 3221 38 0 0 0 0 0
+job 4 case 7 routes 835 3894 3894 3948
+  COMPLETE special 37777 nodes 130250 leaves 0 maxlist 142 sec 0.6 levels 0 0 0 75554 40770 13620 306 0 0 0 0 0
+job 5 case 7 routes 835 3894 3894 3948
+  COMPLETE special 37777 nodes 129817 leaves 0 maxlist 142 sec 0.6 levels 0 0 0 75554 40618 13317 327 1 0 0 0 0
+job 6 case 7 routes 747 4068 4068 3816
+  COMPLETE special 15171 nodes 44983 leaves 0 maxlist 120 sec 0.2 levels 0 0 0 30342 13881 760 0 0 0 0 0 0
+job 7 case 7 routes 649 3120 3120 3696
+  COMPLETE special 16029 nodes 95483 leaves 0 maxlist 124 sec 0.2 levels 0 0 0 32058 41701 21467 257 0 0 0 0 0
+job 8 case 27 routes 1638 1308 3231 3948
+  COMPLETE special 11964 nodes 48667 leaves 0 maxlist 119 sec 0.2 levels 0 0 0 23928 18345 6315 79 0 0 0 0 0
+job 9 case 27 routes 1638 1308 3231 3948
+  COMPLETE special 11964 nodes 48461 leaves 0 maxlist 119 sec 0.2 levels 0 0 0 23928 18208 6250 75 0 0 0 0 0
+job 10 case 27 routes 1614 1152 3102 3816
+  COMPLETE special 8020 nodes 36948 leaves 0 maxlist 118 sec 0.1 levels 0 0 0 16040 16088 4762 58 0 0 0 0 0
+job 11 case 27 routes 804 1344 1560 3696
+  COMPLETE special 8252 nodes 40472 leaves 0 maxlist 99 sec 0.1 levels 0 0 0 16504 16808 7076 84 0 0 0 0 0
+job 12 case 31 routes 1638 1278 3894 3948
+  COMPLETE special 25135 nodes 109695 leaves 0 maxlist 130 sec 0.4 levels 0 0 0 50270 40340 18628 456 1 0 0 0 0
+job 13 case 31 routes 1638 1278 3894 3948
+  COMPLETE special 25135 nodes 109182 leaves 0 maxlist 130 sec 0.4 levels 0 0 0 50270 40165 18290 455 2 0 0 0 0
+job 14 case 31 routes 1614 792 4068 3816
+  COMPLETE special 7988 nodes 34643 leaves 0 maxlist 121 sec 0.1 levels 0 0 0 15976 12996 5545 125 1 0 0 0 0
+job 15 case 31 routes 804 504 3120 3696
+  COMPLETE special 7032 nodes 38903 leaves 0 maxlist 110 sec 0.1 levels 0 0 0 14064 15584 9077 178 0 0 0 0 0
+job 16 case 49 routes 1638 3231 3231 3231 3948
+  COMPLETE special 200101 nodes 435169 leaves 0 maxlist 46 sec 1.1 levels 0 0 0 0 400202 34460 505 2 0 0 0 0
+job 17 case 49 routes 1638 3231 3231 3231 3948
+  COMPLETE special 200101 nodes 434623 leaves 0 maxlist 46 sec 1.0 levels 0 0 0 0 400202 33953 465 3 0 0 0 0
+job 18 case 49 routes 1614 3102 3102 3102 3816
+  COMPLETE special 86618 nodes 192445 leaves 0 maxlist 44 sec 0.5 levels 0 0 0 0 173236 18966 243 0 0 0 0 0
+job 19 case 49 routes 804 1560 1560 1560 3696
+  COMPLETE special 28932 nodes 62787 leaves 0 maxlist 53 sec 0.2 levels 0 0 0 0 57864 4856 67 0 0 0 0 0
+job 20 case 51 routes 1638 3231 3894 3894 3948
+  COMPLETE special 1210737 nodes 2604216 leaves 0 maxlist 62 sec 9.4 levels 0 0 0 0 2421474 180861 1874 7 0 0 0 0
+job 21 case 51 routes 1638 3231 3894 3894 3948
+  COMPLETE special 1210737 nodes 2601397 leaves 0 maxlist 62 sec 9.5 levels 0 0 0 0 2421474 178002 1918 3 0 0 0 0
+job 22 case 51 routes 1614 3102 4068 4068 3816
+  COMPLETE special 692124 nodes 1524459 leaves 0 maxlist 54 sec 5.2 levels 0 0 0 0 1384248 138974 1235 2 0 0 0 0
+job 23 case 51 routes 804 1560 3120 3120 3696
+  COMPLETE special 314750 nodes 705264 leaves 0 maxlist 44 sec 2.4 levels 0 0 0 0 629500 74833 931 0 0 0 0 0
+job 24 case 61 routes 1608 1278 3231 3948
+  COMPLETE special 9437 nodes 48778 leaves 0 maxlist 113 sec 0.2 levels 0 0 0 18874 20186 9526 192 0 0 0 0 0
+job 25 case 61 routes 1608 1278 3231 3948
+  COMPLETE special 9437 nodes 48372 leaves 0 maxlist 113 sec 0.2 levels 0 0 0 18874 20067 9239 192 0 0 0 0 0
+job 26 case 61 routes 1680 792 3102 3816
+  COMPLETE special 2176 nodes 12273 leaves 0 maxlist 116 sec 0.0 levels 0 0 0 4352 5187 2680 53 1 0 0 0 0
+job 27 case 61 routes 1584 504 1560 3696
+  COMPLETE special 2412 nodes 14321 leaves 0 maxlist 100 sec 0.0 levels 0 0 0 4824 6133 3296 68 0 0 0 0 0
+job 28 case 63 routes 1584 1188 3120 3696
+  COMPLETE special 2976 nodes 20622 leaves 0 maxlist 114 sec 0.1 levels 0 0 0 5952 8409 6131 130 0 0 0 0 0
+job 29 case 71 routes 1608 1308 3894 3948
+  COMPLETE special 13551 nodes 51269 leaves 0 maxlist 131 sec 0.2 levels 0 0 0 27102 17268 6672 225 2 0 0 0 0
+job 30 case 71 routes 1608 1308 3894 3948
+  COMPLETE special 13551 nodes 51085 leaves 0 maxlist 131 sec 0.2 levels 0 0 0 27102 17248 6509 222 4 0 0 0 0
+job 31 case 71 routes 1680 1152 4068 3816
+  COMPLETE special 5024 nodes 13900 leaves 0 maxlist 124 sec 0.1 levels 0 0 0 10048 3774 78 0 0 0 0 0 0
+job 32 case 71 routes 1584 1344 3120 3696
+  COMPLETE special 11972 nodes 75168 leaves 0 maxlist 96 sec 0.2 levels 0 0 0 23944 33225 17767 232 0 0 0 0 0
+job 33 case 81 routes 1608 3231 3231 3894 3948
+  COMPLETE special 834836 nodes 1828363 leaves 0 maxlist 51 sec 3.3 levels 0 0 0 0 1669672 157142 1544 5 0 0 0 0
+job 34 case 81 routes 1608 3231 3231 3894 3948
+  COMPLETE special 834836 nodes 1824484 leaves 0 maxlist 51 sec 3.3 levels 0 0 0 0 1669672 153262 1546 4 0 0 0 0
+job 35 case 81 routes 1680 3102 3102 4068 3816
+  COMPLETE special 286813 nodes 644706 leaves 0 maxlist 56 sec 1.1 levels 0 0 0 0 573626 70461 619 0 0 0 0 0
+job 36 case 81 routes 1584 1560 1560 3120 3696
+  COMPLETE special 203283 nodes 450746 leaves 0 maxlist 42 sec 0.8 levels 0 0 0 0 406566 43657 523 0 0 0 0 0
+job 37 case 83 routes 1584 3120 3120 3120 3696
+  COMPLETE special 367528 nodes 876122 leaves 0 maxlist 41 sec 1.5 levels 0 0 0 0 735056 139288 1778 0 0 0 0 0
+job 38 case 111 routes 2886 1278 3231 3894 3948
+  COMPLETE special 500261 nodes 1095088 leaves 0 maxlist 51 sec 2.6 levels 0 0 0 0 1000522 93563 999 4 0 0 0 0
+job 39 case 111 routes 2886 1278 3231 3894 3948
+  COMPLETE special 500261 nodes 1091907 leaves 0 maxlist 51 sec 2.7 levels 0 0 0 0 1000522 90385 996 4 0 0 0 0
+job 40 case 111 routes 2820 792 3102 4068 3816
+  COMPLETE special 78304 nodes 171437 leaves 0 maxlist 54 sec 0.6 levels 0 0 0 0 156608 14719 110 0 0 0 0 0
+job 41 case 111 routes 3252 504 1560 3120 3696
+  COMPLETE special 97078 nodes 215060 leaves 0 maxlist 50 sec 0.6 levels 0 0 0 0 194156 20597 307 0 0 0 0 0
+job 42 case 147 routes 2886 1308 3231 3231 3948
+  COMPLETE special 78717 nodes 166604 leaves 0 maxlist 53 sec 0.4 levels 0 0 0 0 157434 9098 72 0 0 0 0 0
+job 43 case 147 routes 2886 1308 3231 3231 3948
+  COMPLETE special 78717 nodes 166336 leaves 0 maxlist 53 sec 0.4 levels 0 0 0 0 157434 8824 78 0 0 0 0 0
+job 44 case 147 routes 2820 1152 3102 3102 3816
+  COMPLETE special 28542 nodes 60145 leaves 0 maxlist 46 sec 0.1 levels 0 0 0 0 57084 3049 12 0 0 0 0 0
+job 45 case 147 routes 3252 1344 1560 1560 3696
+  COMPLETE special 77086 nodes 166074 leaves 0 maxlist 35 sec 0.3 levels 0 0 0 0 154172 11845 57 0 0 0 0 0
+job 46 case 151 routes 2886 1308 3894 3894 3948
+  COMPLETE special 368913 nodes 769404 leaves 0 maxlist 55 sec 1.8 levels 0 0 0 0 737826 31148 430 0 0 0 0 0
+job 47 case 151 routes 2886 1308 3894 3894 3948
+  COMPLETE special 368913 nodes 769378 leaves 0 maxlist 55 sec 1.8 levels 0 0 0 0 737826 31138 414 0 0 0 0 0
+job 48 case 151 routes 2820 1152 4068 4068 3816
+  COMPLETE special 113072 nodes 227092 leaves 0 maxlist 57 sec 0.6 levels 0 0 0 0 226144 948 0 0 0 0 0 0
+job 49 case 151 routes 3252 1344 3120 3120 3696
+  COMPLETE special 290984 nodes 651923 leaves 0 maxlist 42 sec 1.4 levels 0 0 0 0 581968 69259 696 0 0 0 0 0
+job 50 case 181 routes 2886 3231 3231 3231 3231 3948
+  COMPLETE special 302374 nodes 604994 leaves 0 maxlist 20 sec 2.5 levels 0 0 0 0 0 604748 245 1 0 0 0 0
+job 51 case 181 routes 2886 3231 3231 3231 3231 3948
+  COMPLETE special 302374 nodes 604972 leaves 0 maxlist 20 sec 2.6 levels 0 0 0 0 0 604748 223 1 0 0 0 0
+job 52 case 181 routes 2820 3102 3102 3102 3102 3816
+  COMPLETE special 55546 nodes 111156 leaves 0 maxlist 18 sec 0.6 levels 0 0 0 0 0 111092 64 0 0 0 0 0
+job 53 case 181 routes 3252 1560 1560 1560 1560 3696
+  COMPLETE special 52886 nodes 105810 leaves 0 maxlist 16 sec 0.4 levels 0 0 0 0 0 105772 38 0 0 0 0 0
+job 54 case 183 routes 2886 3231 3231 3894 3894 3948
+  COMPLETE special 4679434 nodes 9362885 leaves 0 maxlist 24 sec 34.7 levels 0 0 0 0 0 9358868 3994 22 1 0 0 0
+job 55 case 183 routes 2886 3231 3231 3894 3894 3948
+  COMPLETE special 4679434 nodes 9362727 leaves 0 maxlist 24 sec 35.0 levels 0 0 0 0 0 9358868 3843 16 0 0 0 0
+job 56 case 183 routes 2820 3102 3102 4068 4068 3816
+  COMPLETE special 1521350 nodes 3044391 leaves 0 maxlist 26 sec 10.3 levels 0 0 0 0 0 3042700 1688 3 0 0 0 0
+job 57 case 183 routes 3252 1560 1560 3120 3120 3696
+  COMPLETE special 864650 nodes 1730147 leaves 0 maxlist 20 sec 6.3 levels 0 0 0 0 0 1729300 844 3 0 0 0 0
+job 58 case 185 routes 3252 3120 3120 3120 3120 3696
+  COMPLETE special 923448 nodes 1847789 leaves 0 maxlist 18 sec 9.0 levels 0 0 0 0 0 1846896 893 0 0 0 0 0
+# step 3 seatings: (1,3) 14 jobs, (3,5) 2, (5,3) 16, then the 42 jobs of (3,1) again
+job 0 case 67 routes 10920 22632 10800 22608 23184
+  COMPLETE special 93516 nodes 553575 leaves 0 maxlist 206 sec 3.7 levels 0 0 0 0 187032 193793 164962 7788 0 0 0 0 0
+job 1 case 99 routes 15468 14892 31884 23232 21984
+  COMPLETE special 41772 nodes 168705 leaves 0 maxlist 198 sec 2.2 levels 0 0 0 0 83544 54576 29377 1208 0 0 0 0 0
+job 2 case 99 routes 15468 14892 31884 23232 21984
+  COMPLETE special 60428 nodes 250647 leaves 0 maxlist 198 sec 3.3 levels 0 0 0 0 120856 82206 45786 1799 0 0 0 0 0
+job 3 case 99 routes 15468 14892 31884 23232 21984
+  COMPLETE special 41772 nodes 167051 leaves 0 maxlist 198 sec 2.2 levels 0 0 0 0 83544 54504 27940 1063 0 0 0 0 0
+job 4 case 99 routes 12852 10920 22632 22608 23184
+  COMPLETE special 31562 nodes 156397 leaves 0 maxlist 214 sec 1.4 levels 0 0 0 0 63124 56442 35186 1645 0 0 0 0 0
+job 5 case 102 routes 10920 10920 22608 22608 23184
+  COMPLETE special 99531 nodes 378441 leaves 0 maxlist 242 sec 4.2 levels 0 0 0 0 199062 119693 55811 3869 6 0 0 0 0
+job 6 case 103 routes 10800 10800 22608 22608 23184
+  COMPLETE special 174656 nodes 950332 leaves 0 maxlist 220 sec 7.1 levels 0 0 0 0 349312 316808 267478 16729 5 0 0 0 0
+job 7 case 121 routes 14892 31884 31884 31884 23232 21984
+  COMPLETE special 602697 nodes 1293077 leaves 0 maxlist 90 sec 43.0 levels 0 0 0 0 0 1205394 86196 1487 0 0 0 0 0
+job 8 case 121 routes 14892 31884 31884 31884 23232 21984
+  COMPLETE special 978352 nodes 2122782 leaves 0 maxlist 90 sec 75.1 levels 0 0 0 0 0 1956704 163380 2698 0 0 0 0 0
+job 9 case 121 routes 14892 31884 31884 31884 23232 21984
+  COMPLETE special 602697 nodes 1287668 leaves 0 maxlist 90 sec 42.2 levels 0 0 0 0 0 1205394 80950 1324 0 0 0 0 0
+job 10 case 121 routes 10920 22632 22632 22632 22608 23184
+  COMPLETE special 745318 nodes 1618024 leaves 0 maxlist 88 sec 27.2 levels 0 0 0 0 0 1490636 124180 3208 0 0 0 0 0
+job 11 case 123 routes 10920 22632 22608 22608 22608 23184
+  COMPLETE special 2558230 nodes 5688111 leaves 0 maxlist 97 sec 90.4 levels 0 0 0 0 0 5116460 552590 19059 2 0 0 0 0
+job 12 case 163 routes 22632 22632 10800 22608 22608 23184
+  COMPLETE special 2565004 nodes 5891417 leaves 0 maxlist 69 sec 28.0 levels 0 0 0 0 0 5130008 741626 19773 10 0 0 0 0
+job 13 case 167 routes 10800 22608 22608 22608 22608 23184
+  COMPLETE special 8707872 nodes 20415746 leaves 0 maxlist 86 sec 166.0 levels 0 0 0 0 0 17415744 2882914 117047 41 0 0 0 0
+job 14 case 145 routes 640 1024 1024 2400
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 15 case 180 routes 1024 1024 1024 1024 2400
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 16 case 4 routes 0 0 540
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0
+job 17 case 4 routes 0 0 540
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0
+job 18 case 4 routes 0 0 360
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0
+job 19 case 4 routes 0 0 720
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0
+job 20 case 6 routes 720 720 540
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0
+job 21 case 6 routes 720 720 540
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0
+job 22 case 6 routes 720 720 360
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0
+job 23 case 6 routes 0 0 720
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0
+job 24 case 15 routes 120 176 852
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0
+job 25 case 15 routes 102 184 760
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0
+job 26 case 55 routes 264 648 852
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0
+job 27 case 55 routes 270 604 760
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0
+job 28 case 129 routes 492 176 176 852
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0
+job 29 case 129 routes 536 184 184 760
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0
+job 30 case 131 routes 492 648 648 852
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0
+job 31 case 131 routes 536 604 604 760
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0
+job 32 case 4 routes 0 0 12991
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 33 case 4 routes 2118 2118 7831
+  COMPLETE special 75 nodes 150 leaves 0 maxlist 706 sec 0.1 levels 0 0 150 0 0 0 0 0 0 0 0 0
+job 34 case 4 routes 4236 4236 2671
+  COMPLETE special 134 nodes 268 leaves 0 maxlist 279 sec 0.0 levels 0 0 268 0 0 0 0 0 0 0 0 0
+job 35 case 4 routes 0 0 12294
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 36 case 4 routes 2241 2241 7506
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 37 case 4 routes 4482 4482 2718
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 38 case 6 routes 11498 11498 12991
+  COMPLETE special 1687 nodes 576081 leaves 0 maxlist 1354 sec 3.2 levels 0 0 3374 20620 148632 326919 75795 740 1 0 0 0
+job 39 case 6 routes 6564 6564 7831
+  COMPLETE special 1693 nodes 3386 leaves 0 maxlist 720 sec 0.6 levels 0 0 3386 0 0 0 0 0 0 0 0 0
+job 40 case 6 routes 1630 1630 2671
+  COMPLETE special 102 nodes 204 leaves 0 maxlist 114 sec 0.0 levels 0 0 204 0 0 0 0 0 0 0 0 0
+job 41 case 6 routes 10746 10746 12294
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 42 case 6 routes 6264 6264 7506
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 43 case 6 routes 1782 1782 2718
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 44 case 26 routes 0 0 14025
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 45 case 26 routes 909 2223 8859
+  COMPLETE special 275 nodes 550 leaves 0 maxlist 882 sec 0.2 levels 0 0 550 0 0 0 0 0 0 0 0 0
+job 46 case 26 routes 1818 4446 3693
+  COMPLETE special 530 nodes 1060 leaves 0 maxlist 434 sec 0.1 levels 0 0 1060 0 0 0 0 0 0 0 0 0
+job 47 case 70 routes 5655 11557 14025
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 48 case 70 routes 3393 7075 8859
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 49 case 70 routes 1131 2593 3693
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 50 case 109 routes 0 0 11756 13016
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 51 case 109 routes 1344 2278 7296 8052
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 52 case 109 routes 2688 4556 2836 3088
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 53 case 145 routes 7188 0 0 13016
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 54 case 145 routes 4500 2278 2278 8052
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 55 case 145 routes 1812 4556 4556 3088
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 56 case 146 routes 10107 0 0 14025
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 57 case 146 routes 6261 2223 2223 8859
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 58 case 146 routes 2415 4446 4446 3693
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 59 case 149 routes 7188 11756 11756 13016
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 60 case 149 routes 4500 7296 7296 8052
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 61 case 149 routes 1812 2836 2836 3088
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 62 case 150 routes 10107 11557 11557 14025
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 63 case 150 routes 6261 7075 7075 8859
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 64 case 150 routes 2415 2593 2593 3693
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 65 case 180 routes 0 0 0 0 13016
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 66 case 180 routes 2278 2278 2278 2278 8052
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 67 case 180 routes 4556 4556 4556 4556 3088
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 68 case 182 routes 0 0 11756 11756 13016
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 69 case 182 routes 2278 2278 7296 7296 8052
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 70 case 182 routes 4556 4556 2836 2836 3088
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 71 case 184 routes 11756 11756 11756 11756 13016
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 72 case 184 routes 7296 7296 7296 7296 8052
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+job 73 case 184 routes 2836 2836 2836 2836 3088
+  COMPLETE special 0 nodes 0 leaves 0 maxlist 0 sec 0.0 levels 0 0 0 0 0 0 0 0 0 0 0 0
+# routes33.cpp, (3,3) cases 7 31 61 71
+case 7 inv 0 0 1 doubles 2 routes 8 3120 3120 3696
+  done special 135104 nodes 820022 leaves 0 signs-ok 0
+case 7 inv 0 0 3 doubles 0 routes 8 4068 4068 3816
+  done special 214072 nodes 427952 leaves 0 signs-ok 0
+case 7 inv 0 2 1 doubles 0 routes 13 3894 3894 3948
+  done special 378946 nodes 1536106 leaves 0 signs-ok 0
+case 7 inv 2 0 1 doubles 0 routes 13 3894 3894 3948
+  done special 378946 nodes 1539356 leaves 0 signs-ok 0
+case 31 inv 0 0 1 doubles 2 routes 18 504 3120 3696
+  done special 40636 nodes 257628 leaves 0 signs-ok 0
+case 31 inv 0 0 3 doubles 0 routes 18 792 4068 3816
+  done special 73430 nodes 319428 leaves 0 signs-ok 0
+case 31 inv 0 2 1 doubles 0 routes 34 1278 3894 3948
+  done special 196567 nodes 845432 leaves 0 signs-ok 0
+case 31 inv 2 0 1 doubles 0 routes 34 1278 3894 3948
+  done special 196567 nodes 845542 leaves 0 signs-ok 0
+case 61 inv 0 0 1 doubles 2 routes 22 504 1560 3696
+  done special 8944 nodes 53850 leaves 0 signs-ok 0
+case 61 inv 0 0 3 doubles 0 routes 22 792 3102 3816
+  done special 36522 nodes 278336 leaves 0 signs-ok 0
+case 61 inv 0 2 1 doubles 0 routes 28 1278 3231 3948
+  done special 59226 nodes 314436 leaves 0 signs-ok 0
+case 61 inv 2 0 1 doubles 0 routes 28 1278 3231 3948
+  done special 59226 nodes 314520 leaves 0 signs-ok 0
+case 71 inv 0 0 1 doubles 2 routes 22 1344 3120 3696
+  done special 61632 nodes 408130 leaves 0 signs-ok 0
+case 71 inv 0 0 3 doubles 0 routes 22 1152 4068 3816
+  done special 57464 nodes 116790 leaves 0 signs-ok 0
+case 71 inv 0 2 1 doubles 0 routes 28 1308 3894 3948
+  done special 67337 nodes 244301 leaves 0 signs-ok 0
+case 71 inv 2 0 1 doubles 0 routes 28 1308 3894 3948
+  done special 67337 nodes 245588 leaves 0 signs-ok 0
+# stage1.py
+1 1 surplus cases alive 17 arrangements 17
+1 3 surplus cases alive 8 arrangements 8
+1 5 surplus cases alive 0 arrangements 0
+1 7 surplus cases alive 0 arrangements 0
+1 9 surplus cases alive 0 arrangements 0
+3 1 surplus cases alive 12 arrangements 14
+3 3 surplus cases alive 32 arrangements 32
+3 5 surplus cases alive 7 arrangements 7
+3 7 surplus cases alive 0 arrangements 0
+3 9 surplus cases alive 0 arrangements 0
+5 1 surplus cases alive 0 arrangements 0
+5 3 surplus cases alive 18 arrangements 40
+5 5 surplus cases alive 52 arrangements 88
+5 7 surplus cases alive 14 arrangements 36
+5 9 surplus cases alive 0 arrangements 0
+7 1 surplus cases alive 0 arrangements 0
+7 3 surplus cases alive 1 arrangements 1
+# stage2.py
+7 3 52 0 ('paw', 7, 0, [(0, 3), (1, 4), (2, 5), (3, 6), (4, 6), (5, 6)]) INFEASIBLE 0.0
+SUMMARY 7 3 {'INFEASIBLE': 1}
+5 3 1 0 ('star', 5, 1, [(0, 1), (2, 3), (4, 5), (4, 6), (5, 6), (5, 6)]) INFEASIBLE 0.0
+5 3 1 1 ('star', 5, 1, [(0, 1), (2, 3), (4, 5), (4, 6), (5, 6), (5, 6)]) INFEASIBLE 0.0
+5 3 4 0 ('star', 3, 2, [(0, 1), (0, 2), (1, 2), (1, 2), (3, 4), (5, 6)]) INFEASIBLE 0.1
+5 3 6 0 ('star', 3, 2, [(0, 1), (0, 2), (1, 2), (1, 2), (3, 5), (4, 6)]) INFEASIBLE 0.1
+5 3 15 0 ('both', 4, 2, [(0, 1), (2, 3), (3, 6), (3, 7), (4, 5), (6, 7)]) INFEASIBLE 0.0
+5 3 15 1 ('both', 4, 2, [(0, 1), (2, 3), (3, 6), (3, 7), (4, 5), (6, 7)]) INFEASIBLE 0.0
+5 3 21 0 ('both', 5, 1, [(0, 1), (2, 3), (2, 4), (3, 4), (5, 6), (5, 6)]) INFEASIBLE 0.1
+5 3 21 1 ('both', 5, 1, [(0, 1), (2, 3), (2, 4), (3, 4), (5, 6), (5, 6)]) INFEASIBLE 0.1
+5 3 21 2 ('both', 5, 1, [(0, 1), (2, 3), (2, 4), (3, 4), (5, 6), (5, 6)]) INFEASIBLE 0.0
+5 3 43 0 ('both', 5, 2, [(0, 1), (2, 3), (4, 7), (4, 8), (5, 6), (7, 8)]) INFEASIBLE 0.0
+5 3 43 1 ('both', 5, 2, [(0, 1), (2, 3), (4, 7), (4, 8), (5, 6), (7, 8)]) INFEASIBLE 0.0
+5 3 44 0 ('both', 5, 2, [(0, 1), (2, 3), (2, 4), (3, 4), (5, 6), (7, 8)]) INFEASIBLE 0.3
+5 3 44 1 ('both', 5, 2, [(0, 1), (2, 3), (2, 4), (3, 4), (5, 6), (7, 8)]) INFEASIBLE 0.1
+5 3 44 2 ('both', 5, 2, [(0, 1), (2, 3), (2, 4), (3, 4), (5, 6), (7, 8)]) INFEASIBLE 0.0
+5 3 46 0 ('both', 5, 2, [(0, 1), (2, 3), (2, 4), (3, 4), (5, 7), (6, 8)]) INFEASIBLE 0.1
+5 3 46 1 ('both', 5, 2, [(0, 1), (2, 3), (2, 4), (3, 4), (5, 7), (6, 8)]) INFEASIBLE 0.1
+5 3 46 2 ('both', 5, 2, [(0, 1), (2, 3), (2, 4), (3, 4), (5, 7), (6, 8)]) INFEASIBLE 0.0
+5 3 55 0 ('paw', 4, 2, [(0, 1), (2, 3), (3, 6), (3, 7), (4, 6), (5, 7)]) INFEASIBLE 0.0
+5 3 55 1 ('paw', 4, 2, [(0, 1), (2, 3), (3, 6), (3, 7), (4, 6), (5, 7)]) INFEASIBLE 0.0
+5 3 69 0 ('paw', 5, 1, [(0, 2), (1, 3), (2, 4), (3, 4), (5, 6), (5, 6)]) INFEASIBLE 0.0
+5 3 69 1 ('paw', 5, 1, [(0, 2), (1, 3), (2, 4), (3, 4), (5, 6), (5, 6)]) INFEASIBLE 0.0
+5 3 69 2 ('paw', 5, 1, [(0, 2), (1, 3), (2, 4), (3, 4), (5, 6), (5, 6)]) INFEASIBLE 0.0
+5 3 77 0 ('paw', 5, 2, [(0, 1), (2, 3), (4, 7), (4, 8), (5, 7), (6, 8)]) INFEASIBLE 0.0
+5 3 77 1 ('paw', 5, 2, [(0, 1), (2, 3), (4, 7), (4, 8), (5, 7), (6, 8)]) INFEASIBLE 0.0
+5 3 80 0 ('paw', 5, 2, [(0, 2), (1, 3), (2, 4), (3, 4), (5, 6), (7, 8)]) INFEASIBLE 0.0
+5 3 80 1 ('paw', 5, 2, [(0, 2), (1, 3), (2, 4), (3, 4), (5, 6), (7, 8)]) INFEASIBLE 0.0
+5 3 80 2 ('paw', 5, 2, [(0, 2), (1, 3), (2, 4), (3, 4), (5, 6), (7, 8)]) INFEASIBLE 0.0
+5 3 82 0 ('paw', 5, 2, [(0, 2), (1, 3), (2, 4), (3, 4), (5, 7), (6, 8)]) INFEASIBLE 0.0
+5 3 82 1 ('paw', 5, 2, [(0, 2), (1, 3), (2, 4), (3, 4), (5, 7), (6, 8)]) INFEASIBLE 0.0
+5 3 82 2 ('paw', 5, 2, [(0, 2), (1, 3), (2, 4), (3, 4), (5, 7), (6, 8)]) INFEASIBLE 0.0
+5 3 129 0 ('paw', 4, 3, [(0, 1), (2, 3), (3, 8), (3, 9), (4, 5), (6, 7)]) INFEASIBLE 0.0
+5 3 129 1 ('paw', 4, 3, [(0, 1), (2, 3), (3, 8), (3, 9), (4, 5), (6, 7)]) INFEASIBLE 0.0
+5 3 131 0 ('paw', 4, 3, [(0, 1), (2, 3), (3, 8), (3, 9), (4, 6), (5, 7)]) INFEASIBLE 0.0
+5 3 131 1 ('paw', 4, 3, [(0, 1), (2, 3), (3, 8), (3, 9), (4, 6), (5, 7)]) INFEASIBLE 0.0
+5 3 139 0 ('paw', 5, 2, [(0, 1), (2, 3), (4, 5), (4, 6), (7, 8), (7, 8)]) INFEASIBLE 0.0
+5 3 139 1 ('paw', 5, 2, [(0, 1), (2, 3), (4, 5), (4, 6), (7, 8), (7, 8)]) INFEASIBLE 0.0
+5 3 173 0 ('paw', 5, 3, [(0, 1), (2, 3), (4, 9), (4, 10), (5, 6), (7, 8)]) INFEASIBLE 0.0
+5 3 173 1 ('paw', 5, 3, [(0, 1), (2, 3), (4, 9), (4, 10), (5, 6), (7, 8)]) INFEASIBLE 0.0
+5 3 175 0 ('paw', 5, 3, [(0, 1), (2, 3), (4, 9), (4, 10), (5, 7), (6, 8)]) INFEASIBLE 0.0
+5 3 175 1 ('paw', 5, 3, [(0, 1), (2, 3), (4, 9), (4, 10), (5, 7), (6, 8)]) INFEASIBLE 0.0
+SUMMARY 5 3 {'INFEASIBLE': 40}
+1 1 5 0 ('star', 1, 3, [(0, 5), (0, 6), (1, 2), (3, 4), (5, 6), (5, 6)]) INFEASIBLE 0.1
+1 1 7 0 ('star', 1, 3, [(0, 5), (0, 6), (1, 3), (2, 4), (5, 6), (5, 6)]) OPTIMAL 0.1
+1 1 27 0 ('both', 1, 3, [(0, 3), (0, 4), (1, 2), (3, 4), (5, 6), (5, 6)]) INFEASIBLE 0.0
+1 1 31 0 ('both', 1, 3, [(0, 5), (0, 6), (1, 3), (2, 4), (3, 4), (5, 6)]) INFEASIBLE 0.0
+1 1 49 0 ('both', 1, 4, [(0, 7), (0, 8), (1, 2), (3, 4), (5, 6), (7, 8)]) OPTIMAL 0.1
+1 1 51 0 ('both', 1, 4, [(0, 7), (0, 8), (1, 2), (3, 5), (4, 6), (7, 8)]) INFEASIBLE 0.1
+1 1 61 0 ('paw', 1, 3, [(0, 3), (0, 4), (1, 2), (3, 5), (4, 6), (5, 6)]) INFEASIBLE 0.0
+1 1 63 0 ('paw', 1, 3, [(0, 5), (0, 6), (1, 3), (2, 4), (3, 5), (4, 6)]) OPTIMAL 0.1
+1 1 71 0 ('paw', 1, 3, [(0, 3), (0, 4), (1, 3), (2, 4), (5, 6), (5, 6)]) INFEASIBLE 0.0
+1 1 81 0 ('paw', 1, 4, [(0, 7), (0, 8), (1, 2), (3, 4), (5, 7), (6, 8)]) INFEASIBLE 0.0
+1 1 83 0 ('paw', 1, 4, [(0, 7), (0, 8), (1, 3), (2, 4), (5, 7), (6, 8)]) OPTIMAL 0.1
+1 1 111 0 ('paw', 1, 4, [(0, 3), (0, 4), (1, 2), (5, 7), (6, 8), (7, 8)]) INFEASIBLE 0.0
+1 1 147 0 ('paw', 1, 4, [(0, 5), (0, 6), (1, 2), (3, 4), (7, 8), (7, 8)]) INFEASIBLE 0.0
+1 1 151 0 ('paw', 1, 4, [(0, 5), (0, 6), (1, 3), (2, 4), (7, 8), (7, 8)]) INFEASIBLE 0.0
+1 1 181 0 ('paw', 1, 5, [(0, 9), (0, 10), (1, 2), (3, 4), (5, 6), (7, 8)]) INFEASIBLE 0.0
+1 1 183 0 ('paw', 1, 5, [(0, 9), (0, 10), (1, 2), (3, 4), (5, 7), (6, 8)]) INFEASIBLE 0.0
+1 1 185 0 ('paw', 1, 5, [(0, 9), (0, 10), (1, 3), (2, 4), (5, 7), (6, 8)]) INFEASIBLE 0.0
+SUMMARY 1 1 {'INFEASIBLE': 13, 'OPTIMAL': 4}
+3 1 4 0 ('star', 3, 2, [(0, 1), (0, 2), (1, 2), (1, 2), (3, 4), (5, 6)]) INFEASIBLE 0.0
+3 1 4 1 ('star', 3, 2, [(0, 1), (0, 2), (1, 2), (1, 2), (3, 4), (5, 6)]) INFEASIBLE 0.0
+3 1 6 0 ('star', 3, 2, [(0, 1), (0, 2), (1, 2), (1, 2), (3, 5), (4, 6)]) OPTIMAL 0.1
+3 1 6 1 ('star', 3, 2, [(0, 1), (0, 2), (1, 2), (1, 2), (3, 5), (4, 6)]) INFEASIBLE 0.0
+3 1 26 0 ('both', 3, 2, [(0, 5), (0, 6), (1, 2), (1, 2), (3, 4), (5, 6)]) INFEASIBLE 0.0
+3 1 70 0 ('paw', 3, 2, [(0, 5), (0, 6), (1, 2), (1, 2), (3, 5), (4, 6)]) INFEASIBLE 0.0
+3 1 109 0 ('paw', 3, 3, [(0, 2), (1, 2), (3, 4), (5, 7), (6, 8), (7, 8)]) INFEASIBLE 0.0
+3 1 145 0 ('paw', 3, 3, [(0, 2), (1, 2), (3, 4), (5, 6), (7, 8), (7, 8)]) INFEASIBLE 0.0
+3 1 146 0 ('paw', 3, 3, [(0, 7), (0, 8), (1, 2), (1, 2), (3, 4), (5, 6)]) INFEASIBLE 0.0
+3 1 149 0 ('paw', 3, 3, [(0, 2), (1, 2), (3, 5), (4, 6), (7, 8), (7, 8)]) INFEASIBLE 0.0
+3 1 150 0 ('paw', 3, 3, [(0, 7), (0, 8), (1, 2), (1, 2), (3, 5), (4, 6)]) INFEASIBLE 0.0
+3 1 180 0 ('paw', 3, 4, [(0, 2), (1, 2), (3, 4), (5, 6), (7, 8), (9, 10)]) INFEASIBLE 0.0
+3 1 182 0 ('paw', 3, 4, [(0, 2), (1, 2), (3, 4), (5, 6), (7, 9), (8, 10)]) INFEASIBLE 0.0
+3 1 184 0 ('paw', 3, 4, [(0, 2), (1, 2), (3, 5), (4, 6), (7, 9), (8, 10)]) INFEASIBLE 0.0
+SUMMARY 3 1 {'INFEASIBLE': 13, 'OPTIMAL': 1}
+3 3 5 0 ('star', 1, 3, [(0, 5), (0, 6), (1, 2), (3, 4), (5, 6), (5, 6)]) OPTIMAL 0.2
+3 3 7 0 ('star', 1, 3, [(0, 5), (0, 6), (1, 3), (2, 4), (5, 6), (5, 6)]) OPTIMAL 0.2
+3 3 11 0 ('both', 3, 2, [(0, 1), (1, 2), (2, 5), (2, 6), (3, 4), (5, 6)]) INFEASIBLE 0.0
+3 3 26 0 ('both', 3, 2, [(0, 5), (0, 6), (1, 2), (1, 2), (3, 4), (5, 6)]) INFEASIBLE 0.0
+3 3 27 0 ('both', 1, 3, [(0, 3), (0, 4), (1, 2), (3, 4), (5, 6), (5, 6)]) OPTIMAL 0.2
+3 3 31 0 ('both', 1, 3, [(0, 5), (0, 6), (1, 3), (2, 4), (3, 4), (5, 6)]) OPTIMAL 0.1
+3 3 49 0 ('both', 1, 4, [(0, 7), (0, 8), (1, 2), (3, 4), (5, 6), (7, 8)]) OPTIMAL 0.3
+3 3 51 0 ('both', 1, 4, [(0, 7), (0, 8), (1, 2), (3, 5), (4, 6), (7, 8)]) OPTIMAL 0.1
+3 3 53 0 ('paw', 3, 2, [(0, 1), (1, 2), (2, 5), (2, 6), (3, 5), (4, 6)]) INFEASIBLE 0.0
+3 3 61 0 ('paw', 1, 3, [(0, 3), (0, 4), (1, 2), (3, 5), (4, 6), (5, 6)]) OPTIMAL 0.1
+3 3 63 0 ('paw', 1, 3, [(0, 5), (0, 6), (1, 3), (2, 4), (3, 5), (4, 6)]) INFEASIBLE 2.6
+3 3 70 0 ('paw', 3, 2, [(0, 5), (0, 6), (1, 2), (1, 2), (3, 5), (4, 6)]) INFEASIBLE 0.0
+3 3 71 0 ('paw', 1, 3, [(0, 3), (0, 4), (1, 3), (2, 4), (5, 6), (5, 6)]) OPTIMAL 0.1
+3 3 81 0 ('paw', 1, 4, [(0, 7), (0, 8), (1, 2), (3, 4), (5, 7), (6, 8)]) OPTIMAL 0.2
+3 3 83 0 ('paw', 1, 4, [(0, 7), (0, 8), (1, 3), (2, 4), (5, 7), (6, 8)]) UNKNOWN 40.0
+3 3 89 0 ('paw', 3, 3, [(0, 1), (1, 2), (2, 7), (2, 8), (3, 4), (5, 6)]) INFEASIBLE 0.0
+3 3 91 0 ('paw', 3, 3, [(0, 1), (1, 2), (2, 7), (2, 8), (3, 5), (4, 6)]) INFEASIBLE 0.0
+3 3 98 0 ('paw', 2, 3, [(0, 1), (0, 1), (2, 3), (4, 6), (5, 7), (6, 7)]) INFEASIBLE 0.0
+3 3 109 0 ('paw', 3, 3, [(0, 2), (1, 2), (3, 4), (5, 7), (6, 8), (7, 8)]) INFEASIBLE 0.1
+3 3 111 0 ('paw', 1, 4, [(0, 3), (0, 4), (1, 2), (5, 7), (6, 8), (7, 8)]) OPTIMAL 0.1
+3 3 145 0 ('paw', 3, 3, [(0, 2), (1, 2), (3, 4), (5, 6), (7, 8), (7, 8)]) INFEASIBLE 0.0
+3 3 146 0 ('paw', 3, 3, [(0, 7), (0, 8), (1, 2), (1, 2), (3, 4), (5, 6)]) INFEASIBLE 0.0
+3 3 147 0 ('paw', 1, 4, [(0, 5), (0, 6), (1, 2), (3, 4), (7, 8), (7, 8)]) OPTIMAL 0.1
+3 3 149 0 ('paw', 3, 3, [(0, 2), (1, 2), (3, 5), (4, 6), (7, 8), (7, 8)]) INFEASIBLE 0.0
+3 3 150 0 ('paw', 3, 3, [(0, 7), (0, 8), (1, 2), (1, 2), (3, 5), (4, 6)]) INFEASIBLE 0.0
+3 3 151 0 ('paw', 1, 4, [(0, 5), (0, 6), (1, 3), (2, 4), (7, 8), (7, 8)]) OPTIMAL 0.1
+3 3 180 0 ('paw', 3, 4, [(0, 2), (1, 2), (3, 4), (5, 6), (7, 8), (9, 10)]) INFEASIBLE 0.0
+3 3 181 0 ('paw', 1, 5, [(0, 9), (0, 10), (1, 2), (3, 4), (5, 6), (7, 8)]) OPTIMAL 0.2
+3 3 182 0 ('paw', 3, 4, [(0, 2), (1, 2), (3, 4), (5, 6), (7, 9), (8, 10)]) INFEASIBLE 0.0
+3 3 183 0 ('paw', 1, 5, [(0, 9), (0, 10), (1, 2), (3, 4), (5, 7), (6, 8)]) OPTIMAL 0.2
+3 3 184 0 ('paw', 3, 4, [(0, 2), (1, 2), (3, 5), (4, 6), (7, 9), (8, 10)]) INFEASIBLE 0.0
+3 3 185 0 ('paw', 1, 5, [(0, 9), (0, 10), (1, 3), (2, 4), (5, 7), (6, 8)]) INFEASIBLE 0.2
+SUMMARY 3 3 {'OPTIMAL': 14, 'INFEASIBLE': 17, 'UNKNOWN': 1}
+# fixed_cases.py
+1 1 star OPTIMAL 0.0
+1 1 paw OPTIMAL 0.0
+1 3 star INFEASIBLE 0.0
+1 3 paw INFEASIBLE 0.0
+1 5 star INFEASIBLE 0.0
+1 5 paw INFEASIBLE 0.0
+1 7 star INFEASIBLE 0.0
+1 7 paw INFEASIBLE 0.0
+1 9 star INFEASIBLE 0.0
+1 9 paw INFEASIBLE 0.0
+3 1 star OPTIMAL 0.2
+3 1 paw OPTIMAL 0.4
+3 3 star OPTIMAL 0.3
+3 3 paw OPTIMAL 0.6
+3 5 star INFEASIBLE 0.7
+3 5 paw INFEASIBLE 2.2
+3 7 star INFEASIBLE 0.2
+3 7 paw INFEASIBLE 1.0
+3 9 star INFEASIBLE 0.1
+3 9 paw INFEASIBLE 0.6
+5 1 star INFEASIBLE 4.2
+5 1 paw INFEASIBLE 0.9
+5 3 star OPTIMAL 28.3
+5 3 paw UNKNOWN 60.0
+5 5 star UNKNOWN 60.0
+5 5 paw UNKNOWN 60.0
+5 7 star INFEASIBLE 6.7
+5 7 paw UNKNOWN 60.0
+5 9 star INFEASIBLE 2.2
+5 9 paw INFEASIBLE 13.4
+7 1 star INFEASIBLE 7.5
+7 1 paw INFEASIBLE 1.9
+7 3 star UNKNOWN 60.0
+7 3 paw UNKNOWN 60.0
+7 5 star UNKNOWN 60.0
+7 5 paw UNKNOWN 60.0
+7 7 star UNKNOWN 60.0
+7 7 paw UNKNOWN 60.0
+7 9 star INFEASIBLE 48.2
+7 9 paw UNKNOWN 60.0
+# phys.cpp
+== 3 3 0.55 0.25
+moves 3.88e+08 acc 0.0104 best 10
+== 3 3 0.45 0.3
+moves 3.87e+08 acc 0.00845 best 10
+== 1 1 0.55 0.25
+moves 4.54e+08 acc 0.00457 best 12
+== 1 1 0.45 0.3
+moves 4.72e+08 acc 0.0047 best 9
+== 3 1 0.55 0.25
+moves 4.61e+08 acc 0.00442 best 13
+== 3 1 0.45 0.3
+moves 4.8e+08 acc 0.00322 best 11
+== 5 3 0.55 0.25
+moves 4.01e+08 acc 0.0106 best 9
+== 5 3 0.45 0.3
+moves 3.98e+08 acc 0.0156 best 11
