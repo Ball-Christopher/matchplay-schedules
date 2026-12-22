@@ -12,7 +12,7 @@ The [comparison table](../../contrib/mixed-weeks-2026-12-13/f-multi-round/TABLE.
 
 ## Seasons
 
-There are 121 seasons, 118 of them with exact lanes: each bowler is on each lane pair as evenly as the number of weeks allows. "Off" counts the bowlers who miss that. "Mix" is how many nights each bowler has against one, two and three opponents. "Shared" counts the times two 2-way matches share a lane pair.
+There are 127 seasons, 124 of them with exact lanes: each bowler is on each lane pair as evenly as the number of weeks allows. "Off" counts the bowlers who miss that. "Mix" is how many nights each bowler has against one, two and three opponents. "Shared" counts the times two 2-way matches share a lane pair.
 
 | Bowlers | Meetings | Weeks | Weeks per pattern | Type | Mix | Lane pairs | Lanes | Shared | File |
 |---:|---:|---:|---|---|---|---:|---|---:|---|
@@ -129,10 +129,16 @@ There are 121 seasons, 118 of them with exact lanes: each bowler is on each lane
 | 37 | 2 | 28 | 14 + 14 | hybrid | 0/12/16 | 11 | exact |  | [v37_28w_0-12-16](v37_28w_0-12-16.json) |
 | 37 | 3 | 40 | 13 + 13 + 14 | asymmetric | 1/10/29 | 10 | exact |  | [v37_40w_1-10-29_asym](v37_40w_1-10-29_asym.json) |
 | 37 | 3 | 42 | 14 + 14 + 14 | asymmetric | 3/12/27 | 10 | exact | 15 | [v37_42w_3-12-27_asym](v37_42w_3-12-27_asym.json) |
+| 38 | 2 | 26 | 13 + 13 | asymmetric | 2/0/24 | 10 | exact |  | [v38_26w_2-0-24_asym](v38_26w_2-0-24_asym.json) |
+| 38 | 2 | 26 | 13 + 13 | hybrid | 2/0/24 | 10 | exact | 6 | [v38_26w_2-0-24](v38_26w_2-0-24.json) |
+| 38 | 2 | 26 | 13 + 13 | hybrid | 2/0/24 | 11 | exact |  | [v38_26w_2-0-24_11lanes](v38_26w_2-0-24_11lanes.json) |
 | 38 | 2 | 27 | 13 + 14 | asymmetric | 1/5/21 | 10 | exact | 7 | [v38_27w_1-5-21_asym](v38_27w_1-5-21_asym.json) |
 | 38 | 2 | 28 | 14 + 14 | asymmetric | 2/6/20 | 10 | exact | 14 | [v38_28w_2-6-20_asym](v38_28w_2-6-20_asym.json) |
 | 38 | 2 | 30 | 15 + 15 | hybrid | 2/12/16 | 11 | exact | 12 | [v38_30w_2-12-16](v38_30w_2-12-16.json) |
 | 38 | 2 | 32 | 16 + 16 | hybrid | 2/18/12 | 13 | exact |  | [v38_32w_2-18-12](v38_32w_2-18-12.json) |
+| 38 | 3 | 39 | 13 + 13 + 13 | asymmetric | 3/0/36 | 10 | exact |  | [v38_39w_3-0-36_asym](v38_39w_3-0-36_asym.json) |
+| 38 | 3 | 39 | 13 + 13 + 13 | hybrid | 3/0/36 | 10 | exact | 9 | [v38_39w_3-0-36](v38_39w_3-0-36.json) |
+| 38 | 3 | 39 | 13 + 13 + 13 | hybrid | 3/0/36 | 11 | exact |  | [v38_39w_3-0-36_11lanes](v38_39w_3-0-36_11lanes.json) |
 | 38 | 3 | 40 | 13 + 14 + 13 | asymmetric | 1/7/32 | 10 | exact |  | [v38_40w_1-7-32_asym](v38_40w_1-7-32_asym.json) |
 | 38 | 3 | 42 | 14 + 14 + 14 | asymmetric | 3/9/30 | 10 | exact | 21 | [v38_42w_3-9-30_asym](v38_42w_3-9-30_asym.json) |
 | 39 | 3 | 39 | 13 + 13 + 13 | hybrid | 0/3/36 | 10 | exact |  | [v39_39w_0-3-36](v39_39w_0-3-36.json) |
