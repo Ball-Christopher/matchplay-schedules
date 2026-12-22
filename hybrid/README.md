@@ -100,7 +100,7 @@ For leagues scoring individual head-to-head comparisons within a foursome, the [
 | 24 | 9 / 1 / 4 | 14 | 8 | exact | 40 | uniform |  | `v24_9-1-4` |
 | 25 | 6 / 3 / 4 | 13 | 8 | exact | 24 | mixed |  | `v25_6-3-4_mixed` |
 | 26 | 1 / 3 / 6 | 10 | 9 | exact |  | mixed |  | `v26_1-3-6_mixed` |
-| 26 | 1 / 3 / 6 | 10 | 8 | exact | 1 | mixed |  | `v26_1-3-6_mixed_8lanes` |
+| 26 | 1 / 3 / 6 | 10 | 8 | exact |  | mixed |  | `v26_1-3-6_mixed_8lanes` |
 | 26 | 1 / 6 / 4 | 11 | 9 | exact |  | mixed |  | `v26_1-6-4_mixed` |
 | 26 | 1 / 6 / 4 | 11 | 8 | exact | 3 | mixed |  | `v26_1-6-4_mixed_8lanes` |
 | 26 | 1 / 9 / 2 | 12 | 9 | exact |  | mixed |  | `v26_1-9-2_mixed` |
@@ -114,7 +114,7 @@ For leagues scoring individual head-to-head comparisons within a foursome, the [
 | 28 | 6 / 0 / 7 | 13 | 7 | exact | 42 | uniform |  | `v28_6-0-7` |
 | 29 | 4 / 6 / 4 | 14 | 10 | exact | 9 | mixed |  | `v29_4-6-4_mixed` |
 | 30 | 1 / 2 / 8 | 11 | 8 | exact | 7 | mixed | shortest possible; 32-bowler hybrid minus 2 (Astra) | `v30_1-2-8_mixed` |
-| 30 | 1 / 2 / 8 | 11 | 9 | **2 off** | 3 | mixed |  | `v30_1-2-8_mixed_9lanes` |
+| 30 | 1 / 2 / 8 | 11 | 9 | exact | 3 | mixed |  | `v30_1-2-8_mixed_9lanes` |
 | 30 | 1 / 14 / 0 | 15 | 10 | exact | 6 | uniform | NKTS | `v30_1-14-0` |
 | 31 | 6 / 6 / 4 | 16 | 10 | exact | 27 | mixed |  | `v31_6-6-4_mixed` |
 | 32 | 1 / 0 / 10 | 11 | 8 | exact | 8 | uniform | shortest for 32 | `v32_1-0-10` |
