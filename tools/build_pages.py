@@ -20,10 +20,10 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-KINDS = {"": "single", "_even": "even", "_vacant": "vacant", "_x2": "x2", "_oil": "oil", "_oil_x2": "oilx2", "_oil_lanes": "oillanes",
+KINDS = {"": "single", "_even": "even", "_vacant": "vacant", "_x2": "x2", "_oil": "oil", "_oil_x2": "oilx2", "_oil_x2_5pat": "oilx2five", "_oil_lanes": "oillanes",
          "_moves": "moves", "_moves_x2": "movesx2",
          "_even_vacant": "evenvacant", "_even_x2": "evenx2", "_even_lanes": "evenlanes"}
-SUFFIX = {"single": "", "even": "-even", "vacant": "-vacant", "x2": "-x2", "oil": "-oil", "oilx2": "-oil-x2", "oillanes": "-oil-lanes",
+SUFFIX = {"single": "", "even": "-even", "vacant": "-vacant", "x2": "-x2", "oil": "-oil", "oilx2": "-oil-x2", "oilx2five": "-oil-x2-5pat", "oillanes": "-oil-lanes",
           "moves": "-moves", "movesx2": "-moves-x2", "evenvacant": "-even-vacant", "evenx2": "-even-x2", "evenlanes": "-even-lanes"}
 LABEL = {
     "single": "One round",
@@ -37,6 +37,7 @@ LABEL = {
     "movesx2": "Two rounds, fewer weeks on the same lane pair",
     "oil": "One round in oil-pattern blocks",
     "oilx2": "Two rounds in oil-pattern blocks",
+    "oilx2five": "Two rounds on five oil patterns",
     "oillanes": "One round in oil-pattern blocks, lanes even per pattern",
 }
 
@@ -72,19 +73,20 @@ NOTES = {
     "4w36-oil": ["4 patterns, the fewest possible (a clash-free run has at most 11 weeks); no foursome repeats, and no couple is ever more than 2 meetings ahead of another. "
                  "Astra's GF(9) design, formerly 4w36-even; it replaced the earlier 4w36-oil, which repeated 72 foursomes, on 13 Dec 2026 (see archive/2026-12-13)."],
     "4w36-oil-x2": ["Round 1 is 4w36-oil unchanged; round 2 renames its bowlers so no group repeats. 8 patterns over two rounds, against a lower bound of 7."],
-    "3w30-oil-x2": ["Round 1 is the earlier 3w30-oil (archive/2026-12-22); 5 patterns over two rounds is the fewest possible (Astra)."],
+    "3w30-oil-x2": ["Round 1 is 3w30-oil unchanged, and none of its trios comes back in round 2. Lanes are even within all 6 oil patterns and exact over the season. 6 is the fewest possible with this round 1."],
     "4w24-oil-x2": ["Round 1 is 4w24-oil unchanged; 8 patterns over two rounds is the fewest possible (Astra)."],
     "4w32-oil-x2": ["Round 1 is the earlier 4w32-oil (archive/2026-12-22); 8 patterns over two rounds is the fewest possible (Astra)."],
-    "3w36-oil-x2": ["Round 1 is the earlier 3w36-oil (archive/2026-12-13); 5 patterns over two rounds is the fewest possible (Astra)."],
-    "3w24-oil-x2": ["Round 1 is the earlier 3w24-oil (archive/2026-12-22); 5 patterns over two rounds is the fewest possible (Astra)."],
+    "3w36-oil-x2": ["Round 1 is 3w36-oil unchanged, and none of its trios comes back in round 2. Lanes are even within all 6 oil patterns and exact over the season."],
+    "3w24-oil-x2": ["Round 1 is 3w24-oil unchanged, and none of its trios comes back in round 2. Lanes are even within all 6 oil patterns and exact over the season. 6 is the fewest possible with this round 1."],
     "3w24-x2": ["Round 1 is 3w24 unchanged; 18 patterns over two rounds is the fewest possible for this round 1 (Astra)."],
     "4w40": ["The first known 40-bowler schedule in fours with exact lane balance (built from the geometry PG(3,3))."],
-    "3w18-oil-x2": ["Round 1 is the earlier 3w18-oil (archive/2026-12-22); 5 patterns over the two rounds is the fewest possible."],
+    "3w18-oil-x2": ["Round 1 is 3w18-oil unchanged, and none of its trios comes back in round 2. Lanes are even within all 6 oil patterns and exact over the season. 5 is the fewest possible over two rounds: see 3w18-oil-x2-5pat."],
     "3w18-oil": ["Lanes are even within every oil pattern as well as over the season, and bowlers stay on the same lane pair only once all season. New design on 22 December 2026."],
     "3w24-oil": ["Lanes are even within every oil pattern as well as over the season, and bowlers stay on the same lane pair only once all season. New design on 22 December 2026; one trio bowls together twice."],
     "3w30-oil": ["Lanes are even within every oil pattern as well as over the season, and bowlers stay on the same lane pair only once all season. New design on 22 December 2026; one trio bowls together twice."],
     "3w36-oil": ["Lanes are even within every oil pattern as well as over the season, and bowlers stay on the same lane pair only once all season. New design on 22 December 2026; one trio bowls together twice."],
-    "3w12": ["The oil-pattern split (4, 4 and 3 weeks) is built in, and 3 patterns is the fewest possible."],
+    "3w18-oil-x2-5pat": ["Round 1 is 3w18-oil unchanged, and none of its trios comes back in round 2. One oil pattern fewer than 3w18-oil-x2, with lanes 12 visits off even within patterns instead of 0 and more weeks on the same lane pair."],
+    "3w12": ["The oil-pattern split (3, 4 and 4 weeks) is built in, and 3 patterns is the fewest possible. With exact season lanes, no schedule has lanes evener within the patterns (computer proof, 22 December 2026)."],
 }
 ANCHOR = {  # which METHODS.md section explains the hard part of each schedule
     "single": "2-pair-balance-constructing-the-designs",
@@ -98,6 +100,7 @@ ANCHOR = {  # which METHODS.md section explains the hard part of each schedule
     "movesx2": "18-lanes-from-week-to-week-and-within-each-pattern-13-december-2026",
     "oil": "10-oil-pattern-blocks",
     "oilx2": "10-oil-pattern-blocks",
+    "oilx2five": "10-oil-pattern-blocks",
     "oillanes": "18-lanes-from-week-to-week-and-within-each-pattern-13-december-2026",
 }
 
@@ -136,7 +139,7 @@ def analyse(path):
     e = {
         "id": sid, "file": f"{path.parent.name}/{path.stem}", "k": k, "slots": v,
         "bowlers": len(real), "kind": kind, "label": LABEL[kind], "weeks": W,
-        "lanes": n, "lambda": lam[0], "rounds": 2 if kind in ("x2", "oilx2", "movesx2", "evenx2") else 1,
+        "lanes": n, "lambda": lam[0], "rounds": 2 if kind in ("x2", "oilx2", "oilx2five", "movesx2", "evenx2") else 1,
         "vacant": vac, "blocks": blocks, "lane_range": [lo, hi], "lane_off": off,
         "position_range": [plo, phi], "prefix_spread": prefix,
         "worst_prefix": max(prefix[:-1]) if r > 1 else 0,
@@ -162,7 +165,7 @@ def analyse(path):
         dup = [i + 1 for i, g in enumerate(week_groups) if g in week_groups[:i]]
         notes.append(f"{r - distinct} week(s) repeat an earlier week's groups exactly "
                      f"(week {', '.join(map(str, dup))}). The lane pairs differ, so balance is unaffected.")
-    if kind in ("x2", "oilx2", "movesx2", "evenx2"):
+    if kind in ("x2", "oilx2", "oilx2five", "movesx2", "evenx2"):
         half = r // 2
         first = {g for wk in W[:half] for g in (frozenset(wk[i * k:(i + 1) * k]) for i in range(n))}
         again = sum(frozenset(wk[i * k:(i + 1) * k]) in first for wk in W[half:] for i in range(n))
@@ -543,7 +546,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--site", type=Path)
     a = ap.parse_args()
-    order = {"single": 0, "even": 1, "evenlanes": 1.2, "moves": 1.5, "vacant": 2, "evenvacant": 2.5, "x2": 3, "evenx2": 3.3, "movesx2": 3.5, "oil": 4, "oillanes": 4.5, "oilx2": 5}
+    order = {"single": 0, "even": 1, "evenlanes": 1.2, "moves": 1.5, "vacant": 2, "evenvacant": 2.5, "x2": 3, "evenx2": 3.3, "movesx2": 3.5, "oil": 4, "oillanes": 4.5, "oilx2": 5, "oilx2five": 5.5}
     entries = sorted((analyse(p) for f in ("3way", "4way") for p in (ROOT / f).glob("v*.json")),
                      key=lambda e: (e["k"], e["slots"], order[e["kind"]]))
     seasons = [analyse_season(p) for p in (ROOT / "hybrid" / "seasons").glob("v*.json")]

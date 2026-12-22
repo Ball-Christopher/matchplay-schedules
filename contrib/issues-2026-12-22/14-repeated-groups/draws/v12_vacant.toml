@@ -1,0 +1,19 @@
+# 11 players, 3 per lane pair (one slot empty each week: player 12), every couple meets 2 time(s);
+# lane pairs exact; empty slot rotates over the lane pairs; positions balanced.
+# Oil-pattern blocks (consecutive weeks): 3 + 4 + 4 = 11 weeks; no couple meets twice on one pattern.
+# v12 of 22 December 2026 (contrib/issues-2026-12-22/05-pattern-lanes-trios) with bowler 1 made the empty slot, renumbered to 12.
+# Groups of 3 in lane-pair order from first_lane up; within a group: left lane 1st, right lane 1st, left lane 2nd.
+[schedule]
+weeks = [
+  [9, 1, 6, 2, 10, 5, 11, 3, 8, 12, 4, 7],
+  [3, 12, 2, 8, 7, 9, 6, 5, 4, 1, 11, 10],
+  [4, 9, 11, 10, 6, 3, 7, 2, 1, 5, 8, 12],
+  [12, 7, 11, 1, 9, 3, 4, 5, 6, 8, 2, 10],
+  [5, 12, 9, 11, 6, 8, 10, 3, 7, 2, 4, 1],
+  [3, 8, 4, 7, 1, 5, 9, 11, 2, 6, 10, 12],
+  [7, 6, 2, 4, 9, 10, 1, 8, 12, 11, 5, 3],
+  [5, 10, 1, 12, 11, 6, 3, 4, 7, 8, 2, 9],
+  [10, 7, 11, 2, 12, 4, 6, 1, 8, 9, 3, 5],
+  [2, 3, 6, 7, 5, 8, 10, 9, 12, 1, 11, 4],
+  [8, 4, 10, 3, 12, 1, 5, 2, 11, 6, 7, 9],
+]

@@ -51,5 +51,9 @@
 | `v34_36w_0-9-27_asym` | [season](hybrid/seasons/v34_36w_0-9-27_asym.json) | visits out within rounds 72 → 27; same lane next week 6 → 0 | nothing scored |
 | `v36_24w_0-2-22` | [season](hybrid/seasons/v36_24w_0-2-22.json) | bowlers off 22 → 17; visits out within rounds 272 → 174; same lane next week 2 → 0 | nothing scored |
 | `v36_26w_4-0-22` | [season](hybrid/seasons/v36_26w_4-0-22.json) | bowlers off 8 → 0; visits out within rounds 42 → 0; same lane next week 21 → 7 | nothing scored |
+| `3w12` | `3way/v12` | new design: lane visits off within patterns 40 → 27; same lane next week 10 → 8; couples in consecutive weeks 3 → 0; repeated trios 3 → 1 | walking 172 → 182 |
+| `3w12-vacant`, `3w12-x2` | same names in `3way/` | rebuilt on the new `3w12` ([figures](../../contrib/issues-2026-12-22/14-repeated-groups/README.md)) | walking slightly longer |
+| `3w12-oil-lanes` | `3way/v12_oil_lanes` | removed: 24 visits off within patterns against 27 in the new `3w12`, but 2 bowlers off over the season and worse on everything else except walking | |
+| `3w18-oil-x2`, `3w24-oil-x2`, `3w30-oil-x2`, `3w36-oil-x2` | same names in `3way/` | rebuilt on the new round 1s: lane visits off within patterns 128, 199, 339, 977 → 0; round-1 trios in round 2 3, 12, 12, 21 → 0; same lane next week 46, 19, 30, 55 → 2, 1, 1, 1 | oil patterns 5 → 6 |
 
 Season lanes (except where the table says better), positions and couple counts are unchanged, and no file needs more oil patterns. [Proofs and checks](../../contrib/issues-2026-12-22/10-same-lane-12/README.md)
