@@ -276,6 +276,7 @@ A `-vacant` schedule is for N−1 bowlers. The table is written by `tools/build_
 | `hy24-0-1-7-mixed` | 24 | 8 | 1× | 6 bowler(s) off | 1 week 3-way, 7 weeks 4-way | [hybrid/files/v24_0-1-7_mixed.json](hybrid/files/v24_0-1-7_mixed.json) |
 | `hy24-0-1-7-mixed-even` | 24 | 8 | 1× | 8 bowler(s) off | 1 week 3-way, 7 weeks 4-way | [hybrid/files/v24_0-1-7_mixed_even.json](hybrid/files/v24_0-1-7_mixed_even.json) |
 | `hy24-0-4-5` | 24 | 9 | 1× | exact | 4 weeks 3-way, 5 weeks 4-way | [hybrid/files/v24_0-4-5.json](hybrid/files/v24_0-4-5.json) |
+| `hy24-1-2-6` | 24 | 9 | 1× | 1 bowler(s) off | 2 weeks 3-way, 6 weeks 4-way, 1 week 2-way | [hybrid/files/v24_1-2-6_mixed.json](hybrid/files/v24_1-2-6_mixed.json) |
 | `hy24-2-0-7` | 24 | 9 | 1× | exact | 7 weeks 4-way, 2 weeks 2-way | [hybrid/files/v24_2-0-7_mixed.json](hybrid/files/v24_2-0-7_mixed.json) |
 | `hy24-2-0-7-6lanes` | 24 | 9 | 1× | exact | 7 weeks 4-way, 2 weeks 2-way | [hybrid/files/v24_2-0-7_mixed_6lanes.json](hybrid/files/v24_2-0-7_mixed_6lanes.json) |
 | `hy24-0-7-3` | 24 | 10 | 1× | exact | 7 weeks 3-way, 3 weeks 4-way | [hybrid/files/v24_0-7-3.json](hybrid/files/v24_0-7-3.json) |

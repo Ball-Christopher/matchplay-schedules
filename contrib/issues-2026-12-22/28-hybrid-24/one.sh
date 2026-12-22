@@ -1,0 +1,2 @@
+# exact lanes for all but one bowler: every season, every excused bowler
+for s in $(ls seasons | grep ^r | sed 's/.json//'); do for n in 7 8; do python3 lin.py seasons/$s.json $n > in_o; f=0; for b in $(seq 0 23); do ./lanecover $((1<<b)) 99 1 < in_o > o_t; grep -q FOUND o_t && f=$((f+1)); grep -q STOPPED o_t && echo stopped $s $b; done; echo $s $n lane pairs: $f of 24 bowlers can be the only one off; done; done
