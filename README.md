@@ -365,7 +365,9 @@ A `-vacant` schedule is for N−1 bowlers. The table is written by `tools/build_
 | `hy35-4-3-8` | 35 | 15 | 1× | exact | 3 weeks 3-way, 8 weeks 4-way, 4 weeks 2-way | [hybrid/files/v35_4-3-8_mixed.json](hybrid/files/v35_4-3-8_mixed.json) |
 | `hy35-8-6-16-x2` | 35 | 30 | 2× | exact | 6 weeks 3-way, 16 weeks 4-way, 8 weeks 2-way; patterns 15+15 | [hybrid/seasons/v35_30w_8-6-16.json](hybrid/seasons/v35_30w_8-6-16.json) |
 | `hy36-0-1-11` | 36 | 12 | 1× | 18 bowler(s) off | 1 week 3-way, 11 weeks 4-way | [hybrid/files/v36_0-1-11.json](hybrid/files/v36_0-1-11.json) |
+| `hy36-0-1-11-fewoff` | 36 | 12 | 1× | 15 bowler(s) off | 1 week 3-way, 11 weeks 4-way | [hybrid/files/v36_0-1-11_fewoff.json](hybrid/files/v36_0-1-11_fewoff.json) |
 | `hy36-0-1-11-mixed` | 36 | 12 | 1× | 5 bowler(s) off | 1 week 3-way, 11 weeks 4-way | [hybrid/files/v36_0-1-11_mixed.json](hybrid/files/v36_0-1-11_mixed.json) |
+| `hy36-0-1-11-mixed-fewoff` | 36 | 12 | 1× | 3 bowler(s) off | 1 week 3-way, 11 weeks 4-way | [hybrid/files/v36_0-1-11_mixed_fewoff.json](hybrid/files/v36_0-1-11_mixed_fewoff.json) |
 | `hy36-0-4-9` | 36 | 13 | 1× | exact | 4 weeks 3-way, 9 weeks 4-way | [hybrid/files/v36_0-4-9.json](hybrid/files/v36_0-4-9.json) |
 | `hy36-1-2-10` | 36 | 13 | 1× | 11 bowler(s) off | 2 weeks 3-way, 10 weeks 4-way, 1 week 2-way | [hybrid/files/v36_1-2-10.json](hybrid/files/v36_1-2-10.json) |
 | `hy36-2-0-11` | 36 | 13 | 1× | exact | 11 weeks 4-way, 2 weeks 2-way | [hybrid/files/v36_2-0-11.json](hybrid/files/v36_2-0-11.json) |

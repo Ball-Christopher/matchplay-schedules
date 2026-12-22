@@ -19,7 +19,7 @@ For leagues scoring individual head-to-head comparisons within a foursome, the [
 
 ## Results (v = bowlers, R = weeks)
 
-121 published schedules, 102 of them lane-exact. "Wrapped" counts lane pairs shared by two 2-way matches over the season; each shared pair holds two matches, and the other occupied pairs hold one each.
+130 published schedules, 109 of them lane-exact. "Wrapped" counts lane pairs shared by two 2-way matches over the season; each shared pair holds two matches, and the other occupied pairs hold one each.
 
 | v | mix (2/3/4-way weeks) | R | lane pairs | lanes | wrapped | weeks | note | file |
 |---:|---|---:|---:|---|---:|---|---|---|
@@ -130,7 +130,9 @@ For leagues scoring individual head-to-head comparisons within a foursome, the [
 | 34 | 9 / 0 / 8 | 17 | 13 | exact |  | mixed |  | `v34_9-0-8_mixed` |
 | 35 | 4 / 3 / 8 | 15 | 11 | exact | 24 | mixed |  | `v35_4-3-8_mixed` |
 | 36 | 0 / 1 / 11 | 12 | 12 | **18 off** |  | uniform | exact impossible; ≥ 1 off | `v36_0-1-11` |
+| 36 | 0 / 1 / 11 | 12 | 12 | **15 off** |  | uniform | fewer bowlers off, but further off (98 visits out against 92) | `v36_0-1-11_fewoff` |
 | 36 | 0 / 1 / 11 | 12 | 10 | **5 off** |  | mixed | fewest lane pairs for this mix | `v36_0-1-11_mixed` |
+| 36 | 0 / 1 / 11 | 12 | 10 | **3 off** |  | mixed | fewer bowlers off, but further off (12 visits out against 7) | `v36_0-1-11_mixed_fewoff` |
 | 36 | 0 / 4 / 9 | 13 | 12 | exact |  | uniform | RTD(4,9) + KTS(9) | `v36_0-4-9` |
 | 36 | 1 / 2 / 10 | 13 | 12 | **11 off** | 7 | uniform |  | `v36_1-2-10` |
 | 36 | 2 / 0 / 11 | 13 | 9 | exact | 18 | uniform |  | `v36_2-0-11` |

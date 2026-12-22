@@ -67,7 +67,7 @@ NOTES = {
     "4w36-x2": ["Since 22 Dec 2026 the same as 4w36-oil-x2: round 1 is 4w36 (the 4w36-oil weeks), and round 2 renames its bowlers so no group repeats. Seven patterns over two rounds is the fewest possible."],
     "4w20-oil-x2": ["Round 1 is 4w20-oil unchanged; round 2 renames its bowlers so no group repeats. 8 patterns over two rounds, the fewest possible."],
     "4w24-even": ["No couple is ever more than 2 meetings ahead of another (3 in 4w24), which is the fewest possible, and nobody's lane pairs get more than 2 visits apart (Astra)."],
-    "4w20-even-lanes": ["Nobody's lane pairs ever get more than 2 visits apart, so lanes stay even if the season stops early (4 in 4w20). It needs 5 oil patterns where 4w20 needs 4, with slightly more weeks on the same lane pair (23 against 21)."],
+    "4w20-even-lanes": ["Nobody's lane pairs ever get more than 2 visits apart, so lanes stay even if the season stops early (3 in 4w20). It needs 5 oil patterns where 4w20 needs 4, with slightly more weeks on the same lane pair (23 against 21)."],
     "4w24-even-vacant": ["4w24-even with one slot empty. No couple is ever more than 2 meetings ahead of another (3 in 4w24-vacant), and nobody's lane pairs get more than 2 visits apart (4)."],
     "4w24-even-x2": ["Round 1 is 4w24-even. No couple is ever more than 2 meetings ahead of another (3 in 4w24-x2). Round 2 uses the foursomes of the earlier 4w24-oil (before 22 Dec 2026) with the bowlers renamed, so no foursome from round 1 meets again."],
     "4w12-oil": ["With 12 bowlers in fours, any two weeks share a couple, so some couples must meet "
@@ -90,7 +90,7 @@ NOTES = {
     "4w32-oil-x2": ["Round 1 is 4w32-oil unchanged, and none of its foursomes comes back in round 2. 8 patterns over two rounds is the fewest possible."],
     "3w36-oil-x2": ["Round 1 is 3w36-oil unchanged, and none of its trios comes back in round 2. Lanes are even within all 6 oil patterns and exact over the season."],
     "3w24-oil-x2": ["Round 1 is 3w24-oil unchanged, and none of its trios comes back in round 2. Lanes are even within all 6 oil patterns and exact over the season. 6 is the fewest possible with this round 1."],
-    "3w24-x2": ["Round 1 is 3w24 unchanged; 18 patterns over two rounds is the fewest possible for this round 1 (Astra)."],
+    "3w24-x2": ["Round 1 is 3w24 unchanged. It needs 12 oil patterns over two rounds, down from 15 before the weeks were reordered on 22 December 2026."],
     "4w40": ["The first known 40-bowler schedule in fours with exact lane balance (built from the geometry PG(3,3))."],
     "3w18-oil-x2": ["Round 1 is 3w18-oil unchanged, and none of its trios comes back in round 2. Lanes are even within all 6 oil patterns and exact over the season. 5 is the fewest possible over two rounds: see 3w18-oil-x2-5pat."],
     "3w18-oil": ["Lanes are even within every oil pattern as well as over the season, and bowlers stay on the same lane pair only once all season. New design on 22 December 2026."],
@@ -232,6 +232,8 @@ def analyse_hybrid(path):
     sid = f"hy{v}-" + "-".join(map(str, mix)) + (f"-{n}lanes" if variant else "-mixed" if clash else "")
     if path.stem.endswith("_mixed_even"):   # the same mix with lane visits spread more evenly
         sid += "-even"
+    if path.stem.endswith("_fewoff"):   # the same mix with fewer bowlers off, each further off
+        sid += "-fewoff"
     words = [f"{a} week{'s' if a > 1 else ''} {s}-way" for s, a in ((3, mix[1]), (4, mix[2]), (2, mix[0])) if a]
     wrapped = sum(len(x) == 2 and len(x[0]) == 2 for wk in W for x in wk)
     empty = sum(not x for wk in W for x in wk)
@@ -285,8 +287,15 @@ HYBRID_NOTES = {
     "hy37-0-6-8": ["14 weeks is the shortest possible for 37 bowlers when everyone in a group plays everyone."],
     "hy39-0-1-12": ["13 weeks, the shortest possible: the 40-bowler one-meeting round with one bowler removed (Astra)."],
     "hy36-0-1-11": ["Exact lanes are impossible for this mix on 12 lane pairs: each lane pair gets 3 + 4x visits, never the 36 needed. "
-                    "hy36-0-1-11-mixed is closer, on 10 lane pairs."],
-    "hy36-0-1-11-mixed": ["10 is the fewest lane pairs that can hold this mix."],
+                    "hy36-0-1-11-mixed is closer, on 10 lane pairs.",
+                    "hy36-0-1-11-fewoff has 15 bowlers off instead of 18, but slightly more uneven visits in total (98 against 92)."],
+    "hy36-0-1-11-fewoff": ["15 bowlers are off lane balance, against 18 in hy36-0-1-11, but those 15 are further off: 98 visits out in total against 92. "
+                           "Exact lanes are impossible for this mix on 12 lane pairs."],
+    "hy36-0-1-11-mixed": ["10 is the fewest lane pairs that can hold this mix.",
+                          "hy36-0-1-11-mixed-fewoff has 3 bowlers off instead of 5, but those 3 are further off."],
+    "hy36-0-1-11-mixed-fewoff": ["3 bowlers are off lane balance, against 5 in hy36-0-1-11-mixed, but those 3 are further off: 12 visits out in total against 7. "
+                                 "One bowler stays on the same lane pair two weeks running, once.",
+                                 "10 is the fewest lane pairs that can hold this mix."],
     "hy32-1-0-10": ["11 weeks, the shortest possible for 32 bowlers."],
 }
 
