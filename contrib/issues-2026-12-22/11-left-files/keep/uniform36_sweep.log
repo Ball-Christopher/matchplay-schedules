@@ -1,0 +1,37 @@
+c_0_0 class 0 F3 order 3, cycles 14, base weeks 6, group cycles 43 8 cycles of 3 + 0 kept bowlers exact (12 off): 165 sets tried, 0 possible; lane seasons 4974, covers 0, nodes 117402, 0.1s 
+c_0_0 class 0 F3 order 3, cycles 14, base weeks 6, group cycles 43 7 cycles of 3 + 1 kept bowlers exact (14 off): 990 sets tried, 0 possible; lane seasons 37224, covers 0, nodes 1713857, 0.7s 
+c_0_0 class 0 F3 7 cycles of 3 + 0 kept bowlers exact (15 off): 330 sets tried, 3 possible; lane seasons 30339, covers 36, nodes 808508, 0.3s layouts 972, fewest visits out 116, kept 162 
+c_0_0 class 2 F3 order 3, cycles 14, base weeks 6, group cycles 43 8 cycles of 3 + 0 kept bowlers exact (12 off): 165 sets tried, 0 possible; lane seasons 4917, covers 0, nodes 103985, 0.0s 
+c_0_0 class 2 F3 order 3, cycles 14, base weeks 6, group cycles 43 7 cycles of 3 + 1 kept bowlers exact (14 off): 990 sets tried, 0 possible; lane seasons 35844, covers 0, nodes 1687866, 0.7s 
+c_0_0 class 2 F3 order 3, cycles 14, base weeks 6, group cycles 43 7 cycles of 3 + 0 kept bowlers exact (15 off): 330 sets tried, 3 possible; lane seasons 30720, covers 36, nodes 815106, 0.3s 
+c_0_1 class 0 F3 order 3, cycles 14, base weeks 6, group cycles 43 8 cycles of 3 + 0 kept bowlers exact (12 off): 165 sets tried, 0 possible; lane seasons 4002, covers 0, nodes 103831, 0.1s 
+c_0_1 class 0 F3 order 3, cycles 14, base weeks 6, group cycles 43 7 cycles of 3 + 1 kept bowlers exact (14 off): 990 sets tried, 0 possible; lane seasons 34128, covers 0, nodes 1636150, 0.7s 
+c_0_1 class 0 F3 order 3, cycles 14, base weeks 6, group cycles 43 7 cycles of 3 + 0 kept bowlers exact (15 off): 330 sets tried, 0 possible; lane seasons 27876, covers 0, nodes 809679, 0.3s 
+c_0_1 class 1 F0 order 3, cycles 12, base weeks 6, group cycles 37 8 cycles of 3 + 0 kept bowlers exact (12 off): 495 sets tried, 0 possible; lane seasons 1659, covers 0, nodes 597511, 0.3s 
+c_0_1 class 1 F0 7 cycles of 3 + 0 kept bowlers exact (15 off): 792 sets tried, 9 possible; lane seasons 73548, covers 9, nodes 3630342, 1.2s layouts 1458, fewest visits out 126, kept 243 
+c_0_1 class 2 F0 order 3, cycles 12, base weeks 6, group cycles 37 8 cycles of 3 + 0 kept bowlers exact (12 off): 495 sets tried, 0 possible; lane seasons 1881, covers 0, nodes 622895, 0.3s 
+c_0_1 class 2 F0 order 3, cycles 12, base weeks 6, group cycles 37 7 cycles of 3 + 0 kept bowlers exact (15 off): 792 sets tried, 0 possible; lane seasons 71655, covers 0, nodes 3632873, 1.2s 
+c_0_10 class 0 F3 order 3, cycles 14, base weeks 6, group cycles 43 8 cycles of 3 + 0 kept bowlers exact (12 off): 165 sets tried, 0 possible; lane seasons 5172, covers 0, nodes 125671, 0.1s 
+c_0_10 class 0 F3 order 3, cycles 14, base weeks 6, group cycles 43 7 cycles of 3 + 1 kept bowlers exact (14 off): 990 sets tried, 0 possible; lane seasons 37872, covers 0, nodes 1723368, 0.7s 
+c_0_10 class 0 F3 7 cycles of 3 + 0 kept bowlers exact (15 off): 330 sets tried, 3 possible; lane seasons 30714, covers 36, nodes 801991, 0.3s layouts 972, fewest visits out 134, kept 300 
+c_0_17 class 1 F3 order 3, cycles 14, base weeks 6, group cycles 43 8 cycles of 3 + 0 kept bowlers exact (12 off): 165 sets tried, 0 possible; lane seasons 5157, covers 0, nodes 128565, 0.1s 
+c_0_17 class 1 F3 order 3, cycles 14, base weeks 6, group cycles 43 7 cycles of 3 + 1 kept bowlers exact (14 off): 990 sets tried, 0 possible; lane seasons 36867, covers 0, nodes 1717636, 0.7s 
+c_0_17 class 1 F3 7 cycles of 3 + 0 kept bowlers exact (15 off): 330 sets tried, 9 possible; lane seasons 30171, covers 42, nodes 801349, 0.3s layouts 1134, fewest visits out 98, kept 162 
+c_0_17 class 2 F3 order 3, cycles 14, base weeks 6, group cycles 43 8 cycles of 3 + 0 kept bowlers exact (12 off): 165 sets tried, 0 possible; lane seasons 4881, covers 0, nodes 99639, 0.0s 
+c_0_17 class 2 F3 order 3, cycles 14, base weeks 6, group cycles 43 7 cycles of 3 + 1 kept bowlers exact (14 off): 990 sets tried, 0 possible; lane seasons 35178, covers 0, nodes 1670702, 0.7s 
+c_0_17 class 2 F3 order 3, cycles 14, base weeks 6, group cycles 43 7 cycles of 3 + 0 kept bowlers exact (15 off): 330 sets tried, 3 possible; lane seasons 30342, covers 36, nodes 815441, 0.3s 
+c_0_3 class 0 F3 order 3, cycles 14, base weeks 6, group cycles 43 8 cycles of 3 + 0 kept bowlers exact (12 off): 165 sets tried, 0 possible; lane seasons 4074, covers 0, nodes 148062, 0.1s 
+c_0_3 class 0 F3 order 3, cycles 14, base weeks 6, group cycles 43 7 cycles of 3 + 1 kept bowlers exact (14 off): 990 sets tried, 0 possible; lane seasons 37563, covers 0, nodes 1725525, 0.7s 
+c_0_3 class 0 F3 order 3, cycles 14, base weeks 6, group cycles 43 7 cycles of 3 + 0 kept bowlers exact (15 off): 330 sets tried, 0 possible; lane seasons 28536, covers 0, nodes 806766, 0.3s 
+c_1_0 class 1 F3 order 3, cycles 14, base weeks 6, group cycles 43 8 cycles of 3 + 0 kept bowlers exact (12 off): 165 sets tried, 0 possible; lane seasons 3900, covers 0, nodes 101127, 0.1s 
+c_1_0 class 1 F3 order 3, cycles 14, base weeks 6, group cycles 43 7 cycles of 3 + 1 kept bowlers exact (14 off): 990 sets tried, 0 possible; lane seasons 36549, covers 0, nodes 1720858, 0.7s 
+c_1_0 class 1 F3 order 3, cycles 14, base weeks 6, group cycles 43 7 cycles of 3 + 0 kept bowlers exact (15 off): 330 sets tried, 0 possible; lane seasons 28695, covers 0, nodes 810108, 0.3s 
+c_1_0 class 2 F3 order 3, cycles 14, base weeks 6, group cycles 43 8 cycles of 3 + 0 kept bowlers exact (12 off): 165 sets tried, 0 possible; lane seasons 5067, covers 0, nodes 120443, 0.1s 
+c_1_0 class 2 F3 order 3, cycles 14, base weeks 6, group cycles 43 7 cycles of 3 + 1 kept bowlers exact (14 off): 990 sets tried, 0 possible; lane seasons 34302, covers 0, nodes 1719611, 0.7s 
+c_1_0 class 2 F3 order 3, cycles 14, base weeks 6, group cycles 43 7 cycles of 3 + 0 kept bowlers exact (15 off): 330 sets tried, 0 possible; lane seasons 29463, covers 0, nodes 806491, 0.3s 
+c_1_1 class 1 F3 order 3, cycles 14, base weeks 6, group cycles 43 8 cycles of 3 + 0 kept bowlers exact (12 off): 165 sets tried, 0 possible; lane seasons 5067, covers 0, nodes 120243, 0.1s 
+c_1_1 class 1 F3 order 3, cycles 14, base weeks 6, group cycles 43 7 cycles of 3 + 1 kept bowlers exact (14 off): 990 sets tried, 0 possible; lane seasons 35115, covers 0, nodes 1711769, 0.7s 
+c_1_1 class 1 F3 order 3, cycles 14, base weeks 6, group cycles 43 7 cycles of 3 + 0 kept bowlers exact (15 off): 330 sets tried, 0 possible; lane seasons 29463, covers 0, nodes 805853, 0.3s 
+c_1_1 class 2 F3 order 3, cycles 14, base weeks 6, group cycles 43 8 cycles of 3 + 0 kept bowlers exact (12 off): 165 sets tried, 0 possible; lane seasons 3963, covers 0, nodes 106846, 0.1s 
+c_1_1 class 2 F3 order 3, cycles 14, base weeks 6, group cycles 43 7 cycles of 3 + 1 kept bowlers exact (14 off): 990 sets tried, 0 possible; lane seasons 36675, covers 0, nodes 1717050, 0.7s 
+c_1_1 class 2 F3 order 3, cycles 14, base weeks 6, group cycles 43 7 cycles of 3 + 0 kept bowlers exact (15 off): 330 sets tried, 3 possible; lane seasons 29043, covers 6, nodes 811794, 0.3s 

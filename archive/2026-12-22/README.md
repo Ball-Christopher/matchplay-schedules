@@ -69,5 +69,9 @@
 | `as20-0-2-5` | [draw](hybrid/asymmetric/draws/v20_7w_0-2-5.json) | new foursomes: bowlers off 4 → 3, visits out 13 → 4, same lane next week 9 → 4 | mean walk 1.78 → 1.90 |
 | `as23-0-2-6` | [draw](hybrid/asymmetric/draws/v23_8w_0-2-6.json) | new groups: visits out 15 → 2, most visits to one lane pair 8 → 3, same lane next week 11 → 5 | nothing |
 | `as24-0-1-7` | [draw](hybrid/asymmetric/draws/v24_8w_0-1-7.json) | same foursomes: visits out 19 → 3, most visits to one lane pair 8 → 2, same lane next week 25 → 9 | mean walk 1.93 → 2.12 |
+| `hy24-0-1-7` | [draw](hybrid/files/v24_0-1-7.json) | another of the three possible sets of groups: visits out 66 → 60, same lane next week 7 → 2 | nothing |
+| `hy36-0-1-11` | [draw](hybrid/files/v36_0-1-11.json) | new groups: bowlers off 19 → 18, visits out 96 → 92, same lane next week 13 → 0 | nothing |
+| `hy36-0-1-11-mixed` | [draw](hybrid/files/v36_0-1-11_mixed.json) | same lane next week 3 → 0 | nothing |
+| `hy36-1-2-10-mixed` | [draw](hybrid/files/v36_1-2-10_mixed.json) | new groups: visits out 8 → 6, same lane next week 17 → 0 | nothing |
 
 Season lanes (except where the table says better), positions and couple counts are unchanged, and no file needs more oil patterns. [Proofs and checks](../../contrib/issues-2026-12-22/10-same-lane-12/README.md)

@@ -4,7 +4,7 @@ This records how each schedule was built, what was tried, what failed and why, a
 
 **Limitations at a glance**
 
-- **Lane pairs not exact in three single rounds, all proven best possible or impossible to improve:** 3-way 15 (1 bowler off), 4-way 12 (1 off) and 4-way 16 (12 off; 3 off in the vacancy version). The two-round versions of all three are exact.
+- **Lane pairs not exact in three single rounds, all proven best possible or impossible to improve:** 3-way 15 (1 bowler off), 4-way 12 (1 off) and 4-way 16 (12 off, the best while nobody visits a lane pair more than 3 times; [9 or 4 off](contrib/issues-2026-12-22/11-left-files/README.md) if 4 or 5 visits are allowed; 3 off in the vacancy version). The two-round versions of all three are exact.
 - **Oil patterns:** 4-way 12 can't avoid couples meeting twice on a pattern (27 extra meetings, proven minimal; section 14). 4-way 36 now uses 4 patterns, the fewest possible (Astra, section 14).
 - **Short seasons:** a season stopped part-way through a long schedule is less even than a full one; see section 8 and each schedule's "stopping early" figure.
 - **Vacancy files:** the short group moves round the lane pairs evenly wherever a lane-exact full round exists. Only 3-way 14 and 4-way 11 and 15 can't have this (section 14).

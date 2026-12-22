@@ -1,0 +1,15 @@
+Build:   for p in *.cpp; do clang++ -O3 -march=native -std=c++17 -o tmp/${p%.cpp} $p; done      (mkdir tmp first; season text is described in j2t.py)
+4w16:    all16 < tmp/v16.txt ; ord16 < tmp/v16.txt     (tmp/v16.txt = the five weeks of 4way/v16.json, one per line) ; python3 mols.py then all16 on each ; python3 make16.py
+24 in 8: python3 aut24.py ; all24u 13 tmp/u0.out < tmp/u0.txt ; all24u 12 tmp/u0k12.out < tmp/u0.txt   (and u1, u2)
+         python3 u2l.py SET 0 tmp/f12 tmp/u2k12.out 12,60,2,3 ; finish.py tmp/f12.txt tmp/f12.lan OUT "method"      (SET 2 for 12 off, SET 0 with 11,74,3,3 for 11 off)
+36 mixed, same groups:  j2t.py, j2l.py on the library file ; polish2 season layout 1 25 3000000 4 8 1.2 .2 OUT MAXOUT MAXOFF   (8 3 for 13 weeks, 7 5 for 12 weeks) ; finish.py
+36 uniform:  lab ../10-same-lane-12/designs.txt 31 700 600000 tmp/lc/c 12 ; dedupe.py ; pipe.sh LIST
+         MAXV=4 sex3 keep/uniform36_groups.txt keep/uniform36_groups_perm.txt 3 7 0 tmp/x tmp/L     (15 off; "6 0" for 18 off) ; pickl.py ranks layouts
+         CAP=4 INIT=layout lanp season 0 3 4000000 .25 .15 60 ; finish.py
+         z11 1 0 tmp/a tmp/b ; z9u 1 11 900 2000000 .5 .35 tmp/z9u.txt 1 ; exp9u.py ; lan9 1 tmp/z9u.txt tmp/c
+36 mixed, new groups:   z33 M 11 400 1000000 .7 .3 tmp/zz/M 2000 ; slan keep/mixed36_12w_groups.txt keep/z33_p1.txt 4 1 8 700000 2.4 .6 0 LAYOUT ; polish2 ... 12 3 ; finish.py
+         fix4 keep/mixed36_12w_groups.txt keep/z33_p1.txt 4 tmp/x        (p4, p7 too; 7 instead of 4)
+36 in 13:  GRP=0 z9g 11 9 0 B 1 0 901 1800 3000000 .45 .36 tmp/r13/g0 20      (run 3203; seed 1701 finds the same groups. GRP=1, seed 501: none in 24 minutes of one core)
+         slan keep/mixed36_13w_groups.txt keep/mixed36_13w_perm.txt 2 SEED 1 1500000 1.8 .6 0 L ; INIT=L lanp keep/mixed36_13w_groups.txt SEED 5 5000000 .42 .15 5 > M
+         polish2 keep/mixed36_13w_groups.txt M 1 12 3000000 4 6 1.2 .2 OUT 6 3 ; finish.py      (keep/mixed36_13w.lan is the final layout)
+finish.py, pickl.py need numpy; dedupe.py, elems.py, pipe.sh need pynauty (uv run --with ...).
