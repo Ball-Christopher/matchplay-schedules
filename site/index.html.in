@@ -274,7 +274,7 @@ const POS_TEXT = { 3: "L1 left lane first · R1 right lane first · L2 left lane
   h: "Groups of 2, 3 or 4 · L / R left or right lane in 2-way · L1 left lane first · R1 right lane first · L2 left lane second · R2 right lane second · — empty lane pair",
   a: "Groups of 2, 3 or 4 · L1 left lane first · R1 right lane first · L2 left lane second · R2 right lane second · symbols show which head-to-heads count (key below) · — empty lane pair" };
 // hybrid and asymmetric entries keep the builder's order: meetings per couple, then weeks
-const KIND_ORDER = { single: 0, even: 1, evenlanes: 1.2, moves: 1.5, vacant: 2, evenvacant: 2.5, x2: 3, evenx2: 3.3, movesx2: 3.5, oil: 4, oillanes: 4.5, oilx2: 5, oilx2five: 5.5, uniform: 6, mixed: 6, season2: 7, season3: 8 };
+const KIND_ORDER = { single: 0, even: 1, evenlanes: 1.2, moves: 1.5, vacant: 2, evenvacant: 2.5, x2: 3, evenx2: 3.3, movesx2: 3.5, oil: 4, oillanes: 4.5, oilx2: 5, oilx2five: 5.5, oilx2seven: 5.5, uniform: 6, mixed: 6, season2: 7, season3: 8 };
 const TIMES = { 1: "once", 2: "twice", 3: "three times" };
 // the groups on lane pair g in week w (hybrid entries store them directly; a wrapped pair holds two 2-way groups)
 const isH = k => k === "h" || k === "a";
@@ -428,7 +428,7 @@ function render() {
   tiles.push(["Same lane pair next week", `${e.same_lane} of ${e.moves} moves`, false]);
   if (e.pattern_lane_excess !== undefined) tiles.push(["Lane balance per pattern", e.pattern_lane_excess ? `${e.pattern_lane_excess} visits off even` : "even on every pattern", false]);
   if (e.vacant) tiles.push(["Empty slot", `roster number ${e.vacant}`, false]);
-  if (["x2", "oilx2", "oilx2five", "movesx2", "evenx2"].includes(e.kind)) tiles.push(["Groups repeated in round 2", String(e.repeated_groups || 0), false]);
+  if (["x2", "oilx2", "oilx2five", "oilx2seven", "movesx2", "evenx2"].includes(e.kind)) tiles.push(["Groups repeated in round 2", String(e.repeated_groups || 0), false]);
   if (isH(e.k)) tiles.push(["Positions", e.k === "a" ? "even within each group size" : "even within each format", false]);
   $("#summary").innerHTML = tiles.map(([a, b, w]) => `<div class="tile"><div class="k">${a}</div><div class="v${w ? " warn" : ""}">${b}</div></div>`).join("");
   const notes = [...e.notes];
@@ -452,7 +452,7 @@ function render() {
   e.weeks.forEach((w, i) => {
     const c = cuts.find(x => x[0] === i);
     if (c) rows += `<tr class="band"><th colspan="${n + 1}">Pattern ${String.fromCharCode(65 + c[2])} · weeks ${i + 1}–${i + c[1]}</th></tr>`;
-    if ((["x2", "oilx2", "oilx2five", "movesx2", "evenx2"].includes(e.kind)) && i === r / 2) rows += `<tr class="band"><th colspan="${n + 1}">Round 2 · weeks ${i + 1}–${r}</th></tr>`;
+    if ((["x2", "oilx2", "oilx2five", "oilx2seven", "movesx2", "evenx2"].includes(e.kind)) && i === r / 2) rows += `<tr class="band"><th colspan="${n + 1}">Round 2 · weeks ${i + 1}–${r}</th></tr>`;
     let cells = "";
     for (let g = 0; g < n; g++) {
       const gs = groupsAt(e, w, g);

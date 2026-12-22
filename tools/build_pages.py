@@ -20,10 +20,10 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-KINDS = {"": "single", "_even": "even", "_vacant": "vacant", "_x2": "x2", "_oil": "oil", "_oil_x2": "oilx2", "_oil_x2_5pat": "oilx2five", "_oil_lanes": "oillanes",
+KINDS = {"": "single", "_even": "even", "_vacant": "vacant", "_x2": "x2", "_oil": "oil", "_oil_x2": "oilx2", "_oil_x2_5pat": "oilx2five", "_oil_x2_7pat": "oilx2seven", "_oil_lanes": "oillanes",
          "_moves": "moves", "_moves_x2": "movesx2",
          "_even_vacant": "evenvacant", "_even_x2": "evenx2", "_even_lanes": "evenlanes"}
-SUFFIX = {"single": "", "even": "-even", "vacant": "-vacant", "x2": "-x2", "oil": "-oil", "oilx2": "-oil-x2", "oilx2five": "-oil-x2-5pat", "oillanes": "-oil-lanes",
+SUFFIX = {"single": "", "even": "-even", "vacant": "-vacant", "x2": "-x2", "oil": "-oil", "oilx2": "-oil-x2", "oilx2five": "-oil-x2-5pat", "oilx2seven": "-oil-x2-7pat", "oillanes": "-oil-lanes",
           "moves": "-moves", "movesx2": "-moves-x2", "evenvacant": "-even-vacant", "evenx2": "-even-x2", "evenlanes": "-even-lanes"}
 LABEL = {
     "single": "One round",
@@ -38,6 +38,7 @@ LABEL = {
     "oil": "One round in oil-pattern blocks",
     "oilx2": "Two rounds in oil-pattern blocks",
     "oilx2five": "Two rounds on five oil patterns",
+    "oilx2seven": "Two rounds on seven oil patterns",
     "oillanes": "One round in oil-pattern blocks, lanes even per pattern",
 }
 
@@ -77,6 +78,7 @@ NOTES = {
     "4w24-oil-x2": ["Round 1 is 4w24-oil unchanged; 8 patterns over two rounds is the fewest possible (Astra)."],
     "4w32": ["Since 22 Dec 2026 the same weeks as 4w32-oil: evener lanes through the season than the earlier main round, and bowlers seldom stay on a lane pair two weeks running. The oil patterns can be ignored."],
     "4w32-x2": ["The same as 4w32-oil-x2: round 1 is 4w32 (the 4w32-oil weeks), and none of its foursomes comes back in round 2."],
+    "4w36-oil-x2-7pat": ["Seven oil patterns, the fewest possible for two rounds, against eight in 4w36-oil-x2. Its round 1 is a different draw from 4w36-oil, on patterns of 11, 11, 11 and 2 weeks; the fourth pattern carries on into round 2. Lanes are evener within each pattern, for about 5% more walking."],
     "4w32-oil-x2": ["Round 1 is 4w32-oil unchanged, and none of its foursomes comes back in round 2. 8 patterns over two rounds is the fewest possible."],
     "3w36-oil-x2": ["Round 1 is 3w36-oil unchanged, and none of its trios comes back in round 2. Lanes are even within all 6 oil patterns and exact over the season."],
     "3w24-oil-x2": ["Round 1 is 3w24-oil unchanged, and none of its trios comes back in round 2. Lanes are even within all 6 oil patterns and exact over the season. 6 is the fewest possible with this round 1."],
@@ -103,6 +105,7 @@ ANCHOR = {  # which METHODS.md section explains the hard part of each schedule
     "oil": "10-oil-pattern-blocks",
     "oilx2": "10-oil-pattern-blocks",
     "oilx2five": "10-oil-pattern-blocks",
+    "oilx2seven": "10-oil-pattern-blocks",
     "oillanes": "18-lanes-from-week-to-week-and-within-each-pattern-13-december-2026",
 }
 
@@ -141,7 +144,7 @@ def analyse(path):
     e = {
         "id": sid, "file": f"{path.parent.name}/{path.stem}", "k": k, "slots": v,
         "bowlers": len(real), "kind": kind, "label": LABEL[kind], "weeks": W,
-        "lanes": n, "lambda": lam[0], "rounds": 2 if kind in ("x2", "oilx2", "oilx2five", "movesx2", "evenx2") else 1,
+        "lanes": n, "lambda": lam[0], "rounds": 2 if kind in ("x2", "oilx2", "oilx2five", "oilx2seven", "movesx2", "evenx2") else 1,
         "vacant": vac, "blocks": blocks, "lane_range": [lo, hi], "lane_off": off,
         "position_range": [plo, phi], "prefix_spread": prefix,
         "worst_prefix": max(prefix[:-1]) if r > 1 else 0,
@@ -167,7 +170,7 @@ def analyse(path):
         dup = [i + 1 for i, g in enumerate(week_groups) if g in week_groups[:i]]
         notes.append(f"{r - distinct} week(s) repeat an earlier week's groups exactly "
                      f"(week {', '.join(map(str, dup))}). The lane pairs differ, so balance is unaffected.")
-    if kind in ("x2", "oilx2", "oilx2five", "movesx2", "evenx2"):
+    if kind in ("x2", "oilx2", "oilx2five", "oilx2seven", "movesx2", "evenx2"):
         half = r // 2
         first = {g for wk in W[:half] for g in (frozenset(wk[i * k:(i + 1) * k]) for i in range(n))}
         again = sum(frozenset(wk[i * k:(i + 1) * k]) in first for wk in W[half:] for i in range(n))
@@ -553,7 +556,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--site", type=Path)
     a = ap.parse_args()
-    order = {"single": 0, "even": 1, "evenlanes": 1.2, "moves": 1.5, "vacant": 2, "evenvacant": 2.5, "x2": 3, "evenx2": 3.3, "movesx2": 3.5, "oil": 4, "oillanes": 4.5, "oilx2": 5, "oilx2five": 5.5}
+    order = {"single": 0, "even": 1, "evenlanes": 1.2, "moves": 1.5, "vacant": 2, "evenvacant": 2.5, "x2": 3, "evenx2": 3.3, "movesx2": 3.5, "oil": 4, "oillanes": 4.5, "oilx2": 5, "oilx2five": 5.5, "oilx2seven": 5.5}
     entries = sorted((analyse(p) for f in ("3way", "4way") for p in (ROOT / f).glob("v*.json")),
                      key=lambda e: (e["k"], e["slots"], order[e["kind"]]))
     seasons = [analyse_season(p) for p in (ROOT / "hybrid" / "seasons").glob("v*.json")]

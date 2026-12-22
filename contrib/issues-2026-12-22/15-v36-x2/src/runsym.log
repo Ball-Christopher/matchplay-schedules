@@ -1,0 +1,14 @@
+exit 0 z9 m0 pi2103 orbits 3537 points 70 nodes 18280 base weeks 0 right counts 0 solutions 0
+exit 0 z9 m0 pi2301 orbits 19305 points 70 nodes 83443564 base weeks 186624 right counts 186624 solutions 5832
+exit 0 z9 m1 pi0123 orbits 961 points 70 nodes 70305 base weeks 2544 right counts 0 solutions 0
+exit 0 z9 m1 pi2103 orbits 2973 points 70 nodes 338586 base weeks 0 right counts 0 solutions 0
+exit 0 z9 m1 pi2301 orbits 3969 points 70 nodes 1162576 base weeks 0 right counts 0 solutions 0
+exit 0 z33 m0 pi2103 orbits 3861 points 70 nodes 24118 base weeks 0 right counts 0 solutions 0
+exit 0 z33 m0 pi2301 orbits 19953 points 70 nodes 108816370 base weeks 567648 right counts 567648 solutions 0
+exit 0 z33 m1 pi0123 orbits 961 points 70 nodes 76823 base weeks 2304 right counts 0 solutions 0
+exit 0 z33 m1 pi2103 orbits 3261 points 70 nodes 374038 base weeks 0 right counts 0 solutions 0
+exit 0 z33 m1 pi2301 orbits 4617 points 70 nodes 1732888 base weeks 0 right counts 0 solutions 0
+exit 0 z33 m2 pi0123 orbits 1053 points 70 nodes 118783 base weeks 0 right counts 0 solutions 0
+exit 0 z33 m2 pi2103 orbits 4149 points 70 nodes 5271362 base weeks 6480 right counts 6480 solutions 1944
+exit 0 z33 m2 pi2301 orbits 13509 points 70 nodes 37881254 base weeks 45360 right counts 44064 solutions 0
+done

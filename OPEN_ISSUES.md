@@ -32,7 +32,7 @@ Measures and method are in METHODS section 18; the replaced files and what chang
 
 | Size | Oil round first | Main round first | Start from |
 |---|---|---|---|
-| 4-way 36 | 8 with the 4-pattern round (bound 7) | Same as oil first: since 13 December the main round is the oil round. With the earlier main round it was 30 (bound 29) | Needs a different round 2. For the earlier main round, Astra's 4-pattern round can't be relabelled to reach 29 (proven, `contrib/astra-2026-11-24c/check/grid36.py`). |
+| 4-way 36 | 7, the fewest possible, in `4w36-oil-x2-7pat`. 8 in `4w36-oil-x2`, proved the fewest with its round 1 | Same as oil first: since 13 December the main round is the oil round | Settled. [Method and bound](contrib/issues-2026-12-22/15-v36-x2/README.md) |
 
 All other sizes are optimal, including 3-way 36 oil (5 patterns, Astra's third batch) and 3-way 24 (5 oil first, 18 main first, Astra's fourth batch). The main-first counts were for the old week order of round 1; see the table above for the files as they are now. See OPEN_PROBLEMS 4.
 
@@ -92,6 +92,7 @@ Full results and proofs: [hybrid/README.md](hybrid/README.md).
 
 ## Settled on 22 December 2026
 
+- **4-way 36 over two rounds on 7 oil patterns** (was 8; bound 7), with a new round 1. The 8-pattern file stays, because its round 1 is `4w36-oil`. [Method](contrib/issues-2026-12-22/15-v36-x2/README.md)
 - **Better hybrid lanes:** 24 in 10 weeks (0/7/3) is exact, and 36 in 14 has exact versions on 11 lane pairs for 0/7/7 and 1/5/8, with mixed weeks. [Method and proofs](contrib/issues-2026-12-22/26-hybrid-lanes/README.md)
 - **4-way 32:** one new round now serves as `4w32` and `4w32-oil`: 168 visits off even within patterns, lane gap 3, 20 same-lane weeks. The two-round file has 336 visits off, 8 patterns and no round-1 foursome in round 2, and the 31-bowler file is rebuilt from it. [Method](contrib/issues-2026-12-22/46-v32-oil-x2/README.md)
 - **Two-round trios oil files:** 18, 24, 30 and 36 now have lanes even within every pattern, exact season lanes and no round-1 trio in round 2, on 6 patterns (5 before). 18 also has a 5-pattern version. [Method](contrib/issues-2026-12-22/14-repeated-groups/README.md)
