@@ -60,5 +60,6 @@
 | `hy24-0-7-3` | [draw](hybrid/files/v24_0-7-3.json) | new groups: bowlers off lane balance 1 → 0; same lane next week 6 → 3 | nothing scored |
 | `hy24-0-1-7-mixed` | [draw](hybrid/files/v24_0-1-7_mixed.json) | same lane next week 19 → 14 | nothing scored |
 | `hy20-1-3-4` | [draw](hybrid/files/v20_1-3-4_mixed.json) | same lane next week 1 → 0 | nothing scored |
+| `hy20-2-6-8-x2` | [season](hybrid/seasons/v20_16w_2-6-8.json) | shared lane pairs 8 → 4; same lane next week 14 → 0 | nothing scored |
 
 Season lanes (except where the table says better), positions and couple counts are unchanged, and no file needs more oil patterns. [Proofs and checks](../../contrib/issues-2026-12-22/10-same-lane-12/README.md)

@@ -73,11 +73,21 @@ A rough count (`expect.py`, weeks drawn at random) expects about 10^-9 seasons w
 
 **Interrupted runs.** Another agent killed processes by name between about 18:53 and 19:41. One order-three run and some shell wrappers of mine were lost at about 19:12. Everything the conclusions use either printed its own final line with all cases covered, or was rerun with its exit code (`audit.txt`, `sweep4.log`, `runs.txt`). Runs that ended early are listed above as cut off or not used.
 
-## The two- and three-meeting seasons
+## The two-meeting season, rebuilt
 
-- **Two meetings, `v20_16w_2-6-8`: worth rebuilding.** It has 8 wraps and 14 same-lane moves on six lane pairs. Its rounds use arrangement 1's week shapes, which can't be exact with two wraps. Two rounds with 2 wraps would bring it to 4, the fewest on six lane pairs. On seven lane pairs, two 1-wrap rounds would give 2. Season lane totals would still need matching.
-- **Three meetings, `v20_24w_3-9-12`:** already at 6 wraps, the fewest on six lane pairs. Only same-lane moves (4) could improve, or wraps on seven lane pairs (3).
-- The asymmetric 20-bowler seasons don't use this round.
+| `v20_16w_2-6-8` | Lane pairs | Wraps | Bowlers off, season | Visits out within rounds | Same lane pair two weeks running | Repeated groups | Position spread | Lane pairs walked per move |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| library before | 6 | 8 | 0 | 0 | 14 | 0 | 0 | 2.17 |
+| [`season/v20_16w_2-6-8.json`](season/v20_16w_2-6-8.json) | 6 | **4** | 0 | 0 | **0** | 0 | 0 | 2.17 |
+| [`season/v20_16w_2-6-8_7lanes.json`](season/v20_16w_2-6-8_7lanes.json) | 7 | **2** | 0 | 0 | **0** | 0 | 0 | 2.41 |
+
+- **Four is the minimum on six lane pairs:** 100 groups for 96 places. On seven, 2 is the minimum with the known groups if each round has even lanes, since none of their arrangements is exact without a wrap. New groups might do better.
+- Each season is two copies of a round above. The second has new names and lane pairs, so that nobody is on the same lane pair twice in both rounds (that makes 16 weeks exact as well) and no group comes back.
+- Week order is exact over both rounds and the join: fewest same-lane moves, then least walking. The best of 3,000 random joins is kept, so least walking overall is not proved.
+- Checked with `f-multi-round/check_multi.py` and `season/check2.py` (written separately; it rejects a copy with two bowlers swapped).
+- To repeat: `python3 season/build.py ROUND.json OUT.json 3000 2`.
+
+The three-meeting season `v20_24w_3-9-12` is already at 6 wraps, the fewest on six lane pairs. Only its 4 same-lane moves could improve, or its wraps on seven lane pairs (to 3). The asymmetric 20-bowler seasons don't use this round.
 
 ## Tried without success
 

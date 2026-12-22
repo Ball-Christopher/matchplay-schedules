@@ -92,7 +92,7 @@ Full results and proofs: [hybrid/README.md](hybrid/README.md).
 
 ## Settled on 22 December 2026
 
-- **20 bowlers in 8 weeks:** a version with one shared lane pair (was two), on seven lane pairs, and no same-lane weeks on six or seven. [Method](contrib/issues-2026-12-22/29-hybrid-20/README.md)
+- **20 bowlers in 8 weeks:** a version with one shared lane pair (was two), on seven lane pairs, and no same-lane weeks on six or seven. The two-meeting season now shares a lane pair 4 times on six lane pairs, the minimum (was 8), or twice on seven. [Method](contrib/issues-2026-12-22/29-hybrid-20/README.md)
 - **24 bowlers in 9 weeks on 1/2/6:** exists with mixed weeks, 7 lane pairs, one bowler off lane balance. [Method](contrib/issues-2026-12-22/28-hybrid-24/README.md)
 - **4-way 36 over two rounds on 7 oil patterns** (was 8; bound 7), with a new round 1. The 8-pattern file stays, because its round 1 is `4w36-oil`. [Method](contrib/issues-2026-12-22/15-v36-x2/README.md)
 - **Better hybrid lanes:** 24 in 10 weeks (0/7/3) is exact, and 36 in 14 has exact versions on 11 lane pairs for 0/7/7 and 1/5/8, with mixed weeks. [Method and proofs](contrib/issues-2026-12-22/26-hybrid-lanes/README.md)

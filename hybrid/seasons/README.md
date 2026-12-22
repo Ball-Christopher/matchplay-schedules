@@ -12,7 +12,7 @@ The [comparison table](../../contrib/mixed-weeks-2026-12-13/f-multi-round/TABLE.
 
 ## Seasons
 
-There are 120 seasons, 117 of them with exact lanes: each bowler is on each lane pair as evenly as the number of weeks allows. "Off" counts the bowlers who miss that. "Mix" is how many nights each bowler has against one, two and three opponents. "Shared" counts the times two 2-way matches share a lane pair.
+There are 121 seasons, 118 of them with exact lanes: each bowler is on each lane pair as evenly as the number of weeks allows. "Off" counts the bowlers who miss that. "Mix" is how many nights each bowler has against one, two and three opponents. "Shared" counts the times two 2-way matches share a lane pair.
 
 | Bowlers | Meetings | Weeks | Weeks per pattern | Type | Mix | Lane pairs | Lanes | Shared | File |
 |---:|---:|---:|---|---|---|---:|---|---:|---|
@@ -59,7 +59,8 @@ There are 120 seasons, 117 of them with exact lanes: each bowler is on each lane
 | 19 | 3 | 21 | 7 + 7 + 7 | asymmetric | 0/9/12 | 5 | exact |  | [v19_21w_0-9-12_asym](v19_21w_0-9-12_asym.json) |
 | 19 | 3 | 21 | 7 + 7 + 7 | asymmetric | 3/3/15 | 5 | exact | 3 | [v19_21w_3-3-15_asym](v19_21w_3-3-15_asym.json) |
 | 20 | 2 | 14 | 7 + 7 | asymmetric | 2/0/12 | 5 | exact | 4 | [v20_14w_2-0-12_asym](v20_14w_2-0-12_asym.json) |
-| 20 | 2 | 16 | 8 + 8 | hybrid | 2/6/8 | 6 | exact | 8 | [v20_16w_2-6-8](v20_16w_2-6-8.json) |
+| 20 | 2 | 16 | 8 + 8 | hybrid | 2/6/8 | 6 | exact | 4 | [v20_16w_2-6-8](v20_16w_2-6-8.json) |
+| 20 | 2 | 16 | 8 + 8 | hybrid | 2/6/8 | 7 | exact | 2 | [v20_16w_2-6-8_7lanes](v20_16w_2-6-8_7lanes.json) |
 | 20 | 2 | 18 | 9 + 9 | hybrid | 8/0/10 | 5 | exact | 40 | [v20_18w_8-0-10](v20_18w_8-0-10.json) |
 | 20 | 3 | 21 | 7 + 7 + 7 | asymmetric | 3/0/18 | 5 | exact | 6 | [v20_21w_3-0-18_asym](v20_21w_3-0-18_asym.json) |
 | 20 | 3 | 24 | 8 + 8 + 8 | hybrid | 3/9/12 | 6 | exact | 6 | [v20_24w_3-9-12](v20_24w_3-9-12.json) |
