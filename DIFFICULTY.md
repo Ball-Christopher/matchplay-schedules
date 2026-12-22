@@ -44,7 +44,7 @@ Every one of these is a "never meet twice" target: no repeat couple, which is th
 | 4 | **9×5, 10 blocks** | 4–5 | One round past the literature: the best known for 45 in fives is 9, from RTD(5,9). |
 | 5 | **6×5 at 7, 7×5 at 8, 8×5 at 9** | 4 | Each is one round past the best known social golfer solution (6, 7 and 8 rounds, against upper bounds of 7, 8 and 9). Each would also reach the upper bound, which is the hardest place for these problems. |
 
-Two cases look harder than they used to:
+These look harder than they used to:
 
 - **9×4, 11 blocks** and **6×4, 7 blocks** also have known groups: RGDD(36,4,3) with 11 rounds, and RGDD(24,4,3) with 7. Their difficulty is all in the lanes. Level 3, and those designs are an untried seed as far as the repository records.
 
