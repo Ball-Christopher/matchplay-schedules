@@ -74,7 +74,7 @@ NOTES = {
     "4w36-oil-x2": ["Round 1 is 4w36-oil unchanged; round 2 renames its bowlers so no group repeats. 8 patterns over two rounds, against a lower bound of 7."],
     "3w30-oil-x2": ["Round 1 is the earlier 3w30-oil (archive/2026-12-22); 5 patterns over two rounds is the fewest possible (Astra)."],
     "4w24-oil-x2": ["Round 1 is 4w24-oil unchanged; 8 patterns over two rounds is the fewest possible (Astra)."],
-    "4w32-oil-x2": ["Round 1 is 4w32-oil unchanged; 8 patterns over two rounds is the fewest possible (Astra)."],
+    "4w32-oil-x2": ["Round 1 is the earlier 4w32-oil (archive/2026-12-22); 8 patterns over two rounds is the fewest possible (Astra)."],
     "3w36-oil-x2": ["Round 1 is the earlier 3w36-oil (archive/2026-12-13); 5 patterns over two rounds is the fewest possible (Astra)."],
     "3w24-oil-x2": ["Round 1 is the earlier 3w24-oil (archive/2026-12-22); 5 patterns over two rounds is the fewest possible (Astra)."],
     "3w24-x2": ["Round 1 is 3w24 unchanged; 18 patterns over two rounds is the fewest possible for this round 1 (Astra)."],

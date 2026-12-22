@@ -15,3 +15,5 @@ One agent per issue. Batch 1 ran five at a time; from then on, up to ten run at 
 | 9 | 20 lane-exact 88 · 32 asymmetric 25 · 34 asymmetric 37 · 35 asymmetric 38 |
 
 Issue 07 was merged into 14 when the new trios oil rounds became the main ones: that agent builds the matching two-round files, and the new `3w12` with its two-round and vacancy files.
+
+Added: 46 a two-round file for the new 4-way 32 oil round (next free slot). It goes with 15.
