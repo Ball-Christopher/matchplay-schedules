@@ -1,0 +1,3 @@
+cfgs/z2_000.g order 2 free 3,4 rows 40897 items 313 (couple orbits 171) base weeks 6
+loaded 43608 classes
+COMPLETE cfgs/z2_000.g free 3,4 part 0/1 classes 43608 of 43608 nodes 1.1973e+09 (1.1M/s, per class 2.75e+04, max 4.65e+05) 1101.1 cpu s solutions 0; whole job about 1.2e+09 nodes, 0 classes capped

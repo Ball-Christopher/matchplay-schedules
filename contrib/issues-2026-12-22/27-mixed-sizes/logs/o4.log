@@ -1,0 +1,14 @@
+COMPLETE in phase 1, solutions 0
+COMPLETE cfgs/v4_001.g free all part 0/1 classes 6355 of 6355 nodes 31012 (0.27M/s, per class 4.88, max 106) 0s solutions 0; whole job about 3.1e+04 nodes, 0 classes capped
+COMPLETE in phase 1, solutions 0
+COMPLETE in phase 1, solutions 0
+COMPLETE cfgs/v4_004.g free all part 0/1 classes 5570 of 5570 nodes 15650 (0.13M/s, per class 2.81, max 20) 0s solutions 0; whole job about 1.56e+04 nodes, 0 classes capped
+COMPLETE cfgs/v4_005.g free all part 0/1 classes 34795 of 34795 nodes 9.7527e+05 (0.78M/s, per class 28, max 173) 1s solutions 0; whole job about 9.75e+05 nodes, 0 classes capped
+COMPLETE in phase 1, solutions 0
+COMPLETE cfgs/v4_007.g free all part 0/1 classes 8723 of 8723 nodes 64228 (0.31M/s, per class 7.36, max 806) 0s solutions 0; whole job about 6.42e+04 nodes, 0 classes capped
+COMPLETE cfgs/v4_008.g free all part 0/1 classes 11455 of 11455 nodes 5.4307e+05 (0.77M/s, per class 47.4, max 1.17e+03) 1s solutions 0; whole job about 5.43e+05 nodes, 0 classes capped
+COMPLETE in phase 1, solutions 0
+COMPLETE cfgs/v4_010.g free all part 0/1 classes 6609 of 6609 nodes 2.7732e+05 (0.55M/s, per class 42, max 2.06e+03) 1s solutions 0; whole job about 2.77e+05 nodes, 0 classes capped
+COMPLETE in phase 1, solutions 0
+COMPLETE cfgs/z4_000.g free all part 0/1 classes 34419 of 34419 nodes 5.8071e+08 (0.89M/s, per class 1.69e+04, max 2.89e+08) 650s solutions 0; whole job about 5.81e+08 nodes, 0 classes capped
+level 8 classes 7048 (children 7257, largest group 24576) 3s

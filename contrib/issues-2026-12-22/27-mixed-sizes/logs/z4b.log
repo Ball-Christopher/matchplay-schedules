@@ -1,0 +1,11 @@
+cfgs/z4_001.g order 4 free all rows 23943 items 151 (couple orbits 85) base weeks 3
+level 1 classes 1 (children 1, largest group 188743680) 0s
+level 2 classes 2 (children 2, largest group 188743680) 0s
+level 3 classes 6 (children 6, largest group 98304) 0s
+level 4 classes 15 (children 21, largest group 98304) 0s
+level 5 classes 37 (children 45, largest group 98304) 0s
+level 6 classes 102 (children 123, largest group 36864) 0s
+level 7 classes 675 (children 707, largest group 16384) 1s
+level 8 classes 7048 (children 7257, largest group 24576) 3s
+level 9 classes 56134 (children 56775, largest group 98304) 14s
+COMPLETE cfgs/z4_001.g free all part 0/1 classes 56134 of 56134 nodes 2.6833e+08 (1.7M/s, per class 4.78e+03, max 2.5e+07) 156.6 cpu s solutions 0; whole job about 2.68e+08 nodes, 0 classes capped

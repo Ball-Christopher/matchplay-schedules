@@ -1,0 +1,20 @@
+cfgs/z2_001.g order 2 free 4 rows 50999 items 305 (couple orbits 169) base weeks 5
+level 1 classes 1 (children 1, largest group 1506808745164800) 0s
+level 2 classes 1 (children 1, largest group 1506808745164800) 0s
+level 3 classes 1 (children 1, largest group 1426902220800) 0s
+level 4 classes 1 (children 1, largest group 71345111040) 0s
+level 5 classes 2 (children 2, largest group 15854469120) 0s
+level 6 classes 3 (children 4, largest group 1981808640) 0s
+level 7 classes 4 (children 6, largest group 566231040) 1s
+level 8 classes 5 (children 8, largest group 283115520) 1s
+level 9 classes 6 (children 9, largest group 226492416) 1s
+level 10 classes 8 (children 11, largest group 283115520) 1s
+level 11 classes 10 (children 14, largest group 566231040) 2s
+level 12 classes 6 (children 8, largest group 1981808640) 2s
+level 13 classes 4 (children 4, largest group 15854469120) 2s
+level 14 classes 28 (children 28, largest group 2642411520) 2s
+level 15 classes 701 (children 733, largest group 3072) 3s
+level 16 classes 15010 (children 15845, largest group 512) 9s
+level 17 classes 209604 (children 216312, largest group 256) 94s
+level 18 classes 2888483 (children 2906030, largest group 192) 784s
+PARTIAL cfgs/z2_001.g free 4 part 0/1 classes 0 of 2888483 nodes 0 (0M/s, per class nan, max 0) 0.0 cpu s solutions 0; whole job about nan nodes, 0 classes capped

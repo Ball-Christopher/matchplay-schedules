@@ -1,0 +1,19 @@
+cfgs/z2_006.g order 2 free 4 rows 52975 items 303 (couple orbits 169) base weeks 5
+level 1 classes 1 (children 1, largest group 19588513687142404) 0s
+level 2 classes 1 (children 1, largest group 15695924428800) 0s
+level 3 classes 1 (children 1, largest group 713451110400) 0s
+level 4 classes 1 (children 1, largest group 142690222080) 0s
+level 5 classes 2 (children 2, largest group 165150720) 0s
+level 6 classes 3 (children 4, largest group 82575360) 0s
+level 7 classes 6 (children 6, largest group 165150720) 0s
+level 8 classes 9 (children 12, largest group 23592960) 1s
+level 9 classes 11 (children 17, largest group 7864320) 1s
+level 10 classes 20 (children 26, largest group 4718592) 1s
+level 11 classes 55 (children 71, largest group 4718592) 2s
+level 12 classes 141 (children 149, largest group 7864320) 3s
+level 13 classes 107 (children 125, largest group 23592960) 4s
+level 14 classes 26 (children 29, largest group 165150720) 6s
+level 15 classes 179 (children 200, largest group 41287680) 6s
+level 16 classes 2375 (children 2534, largest group 15360) 9s
+level 17 classes 31157 (children 32699, largest group 1536) 28s
+COMPLETE cfgs/z2_006.g free 4 part 0/1 classes 31157 of 31157 nodes 2.1623e+09 (1.1M/s, per class 6.94e+04, max 1.01e+06) 1934.5 cpu s solutions 0; whole job about 2.16e+09 nodes, 0 classes capped

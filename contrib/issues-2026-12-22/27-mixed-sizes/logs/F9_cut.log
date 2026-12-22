@@ -1,0 +1,20 @@
+cfgs/z2_002.g order 2 free 0,1 rows 52611 items 306 (couple orbits 169) base weeks 9
+level 1 classes 1 (children 1, largest group 514198484287487936) 0s
+level 2 classes 1 (children 1, largest group 5650532794367999) 0s
+level 3 classes 1 (children 1, largest group 156959244288000) 0s
+level 4 classes 1 (children 1, largest group 8561413324800) 0s
+level 5 classes 1 (children 1, largest group 856141332480) 0s
+level 6 classes 1 (children 1, largest group 158544691200) 0s
+level 7 classes 1 (children 1, largest group 59454259200) 0s
+level 8 classes 2 (children 2, largest group 59454259200) 0s
+level 9 classes 6 (children 6, largest group 4954521600) 0s
+level 10 classes 12 (children 13, largest group 1981808640) 1s
+level 11 classes 25 (children 28, largest group 1486356480) 1s
+level 12 classes 33 (children 49, largest group 1981808640) 2s
+level 13 classes 38 (children 41, largest group 990904320) 3s
+level 14 classes 64 (children 71, largest group 2972712960) 4s
+level 15 classes 154 (children 174, largest group 26542080) 5s
+level 16 classes 1100 (children 1104, largest group 2211840) 6s
+level 17 classes 15946 (children 16014, largest group 30720) 13s
+level 18 classes 75292 (children 75530, largest group 1536) 53s
+level 19 classes 1145334 (children 1149421, largest group 192) 227s
