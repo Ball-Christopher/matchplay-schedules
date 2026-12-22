@@ -506,3 +506,5 @@ order in which draws are compared.
 | 10×5 | 12 | 56 / 9 / 1928 | 42 / 9 / 1730 | 15 / 2 / 738 |  |
 
 On 22 December 2026, 3×4 at 10 blocks was replaced by a draw with no repeated follow ([method](../../contrib/issues-2026-12-22/39-qual-12x10/README.md)).
+
+The same day, 24 draws at two to four blocks were replaced by ones with better takeovers, sharing, connectivity or walking ([field by field](../../contrib/issues-2026-12-22/44-links/README.md)).

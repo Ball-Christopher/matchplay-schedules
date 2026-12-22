@@ -1,0 +1,200 @@
+M10_K2_B3 target 1 2 9 9 seed 1 viol 0 90 15 1.0
+M10_K2_B3 target 1 2 1 9 seed 1 viol 0 90 15 1.0
+M10_K2_B3 target 1 2 1 1 seed 1 viol 0 120 0 0.8872
+M10_K2_B3 TARGET 1 2 1 1
+M10_K2_B3 long 11 0 120 0 0.9218 [25, 16, 154]
+M10_K2_B3 long 12 0 120 0 0.8122 [21, 13, 150]
+M10_K2_B3 long 13 0 120 0 1.0 [23, 15, 138]
+M10_K2_B3 long 14 0 120 0 0.8122 [23, 14, 144]
+M10_K2_B3 lam 0 120 0 1.0
+M10_K2_B3 lam 0 120 0 1.0
+M10_K2_B3 walk 0 120 0 1.0 [16, 9, 114]
+M10_K2_B3 walk 0 120 0 1.0 [16, 9, 114]
+M10_K2_B3 DONE 120 0 1.0 [16, 9, 114]
+M10_K2_B4 target 2 3 9 9 seed 1 viol 0 88 1 1.1492
+M10_K2_B4 target 2 3 1 9 seed 1 viol 0 92 5 1.3104
+M10_K2_B4 target 2 3 1 2 seed 1 viol 0 84 0 1.1211
+M10_K2_B4 TARGET 2 3 1 2
+M10_K2_B4 long 11 0 88 0 1.2162 [30, 21, 228]
+M10_K2_B4 long 12 0 92 0 1.0111 [30, 21, 216]
+M10_K2_B4 long 13 0 92 0 1.3528 [26, 18, 212]
+M10_K2_B4 long 14 0 92 0 1.0087 [31, 22, 222]
+M10_K2_B4 lam 0 84 0 1.1211
+M10_K2_B4 lam 0 84 0 1.1211
+M10_K2_B4 walk 0 84 0 1.1211 [20, 12, 190]
+M10_K2_B4 walk 0 84 0 1.1211 [20, 12, 190]
+M10_K2_B4 DONE 84 0 1.1211 [20, 12, 190]
+M10_K3_B3 target 2 2 9 9 seed 1 viol 0 188 42 1.7863
+M10_K3_B3 target 2 2 1 9 seed 1 viol 0 188 42 2.3199
+M10_K3_B3 target 2 2 1 1 seed 1 viol 13 248 12 2.3402
+M10_K3_B3 target 2 2 1 1 seed 2 viol 14 246 12 1.9323
+M10_K3_B3 target 2 2 1 1 seed 3 viol 12 246 12 2.0596
+M10_K3_B3 target 2 2 1 2 seed 1 viol 0 182 44 1.9375
+M10_K3_B3 TARGET 2 2 1 2
+M10_K3_B3 long 11 0 182 44 1.9194 [24, 15, 214]
+M10_K3_B3 long 12 0 180 45 2.3526 [23, 14, 222]
+M10_K3_B3 long 13 0 180 45 2.3084 [24, 15, 228]
+M10_K3_B3 long 14 0 180 45 2.2951 [26, 17, 228]
+M10_K3_B3 lam 0 180 45 2.5002
+M10_K3_B3 lam 0 180 45 2.5002
+M10_K3_B3 walk 0 180 45 2.5002 [17, 9, 190]
+M10_K3_B3 walk 0 180 45 2.5002 [17, 9, 190]
+M10_K3_B3 DONE 180 45 2.5002 [17, 9, 190]
+M10_K4_B3 target 2 3 9 9 seed 1 viol 0 330 77 3.8627
+M10_K4_B3 target 2 3 1 9 seed 1 viol 0 330 75 4.2525
+M10_K4_B3 target 2 3 1 1 seed 1 viol 31 420 31 4.221
+M10_K4_B3 target 2 3 1 1 seed 2 viol 28 434 28 4.1237
+M10_K4_B3 target 2 3 1 1 seed 3 viol 30 428 29 4.1293
+M10_K4_B3 target 2 3 1 2 seed 1 viol 0 330 75 4.0427
+M10_K4_B3 TARGET 2 3 1 2
+M10_K4_B3 long 11 0 330 75 4.3624 [24, 15, 290]
+M10_K4_B3 long 12 0 330 75 4.2152 [24, 15, 296]
+M10_K4_B3 long 13 0 330 75 4.2221 [22, 14, 280]
+M10_K4_B3 long 14 0 330 75 4.1547 [24, 15, 286]
+M10_K4_B3 lam 0 330 75 4.6063
+M10_K4_B3 lam 0 330 75 4.6063
+M10_K4_B3 walk 0 330 75 4.6063 [19, 10, 284]
+M10_K4_B3 walk 0 330 75 4.6063 [19, 10, 284]
+M10_K4_B3 DONE 330 75 4.6063 [19, 10, 284]
+M10_K4_B4 target 5 6 9 9 seed 1 viol 0 472 22 5.9919
+M10_K4_B4 target 5 6 1 9 seed 1 viol 20 460 36 6.0121
+M10_K4_B4 target 5 6 1 9 seed 2 viol 16 484 37 4.9402
+M10_K4_B4 target 5 6 1 9 seed 3 viol 22 462 36 5.9151
+M10_K4_B4 target 5 6 2 9 seed 1 viol 0 478 24 6.2564
+M10_K4_B4 target 5 6 2 2 seed 1 viol 3 510 2 6.5011
+M10_K4_B4 target 5 6 2 2 seed 2 viol 6 488 6 7.1004
+M10_K4_B4 target 5 6 2 2 seed 3 viol 6 504 6 6.259
+M10_K4_B4 target 5 6 2 3 seed 1 viol 0 470 25 6.1491
+M10_K4_B4 TARGET 5 6 2 3
+M10_K4_B4 long 11 0 472 24 6.1654 [29, 20, 454]
+M10_K4_B4 long 12 0 474 21 5.9954 [28, 19, 444]
+M10_K4_B4 long 13 0 454 19 6.1952 [33, 24, 440]
+M10_K4_B4 long 14 0 460 19 6.59 [25, 16, 416]
+M10_K4_B4 lam 0 454 19 6.2179
+M10_K4_B4 lam 0 454 19 6.2179
+M10_K4_B4 walk 0 454 19 6.2179 [23, 14, 406]
+M10_K4_B4 walk 0 454 19 6.2179 [23, 14, 406]
+M10_K4_B4 DONE 454 19 6.2179 [23, 14, 406]
+M10_K5_B3 target 3 4 9 9 seed 1 viol 0 530 123 5.4571
+M10_K5_B3 target 3 4 1 9 seed 1 viol 0 570 101 5.1231
+M10_K5_B3 target 3 4 1 1 seed 1 viol 67 656 60 6.1318
+M10_K5_B3 target 3 4 1 1 seed 2 viol 70 644 68 6.0125
+M10_K5_B3 target 3 4 9 9 seed 1 viol 0 530 127 5.645
+M10_K5_B3 target 3 4 1 9 seed 1 viol 0 574 98 5.673
+M10_K5_B3 target 3 4 1 1 seed 1 viol 68 648 64 6.0437
+M10_K5_B3 target 3 4 1 1 seed 2 viol 69 648 67 6.017
+M10_K5_B3 target 3 4 1 1 seed 3 viol 68 660 60 5.9225
+M10_K5_B3 target 3 4 1 2 seed 1 viol 10 534 118 5.5832
+M10_K5_B3 target 3 4 1 2 seed 2 viol 10 534 118 5.4757
+M10_K5_B3 target 3 4 1 2 seed 3 viol 10 532 119 5.4031
+M10_K5_B3 target 3 4 1 3 seed 1 viol 0 590 91 5.776
+M10_K5_B3 TARGET 3 4 1 3
+M10_K5_B3 long 11 0 560 105 6.0121 [24, 15, 368]
+M10_K5_B3 long 12 0 568 101 5.9088 [24, 15, 362]
+M10_K5_B3 long 13 0 566 102 5.5728 [26, 17, 362]
+M10_K5_B3 long 14 0 568 101 6.0099 [26, 17, 374]
+M10_K5_B3 lam 0 560 105 6.0121
+M10_K5_B3 lam 0 560 105 6.0121
+M10_K5_B3 walk 0 560 105 6.0121 [20, 11, 350]
+M10_K5_B3 walk 0 560 105 6.0121 [20, 11, 350]
+M10_K5_B3 DONE 560 105 6.0121 [20, 11, 350]
+M6_K2_B3 target 2 3 9 9 seed 1 viol 0 30 0 1.2679
+M6_K2_B3 target 2 3 1 9 seed 1 viol 0 30 0 1.2679
+M6_K2_B3 target 2 3 1 2 seed 1 viol 0 30 0 1.2679
+M6_K2_B3 TARGET 2 3 1 2
+M6_K2_B3 long 11 0 30 0 1.2679 [13, 8, 56]
+M6_K2_B3 long 12 0 30 0 1.2679 [13, 8, 54]
+M6_K2_B3 long 13 0 30 0 1.2679 [14, 9, 62]
+M6_K2_B3 long 14 0 30 0 1.2679 [13, 8, 62]
+M6_K2_B3 lam 0 30 0 1.2679
+M6_K2_B3 lam 0 30 0 1.2679
+M6_K2_B3 walk 0 30 0 1.2679 [11, 6, 54]
+M6_K2_B3 walk 0 30 0 1.2679 [11, 6, 54]
+M6_K2_B3 DONE 30 0 1.2679 [11, 6, 54]
+M6_K4_B3 target 4 5 9 9 seed 1 viol 0 158 0 5.5238
+M6_K4_B3 target 4 5 1 9 seed 1 viol 8 176 11 5.1615
+M6_K4_B3 target 4 5 1 9 seed 2 viol 8 176 11 5.1615
+M6_K4_B3 target 4 5 1 9 seed 3 viol 8 176 11 5.1615
+M6_K4_B3 target 4 5 2 9 seed 1 viol 0 158 0 5.5238
+M6_K4_B3 target 4 5 2 2 seed 1 viol 0 158 0 5.5238
+M6_K4_B3 TARGET 4 5 2 2
+M6_K4_B3 long 11 0 158 0 5.5238 [14, 9, 114]
+M6_K4_B3 long 12 0 158 0 5.5238 [12, 7, 112]
+M6_K4_B3 long 13 0 158 0 5.5238 [14, 9, 112]
+M6_K4_B3 long 14 0 158 0 5.5238 [13, 8, 114]
+M6_K4_B3 lam 0 158 0 5.5238
+M6_K4_B3 lam 0 158 0 5.5238
+M6_K4_B3 walk 0 158 0 5.5238 [12, 7, 108]
+M6_K4_B3 walk 0 158 0 5.5238 [12, 7, 108]
+M6_K4_B3 DONE 158 0 5.5238 [12, 7, 108]
+M8_K2_B3 target 1 2 9 9 seed 1 viol 0 56 20 1.1392
+M8_K2_B3 target 1 2 1 9 seed 1 viol 0 56 20 1.2679
+M8_K2_B3 target 1 2 1 1 seed 1 viol 2 92 2 1.1392
+M8_K2_B3 target 1 2 1 1 seed 2 viol 2 92 2 1.1392
+M8_K2_B3 target 1 2 1 1 seed 3 viol 2 92 2 1.1392
+M8_K2_B3 target 1 2 1 2 seed 1 viol 0 56 20 1.2679
+M8_K2_B3 TARGET 1 2 1 2
+M8_K2_B3 long 11 0 56 20 1.2679 [18, 11, 90]
+M8_K2_B3 long 12 0 56 20 1.2679 [18, 11, 90]
+M8_K2_B3 long 13 0 56 20 1.2679 [16, 10, 96]
+M8_K2_B3 long 14 0 56 20 1.2679 [20, 13, 100]
+M8_K2_B3 lam 0 56 20 1.2679
+M8_K2_B3 lam 0 56 20 1.2679
+M8_K2_B3 walk 0 56 20 1.2679 [15, 8, 88]
+M8_K2_B3 walk 0 56 20 1.2679 [15, 8, 88]
+M8_K2_B3 DONE 56 20 1.2679 [15, 8, 88]
+M8_K3_B4 target 5 6 9 9 seed 1 viol 0 168 17 4.5935
+M8_K3_B4 target 5 6 1 9 seed 1 viol 8 150 28 3.5639
+M8_K3_B4 target 5 6 1 9 seed 2 viol 7 160 32 3.7256
+M8_K3_B4 target 5 6 1 9 seed 3 viol 8 146 25 3.8263
+M8_K3_B4 target 5 6 2 9 seed 1 viol 0 166 16 3.968
+M8_K3_B4 target 5 6 2 2 seed 1 viol 6 200 5 3.9051
+M8_K3_B4 target 5 6 2 2 seed 2 viol 7 206 6 4.1192
+M8_K3_B4 target 5 6 2 2 seed 3 viol 7 190 7 4.1476
+M8_K3_B4 target 5 6 2 3 seed 1 viol 0 168 23 4.5639
+M8_K3_B4 TARGET 5 6 2 3
+M8_K3_B4 long 11 0 160 18 3.8776 [22, 15, 216]
+M8_K3_B4 long 12 0 162 21 3.8683 [24, 17, 220]
+M8_K3_B4 long 13 0 162 19 4.5251 [26, 19, 214]
+M8_K3_B4 long 14 0 160 23 3.6117 [25, 18, 224]
+M8_K3_B4 lam 0 156 19 3.6863
+M8_K3_B4 lam 0 156 19 3.6863
+M8_K3_B4 walk 0 156 19 3.6863 [18, 11, 202]
+M8_K3_B4 walk 0 156 19 3.6863 [18, 11, 202]
+M8_K3_B4 DONE 156 19 3.6863 [18, 11, 202]
+M8_K4_B4 target 6 7 9 9 seed 1 viol 0 338 47 6.9771
+M8_K4_B4 target 6 7 9 9 seed 1 viol 0 344 47 7.1581
+M8_K4_B4 target 6 7 1 9 seed 1 viol 29 320 57 6.2742
+M8_K4_B4 target 6 7 1 9 seed 2 viol 29 320 62 6.4729
+M8_K4_B4 target 6 7 1 9 seed 3 viol 33 323 68 7.2181
+M8_K4_B4 target 6 7 2 9 seed 1 viol 0 342 40 7.3369
+M8_K4_B4 target 6 7 2 2 seed 1 viol 27 348 24 7.4078
+M8_K4_B4 target 6 7 2 2 seed 2 viol 30 328 23 7.2322
+M8_K4_B4 target 6 7 2 2 seed 3 viol 29 332 24 7.3437
+M8_K4_B4 target 6 7 2 3 seed 1 viol 0 358 51 6.5677
+M8_K4_B4 TARGET 6 7 2 3
+M8_K4_B4 long 11 0 336 47 7.0403 [21, 14, 292]
+M8_K4_B4 long 12 0 344 50 6.6289 [20, 13, 296]
+M8_K4_B4 long 13 0 350 41 6.834 [21, 14, 292]
+M8_K4_B4 long 14 0 340 37 6.9284 [21, 14, 274]
+M8_K4_B4 lam 0 336 47 7.0403
+M8_K4_B4 lam 0 336 47 7.0403
+M8_K4_B4 walk 0 336 47 7.0403 [18, 11, 274]
+M8_K4_B4 walk 0 336 47 7.0403 [18, 11, 274]
+M8_K4_B4 DONE 336 47 7.0403 [18, 11, 274]
+M9_K2_B4 target 3 3 9 9 seed 1 viol 0 98 6 1.4047
+M9_K2_B4 target 3 3 1 9 seed 1 viol 3 84 6 0.872
+M9_K2_B4 target 3 3 1 9 seed 2 viol 4 80 3 1.2685
+M9_K2_B4 target 3 3 1 9 seed 3 viol 4 86 4 1.3039
+M9_K2_B4 target 3 3 2 9 seed 1 viol 0 96 6 0.8062
+M9_K2_B4 target 3 3 2 2 seed 1 viol 0 96 0 1.4164
+M9_K2_B4 TARGET 3 3 2 2
+M9_K2_B4 long 11 0 94 0 0.8612 [26, 18, 188]
+M9_K2_B4 long 12 0 112 0 1.1235 [24, 16, 186]
+M9_K2_B4 long 13 0 94 0 1.3491 [26, 18, 170]
+M9_K2_B4 long 14 0 92 0 0.8219 [30, 22, 182]
+M9_K2_B4 lam 0 78 0 1.08
+M9_K2_B4 lam 0 78 0 1.08
+M9_K2_B4 walk 0 78 0 1.08 [18, 11, 160]
+M9_K2_B4 walk 0 78 0 1.08 [18, 11, 160]
+M9_K2_B4 DONE 78 0 1.08 [18, 11, 160]
