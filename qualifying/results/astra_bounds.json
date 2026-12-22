@@ -57,5 +57,11 @@
    2,
    "as B=4 (project onto 4 blocks)"
   ]
+ },
+ "M4_K5_B9": {
+  "max_meet": [
+   3,
+   "a cap of 2 makes the 20 lane words of length 9 over 4 lanes differ in at least 7 places, but A_4(9,7) = 18 (S. Kapralov and K. Kapralov, preprint, November 2026, listed in Brouwer's table https://aeb.win.tue.nl/codes/quaternary-1.html; not re-proved here)"
+  ]
  }
 }

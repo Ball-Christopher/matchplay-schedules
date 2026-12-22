@@ -390,7 +390,8 @@ counting, social golfer, z3). All entries are lane-pair balanced.
   B ≤ min(M, SGP horizon) in almost every case with M > K. Rules give it for
   B ≤ M when K + 1 ≤ smallest prime factor of M (M = 5, 7, and 9 for K = 2).
   Explicit draws extend it, e.g. 4×3 B≤4, 6×3 B≤6, 6×4 B≤5, 8×4 B≤8, 9×4 B≤9,
-  8×5 B≤8, 9×5 B≤9 (see the zero-repeat table).
+  8×5 B≤8, 9×5 B≤9 (see the zero-repeat table). Since 22 December 2026 nobody meets twice
+  at 6×4 B=7 and 9×4 B=11 either.
 * **The NZ rule** is perfect only for K = 2 with odd M (and for B ≤ M/2 with
   even M). For every K ≥ 3 the same-lane bowlers are together all session, so
   `max_meet` = `max_follow` = B. For 6 pairs of 4 bowling 12 games, that is 6/6
@@ -670,16 +671,16 @@ A different choice of cyclic offsets also fails for nine blocks. Shift the first
 | 10×3 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D |
 | 3×4 | 1/1 R | 2/1 r | 3/1 r | 2/1 D | 2/1 D | 2/1 D | 3/1 D | 3/1 D | 3/1 D | 3/1 D | 4/1 D | 4/2 D |
 | 4×4 | 1/1 R | 2/1 r | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 3/1 D | 3/1 D |
-| 5×4 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 3/1 D? |
-| 6×4 | 1/1 R | 1/1 r | 1/1 R | 1/1 D | 1/1 D | 2/1 D | 2/1 D? | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D |
+| 5×4 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D |
+| 6×4 | 1/1 R | 1/1 r | 1/1 R | 1/1 D | 1/1 D | 2/1 D | 1/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D |
 | 7×4 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 1/1 D | 1/1 D | 2/1 D | 2/1 D | 2/1 D |
 | 8×4 | 1/1 R | 1/1 r | 1/1 r | 1/1 R | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 2/1 D | 2/1 D |
-| 9×4 | 1/1 R | 1/1 r | 1/1 r | 1/1 R | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 2/1 D? | 2/1 D |
+| 9×4 | 1/1 R | 1/1 r | 1/1 r | 1/1 R | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 2/1 D |
 | 10×4 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 1/1 D |
 | 3×5 | 1/1 R | 2/1 r | 3/1 r | 3/1 D | 2/1 R | 2/1 D | 3/1 D | 3/1 D | 3/1 D | 4/1 D | 4/1 D | 4/1 D |
-| 4×5 | 1/1 R | 2/1 r | 2/1 r | 2/1 r | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 3/1 D? | 3/1 D | 3/1 D | 3/1 D |
+| 4×5 | 1/1 R | 2/1 r | 2/1 r | 2/1 r | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 3/1 D | 3/1 D | 3/1 D | 3/1 D |
 | 5×5 | 1/1 R | 2/1 r | 2/1 r | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D |
-| 6×5 | 1/1 R | 1/1 r | 1/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D? | 2/1 D | 2/1 D | 2/1 D | 3/1 D? | 3/1 D? |
+| 6×5 | 1/1 R | 1/1 r | 1/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D? | 2/1 D | 2/1 D | 2/1 D | 2/1 D | 2/1 D |
 | 7×5 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 1/1 r | 2/1 D? | 2/1 D | 2/1 D | 2/1 D | 2/1 D |
 | 8×5 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 R | 1/1 D | 1/1 D | 1/1 D | 2/1 D? | 2/1 D | 2/1 D | 2/1 D |
 | 9×5 | 1/1 R | 1/1 r | 1/1 r | 1/1 r | 1/1 R | 1/1 D | 1/1 D | 1/1 D | 1/1 D | 2/1 D? | 2/1 D? | 2/1 D |
@@ -713,12 +714,12 @@ A different choice of cyclic offsets also fails for nine blocks. Shift the first
 | 6×4 | 5/5? | 7/5? | 9/5? | 12/5? | 14/5? | 16/5? | 18/5? | 20/5? | 24/5? | 25/5? | 27/5? |
 | 7×4 | 6/6? | 7/6? | 11/6? | 14/6? | 14/6? | 17/6? | 21/6? | 24/6? | 27/6? | 29/6? | 31/6? |
 | 8×4 | 7/7? | 10/7? | 12/7? | 15/7? | 17/7? | 19/7? | 20/7? | 22/7? | 31/7? | 35/7? | 37/7? |
-| 9×4 | 8/8? | 9/8? | 13/8? | 17/8? | 20/8? | 25/8? | 25/8? | 31/8? | 32/8? | 36/8? | 40/8? |
+| 9×4 | 8/8? | 9/8? | 13/8? | 17/8? | 20/8? | 25/8? | 25/8? | 31/8? | 32/8? | 37/8? | 40/8? |
 | 10×4 | 8/8? | 10/9? | 15/9? | 19/9? | 23/9? | 26/9? | 30/9? | 35/9? | 35/9? | 41/9? | 44/9? |
 | 3×5 | 2/2 | 3/2 | 4/2? | 6/2? | 7/2? | 8/2? | 10/2? | 10/2? | 11/2? | 13/2? | 15/2? |
 | 4×5 | 3/3? | 5/3? | 6/3? | 8/3? | 10/3? | 11/3? | 12/3? | 15/3? | 16/3? | 17/3? | 17/3? |
 | 5×5 | 4/4? | 6/4? | 8/4? | 10/4? | 11/4? | 13/4? | 16/4? | 17/4? | 20/4? | 21/4? | 22/4? |
-| 6×5 | 5/5? | 7/5? | 9/5? | 12/5? | 15/5? | 16/5? | 19/5? | 22/5? | 23/5? | 25/5? | 29/5? |
+| 6×5 | 5/5? | 7/5? | 9/5? | 12/5? | 15/5? | 16/5? | 19/5? | 22/5? | 23/5? | 27/5? | 29/5? |
 | 7×5 | 6/6? | 7/6? | 11/6? | 14/6? | 16/6? | 18/6? | 20/6? | 24/6? | 26/6? | 31/6? | 33/6? |
 | 8×5 | 7/7? | 9/7? | 12/7? | 15/7? | 18/7? | 19/7? | 22/7? | 27/7? | 31/7? | 33/7? | 37/7? |
 | 9×5 | 8/8? | 10/8? | 14/8? | 18/8? | 21/8? | 25/8? | 27/8? | 31/8? | 34/8? | 38/8? | 41/8? |
@@ -747,10 +748,10 @@ A different choice of cyclic offsets also fails for nine blocks. Shift the first
 | 3×4 | 1 | 1 | 1 | 1 / 1 |
 | 4×4 | 1 | 1 | 1 | 5 / 5 |
 | 5×4 | 1 | 5 | 5 | 5 / 5 |
-| 6×4 | 1 | 3 | 5 | 7 / 7 |
+| 6×4 | 1 | 3 | 7 | 7 / 7 |
 | 7×4 | 1 | 7 | 9 | 9 / 9 |
 | 8×4 | 1 | 4 | 10 | 10 / 10 |
-| 9×4 | 1 | 4 | 10 | 11 / 11 |
+| 9×4 | 1 | 4 | 11 | 11 / 11 |
 | 10×4 | 1 | 5 | 12 | 13 / 13 |
 | 3×5 | 1 | 1 | 1 | 1 / 1 |
 | 4×5 | 1 | 1 | 1 | 1 / 1 |
@@ -903,7 +904,6 @@ Mixing tuple = (max meet, max follow, repeats, follow repeats, max unordered fol
 - 5×4 B=10: balanced [2, 1, 110, 0, 2, 33, -1] vs unconstrained [2, 1, 110, 0, 2, 17, -1]
 - 5×4 B=11: balanced [2, 1, 140, 0, 2, 37, -1] vs unconstrained [2, 1, 140, 0, 2, 32, -1]
 - 6×4 B=6: balanced [2, 1, 17, 0, 1, 0, 0] vs unconstrained [2, 1, 1, 0, 1, 0, 0]
-- 6×4 B=7: balanced [2, 1, 19, 0, 1, 0, 0] vs unconstrained [2, 1, 8, 0, 1, 0, 0]
 - 6×4 B=8: balanced [2, 1, 33, 0, 1, 0, 0] vs unconstrained [2, 1, 24, 0, 1, 0, 0]
 - 6×4 B=9: balanced [2, 1, 57, 0, 1, 0, 0] vs unconstrained [2, 1, 49, 0, 1, 0, 0]
 - 6×4 B=10: balanced [2, 1, 91, 0, 2, 4, 0] vs unconstrained [2, 1, 84, 0, 2, 3, -1]
@@ -912,7 +912,6 @@ Mixing tuple = (max meet, max follow, repeats, follow repeats, max unordered fol
 - 7×4 B=10: balanced [2, 1, 59, 0, 2, 2, 0] vs unconstrained [2, 1, 50, 0, 1, 0, 0]
 - 7×4 B=11: balanced [2, 1, 91, 0, 2, 3, 0] vs unconstrained [2, 1, 84, 0, 1, 0, -1]
 - 7×4 B=12: balanced [2, 1, 134, 0, 2, 11, 0] vs unconstrained [2, 1, 126, 0, 2, 5, -1]
-- 9×4 B=11: balanced [2, 1, 47, 0, 1, 0, 0] vs unconstrained [2, 1, 23, 0, 1, 0, 0]
 - 9×4 B=12: balanced [2, 1, 59, 0, 1, 0, 0] vs unconstrained [2, 1, 46, 0, 1, 0, 0]
 - 3×5 B=2: balanced [2, 1, 12, 0, 1, 0, 0] vs unconstrained [2, 1, 6, 0, 1, 0, 0]
 - 3×5 B=3: balanced [3, 1, 24, 0, 1, 0, 0] vs unconstrained [2, 1, 18, 0, 1, 0, 0]
@@ -940,8 +939,6 @@ Mixing tuple = (max meet, max follow, repeats, follow repeats, max unordered fol
 - 6×5 B=8: balanced [2, 1, 83, 0, 1, 0, 0] vs unconstrained [2, 1, 65, 0, 1, 0, 0]
 - 6×5 B=9: balanced [2, 1, 124, 0, 1, 0, 0] vs unconstrained [2, 1, 110, 0, 1, 0, 0]
 - 6×5 B=10: balanced [2, 1, 182, 0, 1, 0, 0] vs unconstrained [2, 1, 166, 0, 1, 0, 0]
-- 6×5 B=11: balanced [3, 1, 228, 0, 1, 0, 0] vs unconstrained [2, 1, 225, 0, 1, 0, -1]
-- 6×5 B=12: balanced [3, 1, 289, 0, 1, 0, 0] vs unconstrained [3, 1, 287, 0, 1, 0, 0]
 - 7×5 B=10: balanced [2, 1, 150, 0, 1, 0, 0] vs unconstrained [2, 1, 122, 0, 1, 0, 0]
 - 7×5 B=11: balanced [2, 1, 280, 0, 2, 39, 0] vs unconstrained [2, 1, 180, 0, 1, 0, 0]
 - 7×5 B=12: balanced [2, 1, 350, 0, 2, 59, 0] vs unconstrained [2, 1, 247, 0, 1, 0, 0]
@@ -961,13 +958,7 @@ Mixing tuple = (max meet, max follow, repeats, follow repeats, max unordered fol
 
 Tuple = (pair_spread, max_meet, max_follow, repeats, follow_repeats, max_ufollow, ufollow_repeats, -min_meet); bound = simple counting bound, or z3 where run.
 
-- 5×4 B=12: best [1, 3, 1, 170, 0, 2, 50, -1] vs bound [1, 2, 1, 170, 0, 2, 50, -1] (first gap: max_meet)
-- 6×4 B=7: best [1, 2, 1, 19, 0, 1, 0, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
-- 9×4 B=11: best [1, 2, 1, 47, 0, 1, 0, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
-- 4×5 B=9: best [1, 3, 1, 170, 0, 2, 3, -1] vs bound [1, 2, 1, 170, 0, 1, 0, -1] (first gap: max_meet)
 - 6×5 B=7: best [1, 2, 1, 51, 0, 1, 0, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
-- 6×5 B=11: best [1, 3, 1, 228, 0, 1, 0, 0] vs bound [1, 2, 1, 225, 0, 1, 0, -1] (first gap: max_meet)
-- 6×5 B=12: best [0, 3, 1, 289, 0, 1, 0, 0] vs bound [0, 2, 1, 285, 0, 1, 0, -1] (first gap: max_meet)
 - 7×5 B=8: best [1, 2, 1, 16, 0, 1, 0, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
 - 8×5 B=9: best [1, 2, 1, 96, 0, 1, 0, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)
 - 9×5 B=10: best [1, 2, 1, 119, 0, 1, 0, 0] vs bound [1, 1, 1, 0, 0, 1, 0, 0] (first gap: max_meet)

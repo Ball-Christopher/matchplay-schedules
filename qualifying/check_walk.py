@@ -196,7 +196,9 @@ def main():
         linked += lk < lko
         relaid += t < to
         shared += h < ho
-        assert w["stays"] <= wo["stays"] and w["quick_returns"] <= wo["quick_returns"], id
+        # only between draws with equal scores: the ten fields rank first (22 Dec 2026, 6x4 at 7)
+        raised = any(sc[f] < old[id]["score"][f] for f in sc)
+        assert raised or w["stays"] <= wo["stays"] and w["quick_returns"] <= wo["quick_returns"], id
         better += key(w) < key(wo)
         r = s["rule"]
         if r:

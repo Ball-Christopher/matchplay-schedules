@@ -29,13 +29,13 @@ Here M×K means M lane pairs of K bowlers. B counts blocks. Ranks compare the li
 |---:|---|---:|---|
 | 1 | 10×4 | 11 | Develop ten mixed weeks and search for a final transversal, as at 9×4. The published opening cannot extend. |
 | 2 | 3×4 | 10 | Enumerate groupings with a three-meeting cap before solving follow directions. The 56 archived candidates all fail. |
-| 3 | 6×4 | 7 | Search length-seven lane words with one repeated lane. The six-block permutation obstruction no longer applies. |
+| 3 | 6×4 | 7 | **Solved 22 December 2026** ([method](contrib/issues-2026-12-22/45-other-entries/README.md)). |
 | 4 | 10×5 | 9 | Try two orbits of five lanes. Five cyclic rows modulo ten are excluded. |
 | 5 | 4×5 | 9 | Seek or exclude 20 balanced quaternary words at distance at least seven. |
-| 6 | 5×4 | 12 | Similar 20-word search at distance ten, with more coordinates. |
-| 7 | 6×5 | 11 | Allow two meetings. Try paired six-lane rotations and an incomplete final orbit. |
-| 8 | 6×5 | 12 | Exactly two visits per lane, with less freedom than at eleven. |
-| 9 | 9×4 | 11 | Two extra blocks and only two unused opponents per bowler. Cannot retain nine blocks of the new ten-block draw. |
+| 6 | 5×4 | 12 | **Solved 22 December 2026** ([method](contrib/issues-2026-12-22/45-other-entries/README.md)). |
+| 7 | 6×5 | 11 | **Solved 22 December 2026** ([method](contrib/issues-2026-12-22/45-other-entries/README.md)). |
+| 8 | 6×5 | 12 | **Solved 22 December 2026** ([method](contrib/issues-2026-12-22/45-other-entries/README.md)). |
+| 9 | 9×4 | 11 | **Solved 22 December 2026** ([method](contrib/issues-2026-12-22/45-other-entries/README.md)). |
 | 10 | 8×4 | 10 | **Settled.** The [cyclic construction](qualifying/README.md#ten-block-draw-for-32-bowlers) leaves one unused opponent per bowler. The same draw reaches all ten bounds at 10, 11 and 12 blocks. |
 | 11 | 6×5 | 7 | The repository lists only six blocks even without lane balance. |
 | 12 | 7×5 | 8 | The published draw has sixteen repeats. A solution would also improve the recorded unrestricted length. |

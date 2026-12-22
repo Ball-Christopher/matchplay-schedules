@@ -1,0 +1,1544 @@
+## s1059.txt
+z5:10x5/2x5/4x1+1x5 group 5 runs 14 best 9.00 solutions 0 hist 9.00:5 10.00:8 11.00:1
+z5:10x5/2x5/9x1 group 5 runs 13 best 9.00 solutions 0 hist 9.00:5 10.00:4 11.00:4
+z10:5x10/1x10/2x2+1x5 group 10 runs 14 best 3.50 solutions 0 hist 3.50:2 4.00:2 4.50:5 5.00:3
+z10:5x10/1x10/1x1+4x2 group 10 runs 13 best 4.50 solutions 0 hist 4.50:1 5.00:3 5.50:4 6.00:5
+z10:5x10/1x10/2x1+1x2+1x5 group 10 runs 13 best 2.50 solutions 0 hist 2.50:1 3.00:2 3.50:1 4.00:5
+z10:5x10/1x10/3x1+3x2 group 10 runs 13 best 4.50 solutions 0 hist 4.50:4 5.00:7 5.50:2
+z10:5x10/1x10/4x1+1x5 group 10 runs 15 best 2.00 solutions 0 hist 2.00:5 3.00:10
+z10:5x10/1x10/5x1+2x2 group 10 runs 11 best 4.00 solutions 0 hist 4.00:2 4.50:1 5.00:5 5.50:2
+z10:5x10/1x10/7x1+1x2 group 10 runs 11 best 4.00 solutions 0 hist 4.00:1 5.00:7 6.00:3
+z10:5x10/1x10/9x1 group 10 runs 10 best 3.00 solutions 0 hist 3.00:1 4.00:8 5.00:1
+z9:2x1+1x3+5x9/1x1+1x9/1x9 group 9 runs 14 best 4.00 solutions 0 hist 4.00:1 4.67:1 4.89:1 5.00:4
+z9:5x1+5x9/1x1+1x9/1x9 group 9 runs 14 best 2.89 solutions 0 hist 2.89:1 3.78:2 3.89:4 4.78:3
+z3:2x1+16x3/1x1+3x3/3x3 group 3 runs 13 best 15.67 solutions 0 hist 15.67:2 16.00:1 17.67:2 18.67:1
+z3:5x1+15x3/1x1+3x3/3x3 group 3 runs 13 best 15.67 solutions 0 hist 15.67:1 16.00:1 16.67:1 17.00:1
+z3:8x1+14x3/1x1+3x3/3x3 group 3 runs 13 best 17.67 solutions 0 hist 17.67:2 18.00:2 20.67:1 21.33:3
+z3:8x1+14x3/4x1+2x3/3x1+2x3 group 3 runs 14 best 14.33 solutions 0 hist 14.33:1 14.67:2 15.33:1 16.00:1
+z8:1x2+6x8/1x2+1x8/1x1+1x8 group 8 runs 16 best 4.00 solutions 0 hist 4.00:1 5.00:1 5.50:1 6.00:4
+z8:1x2+6x8/2x1+1x8/1x1+1x8 group 8 no start
+z8:1x2+2x4+5x8/1x2+1x8/1x1+1x8 group 8 runs 15 best 5.38 solutions 0 hist 5.38:1 6.00:3 6.50:1 6.88:1
+z8:1x2+2x4+5x8/2x1+1x8/1x1+1x8 group 8 no start
+z8:3x2+1x4+5x8/1x2+1x8/1x1+1x8 group 8 runs 13 best 3.88 solutions 0 hist 3.88:1 5.88:1 6.25:2 6.62:1
+z8:3x2+1x4+5x8/2x1+1x8/1x1+1x8 group 8 no start
+z8:5x2+5x8/1x2+1x8/1x1+1x8 group 8 runs 13 best 5.62 solutions 0 hist 5.62:1 6.62:1 7.00:1 7.25:2
+z8:5x2+5x8/2x1+1x8/1x1+1x8 group 8 no start
+z8:2x1+6x8/1x2+1x8/1x1+1x8 group 8 no start
+z8:2x1+6x8/2x1+1x8/1x1+1x8 group 8 no start
+z8:2x1+2x4+5x8/1x2+1x8/1x1+1x8 group 8 no start
+z8:2x1+2x4+5x8/2x1+1x8/1x1+1x8 group 8 runs 14 best 5.38 solutions 0 hist 5.38:1 6.00:4 6.38:1 6.50:5
+z8:2x1+2x2+1x4+5x8/1x2+1x8/1x1+1x8 group 8 no start
+z8:2x1+2x2+1x4+5x8/2x1+1x8/1x1+1x8 group 8 runs 16 best 4.25 solutions 0 hist 4.25:1 5.38:1 5.50:1 5.75:2
+z8:2x1+4x2+5x8/1x2+1x8/1x1+1x8 group 8 no start
+z8:2x1+4x2+5x8/2x1+1x8/1x1+1x8 group 8 runs 17 best 6.50 solutions 0 hist 6.50:2 6.62:6 6.75:6 7.12:1
+z8:4x1+1x2+1x4+5x8/1x2+1x8/1x1+1x8 group 8 no start
+z8:4x1+1x2+1x4+5x8/2x1+1x8/1x1+1x8 group 8 runs 17 best 5.38 solutions 0 hist 5.38:1 5.62:2 5.88:1 6.00:1
+z8:4x1+3x2+5x8/1x2+1x8/1x1+1x8 group 8 no start
+z8:4x1+3x2+5x8/2x1+1x8/1x1+1x8 group 8 runs 17 best 5.25 solutions 0 hist 5.25:1 5.88:1 6.12:1 6.25:1
+z8:6x1+1x4+5x8/1x2+1x8/1x1+1x8 group 8 no start
+z8:6x1+1x4+5x8/2x1+1x8/1x1+1x8 group 8 runs 16 best 5.38 solutions 0 hist 5.38:3 5.88:1 6.00:1 6.38:5
+z8:6x1+2x2+5x8/1x2+1x8/1x1+1x8 group 8 no start
+z8:6x1+2x2+5x8/2x1+1x8/1x1+1x8 group 8 runs 15 best 5.75 solutions 0 hist 5.75:2 6.38:3 6.50:4 6.62:3
+z8:8x1+1x2+5x8/1x2+1x8/1x1+1x8 group 8 no start
+z8:8x1+1x2+5x8/2x1+1x8/1x1+1x8 group 8 runs 14 best 5.62 solutions 0 hist 5.62:1 6.62:1 7.25:2 7.38:1
+z8:10x1+5x8/1x2+1x8/1x1+1x8 group 8 no start
+z8:10x1+5x8/2x1+1x8/1x1+1x8 group 8 runs 13 best 6.50 solutions 0 hist 6.50:1 6.62:1 6.75:1 7.38:2
+## s459.txt
+z9:2x1+2x9/1x1+1x3/1x9 group 9 runs 38 best 3.22 solutions 0 hist 3.22:38
+z9:2x1+2x9/4x1/1x9 group 9 runs 35 best 4.67 solutions 0 hist 4.67:35
+z3:2x1+6x3/1x1+1x3/3x3 group 3 runs 34 best 5.67 solutions 0 hist 5.67:1 6.00:2 6.33:1 6.67:4
+z3:2x1+6x3/1x1+1x3/3x1+2x3 group 3 runs 33 best 5.33 solutions 0 hist 5.33:6 6.33:17 7.33:10
+z3:2x1+6x3/4x1/3x3 group 3 runs 33 best 7.67 solutions 0 hist 7.67:1 8.33:6 8.67:9 9.33:9
+z6:1x2+3x6/2x2/1x3+1x6 group 6 runs 35 best 4.33 solutions 0 hist 4.33:29 5.33:6
+z6:1x2+3x6/2x2/3x3 group 6 runs 35 best 5.67 solutions 0 hist 5.67:33 6.67:2
+z6:1x2+2x3+2x6/1x1+1x3/1x1+1x2+1x6 group 6 runs 36 best 3.67 solutions 0 hist 3.67:23 4.17:13
+z6:1x2+2x3+2x6/2x1+1x2/1x3+1x6 group 6 runs 36 best 5.17 solutions 0 hist 5.17:20 7.67:16
+z6:1x2+4x3+1x6/1x1+1x3/1x1+1x2+1x6 group 6 runs 36 best 7.17 solutions 0 hist 7.17:35 7.67:1
+z6:1x2+6x3/1x1+1x3/1x1+1x2+1x6 group 6 runs 38 best 11.67 solutions 0 hist 11.67:38
+z6:2x1+3x6/2x1+1x2/1x3+1x6 group 6 runs 37 best 3.83 solutions 0 hist 3.83:29 4.50:3 4.67:5
+z6:2x1+2x3+2x6/1x1+1x3/1x1+1x2+1x6 group 6 runs 39 best 2.67 solutions 0 hist 2.67:39
+z6:2x1+2x3+2x6/2x1+1x2/1x3+1x6 group 6 runs 37 best 8.67 solutions 0 hist 8.67:35 8.83:2
+z6:2x1+4x3+1x6/1x1+1x3/1x1+1x2+1x6 group 6 runs 37 best 7.67 solutions 0 hist 7.67:37
+z6:2x1+6x3/1x1+1x3/1x3+1x6 group 6 runs 38 best 11.83 solutions 0 hist 11.83:38
+z6:2x1+6x3/1x1+1x3/1x1+1x2+1x6 group 6 runs 38 best 12.17 solutions 0 hist 12.17:19 13.17:19
+z6:2x1+6x3/1x1+1x3/1x1+1x2+2x3 group 6 runs 35 best 6.67 solutions 0 hist 6.67:4 7.17:24 7.67:7
+z6:2x1+6x3/1x1+1x3/3x1+1x6 group 6 runs 36 best 12.17 solutions 0 hist 12.17:36
+z6:2x1+6x3/4x1/1x3+1x6 group 6 runs 36 best 12.00 solutions 0 hist 12.00:36
+## s459b.txt
+z2:10x2/2x2/1x1+4x2 group 2 runs 28 best 10.00 solutions 0 hist 10.00:1 11.00:4 12.00:9 13.00:12
+z2:10x2/2x2/3x1+3x2 group 2 runs 25 best 9.00 solutions 0 hist 9.00:1 10.00:9 11.00:11 12.00:3
+z2:10x2/2x2/5x1+2x2 group 2 runs 25 best 8.00 solutions 0 hist 8.00:3 9.00:3 10.00:12 11.00:6
+z2:10x2/2x2/7x1+1x2 group 2 runs 25 best 10.00 solutions 0 hist 10.00:4 11.00:11 12.00:6 13.00:4
+z2:10x2/2x2/9x1 group 2 runs 26 best 13.00 solutions 0 hist 13.00:7 14.00:17 15.00:2
+z2:2x1+9x2/2x1+1x2/1x1+4x2 group 2 runs 26 best 9.00 solutions 0 hist 9.00:2 10.50:4 11.00:5 11.50:3
+z2:2x1+9x2/2x1+1x2/3x1+3x2 group 2 runs 26 best 10.00 solutions 0 hist 10.00:1 10.50:1 11.00:1 11.50:6
+z2:4x1+8x2/2x1+1x2/1x1+4x2 group 2 runs 23 best 10.50 solutions 0 hist 10.50:3 11.00:3 12.00:5 12.50:3
+z2:4x1+8x2/2x1+1x2/3x1+3x2 group 2 runs 23 best 10.50 solutions 0 hist 10.50:2 11.00:1 11.50:5 12.00:4
+z2:4x1+8x2/2x1+1x2/5x1+2x2 group 2 runs 24 best 13.50 solutions 0 hist 13.50:1 14.00:1 14.50:2 15.00:5
+z2:4x1+8x2/4x1/1x1+4x2 group 2 runs 23 best 9.50 solutions 0 hist 9.50:1 10.50:1 11.00:1 11.50:1
+z2:6x1+7x2/2x1+1x2/1x1+4x2 group 2 runs 24 best 7.50 solutions 0 hist 7.50:1 8.50:1 9.50:1 10.50:1
+z2:6x1+7x2/2x1+1x2/3x1+3x2 group 2 runs 23 best 13.00 solutions 0 hist 13.00:2 13.50:1 14.00:1 14.50:2
+z2:6x1+7x2/2x1+1x2/5x1+2x2 group 2 runs 25 best 20.00 solutions 0 hist 20.00:1 22.50:1 23.00:1 23.50:2
+z2:6x1+7x2/4x1/1x1+4x2 group 2 runs 25 best 8.00 solutions 0 hist 8.00:2 9.50:3 10.00:1 10.50:4
+z2:8x1+6x2/2x1+1x2/1x1+4x2 group 2 runs 25 best 8.00 solutions 0 hist 8.00:12 11.50:1 13.00:3 13.50:2
+z2:8x1+6x2/2x1+1x2/3x1+3x2 group 2 runs 26 best 21.00 solutions 0 hist 21.00:5 21.50:9 22.00:10 22.50:2
+z2:8x1+6x2/2x1+1x2/5x1+2x2 group 2 runs 27 best 41.50 solutions 0 hist 41.50:4 42.00:17 42.50:3 43.00:2
+z2:8x1+6x2/4x1/1x1+4x2 group 2 runs 26 best 8.00 solutions 0 hist 8.00:4 10.00:8 12.00:4 13.00:2
+z2:10x1+5x2/2x1+1x2/1x1+4x2 group 2 runs 23 best 16.00 solutions 0 hist 16.00:14 17.00:9
+z2:10x1+5x2/2x1+1x2/3x1+3x2 group 2 runs 24 best 30.50 solutions 0 hist 30.50:2 31.00:7 31.50:11 32.00:3
+z2:10x1+5x2/2x1+1x2/5x1+2x2 group 2 runs 24 best 66.00 solutions 0 hist 66.00:7 66.50:17
+z2:10x1+5x2/4x1/1x1+4x2 group 2 runs 22 best 15.00 solutions 0 hist 15.00:7 16.50:2 17.00:7 18.00:2
+z2:12x1+4x2/4x1/1x1+4x2 group 2 runs 22 best 18.50 solutions 0 hist 18.50:6 19.50:6 20.00:1 20.50:8
+z2:14x1+3x2/4x1/1x1+4x2 group 2 runs 21 best 22.50 solutions 0 hist 22.50:7 23.00:10 23.50:1 24.00:1
+z2:16x1+2x2/4x1/1x1+4x2 group 2 runs 21 best 25.00 solutions 0 hist 25.00:5 26.00:12 26.50:4
+z2:18x1+1x2/4x1/1x1+4x2 group 2 runs 21 best 28.00 solutions 0 hist 28.00:20 28.50:1
+z2:20x1/4x1/1x1+4x2 group 2 runs 22 best 30.00 solutions 0 hist 30.00:22
+z2:20x1/4x1/3x1+3x2 group 2 runs 22 best 30.00 solutions 0 hist 30.00:22
+z2:20x1/4x1/5x1+2x2 group 2 runs 23 best 27.50 solutions 0 hist 27.50:7 28.00:2 28.50:3 29.00:8
+z2:20x1/4x1/7x1+1x2 group 2 runs 23 best 23.00 solutions 0 hist 23.00:1 23.50:2 24.00:1 24.50:6
+z4:5x4/1x4/1x1+2x4 group 4 runs 25 best 5.00 solutions 0 hist 5.00:3 6.00:13 7.00:9
+z4:5x4/1x4/1x1+2x2+1x4 group 4 runs 25 best 4.00 solutions 0 hist 4.00:20 5.00:4 6.00:1
+z4:5x4/1x4/1x1+4x2 group 4 runs 26 best 8.00 solutions 0 hist 8.00:26
+z4:5x4/1x4/3x1+1x2+1x4 group 4 runs 25 best 3.00 solutions 0 hist 3.00:3 4.00:21 5.00:1
+z4:5x4/1x4/3x1+3x2 group 4 runs 24 best 7.00 solutions 0 hist 7.00:14 8.00:10
+z4:5x4/1x4/5x1+1x4 group 4 runs 25 best 5.00 solutions 0 hist 5.00:24 6.00:1
+z4:5x4/1x4/5x1+2x2 group 4 runs 25 best 8.00 solutions 0 hist 8.00:25
+z4:5x4/1x4/7x1+1x2 group 4 runs 26 best 9.00 solutions 0 hist 9.00:25 10.00:1
+z4:5x4/1x4/9x1 group 4 runs 24 best 10.00 solutions 0 hist 10.00:24
+z4:2x2+4x4/2x2/1x1+2x4 group 4 runs 28 best 4.50 solutions 0 hist 4.50:1 5.50:3 6.00:3 6.50:7
+z4:2x2+4x4/2x1+1x2/1x1+2x4 group 4 no start
+z4:2x2+4x4/4x1/1x1+2x4 group 4 no start
+z4:4x2+3x4/2x2/1x1+2x4 group 4 runs 26 best 8.50 solutions 0 hist 8.50:17 9.00:7 9.50:2
+z4:4x2+3x4/2x1+1x2/1x1+2x4 group 4 no start
+z4:4x2+3x4/4x1/1x1+2x4 group 4 no start
+z4:6x2+2x4/2x2/1x1+2x4 group 4 runs 26 best 11.00 solutions 0 hist 11.00:15 12.00:8 12.50:3
+z4:6x2+2x4/2x1+1x2/1x1+2x4 group 4 no start
+z4:6x2+2x4/4x1/1x1+2x4 group 4 no start
+z4:8x2+1x4/2x2/1x1+2x4 group 4 runs 27 best 14.00 solutions 0 hist 14.00:26 14.50:1
+z4:8x2+1x4/2x1+1x2/1x1+2x4 group 4 no start
+z4:8x2+1x4/4x1/1x1+2x4 group 4 no start
+z4:10x2/2x2/1x1+2x4 group 4 runs 26 best 16.00 solutions 0 hist 16.00:26
+z4:10x2/2x2/1x1+2x2+1x4 group 4 runs 25 best 14.50 solutions 0 hist 14.50:25
+z4:10x2/2x2/3x1+1x2+1x4 group 4 runs 26 best 16.00 solutions 0 hist 16.00:26
+z4:10x2/2x2/5x1+1x4 group 4 runs 22 best 17.00 solutions 0 hist 17.00:13 17.50:9
+z4:10x2/2x1+1x2/1x1+2x4 group 4 no start
+z4:10x2/2x1+1x2/1x1+2x2+1x4 group 4 no start
+z4:10x2/2x1+1x2/3x1+1x2+1x4 group 4 no start
+z4:10x2/2x1+1x2/5x1+1x4 group 4 no start
+z4:10x2/4x1/1x1+2x4 group 4 no start
+z4:10x2/4x1/1x1+2x2+1x4 group 4 no start
+z4:10x2/4x1/3x1+1x2+1x4 group 4 no start
+z4:10x2/4x1/5x1+1x4 group 4 no start
+z4:2x1+1x2+4x4/2x2/1x1+2x4 group 4 no start
+z4:2x1+1x2+4x4/2x1+1x2/1x1+2x4 group 4 runs 22 best 5.25 solutions 0 hist 5.25:1 5.50:1 6.00:4 6.50:9
+z4:2x1+1x2+4x4/4x1/1x1+2x4 group 4 no start
+z4:2x1+3x2+3x4/2x2/1x1+2x4 group 4 no start
+z4:2x1+3x2+3x4/2x1+1x2/1x1+2x4 group 4 runs 22 best 8.00 solutions 0 hist 8.00:2 8.50:5 9.00:13 9.25:1
+z4:2x1+3x2+3x4/4x1/1x1+2x4 group 4 no start
+z4:2x1+5x2+2x4/2x2/1x1+2x4 group 4 no start
+z4:2x1+5x2+2x4/2x1+1x2/1x1+2x4 group 4 runs 23 best 12.00 solutions 0 hist 12.00:9 13.00:9 13.50:1 13.75:4
+z4:2x1+5x2+2x4/4x1/1x1+2x4 group 4 no start
+z4:2x1+7x2+1x4/2x2/1x1+2x4 group 4 no start
+z4:2x1+7x2+1x4/2x1+1x2/1x1+2x4 group 4 runs 20 best 17.50 solutions 0 hist 17.50:13 17.75:4 18.00:3
+z4:2x1+7x2+1x4/4x1/1x1+2x4 group 4 no start
+z4:2x1+9x2/2x2/1x1+2x4 group 4 no start
+z4:2x1+9x2/2x2/1x1+2x2+1x4 group 4 no start
+z4:2x1+9x2/2x2/3x1+1x2+1x4 group 4 no start
+z4:2x1+9x2/2x2/5x1+1x4 group 4 no start
+z4:2x1+9x2/2x1+1x2/1x1+2x4 group 4 runs 22 best 22.00 solutions 0 hist 22.00:18 22.50:4
+z4:2x1+9x2/2x1+1x2/1x1+2x2+1x4 group 4 runs 21 best 14.75 solutions 0 hist 14.75:2 15.00:11 15.25:3 15.50:4
+z4:2x1+9x2/2x1+1x2/3x1+1x2+1x4 group 4 runs 22 best 14.00 solutions 0 hist 14.00:4 14.50:10 14.75:3 15.00:5
+z4:2x1+9x2/2x1+1x2/5x1+1x4 group 4 runs 23 best 15.00 solutions 0 hist 15.00:19 15.50:3 15.75:1
+z4:2x1+9x2/4x1/1x1+2x4 group 4 no start
+z4:2x1+9x2/4x1/1x1+2x2+1x4 group 4 no start
+z4:2x1+9x2/4x1/3x1+1x2+1x4 group 4 no start
+z4:2x1+9x2/4x1/5x1+1x4 group 4 no start
+z4:4x1+4x4/2x2/1x1+2x4 group 4 no start
+z4:4x1+4x4/2x1+1x2/1x1+2x4 group 4 no start
+z4:4x1+4x4/4x1/1x1+2x4 group 4 runs 25 best 10.00 solutions 0 hist 10.00:25
+z4:4x1+2x2+3x4/2x2/1x1+2x4 group 4 no start
+z4:4x1+2x2+3x4/2x1+1x2/1x1+2x4 group 4 runs 27 best 9.75 solutions 0 hist 9.75:2 10.00:23 10.25:1 10.50:1
+z4:4x1+2x2+3x4/4x1/1x1+2x4 group 4 runs 29 best 9.00 solutions 0 hist 9.00:24 11.00:5
+z4:4x1+4x2+2x4/2x2/1x1+2x4 group 4 no start
+z4:4x1+4x2+2x4/2x1+1x2/1x1+2x4 group 4 runs 29 best 13.25 solutions 0 hist 13.25:7 14.00:13 14.25:5 14.50:4
+z4:4x1+4x2+2x4/4x1/1x1+2x4 group 4 runs 30 best 12.00 solutions 0 hist 12.00:19 12.50:6 13.50:5
+z4:4x1+6x2+1x4/2x2/1x1+2x4 group 4 no start
+z4:4x1+6x2+1x4/2x1+1x2/1x1+2x4 group 4 runs 29 best 18.00 solutions 0 hist 18.00:26 18.50:3
+z4:4x1+6x2+1x4/4x1/1x1+2x4 group 4 runs 29 best 18.00 solutions 0 hist 18.00:29
+z4:4x1+8x2/2x2/1x1+2x4 group 4 no start
+z4:4x1+8x2/2x2/1x1+2x2+1x4 group 4 no start
+z4:4x1+8x2/2x2/3x1+1x2+1x4 group 4 no start
+z4:4x1+8x2/2x2/5x1+1x4 group 4 no start
+z4:4x1+8x2/2x1+1x2/1x1+2x4 group 4 runs 28 best 23.25 solutions 0 hist 23.25:26 23.50:2
+z4:4x1+8x2/2x1+1x2/1x1+2x2+1x4 group 4 runs 27 best 15.00 solutions 0 hist 15.00:3 15.25:15 15.50:3 15.75:4
+z4:4x1+8x2/2x1+1x2/3x1+1x2+1x4 group 4 runs 29 best 14.75 solutions 0 hist 14.75:24 15.00:4 15.50:1
+z4:4x1+8x2/2x1+1x2/5x1+1x4 group 4 runs 28 best 16.25 solutions 0 hist 16.25:7 16.50:11 17.25:8 18.50:2
+z4:4x1+8x2/4x1/1x1+2x4 group 4 runs 28 best 20.00 solutions 0 hist 20.00:28
+z4:4x1+8x2/4x1/1x1+2x2+1x4 group 4 runs 25 best 17.00 solutions 0 hist 17.00:2 17.25:8 17.50:7 17.75:6
+z4:4x1+8x2/4x1/3x1+1x2+1x4 group 4 runs 26 best 19.00 solutions 0 hist 19.00:4 19.25:9 19.50:10 19.75:2
+z4:4x1+8x2/4x1/5x1+1x4 group 4 runs 26 best 24.00 solutions 0 hist 24.00:17 24.25:1 24.50:7 25.00:1
+z4:6x1+1x2+3x4/2x2/1x1+2x4 group 4 no start
+z4:6x1+1x2+3x4/2x1+1x2/1x1+2x4 group 4 runs 25 best 11.50 solutions 0 hist 11.50:25
+z4:6x1+1x2+3x4/4x1/1x1+2x4 group 4 runs 27 best 13.75 solutions 0 hist 13.75:25 15.00:2
+z4:6x1+3x2+2x4/2x2/1x1+2x4 group 4 no start
+z4:6x1+3x2+2x4/2x1+1x2/1x1+2x4 group 4 runs 25 best 14.75 solutions 0 hist 14.75:5 15.25:4 15.75:15 16.00:1
+z4:6x1+3x2+2x4/4x1/1x1+2x4 group 4 runs 22 best 16.25 solutions 0 hist 16.25:20 17.25:2
+z4:6x1+5x2+1x4/2x2/1x1+2x4 group 4 no start
+z4:6x1+5x2+1x4/2x1+1x2/1x1+2x4 group 4 runs 23 best 18.50 solutions 0 hist 18.50:9 19.25:14
+z4:6x1+5x2+1x4/4x1/1x1+2x4 group 4 runs 22 best 21.75 solutions 0 hist 21.75:21 22.00:1
+z4:6x1+7x2/2x2/1x1+2x4 group 4 no start
+z4:6x1+7x2/2x2/1x1+2x2+1x4 group 4 no start
+z4:6x1+7x2/2x2/3x1+1x2+1x4 group 4 no start
+z4:6x1+7x2/2x2/5x1+1x4 group 4 no start
+z4:6x1+7x2/2x1+1x2/1x1+2x4 group 4 runs 22 best 23.25 solutions 0 hist 23.25:22
+z4:6x1+7x2/2x1+1x2/1x1+2x2+1x4 group 4 runs 20 best 16.00 solutions 0 hist 16.00:2 16.25:4 16.50:8 16.75:3
+z4:6x1+7x2/2x1+1x2/3x1+1x2+1x4 group 4 runs 21 best 16.50 solutions 0 hist 16.50:3 16.75:8 17.00:8 17.25:2
+z4:6x1+7x2/2x1+1x2/5x1+1x4 group 4 runs 22 best 18.75 solutions 0 hist 18.75:1 19.00:10 19.50:1 20.25:4
+z4:6x1+7x2/4x1/1x1+2x4 group 4 runs 21 best 25.00 solutions 0 hist 25.00:21
+z4:6x1+7x2/4x1/1x1+2x2+1x4 group 4 runs 20 best 18.75 solutions 0 hist 18.75:1 19.00:1 19.25:1 19.50:3
+z4:6x1+7x2/4x1/3x1+1x2+1x4 group 4 runs 20 best 20.75 solutions 0 hist 20.75:1 21.00:2 21.25:7 21.50:8
+z4:6x1+7x2/4x1/5x1+1x4 group 4 runs 20 best 24.75 solutions 0 hist 24.75:2 25.00:12 25.25:6
+z4:8x1+3x4/2x2/1x1+2x4 group 4 no start
+z4:8x1+3x4/2x1+1x2/1x1+2x4 group 4 no start
+z4:8x1+3x4/4x1/1x1+2x4 group 4 runs 20 best 18.25 solutions 0 hist 18.25:20
+z4:8x1+2x2+2x4/2x2/1x1+2x4 group 4 no start
+z4:8x1+2x2+2x4/2x1+1x2/1x1+2x4 group 4 runs 22 best 16.75 solutions 0 hist 16.75:22
+z4:8x1+2x2+2x4/4x1/1x1+2x4 group 4 runs 22 best 20.25 solutions 0 hist 20.25:6 21.50:15 21.75:1
+z4:8x1+4x2+1x4/2x2/1x1+2x4 group 4 no start
+z4:8x1+4x2+1x4/2x1+1x2/1x1+2x4 group 4 runs 22 best 20.25 solutions 0 hist 20.25:22
+z4:8x1+4x2+1x4/4x1/1x1+2x4 group 4 runs 21 best 24.25 solutions 0 hist 24.25:1 25.50:14 25.75:6
+z4:8x1+6x2/2x2/1x1+2x4 group 4 no start
+z4:8x1+6x2/2x2/1x1+2x2+1x4 group 4 no start
+z4:8x1+6x2/2x2/3x1+1x2+1x4 group 4 no start
+z4:8x1+6x2/2x2/5x1+1x4 group 4 no start
+z4:8x1+6x2/2x1+1x2/1x1+2x4 group 4 runs 22 best 23.25 solutions 0 hist 23.25:22
+z4:8x1+6x2/2x1+1x2/1x1+2x2+1x4 group 4 runs 20 best 18.00 solutions 0 hist 18.00:2 18.25:2 18.50:1 18.75:6
+z4:8x1+6x2/2x1+1x2/3x1+1x2+1x4 group 4 runs 20 best 19.25 solutions 0 hist 19.25:3 19.50:1 19.75:6 20.00:6
+z4:8x1+6x2/2x1+1x2/5x1+1x4 group 4 runs 21 best 26.25 solutions 0 hist 26.25:4 26.50:9 26.75:6 27.00:1
+z4:8x1+6x2/4x1/1x1+2x4 group 4 runs 19 best 29.00 solutions 0 hist 29.00:2 30.50:17
+z4:8x1+6x2/4x1/1x1+2x2+1x4 group 4 runs 19 best 21.25 solutions 0 hist 21.25:4 21.50:4 21.75:5 22.00:5
+z4:8x1+6x2/4x1/3x1+1x2+1x4 group 4 runs 20 best 21.50 solutions 0 hist 21.50:1 22.00:4 22.25:7 22.50:2
+z4:8x1+6x2/4x1/5x1+1x4 group 4 runs 19 best 25.00 solutions 0 hist 25.00:2 25.25:7 25.50:5 25.75:2
+z4:10x1+1x2+2x4/2x2/1x1+2x4 group 4 no start
+z4:10x1+1x2+2x4/2x1+1x2/1x1+2x4 group 4 runs 21 best 21.00 solutions 0 hist 21.00:21
+z4:10x1+1x2+2x4/4x1/1x1+2x4 group 4 runs 20 best 26.25 solutions 0 hist 26.25:20
+z4:10x1+3x2+1x4/2x2/1x1+2x4 group 4 no start
+z4:10x1+3x2+1x4/2x1+1x2/1x1+2x4 group 4 runs 21 best 24.00 solutions 0 hist 24.00:21
+z4:10x1+3x2+1x4/4x1/1x1+2x4 group 4 runs 21 best 30.00 solutions 0 hist 30.00:12 31.25:9
+z4:10x1+5x2/2x2/1x1+2x4 group 4 no start
+z4:10x1+5x2/2x2/1x1+2x2+1x4 group 4 no start
+z4:10x1+5x2/2x2/3x1+1x2+1x4 group 4 no start
+z4:10x1+5x2/2x2/5x1+1x4 group 4 no start
+z4:10x1+5x2/2x1+1x2/1x1+2x4 group 4 runs 21 best 28.00 solutions 0 hist 28.00:21
+z4:10x1+5x2/2x1+1x2/1x1+2x2+1x4 group 4 runs 20 best 20.50 solutions 0 hist 20.50:13 20.75:4 21.00:3
+z4:10x1+5x2/2x1+1x2/3x1+1x2+1x4 group 4 runs 21 best 23.00 solutions 0 hist 23.00:21
+z4:10x1+5x2/2x1+1x2/5x1+1x4 group 4 runs 22 best 37.50 solutions 0 hist 37.50:22
+z4:10x1+5x2/4x1/1x1+2x4 group 4 runs 21 best 36.00 solutions 0 hist 36.00:10 36.25:1 37.25:10
+z4:10x1+5x2/4x1/1x1+2x2+1x4 group 4 runs 20 best 23.50 solutions 0 hist 23.50:1 23.75:4 24.00:2 24.25:4
+z4:10x1+5x2/4x1/3x1+1x2+1x4 group 4 runs 20 best 24.00 solutions 0 hist 24.00:1 24.50:1 24.75:4 25.00:9
+z4:10x1+5x2/4x1/5x1+1x4 group 4 runs 20 best 26.75 solutions 0 hist 26.75:5 27.00:2 27.25:5 27.50:5
+z4:12x1+2x4/2x2/1x1+2x4 group 4 no start
+z4:12x1+2x4/2x1+1x2/1x1+2x4 group 4 no start
+z4:12x1+2x4/4x1/1x1+2x4 group 4 runs 21 best 31.00 solutions 0 hist 31.00:21
+z4:12x1+2x2+1x4/2x2/1x1+2x4 group 4 no start
+z4:12x1+2x2+1x4/2x1+1x2/1x1+2x4 group 4 no start
+z4:12x1+2x2+1x4/4x1/1x1+2x4 group 4 runs 20 best 36.00 solutions 0 hist 36.00:5 36.75:15
+z4:12x1+4x2/2x2/1x1+2x4 group 4 no start
+z4:12x1+4x2/2x2/1x1+2x2+1x4 group 4 no start
+z4:12x1+4x2/2x2/3x1+1x2+1x4 group 4 no start
+z4:12x1+4x2/2x2/5x1+1x4 group 4 no start
+z4:12x1+4x2/2x1+1x2/1x1+2x4 group 4 no start
+z4:12x1+4x2/2x1+1x2/1x1+2x2+1x4 group 4 no start
+z4:12x1+4x2/2x1+1x2/3x1+1x2+1x4 group 4 no start
+z4:12x1+4x2/2x1+1x2/5x1+1x4 group 4 no start
+z4:12x1+4x2/4x1/1x1+2x4 group 4 runs 20 best 41.00 solutions 0 hist 41.00:1 42.25:16 43.00:3
+z4:12x1+4x2/4x1/1x1+2x2+1x4 group 4 runs 20 best 26.00 solutions 0 hist 26.00:1 26.50:2 26.75:5 27.00:4
+z4:12x1+4x2/4x1/3x1+1x2+1x4 group 4 runs 20 best 27.00 solutions 0 hist 27.00:1 27.25:1 27.75:6 28.00:6
+z4:12x1+4x2/4x1/5x1+1x4 group 4 runs 18 best 28.50 solutions 0 hist 28.50:1 28.75:3 29.00:5 29.25:5
+z4:14x1+1x2+1x4/2x2/1x1+2x4 group 4 no start
+z4:14x1+1x2+1x4/2x1+1x2/1x1+2x4 group 4 no start
+z4:14x1+1x2+1x4/4x1/1x1+2x4 group 4 runs 20 best 42.75 solutions 0 hist 42.75:20
+z4:14x1+3x2/2x2/1x1+2x4 group 4 no start
+z4:14x1+3x2/2x2/1x1+2x2+1x4 group 4 no start
+z4:14x1+3x2/2x2/3x1+1x2+1x4 group 4 no start
+z4:14x1+3x2/2x2/5x1+1x4 group 4 no start
+z4:14x1+3x2/2x1+1x2/1x1+2x4 group 4 no start
+z4:14x1+3x2/2x1+1x2/1x1+2x2+1x4 group 4 no start
+z4:14x1+3x2/2x1+1x2/3x1+1x2+1x4 group 4 no start
+z4:14x1+3x2/2x1+1x2/5x1+1x4 group 4 no start
+z4:14x1+3x2/4x1/1x1+2x4 group 4 runs 21 best 49.00 solutions 0 hist 49.00:8 49.75:13
+z4:14x1+3x2/4x1/1x1+2x2+1x4 group 4 runs 23 best 29.75 solutions 0 hist 29.75:3 30.25:6 30.50:9 30.75:3
+z4:14x1+3x2/4x1/3x1+1x2+1x4 group 4 runs 24 best 30.75 solutions 0 hist 30.75:1 31.25:2 31.50:9 31.75:6
+z4:14x1+3x2/4x1/5x1+1x4 group 4 runs 24 best 31.25 solutions 0 hist 31.25:1 31.50:3 31.75:8 32.00:5
+z4:16x1+1x4/2x2/1x1+2x4 group 4 no start
+z4:16x1+1x4/2x1+1x2/1x1+2x4 group 4 no start
+z4:16x1+1x4/4x1/1x1+2x4 group 4 runs 24 best 49.25 solutions 0 hist 49.25:24
+z4:16x1+2x2/2x2/1x1+2x4 group 4 no start
+z4:16x1+2x2/2x2/1x1+2x2+1x4 group 4 no start
+z4:16x1+2x2/2x2/3x1+1x2+1x4 group 4 no start
+z4:16x1+2x2/2x2/5x1+1x4 group 4 no start
+z4:16x1+2x2/2x1+1x2/1x1+2x4 group 4 no start
+z4:16x1+2x2/2x1+1x2/1x1+2x2+1x4 group 4 no start
+z4:16x1+2x2/2x1+1x2/3x1+1x2+1x4 group 4 no start
+z4:16x1+2x2/2x1+1x2/5x1+1x4 group 4 no start
+z4:16x1+2x2/4x1/1x1+2x4 group 4 runs 25 best 56.50 solutions 0 hist 56.50:22 57.00:3
+z4:16x1+2x2/4x1/1x1+2x2+1x4 group 4 runs 22 best 33.50 solutions 0 hist 33.50:9 33.75:8 34.00:1 34.25:2
+z4:16x1+2x2/4x1/3x1+1x2+1x4 group 4 runs 22 best 35.00 solutions 0 hist 35.00:3 35.25:6 35.50:4 35.75:7
+z4:16x1+2x2/4x1/5x1+1x4 group 4 runs 22 best 34.25 solutions 0 hist 34.25:2 34.50:6 34.75:2 35.00:4
+z4:18x1+1x2/2x2/1x1+2x4 group 4 no start
+z4:18x1+1x2/2x2/1x1+2x2+1x4 group 4 no start
+z4:18x1+1x2/2x2/3x1+1x2+1x4 group 4 no start
+z4:18x1+1x2/2x2/5x1+1x4 group 4 no start
+z4:18x1+1x2/2x1+1x2/1x1+2x4 group 4 no start
+z4:18x1+1x2/2x1+1x2/1x1+2x2+1x4 group 4 no start
+z4:18x1+1x2/2x1+1x2/3x1+1x2+1x4 group 4 no start
+z4:18x1+1x2/2x1+1x2/5x1+1x4 group 4 no start
+z4:18x1+1x2/4x1/1x1+2x4 group 4 runs 24 best 64.00 solutions 0 hist 64.00:19 64.25:5
+z4:18x1+1x2/4x1/1x1+2x2+1x4 group 4 runs 23 best 37.00 solutions 0 hist 37.00:23
+z4:18x1+1x2/4x1/3x1+1x2+1x4 group 4 runs 22 best 39.00 solutions 0 hist 39.00:1 39.25:2 39.50:6 39.75:6
+z4:18x1+1x2/4x1/5x1+1x4 group 4 runs 17 best 37.25 solutions 0 hist 37.25:1 37.50:2 37.75:4 38.00:6
+z4:20x1/2x2/1x1+2x4 group 4 no start
+z4:20x1/2x2/1x1+2x2+1x4 group 4 no start
+z4:20x1/2x2/3x1+1x2+1x4 group 4 no start
+z4:20x1/2x2/5x1+1x4 group 4 no start
+z4:20x1/2x1+1x2/1x1+2x4 group 4 no start
+z4:20x1/2x1+1x2/1x1+2x2+1x4 group 4 no start
+z4:20x1/2x1+1x2/3x1+1x2+1x4 group 4 no start
+z4:20x1/2x1+1x2/5x1+1x4 group 4 no start
+z4:20x1/4x1/1x1+2x4 group 4 runs 19 best 71.00 solutions 0 hist 71.00:19
+z4:20x1/4x1/1x1+2x2+1x4 group 4 runs 18 best 40.00 solutions 0 hist 40.00:18
+z4:20x1/4x1/3x1+1x2+1x4 group 4 runs 17 best 41.50 solutions 0 hist 41.50:1 42.50:1 42.75:1 43.00:2
+z4:20x1/4x1/5x1+1x4 group 4 runs 15 best 41.00 solutions 0 hist 41.00:3 41.25:5 41.50:5 41.75:2
+z8:1x4+2x8/1x4/1x1+1x8 group 8 runs 19 best 3.00 solutions 0 hist 3.00:19
+z8:1x4+2x8/2x2/1x1+1x8 group 8 no start
+z8:1x4+2x8/2x1+1x2/1x1+1x8 group 8 no start
+z8:1x4+2x8/4x1/1x1+1x8 group 8 no start
+z8:3x4+1x8/1x4/1x1+1x8 group 8 runs 21 best 6.00 solutions 0 hist 6.00:21
+z8:3x4+1x8/2x2/1x1+1x8 group 8 no start
+z8:3x4+1x8/2x1+1x2/1x1+1x8 group 8 no start
+z8:3x4+1x8/4x1/1x1+1x8 group 8 no start
+z8:5x4/1x4/1x1+1x8 group 8 runs 21 best 12.50 solutions 0 hist 12.50:21
+z8:5x4/2x2/1x1+1x8 group 8 no start
+z8:5x4/2x1+1x2/1x1+1x8 group 8 no start
+z8:5x4/4x1/1x1+1x8 group 8 no start
+z8:2x2+2x8/1x4/1x1+1x8 group 8 no start
+z8:2x2+2x8/2x2/1x1+1x8 group 8 runs 21 best 5.50 solutions 0 hist 5.50:21
+z8:2x2+2x8/2x1+1x2/1x1+1x8 group 8 no start
+z8:2x2+2x8/4x1/1x1+1x8 group 8 no start
+z8:2x2+2x4+1x8/1x4/1x1+1x8 group 8 no start
+z8:2x2+2x4+1x8/2x2/1x1+1x8 group 8 runs 22 best 6.50 solutions 0 hist 6.50:22
+z8:2x2+2x4+1x8/2x1+1x2/1x1+1x8 group 8 no start
+z8:2x2+2x4+1x8/4x1/1x1+1x8 group 8 no start
+z8:2x2+4x4/1x4/1x1+1x8 group 8 no start
+z8:2x2+4x4/2x2/1x1+1x8 group 8 runs 22 best 13.50 solutions 0 hist 13.50:22
+z8:2x2+4x4/2x1+1x2/1x1+1x8 group 8 no start
+z8:2x2+4x4/4x1/1x1+1x8 group 8 no start
+z8:4x2+1x4+1x8/1x4/1x1+1x8 group 8 no start
+z8:4x2+1x4+1x8/2x2/1x1+1x8 group 8 runs 22 best 11.00 solutions 0 hist 11.00:22
+z8:4x2+1x4+1x8/2x1+1x2/1x1+1x8 group 8 no start
+z8:4x2+1x4+1x8/4x1/1x1+1x8 group 8 no start
+z8:4x2+3x4/1x4/1x1+1x8 group 8 no start
+z8:4x2+3x4/2x2/1x1+1x8 group 8 runs 21 best 16.00 solutions 0 hist 16.00:21
+z8:4x2+3x4/2x1+1x2/1x1+1x8 group 8 no start
+z8:4x2+3x4/4x1/1x1+1x8 group 8 no start
+z8:6x2+1x8/1x4/1x1+1x8 group 8 no start
+z8:6x2+1x8/2x2/1x1+1x8 group 8 runs 20 best 16.50 solutions 0 hist 16.50:20
+z8:6x2+1x8/2x1+1x2/1x1+1x8 group 8 no start
+z8:6x2+1x8/4x1/1x1+1x8 group 8 no start
+z8:6x2+2x4/1x4/1x1+1x8 group 8 no start
+z8:6x2+2x4/2x2/1x1+1x8 group 8 runs 20 best 20.50 solutions 0 hist 20.50:6 21.50:14
+z8:6x2+2x4/2x1+1x2/1x1+1x8 group 8 no start
+z8:6x2+2x4/4x1/1x1+1x8 group 8 no start
+z8:8x2+1x4/1x4/1x1+1x8 group 8 no start
+z8:8x2+1x4/2x2/1x1+1x8 group 8 runs 19 best 29.00 solutions 0 hist 29.00:19
+z8:8x2+1x4/2x1+1x2/1x1+1x8 group 8 no start
+z8:8x2+1x4/4x1/1x1+1x8 group 8 no start
+z8:10x2/1x4/1x1+1x8 group 8 no start
+z8:10x2/2x2/1x1+1x8 group 8 runs 18 best 36.50 solutions 0 hist 36.50:18
+z8:10x2/2x1+1x2/1x1+1x8 group 8 no start
+z8:10x2/4x1/1x1+1x8 group 8 no start
+z8:2x1+1x2+2x8/1x4/1x1+1x8 group 8 no start
+z8:2x1+1x2+2x8/2x2/1x1+1x8 group 8 no start
+z8:2x1+1x2+2x8/2x1+1x2/1x1+1x8 group 8 no start
+z8:2x1+1x2+2x8/4x1/1x1+1x8 group 8 no start
+z8:2x1+1x2+2x4+1x8/1x4/1x1+1x8 group 8 no start
+z8:2x1+1x2+2x4+1x8/2x2/1x1+1x8 group 8 no start
+z8:2x1+1x2+2x4+1x8/2x1+1x2/1x1+1x8 group 8 runs 21 best 6.50 solutions 0 hist 6.50:21
+z8:2x1+1x2+2x4+1x8/4x1/1x1+1x8 group 8 no start
+z8:2x1+1x2+4x4/1x4/1x1+1x8 group 8 no start
+z8:2x1+1x2+4x4/2x2/1x1+1x8 group 8 no start
+z8:2x1+1x2+4x4/2x1+1x2/1x1+1x8 group 8 runs 20 best 10.00 solutions 0 hist 10.00:20
+z8:2x1+1x2+4x4/4x1/1x1+1x8 group 8 no start
+z8:2x1+3x2+1x4+1x8/1x4/1x1+1x8 group 8 no start
+z8:2x1+3x2+1x4+1x8/2x2/1x1+1x8 group 8 no start
+z8:2x1+3x2+1x4+1x8/2x1+1x2/1x1+1x8 group 8 runs 23 best 10.12 solutions 0 hist 10.12:23
+z8:2x1+3x2+1x4+1x8/4x1/1x1+1x8 group 8 no start
+z8:2x1+3x2+3x4/1x4/1x1+1x8 group 8 no start
+z8:2x1+3x2+3x4/2x2/1x1+1x8 group 8 no start
+z8:2x1+3x2+3x4/2x1+1x2/1x1+1x8 group 8 runs 20 best 14.50 solutions 0 hist 14.50:17 15.62:3
+z8:2x1+3x2+3x4/4x1/1x1+1x8 group 8 no start
+z8:2x1+5x2+1x8/1x4/1x1+1x8 group 8 no start
+z8:2x1+5x2+1x8/2x2/1x1+1x8 group 8 no start
+z8:2x1+5x2+1x8/2x1+1x2/1x1+1x8 group 8 runs 21 best 15.50 solutions 0 hist 15.50:21
+z8:2x1+5x2+1x8/4x1/1x1+1x8 group 8 no start
+z8:2x1+5x2+2x4/1x4/1x1+1x8 group 8 no start
+z8:2x1+5x2+2x4/2x2/1x1+1x8 group 8 no start
+z8:2x1+5x2+2x4/2x1+1x2/1x1+1x8 group 8 runs 21 best 20.75 solutions 0 hist 20.75:8 21.25:13
+z8:2x1+5x2+2x4/4x1/1x1+1x8 group 8 no start
+z8:2x1+7x2+1x4/1x4/1x1+1x8 group 8 no start
+z8:2x1+7x2+1x4/2x2/1x1+1x8 group 8 no start
+z8:2x1+7x2+1x4/2x1+1x2/1x1+1x8 group 8 runs 22 best 28.50 solutions 0 hist 28.50:22
+z8:2x1+7x2+1x4/4x1/1x1+1x8 group 8 no start
+z8:2x1+9x2/1x4/1x1+1x8 group 8 no start
+z8:2x1+9x2/2x2/1x1+1x8 group 8 no start
+z8:2x1+9x2/2x1+1x2/1x1+1x8 group 8 runs 22 best 35.50 solutions 0 hist 35.50:22
+z8:2x1+9x2/4x1/1x1+1x8 group 8 no start
+z8:4x1+2x8/1x4/1x1+1x8 group 8 no start
+z8:4x1+2x8/2x2/1x1+1x8 group 8 no start
+z8:4x1+2x8/2x1+1x2/1x1+1x8 group 8 no start
+z8:4x1+2x8/4x1/1x1+1x8 group 8 no start
+z8:4x1+2x4+1x8/1x4/1x1+1x8 group 8 no start
+z8:4x1+2x4+1x8/2x2/1x1+1x8 group 8 no start
+z8:4x1+2x4+1x8/2x1+1x2/1x1+1x8 group 8 no start
+z8:4x1+2x4+1x8/4x1/1x1+1x8 group 8 no start
+z8:4x1+4x4/1x4/1x1+1x8 group 8 no start
+z8:4x1+4x4/2x2/1x1+1x8 group 8 no start
+z8:4x1+4x4/2x1+1x2/1x1+1x8 group 8 no start
+z8:4x1+4x4/4x1/1x1+1x8 group 8 runs 23 best 14.00 solutions 0 hist 14.00:23
+z8:4x1+2x2+1x4+1x8/1x4/1x1+1x8 group 8 no start
+z8:4x1+2x2+1x4+1x8/2x2/1x1+1x8 group 8 no start
+z8:4x1+2x2+1x4+1x8/2x1+1x2/1x1+1x8 group 8 runs 26 best 10.12 solutions 0 hist 10.12:26
+z8:4x1+2x2+1x4+1x8/4x1/1x1+1x8 group 8 no start
+z8:4x1+2x2+3x4/1x4/1x1+1x8 group 8 no start
+z8:4x1+2x2+3x4/2x2/1x1+1x8 group 8 no start
+z8:4x1+2x2+3x4/2x1+1x2/1x1+1x8 group 8 runs 24 best 14.75 solutions 0 hist 14.75:24
+z8:4x1+2x2+3x4/4x1/1x1+1x8 group 8 runs 25 best 15.25 solutions 0 hist 15.25:25
+z8:4x1+4x2+1x8/1x4/1x1+1x8 group 8 no start
+z8:4x1+4x2+1x8/2x2/1x1+1x8 group 8 no start
+z8:4x1+4x2+1x8/2x1+1x2/1x1+1x8 group 8 runs 26 best 16.25 solutions 0 hist 16.25:26
+z8:4x1+4x2+1x8/4x1/1x1+1x8 group 8 no start
+z8:4x1+4x2+2x4/1x4/1x1+1x8 group 8 no start
+z8:4x1+4x2+2x4/2x2/1x1+1x8 group 8 no start
+z8:4x1+4x2+2x4/2x1+1x2/1x1+1x8 group 8 runs 24 best 20.75 solutions 0 hist 20.75:14 21.25:10
+z8:4x1+4x2+2x4/4x1/1x1+1x8 group 8 runs 26 best 20.50 solutions 0 hist 20.50:26
+z8:4x1+6x2+1x4/1x4/1x1+1x8 group 8 no start
+z8:4x1+6x2+1x4/2x2/1x1+1x8 group 8 no start
+z8:4x1+6x2+1x4/2x1+1x2/1x1+1x8 group 8 runs 24 best 28.50 solutions 0 hist 28.50:4 28.75:20
+z8:4x1+6x2+1x4/4x1/1x1+1x8 group 8 runs 24 best 29.25 solutions 0 hist 29.25:24
+z8:4x1+8x2/1x4/1x1+1x8 group 8 no start
+z8:4x1+8x2/2x2/1x1+1x8 group 8 no start
+z8:4x1+8x2/2x1+1x2/1x1+1x8 group 8 runs 24 best 35.88 solutions 0 hist 35.88:24
+z8:4x1+8x2/4x1/1x1+1x8 group 8 runs 24 best 37.75 solutions 0 hist 37.75:24
+z8:6x1+1x2+1x4+1x8/1x4/1x1+1x8 group 8 no start
+z8:6x1+1x2+1x4+1x8/2x2/1x1+1x8 group 8 no start
+z8:6x1+1x2+1x4+1x8/2x1+1x2/1x1+1x8 group 8 runs 28 best 10.50 solutions 0 hist 10.50:28
+z8:6x1+1x2+1x4+1x8/4x1/1x1+1x8 group 8 no start
+z8:6x1+1x2+3x4/1x4/1x1+1x8 group 8 no start
+z8:6x1+1x2+3x4/2x2/1x1+1x8 group 8 no start
+z8:6x1+1x2+3x4/2x1+1x2/1x1+1x8 group 8 runs 26 best 15.12 solutions 0 hist 15.12:26
+z8:6x1+1x2+3x4/4x1/1x1+1x8 group 8 runs 25 best 17.62 solutions 0 hist 17.62:25
+z8:6x1+3x2+1x8/1x4/1x1+1x8 group 8 no start
+z8:6x1+3x2+1x8/2x2/1x1+1x8 group 8 no start
+z8:6x1+3x2+1x8/2x1+1x2/1x1+1x8 group 8 runs 25 best 17.00 solutions 0 hist 17.00:14 17.25:11
+z8:6x1+3x2+1x8/4x1/1x1+1x8 group 8 no start
+z8:6x1+3x2+2x4/1x4/1x1+1x8 group 8 no start
+z8:6x1+3x2+2x4/2x2/1x1+1x8 group 8 no start
+z8:6x1+3x2+2x4/2x1+1x2/1x1+1x8 group 8 runs 27 best 20.75 solutions 0 hist 20.75:20 21.25:7
+z8:6x1+3x2+2x4/4x1/1x1+1x8 group 8 runs 25 best 22.00 solutions 0 hist 22.00:25
+z8:6x1+5x2+1x4/1x4/1x1+1x8 group 8 no start
+z8:6x1+5x2+1x4/2x2/1x1+1x8 group 8 no start
+z8:6x1+5x2+1x4/2x1+1x2/1x1+1x8 group 8 runs 26 best 28.50 solutions 0 hist 28.50:4 29.00:22
+z8:6x1+5x2+1x4/4x1/1x1+1x8 group 8 runs 27 best 29.62 solutions 0 hist 29.62:27
+z8:6x1+7x2/1x4/1x1+1x8 group 8 no start
+z8:6x1+7x2/2x2/1x1+1x8 group 8 no start
+z8:6x1+7x2/2x1+1x2/1x1+1x8 group 8 runs 26 best 36.38 solutions 0 hist 36.38:14 36.62:12
+z8:6x1+7x2/4x1/1x1+1x8 group 8 runs 25 best 38.88 solutions 0 hist 38.88:25
+z8:8x1+1x4+1x8/1x4/1x1+1x8 group 8 no start
+z8:8x1+1x4+1x8/2x2/1x1+1x8 group 8 no start
+z8:8x1+1x4+1x8/2x1+1x2/1x1+1x8 group 8 no start
+z8:8x1+1x4+1x8/4x1/1x1+1x8 group 8 no start
+z8:8x1+3x4/1x4/1x1+1x8 group 8 no start
+z8:8x1+3x4/2x2/1x1+1x8 group 8 no start
+z8:8x1+3x4/2x1+1x2/1x1+1x8 group 8 no start
+z8:8x1+3x4/4x1/1x1+1x8 group 8 runs 26 best 17.75 solutions 0 hist 17.75:26
+z8:8x1+2x2+1x8/1x4/1x1+1x8 group 8 no start
+z8:8x1+2x2+1x8/2x2/1x1+1x8 group 8 no start
+z8:8x1+2x2+1x8/2x1+1x2/1x1+1x8 group 8 runs 29 best 18.25 solutions 0 hist 18.25:29
+z8:8x1+2x2+1x8/4x1/1x1+1x8 group 8 no start
+z8:8x1+2x2+2x4/1x4/1x1+1x8 group 8 no start
+z8:8x1+2x2+2x4/2x2/1x1+1x8 group 8 no start
+z8:8x1+2x2+2x4/2x1+1x2/1x1+1x8 group 8 runs 28 best 20.75 solutions 0 hist 20.75:28
+z8:8x1+2x2+2x4/4x1/1x1+1x8 group 8 runs 28 best 23.25 solutions 0 hist 23.25:21 23.50:7
+z8:8x1+4x2+1x4/1x4/1x1+1x8 group 8 no start
+z8:8x1+4x2+1x4/2x2/1x1+1x8 group 8 no start
+z8:8x1+4x2+1x4/2x1+1x2/1x1+1x8 group 8 runs 28 best 29.25 solutions 0 hist 29.25:28
+z8:8x1+4x2+1x4/4x1/1x1+1x8 group 8 runs 28 best 30.25 solutions 0 hist 30.25:3 30.50:25
+z8:8x1+6x2/1x4/1x1+1x8 group 8 no start
+z8:8x1+6x2/2x2/1x1+1x8 group 8 no start
+z8:8x1+6x2/2x1+1x2/1x1+1x8 group 8 runs 27 best 37.50 solutions 0 hist 37.50:27
+z8:8x1+6x2/4x1/1x1+1x8 group 8 runs 27 best 40.25 solutions 0 hist 40.25:27
+z8:10x1+1x2+1x8/1x4/1x1+1x8 group 8 no start
+z8:10x1+1x2+1x8/2x2/1x1+1x8 group 8 no start
+z8:10x1+1x2+1x8/2x1+1x2/1x1+1x8 group 8 runs 27 best 19.50 solutions 0 hist 19.50:27
+z8:10x1+1x2+1x8/4x1/1x1+1x8 group 8 no start
+z8:10x1+1x2+2x4/1x4/1x1+1x8 group 8 no start
+z8:10x1+1x2+2x4/2x2/1x1+1x8 group 8 no start
+z8:10x1+1x2+2x4/2x1+1x2/1x1+1x8 group 8 runs 28 best 21.50 solutions 0 hist 21.50:28
+z8:10x1+1x2+2x4/4x1/1x1+1x8 group 8 runs 27 best 25.38 solutions 0 hist 25.38:27
+z8:10x1+3x2+1x4/1x4/1x1+1x8 group 8 no start
+z8:10x1+3x2+1x4/2x2/1x1+1x8 group 8 no start
+## s5412.txt
+z5:4x5/1x5/2x1+2x5 group 5 runs 34 best 0.00 solutions 1 hist 0.00:1 1.00:12 2.00:21
+z5:4x5/1x5/7x1+1x5 group 5 runs 43 best 2.00 solutions 0 hist 2.00:31 3.00:12
+z5:4x5/1x5/12x1 group 5 runs 42 best 12.00 solutions 0 hist 12.00:42
+z15:1x5+1x15/1x5/4x3 group 15 runs 41 best 4.67 solutions 0 hist 4.67:41
+z20:1x20/1x5/3x4 group 20 runs 39 best 3.00 solutions 0 hist 3.00:39
+z20:2x10/1x5/3x4 group 20 runs 41 best 4.00 solutions 0 hist 4.00:41
+z20:2x10/1x5/2x2+2x4 group 20 runs 40 best 3.00 solutions 0 hist 3.00:40
+z20:2x10/1x5/4x2+1x4 group 20 runs 41 best 3.00 solutions 0 hist 3.00:41
+z20:2x10/1x5/1x1+1x2+1x4+1x5 group 20 runs 42 best 3.00 solutions 0 hist 3.00:42
+z20:2x10/1x5/2x1+1x2+2x4 group 20 runs 42 best 3.00 solutions 0 hist 3.00:42
+z20:2x10/1x5/2x1+3x2+1x4 group 20 runs 37 best 3.00 solutions 0 hist 3.00:37
+z20:2x10/1x5/3x1+1x4+1x5 group 20 runs 39 best 4.00 solutions 0 hist 4.00:39
+z20:2x10/1x5/4x1+2x4 group 20 runs 37 best 3.00 solutions 0 hist 3.00:37
+z20:2x10/1x5/4x1+2x2+1x4 group 20 runs 39 best 3.00 solutions 0 hist 3.00:39
+z20:2x10/1x5/6x1+1x2+1x4 group 20 runs 38 best 4.00 solutions 0 hist 4.00:38
+z20:2x10/1x5/8x1+1x4 group 20 runs 39 best 6.00 solutions 0 hist 6.00:39
+z20:2x5+1x10/1x5/3x4 group 20 runs 42 best 9.50 solutions 0 hist 9.50:42
+z20:2x5+1x10/1x5/2x2+2x4 group 20 runs 41 best 6.50 solutions 0 hist 6.50:41
+z20:2x5+1x10/1x5/4x2+1x4 group 20 runs 42 best 3.50 solutions 0 hist 3.50:42
+z20:2x5+1x10/1x5/1x1+1x2+1x4+1x5 group 20 runs 42 best 3.00 solutions 0 hist 3.00:13 3.25:14 3.75:3 4.25:12
+z20:2x5+1x10/1x5/2x1+1x2+2x4 group 20 runs 42 best 6.25 solutions 0 hist 6.25:42
+z20:2x5+1x10/1x5/2x1+3x2+1x4 group 20 runs 42 best 3.50 solutions 0 hist 3.50:42
+z20:2x5+1x10/1x5/3x1+1x4+1x5 group 20 runs 43 best 3.00 solutions 0 hist 3.00:23 3.25:6 3.50:3 4.50:11
+z20:2x5+1x10/1x5/4x1+2x4 group 20 runs 44 best 6.25 solutions 0 hist 6.25:44
+z20:2x5+1x10/1x5/4x1+2x2+1x4 group 20 runs 42 best 3.50 solutions 0 hist 3.50:34 4.00:8
+z20:2x5+1x10/1x5/6x1+1x2+1x4 group 20 runs 45 best 4.00 solutions 0 hist 4.00:17 4.50:28
+z20:2x5+1x10/1x5/8x1+1x4 group 20 runs 47 best 4.50 solutions 0 hist 4.50:46 5.00:1
+z20:4x5/1x5/3x4 group 20 runs 45 best 16.00 solutions 0 hist 16.00:45
+z20:4x5/1x5/2x2+2x4 group 20 runs 46 best 10.00 solutions 0 hist 10.00:46
+z20:4x5/1x5/4x2+1x4 group 20 runs 44 best 4.00 solutions 0 hist 4.00:44
+z20:4x5/1x5/1x1+1x2+1x4+1x5 group 20 runs 41 best 4.00 solutions 0 hist 4.00:7 4.50:1 4.75:8 5.00:13
+z20:4x5/1x5/2x1+1x2+2x4 group 20 runs 43 best 10.00 solutions 0 hist 10.00:43
+z20:4x5/1x5/2x1+3x2+1x4 group 20 runs 44 best 4.00 solutions 0 hist 4.00:44
+z20:4x5/1x5/3x1+1x4+1x5 group 20 runs 37 best 4.50 solutions 0 hist 4.50:3 4.75:5 5.00:18 5.25:11
+z20:4x5/1x5/4x1+2x4 group 20 runs 40 best 10.00 solutions 0 hist 10.00:40
+z20:4x5/1x5/4x1+2x2+1x4 group 20 runs 40 best 4.00 solutions 0 hist 4.00:40
+z20:4x5/1x5/6x1+1x2+1x4 group 20 runs 39 best 4.00 solutions 0 hist 4.00:10 5.00:19 5.50:7 5.75:3
+z20:4x5/1x5/8x1+1x4 group 20 runs 42 best 4.00 solutions 0 hist 4.00:1 4.50:1 5.00:5 5.25:3
+z10:2x10/1x5/1x2+1x10 group 10 runs 48 best 1.00 solutions 0 hist 1.00:47 2.00:1
+z10:2x10/1x5/6x2 group 10 runs 45 best 6.00 solutions 0 hist 6.00:45
+z10:2x10/1x5/2x1+1x10 group 10 runs 1 best 0.00 solutions 1 hist 0.00:1
+z10:2x10/1x5/2x1+5x2 group 10 runs 44 best 6.00 solutions 0 hist 6.00:44
+z10:2x5+1x10/1x5/1x2+1x10 group 10 runs 44 best 2.00 solutions 0 hist 2.00:23 3.00:21
+z10:2x5+1x10/1x5/6x2 group 10 runs 44 best 7.00 solutions 0 hist 7.00:44
+z10:2x5+1x10/1x5/2x1+1x10 group 10 runs 46 best 2.00 solutions 0 hist 2.00:44 2.50:2
+z10:2x5+1x10/1x5/2x1+5x2 group 10 runs 43 best 6.00 solutions 0 hist 6.00:43
+z10:4x5/1x5/1x2+1x10 group 10 runs 46 best 6.00 solutions 0 hist 6.00:46
+z10:4x5/1x5/1x2+2x5 group 10 runs 42 best 0.50 solutions 0 hist 0.50:3 1.00:21 1.50:17 2.00:1
+z10:4x5/1x5/6x2 group 10 runs 43 best 8.00 solutions 0 hist 8.00:43
+z10:4x5/1x5/1x1+3x2+1x5 group 10 runs 43 best 2.00 solutions 0 hist 2.00:43
+z10:4x5/1x5/2x1+1x10 group 10 runs 44 best 6.00 solutions 0 hist 6.00:44
+z10:4x5/1x5/2x1+5x2 group 10 runs 41 best 6.00 solutions 0 hist 6.00:41
+z10:4x5/1x5/3x1+2x2+1x5 group 10 runs 42 best 1.50 solutions 0 hist 1.50:37 2.00:5
+z10:4x5/1x5/4x1+4x2 group 10 runs 42 best 6.00 solutions 0 hist 6.00:42
+z10:4x5/1x5/5x1+1x2+1x5 group 10 runs 41 best 1.50 solutions 0 hist 1.50:22 2.00:19
+z10:4x5/1x5/6x1+3x2 group 10 runs 41 best 6.00 solutions 0 hist 6.00:41
+z10:4x5/1x5/8x1+2x2 group 10 runs 42 best 6.00 solutions 0 hist 6.00:42
+z10:4x5/1x5/10x1+1x2 group 10 runs 41 best 6.00 solutions 0 hist 6.00:41
+z3:2x1+6x3/2x1+1x3/4x3 group 3 runs 40 best 3.00 solutions 0 hist 3.00:5 3.33:9 3.67:7 4.00:11
+z3:2x1+6x3/2x1+1x3/3x1+3x3 group 3 runs 41 best 2.00 solutions 0 hist 2.00:1 2.33:1 2.67:2 3.00:12
+z3:2x1+6x3/2x1+1x3/6x1+2x3 group 3 runs 4 best 0.00 solutions 1 hist 0.00:1 1.00:1 2.00:2
+z3:2x1+6x3/5x1/4x3 group 3 runs 40 best 2.33 solutions 0 hist 2.33:2 2.67:1 3.33:7 3.67:5
+z3:5x1+5x3/2x1+1x3/4x3 group 3 runs 39 best 3.67 solutions 0 hist 3.67:1 4.33:4 4.67:2 5.00:8
+z3:5x1+5x3/2x1+1x3/3x1+3x3 group 3 runs 42 best 3.33 solutions 0 hist 3.33:1 3.67:1 4.00:2 4.33:2
+z3:5x1+5x3/2x1+1x3/6x1+2x3 group 3 runs 43 best 15.33 solutions 0 hist 15.33:23 15.67:1 16.33:8 16.67:2
+z3:5x1+5x3/5x1/4x3 group 3 runs 38 best 6.00 solutions 0 hist 6.00:1 6.67:1 7.33:1 7.67:3
+## s647.txt
+z3:8x3/2x3/1x1+2x3 group 3 runs 13 best 0.00 solutions 1 hist 0.00:1 5.00:3 6.00:9
+z3:8x3/2x3/4x1+1x3 group 3 runs 18 best 3.00 solutions 0 hist 3.00:1 4.00:6 5.00:9 6.00:2
+z3:8x3/2x3/7x1 group 3 runs 19 best 8.00 solutions 0 hist 8.00:13 9.00:6
+z5:4x1+4x5/1x1+1x5/2x1+1x5 group 5 runs 20 best 5.20 solutions 0 hist 5.20:4 6.20:16
+z6:4x6/1x6/2x2+1x3 group 6 runs 18 best 3.50 solutions 0 hist 3.50:18
+z6:4x6/1x6/1x1+1x6 group 6 runs 20 best 3.00 solutions 0 hist 3.00:18 3.50:2
+z6:4x6/1x6/1x1+2x3 group 6 runs 19 best 3.00 solutions 0 hist 3.00:16 4.00:3
+z6:4x6/1x6/1x1+3x2 group 6 runs 19 best 5.00 solutions 0 hist 5.00:19
+z6:4x6/1x6/2x1+1x2+1x3 group 6 runs 19 best 3.00 solutions 0 hist 3.00:10 3.50:8 4.00:1
+z6:4x6/1x6/3x1+2x2 group 6 runs 19 best 4.50 solutions 0 hist 4.50:19
+z6:4x6/1x6/4x1+1x3 group 6 runs 21 best 5.00 solutions 0 hist 5.00:21
+z6:4x6/1x6/5x1+1x2 group 6 runs 22 best 6.00 solutions 0 hist 6.00:22
+z6:4x6/1x6/7x1 group 6 runs 21 best 7.00 solutions 0 hist 7.00:21
+z6:4x6/2x3/1x1+1x6 group 6 runs 21 best 3.00 solutions 0 hist 3.00:18 4.00:3
+z6:4x6/2x3/1x1+3x2 group 6 runs 20 best 4.00 solutions 0 hist 4.00:20
+z6:2x3+3x6/2x3/1x1+1x6 group 6 runs 21 best 5.50 solutions 0 hist 5.50:21
+z6:2x3+3x6/2x3/1x1+3x2 group 6 runs 20 best 5.50 solutions 0 hist 5.50:20
+z4:6x4/1x2+1x4/1x1+1x2+1x4 group 4 runs 1 best 0.00 solutions 1 hist 0.00:1
+z4:6x4/1x2+1x4/3x1+1x4 group 4 runs 19 best 3.00 solutions 0 hist 3.00:4 3.50:13 4.00:2
+z4:6x4/2x1+1x4/1x1+1x2+1x4 group 4 runs 20 best 3.00 solutions 0 hist 3.00:2 4.00:1 4.50:9 5.00:8
+z4:6x4/2x1+1x4/3x1+1x4 group 4 runs 19 best 3.00 solutions 0 hist 3.00:13 4.00:6
+z4:2x2+5x4/1x2+1x4/1x1+1x2+1x4 group 4 runs 20 best 5.00 solutions 0 hist 5.00:4 5.50:8 6.00:6 6.50:2
+z4:2x2+5x4/1x2+1x4/3x1+1x4 group 4 runs 20 best 5.25 solutions 0 hist 5.25:20
+z4:2x2+5x4/2x1+1x4/1x1+1x2+1x4 group 4 runs 20 best 6.00 solutions 0 hist 6.00:13 6.50:1 7.00:3 9.50:2
+z4:2x2+5x4/2x1+1x4/3x1+1x4 group 4 runs 21 best 8.50 solutions 0 hist 8.50:9 9.00:6 9.50:3 10.50:3
+z4:2x1+1x2+5x4/1x2+1x4/1x1+1x2+1x4 group 4 no start
+z4:2x1+1x2+5x4/1x2+1x4/3x1+1x4 group 4 no start
+z4:2x1+1x2+5x4/2x1+1x4/1x1+1x2+1x4 group 4 runs 19 best 5.50 solutions 0 hist 5.50:7 6.00:3 6.50:1 7.00:3
+z4:2x1+1x2+5x4/2x1+1x4/3x1+1x4 group 4 runs 20 best 7.50 solutions 0 hist 7.50:2 8.00:12 9.50:2 10.00:4
+z4:4x1+5x4/1x2+1x4/1x1+1x2+1x4 group 4 no start
+z4:4x1+5x4/1x2+1x4/3x1+1x4 group 4 no start
+z4:4x1+5x4/2x1+1x4/1x1+1x2+1x4 group 4 runs 20 best 6.00 solutions 0 hist 6.00:13 7.75:2 8.00:1 10.00:2
+z4:4x1+5x4/2x1+1x4/3x1+1x4 group 4 runs 21 best 7.00 solutions 0 hist 7.00:13 8.00:1 10.00:7
+z2:12x2/3x2/1x1+3x2 group 2 runs 20 best 9.50 solutions 0 hist 9.50:1 10.50:3 11.00:3 11.50:5
+z2:12x2/3x2/3x1+2x2 group 2 runs 20 best 9.50 solutions 0 hist 9.50:1 10.00:3 10.50:1 11.00:2
+z2:12x2/3x2/5x1+1x2 group 2 runs 18 best 9.00 solutions 0 hist 9.00:2 9.50:2 10.00:2 10.50:1
+z2:12x2/3x2/7x1 group 2 runs 19 best 10.00 solutions 0 hist 10.00:2 11.00:9 12.00:7 13.00:1
+z2:12x2/2x1+2x2/1x1+3x2 group 2 runs 19 best 9.00 solutions 0 hist 9.00:2 9.50:2 10.50:2 11.00:4
+z2:12x2/2x1+2x2/3x1+2x2 group 2 runs 7 best 0.00 solutions 1 hist 0.00:1 5.00:1 6.00:1 9.00:3
+z2:12x2/4x1+1x2/1x1+3x2 group 2 runs 18 best 8.00 solutions 0 hist 8.00:2 8.50:1 9.00:1 10.00:3
+z2:12x2/6x1/1x1+3x2 group 2 runs 19 best 8.00 solutions 0 hist 8.00:3 9.00:13 10.00:3
+z2:2x1+11x2/2x1+2x2/1x1+3x2 group 2 runs 19 best 9.00 solutions 0 hist 9.00:1 10.00:2 10.50:4 11.00:6
+z2:2x1+11x2/2x1+2x2/3x1+2x2 group 2 runs 19 best 7.50 solutions 0 hist 7.50:1 9.00:1 9.50:1 10.00:7
+z2:2x1+11x2/4x1+1x2/1x1+3x2 group 2 runs 19 best 9.00 solutions 0 hist 9.00:1 9.50:1 10.00:6 10.50:5
+z2:2x1+11x2/6x1/1x1+3x2 group 2 runs 20 best 9.00 solutions 0 hist 9.00:1 10.00:9 11.00:7 12.00:3
+z2:4x1+10x2/2x1+2x2/1x1+3x2 group 2 runs 20 best 9.50 solutions 0 hist 9.50:2 10.50:3 11.00:4 11.50:4
+z2:4x1+10x2/2x1+2x2/3x1+2x2 group 2 runs 20 best 10.00 solutions 0 hist 10.00:1 10.50:2 11.00:2 11.50:3
+z2:4x1+10x2/4x1+1x2/1x1+3x2 group 2 runs 20 best 11.00 solutions 0 hist 11.00:2 11.50:3 12.00:2 12.50:6
+z2:4x1+10x2/6x1/1x1+3x2 group 2 runs 20 best 11.50 solutions 0 hist 11.50:2 12.00:1 12.50:6 13.00:4
+z2:6x1+9x2/2x1+2x2/1x1+3x2 group 2 runs 20 best 11.00 solutions 0 hist 11.00:1 11.50:4 12.00:3 12.50:7
+z2:6x1+9x2/2x1+2x2/3x1+2x2 group 2 runs 20 best 16.50 solutions 0 hist 16.50:2 17.00:2 17.50:5 18.00:8
+z2:6x1+9x2/4x1+1x2/1x1+3x2 group 2 runs 21 best 13.00 solutions 0 hist 13.00:1 13.50:2 14.00:4 14.50:5
+z2:6x1+9x2/6x1/1x1+3x2 group 2 runs 21 best 14.00 solutions 0 hist 14.00:1 15.00:5 15.50:5 16.00:3
+## s6511.txt
+z5:6x5/1x1+1x5/1x1+2x5 group 5 runs 37 best 1.00 solutions 0 hist 1.00:19 2.00:18
+z5:6x5/1x1+1x5/6x1+1x5 group 5 runs 2 best 0.00 solutions 1 hist 0.00:1 1.00:1
+z5:6x5/1x1+1x5/11x1 group 5 runs 1 best 0.00 solutions 1 hist 0.00:1
+z5:6x5/6x1/1x1+2x5 group 5 runs 1 best 0.00 solutions 1 hist 0.00:1
+z5:5x1+5x5/1x1+1x5/1x1+2x5 group 5 runs 8 best 0.00 solutions 1 hist 0.00:1 1.00:4 1.80:3
+z15:2x15/2x3/1x1+2x5 group 15 runs 1 best 0.00 solutions 1 hist 0.00:1
+z20:3x10/1x1+1x5/1x2+1x4+1x5 group 20 no start
+z20:3x10/1x1+1x5/1x1+1x2+2x4 group 20 no start
+z20:3x10/1x1+1x5/1x1+3x2+1x4 group 20 no start
+z20:3x10/1x1+1x5/2x1+1x4+1x5 group 20 no start
+z20:3x10/1x1+1x5/3x1+2x4 group 20 no start
+z20:3x10/1x1+1x5/3x1+2x2+1x4 group 20 no start
+z20:3x10/1x1+1x5/5x1+1x2+1x4 group 20 no start
+z20:3x10/1x1+1x5/7x1+1x4 group 20 no start
+z20:2x5+2x10/1x1+1x5/1x2+1x4+1x5 group 20 runs 32 best 3.75 solutions 0 hist 3.75:5 4.00:14 4.25:10 4.50:3
+z20:2x5+2x10/1x1+1x5/1x1+1x2+2x4 group 20 runs 33 best 6.00 solutions 0 hist 6.00:33
+z20:2x5+2x10/1x1+1x5/1x1+3x2+1x4 group 20 runs 32 best 3.25 solutions 0 hist 3.25:32
+z20:2x5+2x10/1x1+1x5/2x1+1x4+1x5 group 20 runs 30 best 4.00 solutions 0 hist 4.00:15 4.25:3 4.50:6 4.75:2
+z20:2x5+2x10/1x1+1x5/3x1+2x4 group 20 runs 26 best 5.50 solutions 0 hist 5.50:26
+z20:2x5+2x10/1x1+1x5/3x1+2x2+1x4 group 20 runs 26 best 2.25 solutions 0 hist 2.25:24 2.75:2
+z20:2x5+2x10/1x1+1x5/5x1+1x2+1x4 group 20 runs 29 best 4.25 solutions 0 hist 4.25:26 4.50:3
+z20:2x5+2x10/1x1+1x5/7x1+1x4 group 20 runs 32 best 8.00 solutions 0 hist 8.00:31 8.25:1
+z20:4x5+1x10/1x1+1x5/1x2+1x4+1x5 group 20 runs 30 best 6.25 solutions 0 hist 6.25:3 6.75:9 7.00:11 7.25:3
+z20:4x5+1x10/1x1+1x5/1x1+1x2+2x4 group 20 runs 31 best 12.75 solutions 0 hist 12.75:31
+z20:4x5+1x10/1x1+1x5/1x1+3x2+1x4 group 20 runs 30 best 7.25 solutions 0 hist 7.25:17 7.50:13
+z20:4x5+1x10/1x1+1x5/2x1+1x4+1x5 group 20 runs 33 best 5.75 solutions 0 hist 5.75:1 6.00:3 6.25:8 6.50:7
+z20:4x5+1x10/1x1+1x5/3x1+2x4 group 20 runs 34 best 12.00 solutions 0 hist 12.00:34
+z20:4x5+1x10/1x1+1x5/3x1+2x2+1x4 group 20 runs 33 best 6.00 solutions 0 hist 6.00:1 6.25:10 6.50:18 6.75:4
+z20:4x5+1x10/1x1+1x5/5x1+1x2+1x4 group 20 runs 33 best 6.00 solutions 0 hist 6.00:5 6.25:11 6.50:16 6.75:1
+z20:4x5+1x10/1x1+1x5/7x1+1x4 group 20 runs 31 best 6.25 solutions 0 hist 6.25:4 6.50:20 6.75:7
+z20:6x5/1x1+1x5/1x2+1x4+1x5 group 20 runs 32 best 10.50 solutions 0 hist 10.50:5 10.75:8 11.00:13 11.25:6
+z20:6x5/1x1+1x5/1x1+1x2+2x4 group 20 runs 32 best 21.50 solutions 0 hist 21.50:32
+z20:6x5/1x1+1x5/1x1+3x2+1x4 group 20 runs 32 best 12.00 solutions 0 hist 12.00:32
+z20:6x5/1x1+1x5/2x1+1x4+1x5 group 20 runs 34 best 9.50 solutions 0 hist 9.50:1 9.75:6 10.00:12 10.25:13
+z20:6x5/1x1+1x5/3x1+2x4 group 20 runs 34 best 19.75 solutions 0 hist 19.75:8 20.00:26
+z20:6x5/1x1+1x5/3x1+2x2+1x4 group 20 runs 37 best 10.50 solutions 0 hist 10.50:5 10.75:22 11.00:10
+z20:6x5/1x1+1x5/5x1+1x2+1x4 group 20 runs 35 best 9.50 solutions 0 hist 9.50:1 10.00:10 10.25:22 10.50:2
+z20:6x5/1x1+1x5/7x1+1x4 group 20 runs 33 best 9.25 solutions 0 hist 9.25:1 9.50:10 9.75:20 10.00:2
+z10:3x10/3x2/1x1+1x10 group 10 runs 1 best 0.00 solutions 1 hist 0.00:1
+z10:3x10/3x2/1x1+2x5 group 10 runs 1 best 0.00 solutions 1 hist 0.00:1
+z10:2x5+2x10/1x1+1x5/1x1+1x10 group 10 runs 39 best 1.00 solutions 0 hist 1.00:21 1.50:14 2.00:4
+z10:2x5+2x10/1x1+1x5/1x1+5x2 group 10 runs 1 best 0.00 solutions 1 hist 0.00:1
+z10:2x5+2x10/2x1+2x2/1x1+1x10 group 10 runs 2 best 0.00 solutions 1 hist 0.00:1 0.50:1
+z10:2x5+2x10/4x1+1x2/1x1+1x10 group 10 no start
+z10:2x5+2x10/6x1/1x1+1x10 group 10 no start
+z10:4x5+1x10/1x1+1x5/1x1+1x10 group 10 runs 37 best 4.00 solutions 0 hist 4.00:10 4.50:19 5.00:8
+z10:4x5+1x10/1x1+1x5/1x1+5x2 group 10 runs 33 best 1.50 solutions 0 hist 1.50:33
+z10:4x5+1x10/4x1+1x2/1x1+1x10 group 10 runs 33 best 1.00 solutions 0 hist 1.00:29 2.00:4
+z10:4x5+1x10/6x1/1x1+1x10 group 10 no start
+z10:6x5/1x1+1x5/3x2+1x5 group 10 runs 31 best 3.50 solutions 0 hist 3.50:10 4.00:9 4.50:4 5.00:8
+z10:6x5/1x1+1x5/1x1+1x10 group 10 runs 34 best 8.50 solutions 0 hist 8.50:14 9.00:4 9.50:16
+z10:6x5/1x1+1x5/1x1+5x2 group 10 runs 35 best 6.50 solutions 0 hist 6.50:35
+z10:6x5/1x1+1x5/2x1+2x2+1x5 group 10 runs 35 best 1.50 solutions 0 hist 1.50:1 2.00:6 2.50:10 3.00:9
+z10:6x5/1x1+1x5/3x1+4x2 group 10 runs 36 best 5.00 solutions 0 hist 5.00:35 5.50:1
+z10:6x5/1x1+1x5/4x1+1x2+1x5 group 10 runs 26 best 0.00 solutions 1 hist 0.00:1 0.50:3 1.00:9 1.50:9
+z10:6x5/1x1+1x5/5x1+3x2 group 10 runs 34 best 3.50 solutions 0 hist 3.50:20 4.00:14
+z10:6x5/1x1+1x5/7x1+2x2 group 10 runs 30 best 1.00 solutions 0 hist 1.00:2 1.50:14 2.00:11 2.50:3
+z10:6x5/1x1+1x5/9x1+1x2 group 10 runs 30 best 0.50 solutions 0 hist 0.50:8 1.00:16 1.50:6
+z10:6x5/6x1/1x1+1x10 group 10 runs 29 best 8.00 solutions 0 hist 8.00:29
+z10:1x1+2x2+1x5+2x10/1x1+1x5/1x1+1x10 group 10 runs 1 best 0.00 solutions 1 hist 0.00:1
+z10:1x1+2x2+3x5+1x10/1x1+1x5/1x1+1x10 group 10 runs 4 best 0.00 solutions 1 hist 0.00:1 1.50:3
+z10:1x1+2x2+5x5/1x1+1x5/1x1+1x10 group 10 runs 31 best 5.00 solutions 0 hist 5.00:17 5.50:10 6.00:4
+z10:3x1+1x2+1x5+2x10/1x1+1x5/1x1+1x10 group 10 runs 1 best 0.00 solutions 1 hist 0.00:1
+z10:3x1+1x2+3x5+1x10/1x1+1x5/1x1+1x10 group 10 runs 3 best 0.00 solutions 1 hist 0.00:1 1.50:1 2.30:1
+z10:3x1+1x2+5x5/1x1+1x5/1x1+1x10 group 10 runs 32 best 6.80 solutions 0 hist 6.80:28 6.90:4
+z10:5x1+1x5+2x10/1x1+1x5/1x1+1x10 group 10 runs 6 best 0.00 solutions 1 hist 0.00:1 0.90:5
+z10:5x1+3x5+1x10/1x1+1x5/1x1+1x10 group 10 runs 36 best 2.00 solutions 0 hist 2.00:5 2.50:17 2.80:7 3.00:3
+z10:5x1+5x5/1x1+1x5/1x1+1x10 group 10 runs 35 best 7.40 solutions 0 hist 7.40:35
+z3:10x3/2x3/2x1+3x3 group 3 runs 32 best 1.00 solutions 0 hist 1.00:2 2.00:7 3.00:18 4.00:5
+z3:10x3/2x3/5x1+2x3 group 3 runs 4 best 0.00 solutions 1 hist 0.00:1 3.00:3
+z3:10x3/2x3/8x1+1x3 group 3 runs 31 best 1.00 solutions 0 hist 1.00:6 2.00:9 3.00:12 4.00:2
+z3:10x3/2x3/11x1 group 3 runs 25 best 1.00 solutions 0 hist 1.00:1 2.00:3 3.00:10 4.00:9
+z3:6x1+8x3/3x1+1x3/5x1+2x3 group 3 runs 27 best 2.33 solutions 0 hist 2.33:1 2.67:5 3.00:6 3.33:1
+## s6512.txt
+z5:6x5/1x1+1x5/2x1+2x5 group 5 runs 33 best 5.00 solutions 0 hist 5.00:3 6.00:6 7.00:10 8.00:11
+z5:6x5/1x1+1x5/7x1+1x5 group 5 runs 31 best 3.00 solutions 0 hist 3.00:3 4.00:6 5.00:9 6.00:9
+z5:6x5/1x1+1x5/12x1 group 5 runs 14 best 0.00 solutions 1 hist 0.00:1 1.00:3 2.00:10
+z5:6x5/6x1/2x1+2x5 group 5 runs 31 best 2.00 solutions 0 hist 2.00:2 3.00:5 4.00:3 5.00:5
+z5:5x1+5x5/1x1+1x5/2x1+2x5 group 5 runs 32 best 4.00 solutions 0 hist 4.00:1 5.00:6 6.00:7 7.00:10
+z15:2x15/2x3/2x1+2x5 group 15 runs 33 best 2.00 solutions 0 hist 2.00:29 3.00:4
+z15:2x15/1x1+1x5/4x3 group 15 runs 1 best 0.00 solutions 1 hist 0.00:1
+z20:1x10+1x20/1x1+1x5/3x4 group 20 runs 1 best 0.00 solutions 1 hist 0.00:1
+z20:3x10/1x1+1x5/3x4 group 20 runs 32 best 5.00 solutions 0 hist 5.00:32
+z20:3x10/1x1+1x5/2x2+2x4 group 20 runs 31 best 4.50 solutions 0 hist 4.50:31
+z20:3x10/1x1+1x5/4x2+1x4 group 20 runs 31 best 1.50 solutions 0 hist 1.50:31
+z20:3x10/1x1+1x5/1x1+1x2+1x4+1x5 group 20 no start
+z20:3x10/1x1+1x5/2x1+1x2+2x4 group 20 no start
+z20:3x10/1x1+1x5/2x1+3x2+1x4 group 20 no start
+z20:3x10/1x1+1x5/3x1+1x4+1x5 group 20 no start
+z20:3x10/1x1+1x5/4x1+2x4 group 20 no start
+z20:3x10/1x1+1x5/4x1+2x2+1x4 group 20 no start
+z20:3x10/1x1+1x5/6x1+1x2+1x4 group 20 no start
+z20:3x10/1x1+1x5/8x1+1x4 group 20 no start
+z20:2x5+1x20/1x1+1x5/3x4 group 20 runs 31 best 8.50 solutions 0 hist 8.50:31
+z20:2x5+2x10/1x1+1x5/3x4 group 20 runs 31 best 12.00 solutions 0 hist 12.00:31
+z20:2x5+2x10/1x1+1x5/2x2+2x4 group 20 runs 28 best 8.00 solutions 0 hist 8.00:28
+z20:2x5+2x10/1x1+1x5/4x2+1x4 group 20 runs 30 best 4.50 solutions 0 hist 4.50:24 5.00:6
+z20:2x5+2x10/1x1+1x5/1x1+1x2+1x4+1x5 group 20 runs 30 best 5.50 solutions 0 hist 5.50:4 5.75:2 6.00:9 6.25:6
+z20:2x5+2x10/1x1+1x5/2x1+1x2+2x4 group 20 runs 30 best 8.00 solutions 0 hist 8.00:30
+z20:2x5+2x10/1x1+1x5/2x1+3x2+1x4 group 20 runs 27 best 4.00 solutions 0 hist 4.00:27
+z20:2x5+2x10/1x1+1x5/3x1+1x4+1x5 group 20 runs 31 best 6.25 solutions 0 hist 6.25:4 6.50:3 6.75:8 8.00:8
+z20:2x5+2x10/1x1+1x5/4x1+2x4 group 20 runs 31 best 8.00 solutions 0 hist 8.00:31
+z20:2x5+2x10/1x1+1x5/4x1+2x2+1x4 group 20 runs 29 best 4.00 solutions 0 hist 4.00:27 4.50:2
+z20:2x5+2x10/1x1+1x5/6x1+1x2+1x4 group 20 runs 31 best 7.50 solutions 0 hist 7.50:27 8.00:4
+z20:2x5+2x10/1x1+1x5/8x1+1x4 group 20 runs 32 best 12.50 solutions 0 hist 12.50:32
+z20:4x5+1x10/1x1+1x5/3x4 group 20 runs 29 best 22.00 solutions 0 hist 22.00:29
+z20:4x5+1x10/1x1+1x5/2x2+2x4 group 20 runs 28 best 15.50 solutions 0 hist 15.50:28
+z20:4x5+1x10/1x1+1x5/4x2+1x4 group 20 runs 27 best 8.50 solutions 0 hist 8.50:21 9.00:6
+z20:4x5+1x10/1x1+1x5/1x1+1x2+1x4+1x5 group 20 runs 27 best 9.00 solutions 0 hist 9.00:3 9.25:5 9.50:6 9.75:2
+z20:4x5+1x10/1x1+1x5/2x1+1x2+2x4 group 20 runs 26 best 15.50 solutions 0 hist 15.50:26
+z20:4x5+1x10/1x1+1x5/2x1+3x2+1x4 group 20 runs 27 best 8.50 solutions 0 hist 8.50:24 8.75:3
+z20:4x5+1x10/1x1+1x5/3x1+1x4+1x5 group 20 runs 28 best 8.25 solutions 0 hist 8.25:1 8.50:1 9.25:1 9.50:10
+z20:4x5+1x10/1x1+1x5/4x1+2x4 group 20 runs 28 best 15.00 solutions 0 hist 15.00:16 15.25:11 15.50:1
+z20:4x5+1x10/1x1+1x5/4x1+2x2+1x4 group 20 runs 28 best 8.50 solutions 0 hist 8.50:16 8.75:10 9.00:2
+z20:4x5+1x10/1x1+1x5/6x1+1x2+1x4 group 20 runs 29 best 8.50 solutions 0 hist 8.50:3 8.75:19 9.00:7
+z20:4x5+1x10/1x1+1x5/8x1+1x4 group 20 runs 29 best 8.50 solutions 0 hist 8.50:9 8.75:13 9.00:7
+z20:6x5/1x1+1x5/3x4 group 20 runs 29 best 36.00 solutions 0 hist 36.00:29
+z20:6x5/1x1+1x5/2x2+2x4 group 20 runs 30 best 25.00 solutions 0 hist 25.00:30
+z20:6x5/1x1+1x5/4x2+1x4 group 20 runs 30 best 14.00 solutions 0 hist 14.00:30
+z20:6x5/1x1+1x5/1x1+1x2+1x4+1x5 group 20 runs 28 best 13.50 solutions 0 hist 13.50:3 13.75:4 14.00:12 14.25:5
+z20:6x5/1x1+1x5/2x1+1x2+2x4 group 20 runs 27 best 25.00 solutions 0 hist 25.00:27
+z20:6x5/1x1+1x5/2x1+3x2+1x4 group 20 runs 28 best 14.00 solutions 0 hist 14.00:28
+z20:6x5/1x1+1x5/3x1+1x4+1x5 group 20 runs 25 best 12.75 solutions 0 hist 12.75:1 13.00:4 13.25:6 13.50:10
+z20:6x5/1x1+1x5/4x1+2x4 group 20 runs 25 best 24.00 solutions 0 hist 24.00:2 24.25:8 24.50:13 24.75:2
+z20:6x5/1x1+1x5/4x1+2x2+1x4 group 20 runs 26 best 13.50 solutions 0 hist 13.50:2 13.75:8 14.00:15 14.25:1
+z20:6x5/1x1+1x5/6x1+1x2+1x4 group 20 runs 26 best 12.75 solutions 0 hist 12.75:3 13.00:1 13.25:7 13.50:13
+z20:6x5/1x1+1x5/8x1+1x4 group 20 runs 26 best 12.50 solutions 0 hist 12.50:2 12.75:13 13.00:10 13.25:1
+z10:3x10/3x2/1x2+1x10 group 10 runs 3 best 0.00 solutions 1 hist 0.00:1 2.00:2
+z10:3x10/3x2/1x2+2x5 group 10 runs 1 best 0.00 solutions 1 hist 0.00:1
+z10:3x10/3x2/2x1+1x10 group 10 runs 6 best 0.00 solutions 1 hist 0.00:1 1.00:2 2.00:1 3.00:2
+z10:3x10/3x2/2x1+2x5 group 10 runs 3 best 0.00 solutions 1 hist 0.00:1 1.00:2
+z10:3x10/1x1+1x5/1x2+1x10 group 10 runs 28 best 2.00 solutions 0 hist 2.00:10 3.00:16 4.00:2
+z10:3x10/1x1+1x5/6x2 group 10 runs 1 best 0.00 solutions 1 hist 0.00:1
+z10:3x10/2x1+2x2/1x2+1x10 group 10 runs 4 best 0.00 solutions 1 hist 0.00:1 1.00:3
+z10:3x10/4x1+1x2/1x2+1x10 group 10 runs 2 best 0.00 solutions 1 hist 0.00:1 1.00:1
+z10:3x10/6x1/1x2+1x10 group 10 runs 2 best 0.00 solutions 1 hist 0.00:1 1.00:1
+z10:2x5+2x10/3x2/1x2+1x10 group 10 runs 1 best 0.00 solutions 1 hist 0.00:1
+z10:2x5+2x10/1x1+1x5/1x2+1x10 group 10 runs 29 best 2.00 solutions 0 hist 2.00:1 3.00:10 4.00:13 5.00:5
+z10:2x5+2x10/1x1+1x5/6x2 group 10 runs 1 best 0.00 solutions 1 hist 0.00:1
+z10:2x5+2x10/1x1+1x5/2x1+1x10 group 10 runs 33 best 3.00 solutions 0 hist 3.00:18 4.00:10 4.50:1 5.00:3
+z10:2x5+2x10/1x1+1x5/2x1+5x2 group 10 runs 1 best 0.00 solutions 1 hist 0.00:1
+z10:2x5+2x10/2x1+2x2/1x2+1x10 group 10 runs 2 best 0.00 solutions 1 hist 0.00:1 1.00:1
+z10:2x5+2x10/2x1+2x2/2x1+1x10 group 10 runs 3 best 0.00 solutions 1 hist 0.00:1 1.00:1 2.00:1
+z10:2x5+2x10/4x1+1x2/1x2+1x10 group 10 runs 3 best 0.00 solutions 1 hist 0.00:1 1.00:2
+z10:2x5+2x10/4x1+1x2/2x1+1x10 group 10 no start
+z10:2x5+2x10/6x1/1x2+1x10 group 10 runs 2 best 0.00 solutions 1 hist 0.00:1 1.00:1
+z10:2x5+2x10/6x1/2x1+1x10 group 10 no start
+z10:4x5+1x10/3x2/1x2+1x10 group 10 runs 29 best 1.00 solutions 0 hist 1.00:4 2.00:14 3.00:9 4.00:2
+z10:4x5+1x10/1x1+1x5/1x2+1x10 group 10 runs 28 best 4.00 solutions 0 hist 4.00:1 5.00:2 6.00:7 7.00:9
+z10:4x5+1x10/1x1+1x5/6x2 group 10 runs 28 best 3.00 solutions 0 hist 3.00:25 4.00:3
+z10:4x5+1x10/1x1+1x5/2x1+1x10 group 10 runs 30 best 5.00 solutions 0 hist 5.00:1 6.00:4 6.50:2 7.00:14
+z10:4x5+1x10/1x1+1x5/2x1+5x2 group 10 runs 29 best 3.00 solutions 0 hist 3.00:27 3.50:1 4.00:1
+z10:4x5+1x10/2x1+2x2/1x2+1x10 group 10 runs 30 best 1.00 solutions 0 hist 1.00:2 2.00:15 3.00:13
+z10:4x5+1x10/4x1+1x2/1x2+1x10 group 10 runs 30 best 1.00 solutions 0 hist 1.00:3 2.00:7 3.00:16 4.00:4
+z10:4x5+1x10/4x1+1x2/2x1+1x10 group 10 runs 33 best 2.00 solutions 0 hist 2.00:23 3.00:10
+z10:4x5+1x10/6x1/1x2+1x10 group 10 runs 28 best 3.00 solutions 0 hist 3.00:25 4.00:3
+z10:4x5+1x10/6x1/2x1+1x10 group 10 no start
+z10:6x5/3x2/1x2+1x10 group 10 runs 27 best 4.00 solutions 0 hist 4.00:17 5.00:7 6.00:3
+z10:6x5/1x1+1x5/1x2+1x10 group 10 runs 27 best 10.00 solutions 0 hist 10.00:10 11.00:10 12.00:6 13.00:1
+z10:6x5/1x1+1x5/1x2+2x5 group 10 runs 29 best 2.00 solutions 0 hist 2.00:3 3.00:2 3.50:5 4.00:6
+z10:6x5/1x1+1x5/6x2 group 10 runs 30 best 9.00 solutions 0 hist 9.00:30
+z10:6x5/1x1+1x5/1x1+3x2+1x5 group 10 runs 31 best 6.00 solutions 0 hist 6.00:2 6.50:1 7.00:2 7.50:19
+z10:6x5/1x1+1x5/2x1+1x10 group 10 runs 32 best 10.00 solutions 0 hist 10.00:12 11.00:8 12.00:11 13.00:1
+z10:6x5/1x1+1x5/2x1+5x2 group 10 runs 30 best 9.00 solutions 0 hist 9.00:30
+z10:6x5/1x1+1x5/3x1+2x2+1x5 group 10 runs 29 best 3.50 solutions 0 hist 3.50:1 4.00:4 4.50:2 5.00:7
+z10:6x5/1x1+1x5/4x1+4x2 group 10 runs 29 best 8.00 solutions 0 hist 8.00:23 8.50:6
+z10:6x5/1x1+1x5/5x1+1x2+1x5 group 10 runs 24 best 2.00 solutions 0 hist 2.00:2 2.50:2 3.00:2 3.50:11
+z10:6x5/1x1+1x5/6x1+3x2 group 10 runs 26 best 5.50 solutions 0 hist 5.50:23 6.00:3
+z10:6x5/1x1+1x5/8x1+2x2 group 10 runs 26 best 2.00 solutions 0 hist 2.00:6 2.50:10 3.00:6 3.50:2
+z10:6x5/1x1+1x5/10x1+1x2 group 10 runs 6 best 0.00 solutions 1 hist 0.00:1 1.50:3 2.00:2
+z10:6x5/2x1+2x2/1x2+1x10 group 10 runs 27 best 4.00 solutions 0 hist 4.00:16 5.00:5 6.00:6
+z10:6x5/4x1+1x2/1x2+1x10 group 10 runs 26 best 6.00 solutions 0 hist 6.00:26
+z10:6x5/6x1/1x2+1x10 group 10 runs 30 best 9.00 solutions 0 hist 9.00:30
+z10:6x5/6x1/1x2+2x5 group 10 runs 32 best 0.00 solutions 1 hist 0.00:1 0.50:1 1.00:26 1.50:4
+z10:6x5/6x1/2x1+1x10 group 10 runs 33 best 9.00 solutions 0 hist 9.00:33
+z10:1x1+2x2+1x5+2x10/1x1+1x5/1x2+1x10 group 10 runs 23 best 0.00 solutions 1 hist 0.00:1 1.00:4 2.00:8 3.00:10
+z10:1x1+2x2+1x5+2x10/1x1+1x5/2x1+1x10 group 10 runs 37 best 1.00 solutions 0 hist 1.00:4 2.00:29 3.00:4
+z10:1x1+2x2+3x5+1x10/1x1+1x5/1x2+1x10 group 10 runs 5 best 0.00 solutions 1 hist 0.00:1 2.00:1 4.00:1 5.00:2
+z10:1x1+2x2+3x5+1x10/1x1+1x5/2x1+1x10 group 10 runs 34 best 1.00 solutions 0 hist 1.00:1 2.00:1 3.00:4 4.00:17
+z10:1x1+2x2+5x5/1x1+1x5/1x2+1x10 group 10 runs 32 best 6.00 solutions 0 hist 6.00:18 8.00:14
+z10:1x1+2x2+5x5/1x1+1x5/2x1+1x10 group 10 runs 33 best 6.00 solutions 0 hist 6.00:20 8.00:13
+z10:3x1+1x2+1x5+2x10/1x1+1x5/1x2+1x10 group 10 runs 33 best 2.00 solutions 0 hist 2.00:16 3.00:16 4.00:1
+z10:3x1+1x2+1x5+2x10/1x1+1x5/2x1+1x10 group 10 runs 31 best 0.00 solutions 1 hist 0.00:1 1.00:1 2.00:13 3.00:16
+z10:3x1+1x2+3x5+1x10/1x1+1x5/1x2+1x10 group 10 runs 16 best 0.00 solutions 1 hist 0.00:1 2.00:1 3.00:2 4.00:6
+z10:3x1+1x2+3x5+1x10/1x1+1x5/2x1+1x10 group 10 runs 25 best 0.00 solutions 1 hist 0.00:1 1.00:2 2.00:2 3.00:3
+z10:3x1+1x2+5x5/1x1+1x5/1x2+1x10 group 10 runs 30 best 8.00 solutions 0 hist 8.00:19 9.00:11
+z10:3x1+1x2+5x5/1x1+1x5/2x1+1x10 group 10 runs 32 best 8.00 solutions 0 hist 8.00:15 9.00:17
+z10:5x1+1x5+2x10/1x1+1x5/1x2+1x10 group 10 runs 15 best 0.00 solutions 1 hist 0.00:1 2.00:5 3.00:5 4.00:4
+z10:5x1+1x5+2x10/1x1+1x5/2x1+1x10 group 10 runs 32 best 1.00 solutions 0 hist 1.00:1 2.00:2 3.00:24 4.00:5
+z10:5x1+3x5+1x10/1x1+1x5/1x2+1x10 group 10 runs 29 best 2.00 solutions 0 hist 2.00:1 4.00:8 5.00:3 6.00:16
+z10:5x1+3x5+1x10/1x1+1x5/2x1+1x10 group 10 runs 33 best 2.00 solutions 0 hist 2.00:3 3.00:1 4.00:2 5.00:1
+z10:5x1+5x5/1x1+1x5/1x2+1x10 group 10 runs 34 best 10.00 solutions 0 hist 10.00:26 11.00:8
+z10:5x1+5x5/1x1+1x5/1x2+2x5 group 10 runs 31 best 2.00 solutions 0 hist 2.00:2 2.50:5 3.00:4 3.50:8
+z10:5x1+5x5/1x1+1x5/2x1+1x10 group 10 runs 33 best 10.00 solutions 0 hist 10.00:18 11.00:15
+z3:10x3/2x3/4x3 group 3 runs 31 best 11.00 solutions 0 hist 11.00:1 12.00:4 13.00:8 14.00:6
+z3:10x3/2x3/3x1+3x3 group 3 runs 26 best 9.00 solutions 0 hist 9.00:1 11.00:6 12.00:3 13.00:6
+z3:10x3/2x3/6x1+2x3 group 3 runs 26 best 10.00 solutions 0 hist 10.00:4 11.00:4 12.00:5 13.00:5
+z3:10x3/2x3/9x1+1x3 group 3 runs 26 best 10.00 solutions 0 hist 10.00:3 11.00:3 12.00:7 13.00:6
+z3:10x3/2x3/12x1 group 3 runs 24 best 11.00 solutions 0 hist 11.00:3 12.00:7 13.00:6 14.00:3
+z3:10x3/3x1+1x3/4x3 group 3 runs 26 best 9.00 solutions 0 hist 9.00:1 10.00:3 11.00:4 12.00:6
+z3:10x3/6x1/4x3 group 3 runs 27 best 7.00 solutions 0 hist 7.00:1 8.00:3 9.00:4 10.00:6
+z3:3x1+9x3/2x3/4x3 group 3 runs 27 best 9.67 solutions 0 hist 9.67:1 10.00:1 10.33:2 10.67:1
+z3:6x1+8x3/2x3/4x3 group 3 runs 27 best 9.00 solutions 0 hist 9.00:1 11.00:3 11.33:1 11.67:2
+## s657.txt
+z5:6x5/1x1+1x5/2x1+1x5 group 5 runs 13 best 7.00 solutions 0 hist 7.00:3 8.00:2 9.00:5 10.00:2
+z5:5x1+5x5/1x1+1x5/2x1+1x5 group 5 runs 13 best 13.00 solutions 0 hist 13.00:5 14.00:8
+z3:10x3/2x3/1x1+2x3 group 3 runs 13 best 12.00 solutions 0 hist 12.00:2 13.00:1 14.00:4 15.00:4
+z3:10x3/2x3/4x1+1x3 group 3 runs 13 best 12.00 solutions 0 hist 12.00:3 13.00:1 14.00:1 15.00:7
+z3:10x3/2x3/7x1 group 3 runs 12 best 19.00 solutions 0 hist 19.00:8 20.00:4
+z6:5x6/1x6/2x2+1x3 group 6 runs 13 best 9.00 solutions 0 hist 9.00:6 9.50:7
+z6:5x6/1x6/1x1+1x6 group 6 runs 11 best 8.00 solutions 0 hist 8.00:1 8.50:10
+z6:5x6/1x6/1x1+2x3 group 6 runs 11 best 10.00 solutions 0 hist 10.00:11
+z6:5x6/1x6/1x1+3x2 group 6 runs 10 best 11.00 solutions 0 hist 11.00:9 11.50:1
+z6:5x6/1x6/2x1+1x2+1x3 group 6 runs 9 best 8.50 solutions 0 hist 8.50:9
+z6:5x6/1x6/3x1+2x2 group 6 runs 10 best 10.00 solutions 0 hist 10.00:10
+z6:5x6/1x6/4x1+1x3 group 6 runs 10 best 10.00 solutions 0 hist 10.00:10
+z6:5x6/1x6/5x1+1x2 group 6 runs 11 best 11.00 solutions 0 hist 11.00:11
+z6:5x6/1x6/7x1 group 6 runs 10 best 13.00 solutions 0 hist 13.00:10
+z6:2x3+4x6/2x3/1x1+1x6 group 6 runs 10 best 10.50 solutions 0 hist 10.50:9 11.00:1
+z6:2x3+4x6/2x3/1x1+3x2 group 6 runs 10 best 11.00 solutions 0 hist 11.00:9 12.00:1
+z4:1x2+7x4/1x2+1x4/1x1+1x2+1x4 group 4 runs 10 best 9.00 solutions 0 hist 9.00:4 10.00:5 11.00:1
+z4:1x2+7x4/1x2+1x4/3x1+1x4 group 4 runs 10 best 10.00 solutions 0 hist 10.00:9 11.00:1
+z4:1x2+7x4/2x1+1x4/1x1+1x2+1x4 group 4 no start
+z4:1x2+7x4/2x1+1x4/3x1+1x4 group 4 no start
+z4:3x2+6x4/1x2+1x4/1x1+1x2+1x4 group 4 runs 10 best 13.25 solutions 0 hist 13.25:7 14.00:1 14.25:1 14.50:1
+z4:3x2+6x4/1x2+1x4/3x1+1x4 group 4 runs 10 best 15.00 solutions 0 hist 15.00:2 15.50:4 15.75:4
+z4:3x2+6x4/2x1+1x4/1x1+1x2+1x4 group 4 no start
+z4:3x2+6x4/2x1+1x4/3x1+1x4 group 4 no start
+z4:2x1+7x4/1x2+1x4/1x1+1x2+1x4 group 4 no start
+z4:2x1+7x4/1x2+1x4/3x1+1x4 group 4 no start
+z4:2x1+7x4/2x1+1x4/1x1+1x2+1x4 group 4 runs 10 best 10.00 solutions 0 hist 10.00:6 10.50:1 11.00:2 11.50:1
+z4:2x1+7x4/2x1+1x4/3x1+1x4 group 4 runs 10 best 8.00 solutions 0 hist 8.00:6 9.00:3 10.00:1
+z4:2x1+2x2+6x4/1x2+1x4/1x1+1x2+1x4 group 4 no start
+z4:2x1+2x2+6x4/1x2+1x4/3x1+1x4 group 4 no start
+z4:2x1+2x2+6x4/2x1+1x4/1x1+1x2+1x4 group 4 runs 10 best 14.75 solutions 0 hist 14.75:3 15.50:1 16.00:4 16.25:1
+z4:2x1+2x2+6x4/2x1+1x4/3x1+1x4 group 4 runs 11 best 17.00 solutions 0 hist 17.00:5 17.50:3 18.00:1 18.50:1
+z4:4x1+1x2+6x4/1x2+1x4/1x1+1x2+1x4 group 4 no start
+z4:4x1+1x2+6x4/1x2+1x4/3x1+1x4 group 4 no start
+z4:4x1+1x2+6x4/2x1+1x4/1x1+1x2+1x4 group 4 runs 10 best 14.75 solutions 0 hist 14.75:7 15.75:2 18.00:1
+z4:4x1+1x2+6x4/2x1+1x4/3x1+1x4 group 4 runs 10 best 16.00 solutions 0 hist 16.00:6 16.50:1 16.75:2 17.00:1
+z4:6x1+6x4/1x2+1x4/1x1+1x2+1x4 group 4 no start
+z4:6x1+6x4/1x2+1x4/3x1+1x4 group 4 no start
+z4:6x1+6x4/2x1+1x4/1x1+1x2+1x4 group 4 runs 10 best 15.50 solutions 0 hist 15.50:5 16.25:1 17.50:3 19.75:1
+z4:6x1+6x4/2x1+1x4/3x1+1x4 group 4 runs 10 best 16.25 solutions 0 hist 16.25:4 16.50:4 17.50:2
+## s758.txt
+z7:5x7/1x7/1x1+1x7 group 7 runs 11 best 5.00 solutions 0 hist 5.00:4 6.00:4 7.00:3
+z7:5x7/1x7/8x1 group 7 runs 9 best 10.00 solutions 0 hist 10.00:9
+z14:1x7+2x14/1x7/4x2 group 14 runs 10 best 8.50 solutions 0 hist 8.50:10
+z5:7x5/2x1+1x5/3x1+1x5 group 5 runs 10 best 7.00 solutions 0 hist 7.00:1 8.00:3 9.00:2 10.00:2
+z5:5x1+6x5/2x1+1x5/3x1+1x5 group 5 runs 10 best 11.00 solutions 0 hist 11.00:4 12.80:1 13.00:1 14.80:1
+z3:2x1+11x3/1x1+2x3/2x1+2x3 group 3 runs 10 best 16.33 solutions 0 hist 16.33:1 17.33:2 18.33:1 19.33:2
+z3:5x1+10x3/1x1+2x3/2x1+2x3 group 3 runs 10 best 20.33 solutions 0 hist 20.33:1 22.33:1 23.33:4 24.33:2
+z6:1x2+1x3+5x6/1x1+1x6/1x2+1x6 group 6 runs 9 best 8.67 solutions 0 hist 8.67:1 9.67:1 10.17:4 10.67:1
+z6:1x2+1x3+5x6/1x1+1x6/2x1+1x6 group 6 runs 9 best 10.17 solutions 0 hist 10.17:1 10.67:4 11.17:1 11.67:3
+z6:1x2+1x3+5x6/1x1+2x3/1x2+1x6 group 6 runs 9 best 10.17 solutions 0 hist 10.17:1 10.67:4 11.17:1 11.67:1
+z6:1x1+2x2+5x6/1x1+1x6/1x2+1x6 group 6 runs 10 best 11.67 solutions 0 hist 11.67:4 12.17:1 12.67:3 13.17:2
+z6:1x1+2x2+5x6/1x1+1x6/2x1+1x6 group 6 runs 10 best 10.67 solutions 0 hist 10.67:1 11.67:3 12.17:1 12.67:5
+z6:1x1+2x2+5x6/1x1+2x3/1x2+1x6 group 6 runs 10 best 12.17 solutions 0 hist 12.17:5 12.67:3 13.17:2
+z6:1x1+2x2+2x3+4x6/1x1+1x6/1x2+1x6 group 6 runs 10 best 12.17 solutions 0 hist 12.17:2 13.17:3 13.67:4 14.67:1
+z6:1x1+2x2+2x3+4x6/1x1+2x3/1x2+1x6 group 6 runs 10 best 15.17 solutions 0 hist 15.17:1 15.67:2 16.17:2 16.67:4
+z6:2x1+1x3+5x6/1x1+1x6/1x2+1x6 group 6 runs 9 best 9.17 solutions 0 hist 9.17:1 10.17:3 10.67:1 11.17:4
+z6:2x1+1x3+5x6/1x1+1x6/2x1+1x6 group 6 runs 10 best 11.17 solutions 0 hist 11.17:1 11.67:5 12.17:3 12.67:1
+z6:2x1+1x3+5x6/1x1+2x3/1x2+1x6 group 6 runs 9 best 12.17 solutions 0 hist 12.17:1 12.67:3 13.17:2 13.67:3
+z6:3x1+1x2+5x6/1x1+1x6/1x2+1x6 group 6 runs 10 best 11.17 solutions 0 hist 11.17:1 11.67:2 12.17:3 12.67:4
+z6:3x1+1x2+5x6/1x1+1x6/2x1+1x6 group 6 runs 9 best 10.67 solutions 0 hist 10.67:1 11.17:2 11.67:2 12.67:4
+z6:3x1+1x2+5x6/1x1+2x3/1x2+1x6 group 6 runs 11 best 12.17 solutions 0 hist 12.17:1 12.67:2 13.17:4 13.67:3
+z6:5x1+5x6/1x1+1x6/1x2+1x6 group 6 runs 11 best 10.67 solutions 0 hist 10.67:7 11.67:1 12.17:1 12.67:2
+z6:5x1+5x6/1x1+1x6/2x1+1x6 group 6 runs 12 best 10.67 solutions 0 hist 10.67:6 12.17:1 12.67:3 13.17:2
+z6:5x1+5x6/1x1+2x3/1x2+1x6 group 6 runs 10 best 13.67 solutions 0 hist 13.67:2 14.17:2 15.17:6
+## s859.txt
+z7:5x1+5x7/1x1+1x7/2x1+1x7 group 7 runs 11 best 11.43 solutions 0 hist 11.43:3 12.43:8
+z8:5x8/1x8/1x1+1x8 group 8 runs 10 best 9.00 solutions 0 hist 9.00:1 9.50:4 10.00:1 10.50:2
+z8:5x8/1x8/1x1+2x4 group 8 runs 9 best 8.00 solutions 0 hist 8.00:1 9.00:3 10.00:5
+z8:5x8/1x8/1x1+2x2+1x4 group 8 runs 8 best 6.00 solutions 0 hist 6.00:1 7.00:1 8.00:6
+z8:5x8/1x8/1x1+4x2 group 8 runs 8 best 10.00 solutions 0 hist 10.00:3 11.00:5
+z8:5x8/1x8/3x1+1x2+1x4 group 8 runs 9 best 7.00 solutions 0 hist 7.00:4 8.00:5
+z8:5x8/1x8/3x1+3x2 group 8 runs 9 best 10.00 solutions 0 hist 10.00:6 11.00:3
+z8:5x8/1x8/5x1+1x4 group 8 runs 9 best 7.00 solutions 0 hist 7.00:3 8.00:6
+z8:5x8/1x8/5x1+2x2 group 8 runs 9 best 9.00 solutions 0 hist 9.00:1 10.00:5 11.00:3
+z8:5x8/1x8/7x1+1x2 group 8 runs 8 best 11.00 solutions 0 hist 11.00:4 12.00:4
+z8:5x8/1x8/9x1 group 8 runs 8 best 13.00 solutions 0 hist 13.00:8
+z8:2x4+4x8/2x4/1x1+1x8 group 8 runs 9 best 11.25 solutions 0 hist 11.25:1 11.50:1 12.00:3 12.50:3
+z8:2x4+4x8/2x2+1x4/1x1+1x8 group 8 no start
+z8:2x4+4x8/4x2/1x1+1x8 group 8 no start
+z8:2x4+4x8/2x1+1x2+1x4/1x1+1x8 group 8 no start
+z8:2x4+4x8/2x1+3x2/1x1+1x8 group 8 no start
+z8:2x4+4x8/4x1+1x4/1x1+1x8 group 8 no start
+z8:2x4+4x8/4x1+2x2/1x1+1x8 group 8 no start
+z8:2x4+4x8/6x1+1x2/1x1+1x8 group 8 no start
+z8:2x4+4x8/8x1/1x1+1x8 group 8 no start
+z8:2x2+1x4+4x8/2x4/1x1+1x8 group 8 no start
+z8:2x2+1x4+4x8/2x2+1x4/1x1+1x8 group 8 runs 9 best 11.25 solutions 0 hist 11.25:2 11.50:1 11.75:1 11.88:1
+z8:2x2+1x4+4x8/4x2/1x1+1x8 group 8 no start
+z8:2x2+1x4+4x8/2x1+1x2+1x4/1x1+1x8 group 8 no start
+z8:2x2+1x4+4x8/2x1+3x2/1x1+1x8 group 8 no start
+z8:2x2+1x4+4x8/4x1+1x4/1x1+1x8 group 8 no start
+z8:2x2+1x4+4x8/4x1+2x2/1x1+1x8 group 8 no start
+z8:2x2+1x4+4x8/6x1+1x2/1x1+1x8 group 8 no start
+z8:2x2+1x4+4x8/8x1/1x1+1x8 group 8 no start
+z8:4x2+4x8/2x4/1x1+1x8 group 8 no start
+z8:4x2+4x8/2x2+1x4/1x1+1x8 group 8 no start
+z8:4x2+4x8/4x2/1x1+1x8 group 8 runs 10 best 15.38 solutions 0 hist 15.38:1 15.50:1 16.12:1 16.38:1
+z8:4x2+4x8/2x1+1x2+1x4/1x1+1x8 group 8 no start
+z8:4x2+4x8/2x1+3x2/1x1+1x8 group 8 no start
+z8:4x2+4x8/4x1+1x4/1x1+1x8 group 8 no start
+z8:4x2+4x8/4x1+2x2/1x1+1x8 group 8 no start
+z8:4x2+4x8/6x1+1x2/1x1+1x8 group 8 no start
+z8:4x2+4x8/8x1/1x1+1x8 group 8 no start
+z8:2x1+1x2+1x4+4x8/2x4/1x1+1x8 group 8 no start
+z8:2x1+1x2+1x4+4x8/2x2+1x4/1x1+1x8 group 8 no start
+z8:2x1+1x2+1x4+4x8/4x2/1x1+1x8 group 8 no start
+z8:2x1+1x2+1x4+4x8/2x1+1x2+1x4/1x1+1x8 group 8 no start
+z8:2x1+1x2+1x4+4x8/2x1+3x2/1x1+1x8 group 8 no start
+z8:2x1+1x2+1x4+4x8/4x1+1x4/1x1+1x8 group 8 no start
+z8:2x1+1x2+1x4+4x8/4x1+2x2/1x1+1x8 group 8 no start
+z8:2x1+1x2+1x4+4x8/6x1+1x2/1x1+1x8 group 8 no start
+z8:2x1+1x2+1x4+4x8/8x1/1x1+1x8 group 8 no start
+z8:2x1+3x2+4x8/2x4/1x1+1x8 group 8 no start
+z8:2x1+3x2+4x8/2x2+1x4/1x1+1x8 group 8 no start
+z8:2x1+3x2+4x8/4x2/1x1+1x8 group 8 no start
+z8:2x1+3x2+4x8/2x1+1x2+1x4/1x1+1x8 group 8 no start
+z8:2x1+3x2+4x8/2x1+3x2/1x1+1x8 group 8 no start
+z8:2x1+3x2+4x8/4x1+1x4/1x1+1x8 group 8 no start
+z8:2x1+3x2+4x8/4x1+2x2/1x1+1x8 group 8 no start
+z8:2x1+3x2+4x8/6x1+1x2/1x1+1x8 group 8 no start
+z8:2x1+3x2+4x8/8x1/1x1+1x8 group 8 no start
+z8:4x1+1x4+4x8/2x4/1x1+1x8 group 8 no start
+z8:4x1+1x4+4x8/2x2+1x4/1x1+1x8 group 8 no start
+z8:4x1+1x4+4x8/4x2/1x1+1x8 group 8 no start
+z8:4x1+1x4+4x8/2x1+1x2+1x4/1x1+1x8 group 8 no start
+z8:4x1+1x4+4x8/2x1+3x2/1x1+1x8 group 8 no start
+z8:4x1+1x4+4x8/4x1+1x4/1x1+1x8 group 8 no start
+z8:4x1+1x4+4x8/4x1+2x2/1x1+1x8 group 8 no start
+z8:4x1+1x4+4x8/6x1+1x2/1x1+1x8 group 8 no start
+z8:4x1+1x4+4x8/8x1/1x1+1x8 group 8 no start
+z8:4x1+2x2+4x8/2x4/1x1+1x8 group 8 no start
+z8:4x1+2x2+4x8/2x2+1x4/1x1+1x8 group 8 no start
+z8:4x1+2x2+4x8/4x2/1x1+1x8 group 8 no start
+z8:4x1+2x2+4x8/2x1+1x2+1x4/1x1+1x8 group 8 no start
+z8:4x1+2x2+4x8/2x1+3x2/1x1+1x8 group 8 no start
+z8:4x1+2x2+4x8/4x1+1x4/1x1+1x8 group 8 no start
+z8:4x1+2x2+4x8/4x1+2x2/1x1+1x8 group 8 no start
+z8:4x1+2x2+4x8/6x1+1x2/1x1+1x8 group 8 no start
+z8:4x1+2x2+4x8/8x1/1x1+1x8 group 8 no start
+z8:6x1+1x2+4x8/2x4/1x1+1x8 group 8 no start
+z8:6x1+1x2+4x8/2x2+1x4/1x1+1x8 group 8 no start
+z8:6x1+1x2+4x8/4x2/1x1+1x8 group 8 no start
+z8:6x1+1x2+4x8/2x1+1x2+1x4/1x1+1x8 group 8 no start
+z8:6x1+1x2+4x8/2x1+3x2/1x1+1x8 group 8 no start
+z8:6x1+1x2+4x8/4x1+1x4/1x1+1x8 group 8 no start
+z8:6x1+1x2+4x8/4x1+2x2/1x1+1x8 group 8 no start
+z8:6x1+1x2+4x8/6x1+1x2/1x1+1x8 group 8 no start
+z8:6x1+1x2+4x8/8x1/1x1+1x8 group 8 no start
+z8:8x1+4x8/2x4/1x1+1x8 group 8 no start
+z8:8x1+4x8/2x2+1x4/1x1+1x8 group 8 no start
+z8:8x1+4x8/4x2/1x1+1x8 group 8 no start
+z8:8x1+4x8/2x1+1x2+1x4/1x1+1x8 group 8 no start
+z8:8x1+4x8/2x1+3x2/1x1+1x8 group 8 no start
+z8:8x1+4x8/4x1+1x4/1x1+1x8 group 8 no start
+z8:8x1+4x8/4x1+2x2/1x1+1x8 group 8 no start
+z8:8x1+4x8/6x1+1x2/1x1+1x8 group 8 no start
+z8:8x1+4x8/8x1/1x1+1x8 group 8 no start
+z3:4x1+12x3/2x1+2x3/3x1+2x3 group 3 runs 10 best 22.67 solutions 0 hist 22.67:1 23.67:1 24.67:1 25.33:4
+z3:7x1+11x3/2x1+2x3/3x1+2x3 group 3 runs 10 best 27.67 solutions 0 hist 27.67:1 29.67:1 30.33:1 30.67:1
+z6:2x2+6x6/1x2+1x6/1x1+1x2+1x6 group 6 runs 10 best 11.33 solutions 0 hist 11.33:1 12.50:1 12.83:2 13.33:1
+z6:2x2+6x6/1x2+1x6/1x1+1x2+2x3 group 6 runs 11 best 11.33 solutions 0 hist 11.33:2 11.83:1 12.00:1 12.33:1
+z6:2x2+6x6/1x2+1x6/3x1+1x6 group 6 runs 11 best 11.67 solutions 0 hist 11.67:1 11.83:1 12.33:2 12.83:2
+z6:2x2+6x6/1x2+1x6/3x1+2x3 group 6 runs 11 best 11.33 solutions 0 hist 11.33:2 12.33:8 13.33:1
+z6:2x2+2x3+5x6/1x2+2x3/1x1+1x2+1x6 group 6 runs 11 best 11.17 solutions 0 hist 11.17:1 12.83:3 13.33:2 13.83:2
+z6:2x2+2x3+5x6/2x1+1x6/1x1+1x2+1x6 group 6 runs 11 best 11.83 solutions 0 hist 11.83:1 12.33:2 12.50:1 12.83:4
+z6:2x2+2x3+5x6/2x1+1x6/3x1+1x6 group 6 runs 12 best 18.83 solutions 0 hist 18.83:1 19.17:1 19.33:3 20.17:1
+z6:1x1+3x2+1x3+5x6/2x1+1x6/1x1+1x2+1x6 group 6 runs 12 best 14.83 solutions 0 hist 14.83:2 15.00:2 15.50:1 15.83:3
+z6:1x1+3x2+1x3+5x6/2x1+1x6/3x1+1x6 group 6 runs 13 best 18.83 solutions 0 hist 18.83:3 19.33:1 19.67:1 19.83:3
+z6:2x1+1x2+6x6/2x1+1x6/1x1+1x2+1x6 group 6 no start
+z6:2x1+1x2+6x6/2x1+1x6/3x1+1x6 group 6 no start
+z6:2x1+1x2+2x3+5x6/1x2+2x3/1x1+1x2+1x6 group 6 no start
+z6:2x1+1x2+2x3+5x6/2x1+1x6/1x1+1x2+1x6 group 6 runs 12 best 11.33 solutions 0 hist 11.33:3 12.33:1 12.83:1 13.33:2
+z6:2x1+1x2+2x3+5x6/2x1+1x6/3x1+1x6 group 6 runs 13 best 20.33 solutions 0 hist 20.33:2 20.67:1 20.83:3 21.00:1
+z6:2x1+1x2+2x3+5x6/2x1+2x3/1x1+1x2+1x6 group 6 no start
+z6:3x1+2x2+1x3+5x6/1x2+2x3/1x1+1x2+1x6 group 6 no start
+z6:3x1+2x2+1x3+5x6/2x1+1x6/1x1+1x2+1x6 group 6 runs 13 best 14.33 solutions 0 hist 14.33:1 14.83:1 15.33:2 15.67:1
+z6:3x1+2x2+1x3+5x6/2x1+1x6/3x1+1x6 group 6 runs 13 best 19.33 solutions 0 hist 19.33:2 19.50:2 19.67:1 19.83:2
+z6:4x1+6x6/2x1+1x6/1x1+1x2+1x6 group 6 no start
+z6:4x1+6x6/2x1+1x6/3x1+1x6 group 6 no start
+z6:5x1+1x2+1x3+5x6/1x2+2x3/1x1+1x2+1x6 group 6 no start
+z6:5x1+1x2+1x3+5x6/2x1+1x6/1x1+1x2+1x6 group 6 runs 12 best 14.33 solutions 0 hist 14.33:1 16.00:1 16.17:1 16.33:2
+z6:5x1+1x2+1x3+5x6/2x1+1x6/3x1+1x6 group 6 runs 12 best 19.67 solutions 0 hist 19.67:1 19.83:1 20.00:2 20.50:2
+z6:5x1+1x2+1x3+5x6/2x1+2x3/1x1+1x2+1x6 group 6 no start
+## s9411.txt
+z9:4x9/1x9/2x1+1x9 group 9 runs 12 best 3.00 solutions 0 hist 3.00:1 4.00:8 5.00:3
+z9:4x9/1x9/2x1+3x3 group 9 runs 10 best 4.00 solutions 0 hist 4.00:4 5.00:6
+z9:4x9/1x9/5x1+2x3 group 9 runs 10 best 5.00 solutions 0 hist 5.00:6 6.00:4
+z9:4x9/1x9/8x1+1x3 group 9 runs 10 best 8.00 solutions 0 hist 8.00:5 9.00:5
+z9:4x9/1x9/11x1 group 9 runs 9 best 12.00 solutions 0 hist 12.00:9
+z7:8x1+4x7/2x1+1x7/4x1+1x7 group 7 runs 10 best 14.29 solutions 0 hist 14.29:1 15.14:1 15.29:7 15.43:1
+z3:12x3/3x3/2x1+3x3 group 3 runs 10 best 13.00 solutions 0 hist 13.00:2 15.00:3 16.00:4 17.00:1
+z3:12x3/3x3/5x1+2x3 group 3 runs 9 best 11.00 solutions 0 hist 11.00:1 12.00:2 13.00:3 14.00:1
+z3:12x3/3x3/8x1+1x3 group 3 runs 9 best 12.00 solutions 0 hist 12.00:2 13.00:5 15.00:1 16.00:1
+z3:12x3/3x3/11x1 group 3 runs 10 best 14.00 solutions 0 hist 14.00:2 15.00:2 16.00:2 17.00:2
+z3:6x1+10x3/3x1+2x3/5x1+2x3 group 3 runs 10 best 15.00 solutions 0 hist 15.00:1 17.00:3 17.67:3 18.00:2
+z3:9x1+9x3/3x1+2x3/5x1+2x3 group 3 runs 10 best 27.33 solutions 0 hist 27.33:1 29.67:1 30.00:6 31.33:1
+z4:9x4/1x1+2x4/1x1+1x2+2x4 group 4 runs 10 best 11.00 solutions 0 hist 11.00:1 11.50:2 12.00:2 12.50:2
+z4:9x4/1x1+2x4/1x1+3x2+1x4 group 4 runs 10 best 10.00 solutions 0 hist 10.00:2 10.50:1 11.00:3 12.00:3
+z4:9x4/1x1+2x4/3x1+2x4 group 4 runs 10 best 8.50 solutions 0 hist 8.50:1 10.50:2 11.00:1 11.50:2
+z4:9x4/1x1+2x4/3x1+2x2+1x4 group 4 runs 9 best 8.00 solutions 0 hist 8.00:1 8.50:1 9.00:2 10.50:2
+z4:9x4/1x1+2x4/5x1+1x2+1x4 group 4 runs 9 best 8.00 solutions 0 hist 8.00:1 9.00:2 10.00:2 10.50:1
+z4:9x4/1x1+2x4/7x1+1x4 group 4 runs 9 best 7.00 solutions 0 hist 7.00:1 8.00:1 9.00:1 10.00:5
+z6:6x6/1x3+1x6/1x2+1x3+1x6 group 6 runs 10 best 6.00 solutions 0 hist 6.00:3 6.50:2 7.00:1 7.50:4
+z6:6x6/1x3+1x6/4x2+1x3 group 6 runs 10 best 4.50 solutions 0 hist 4.50:1 6.00:1 6.50:4 7.00:3
+z6:6x6/1x3+1x6/1x1+2x2+1x6 group 6 runs 9 best 5.50 solutions 0 hist 5.50:1 6.00:2 6.50:3 7.00:1
+z6:6x6/1x3+1x6/1x1+5x2 group 6 runs 9 best 6.00 solutions 0 hist 6.00:1 6.50:1 7.00:1 8.00:2
+z6:6x6/1x3+1x6/3x1+1x2+1x6 group 6 runs 9 best 5.50 solutions 0 hist 5.50:1 6.00:3 6.50:2 7.00:2
+z6:6x6/1x3+1x6/3x1+4x2 group 6 runs 9 best 6.50 solutions 0 hist 6.50:2 7.00:1 7.50:3 8.00:2
+z6:6x6/3x3/1x1+2x2+1x6 group 6 runs 10 best 4.00 solutions 0 hist 4.00:1 5.00:2 6.00:6 7.00:1
+z6:6x6/3x3/1x1+5x2 group 6 runs 9 best 7.00 solutions 0 hist 7.00:8 8.00:1
+z6:2x3+5x6/1x3+1x6/1x2+1x3+1x6 group 6 runs 9 best 6.00 solutions 0 hist 6.00:1 7.00:4 7.50:3 8.50:1
+z6:2x3+5x6/1x3+1x6/4x2+1x3 group 6 runs 10 best 6.00 solutions 0 hist 6.00:4 6.50:2 7.00:3 7.50:1
+z6:2x3+5x6/1x3+1x6/1x1+2x2+1x6 group 6 runs 10 best 6.50 solutions 0 hist 6.50:3 7.00:3 7.50:1 8.00:2
+z6:2x3+5x6/1x3+1x6/1x1+5x2 group 6 runs 9 best 7.50 solutions 0 hist 7.50:2 8.00:1 8.50:4 9.00:1
+z6:2x3+5x6/1x3+1x6/2x1+1x3+1x6 group 6 runs 10 best 5.00 solutions 0 hist 5.00:2 5.50:2 6.00:1 7.00:1
+z6:2x3+5x6/1x3+1x6/2x1+3x2+1x3 group 6 runs 9 best 5.00 solutions 0 hist 5.00:1 5.50:1 6.00:2 7.00:5
+z6:2x3+5x6/1x3+1x6/3x1+1x2+1x6 group 6 runs 9 best 5.00 solutions 0 hist 5.00:1 6.00:2 6.50:2 7.00:3
+z6:2x3+5x6/1x3+1x6/3x1+4x2 group 6 runs 10 best 6.50 solutions 0 hist 6.50:1 7.00:1 7.50:5 8.00:1
+z6:2x3+5x6/1x3+1x6/5x1+1x6 group 6 runs 10 best 5.00 solutions 0 hist 5.00:5 5.50:1 6.00:2 6.50:1
+z6:2x3+5x6/1x3+1x6/5x1+3x2 group 6 runs 9 best 6.00 solutions 0 hist 6.00:1 7.00:7 8.00:1
+z6:2x3+5x6/3x3/1x1+2x2+1x6 group 6 runs 10 best 7.50 solutions 0 hist 7.50:1 8.00:1 8.50:3 9.00:4
+z6:2x3+5x6/3x3/1x1+5x2 group 6 runs 9 best 9.00 solutions 0 hist 9.00:2 9.50:1 10.00:4 10.50:2
+z6:3x2+5x6/1x1+1x2+1x6/1x1+2x2+1x6 group 6 runs 9 best 8.00 solutions 0 hist 8.00:1 8.83:2 9.17:1 9.33:2
+z6:3x2+5x6/1x1+1x2+1x6/1x1+2x2+2x3 group 6 runs 9 best 6.50 solutions 0 hist 6.50:2 6.83:2 7.00:1 7.83:2
+z6:3x2+5x6/1x1+1x2+1x6/3x1+1x2+1x6 group 6 runs 8 best 8.83 solutions 0 hist 8.83:2 9.83:1 10.67:1 11.50:1
+z6:3x2+5x6/1x1+1x2+1x6/3x1+1x2+2x3 group 6 runs 7 best 6.83 solutions 0 hist 6.83:3 7.83:1 8.17:1 9.17:2
+z6:3x2+5x6/1x1+1x2+1x6/5x1+1x6 group 6 runs 7 best 10.67 solutions 0 hist 10.67:1 11.17:2 11.67:2 12.17:2
+z6:3x2+5x6/1x1+1x2+2x3/1x1+2x2+1x6 group 6 runs 8 best 6.33 solutions 0 hist 6.33:1 6.50:1 6.83:4 7.17:1
+z6:3x2+5x6/3x1+1x6/1x1+2x2+1x6 group 6 no start
+z6:3x2+5x6/3x1+1x6/3x1+1x2+1x6 group 6 no start
+z6:3x2+5x6/3x1+2x3/1x1+2x2+1x6 group 6 no start
+z6:3x2+2x3+4x6/1x1+1x2+2x3/1x1+2x2+1x6 group 6 runs 9 best 9.83 solutions 0 hist 9.83:2 10.00:1 10.33:1 10.50:2
+z6:3x2+2x3+4x6/3x1+1x6/1x1+2x2+1x6 group 6 no start
+z6:3x2+2x3+4x6/3x1+1x6/3x1+1x2+1x6 group 6 no start
+z6:3x2+2x3+4x6/3x1+1x6/5x1+1x6 group 6 no start
+z6:3x2+2x3+4x6/3x1+2x3/1x1+2x2+1x6 group 6 no start
+z6:1x1+4x2+1x3+4x6/1x1+1x2+1x6/1x1+2x2+1x6 group 6 runs 9 best 13.00 solutions 0 hist 13.00:1 13.50:1 14.50:1 14.67:1
+z6:1x1+4x2+1x3+4x6/1x1+1x2+2x3/1x1+2x2+1x6 group 6 runs 9 best 14.50 solutions 0 hist 14.50:3 14.67:1 14.83:1 15.17:1
+z6:1x1+4x2+1x3+4x6/3x1+1x6/1x1+2x2+1x6 group 6 runs 9 best 14.50 solutions 0 hist 14.50:2 15.00:3 15.33:1 16.33:1
+z6:1x1+4x2+1x3+4x6/3x1+1x6/3x1+1x2+1x6 group 6 runs 10 best 18.67 solutions 0 hist 18.67:1 19.17:1 19.33:2 19.50:2
+z6:1x1+4x2+1x3+4x6/3x1+2x3/1x1+2x2+1x6 group 6 runs 10 best 14.33 solutions 0 hist 14.33:1 14.67:1 15.33:3 15.50:1
+z6:2x1+2x2+5x6/1x1+1x2+1x6/1x1+2x2+1x6 group 6 runs 10 best 7.50 solutions 0 hist 7.50:1 8.00:1 8.33:1 8.50:4
+z6:2x1+2x2+5x6/1x1+1x2+2x3/1x1+2x2+1x6 group 6 runs 9 best 7.33 solutions 0 hist 7.33:1 7.50:1 8.00:2 8.17:1
+z6:2x1+2x2+5x6/3x1+1x6/1x1+2x2+1x6 group 6 no start
+z6:2x1+2x2+5x6/3x1+1x6/3x1+1x2+1x6 group 6 no start
+z6:2x1+2x2+5x6/3x1+2x3/1x1+2x2+1x6 group 6 no start
+z6:2x1+2x2+2x3+4x6/1x1+1x2+2x3/1x1+2x2+1x6 group 6 runs 9 best 10.83 solutions 0 hist 10.83:1 11.00:1 11.50:1 12.00:1
+z6:2x1+2x2+2x3+4x6/3x1+1x6/1x1+2x2+1x6 group 6 runs 10 best 7.83 solutions 0 hist 7.83:1 9.17:4 9.33:1 10.33:1
+z6:2x1+2x2+2x3+4x6/3x1+1x6/3x1+1x2+1x6 group 6 runs 10 best 12.83 solutions 0 hist 12.83:1 13.00:1 13.50:1 13.83:2
+z6:2x1+2x2+2x3+4x6/3x1+1x6/5x1+1x6 group 6 runs 10 best 26.33 solutions 0 hist 26.33:6 27.83:2 28.67:2
+z6:2x1+2x2+2x3+4x6/3x1+2x3/1x1+2x2+1x6 group 6 runs 11 best 10.67 solutions 0 hist 10.67:1 11.17:1 11.50:1 11.67:2
+z6:3x1+3x2+1x3+4x6/1x1+1x2+2x3/1x1+2x2+1x6 group 6 no start
+z6:3x1+3x2+1x3+4x6/3x1+1x6/1x1+2x2+1x6 group 6 runs 11 best 14.83 solutions 0 hist 14.83:1 15.33:1 15.50:1 15.67:1
+z6:3x1+3x2+1x3+4x6/3x1+1x6/3x1+1x2+1x6 group 6 runs 11 best 17.50 solutions 0 hist 17.50:1 17.67:1 18.00:2 18.33:1
+z6:3x1+3x2+1x3+4x6/3x1+1x6/5x1+1x6 group 6 runs 11 best 24.00 solutions 0 hist 24.00:2 24.33:1 24.50:1 24.67:1
+z6:3x1+3x2+1x3+4x6/3x1+2x3/1x1+2x2+1x6 group 6 runs 10 best 15.67 solutions 0 hist 15.67:1 16.33:1 16.67:2 16.83:1
+z6:4x1+1x2+5x6/1x1+1x2+1x6/1x1+2x2+1x6 group 6 runs 10 best 7.17 solutions 0 hist 7.17:1 7.67:1 8.17:3 8.67:2
+z6:4x1+1x2+5x6/1x1+1x2+2x3/1x1+2x2+1x6 group 6 runs 10 best 8.67 solutions 0 hist 8.67:1 9.00:1 9.67:5 10.17:1
+z6:4x1+1x2+5x6/3x1+1x6/1x1+2x2+1x6 group 6 no start
+z6:4x1+1x2+5x6/3x1+1x6/3x1+1x2+1x6 group 6 no start
+z6:4x1+1x2+5x6/3x1+2x3/1x1+2x2+1x6 group 6 no start
+z6:5x1+2x2+1x3+4x6/1x1+1x2+2x3/1x1+2x2+1x6 group 6 no start
+z6:5x1+2x2+1x3+4x6/3x1+1x6/1x1+2x2+1x6 group 6 runs 10 best 15.83 solutions 0 hist 15.83:1 16.17:1 16.33:1 16.50:2
+z6:5x1+2x2+1x3+4x6/3x1+1x6/3x1+1x2+1x6 group 6 runs 9 best 17.67 solutions 0 hist 17.67:1 18.50:1 18.67:1 18.83:1
+z6:5x1+2x2+1x3+4x6/3x1+1x6/5x1+1x6 group 6 runs 10 best 24.17 solutions 0 hist 24.17:1 24.50:1 24.83:1 25.00:1
+z6:5x1+2x2+1x3+4x6/3x1+2x3/1x1+2x2+1x6 group 6 runs 10 best 18.17 solutions 0 hist 18.17:2 18.50:2 18.67:2 19.00:1
+z6:6x1+5x6/1x1+1x2+2x3/1x1+2x2+1x6 group 6 no start
+z6:6x1+5x6/3x1+1x6/1x1+2x2+1x6 group 6 no start
+z6:6x1+5x6/3x1+1x6/3x1+1x2+1x6 group 6 no start
+z6:6x1+5x6/3x1+1x6/5x1+1x6 group 6 no start
+z6:6x1+5x6/3x1+2x3/1x1+2x2+1x6 group 6 no start
+## g1059.txt
+z10:5x10/1x10/4x1+1x5 group 10 runs 1166 best 1.00 solutions 0 hist 1.00:22 2.00:358 3.00:668 4.00:117
+## g9411.txt
+z9:4x9/1x9/2x1+1x9 group 9 runs 215 best 2.00 solutions 0 hist 2.00:1 3.00:59 4.00:152 5.00:3
+z9:4x9/1x9/2x1+3x3 group 9 runs 224 best 2.00 solutions 0 hist 2.00:3 3.00:60 4.00:145 5.00:16
+## h1.txt
+off10 K5 B9 runs 2112 solutions 0 time 420 hist 1:92 2:1144 3:839 4:37
+## h2.txt
+off9 K4 B11 runs 1915 solutions 0 time 420 hist 1:6 2:68 3:853 4:972 5:16
+## h3.txt
+z9:2x1+1x3+5x9/1x1+1x9/1x9 group 9 runs 270 best 2.89 solutions 0 hist 2.89:1 3.00:7 3.67:36 3.89:7
+z9:5x1+5x9/1x1+1x9/1x9 group 9 runs 217 best 1.89 solutions 0 hist 1.89:1 2.78:1 2.89:15 3.00:6
+## h4.txt
+off9 K4 B11 runs 785 solutions 0 time 300 hist 1:1 2:10 3:304 4:470
+## h5.txt
+## h6.txt
+## i1.txt
+z33:0x9+3x3012+2/n/0 group 9 runs 789 best 0.00 solutions 2 hist 0.00:2 1.00:68 2.00:377 3.00:320
+## i2.txt
+## i3.txt
+z33:0x9+3x3012+2/n/0 group 9 runs 690 best 0.00 solutions 2 hist 0.00:2 1.00:37 2.00:345 3.00:293
+## i4.txt
+z33:0x9+3x3012+2/n/0 group 9 runs 2163 best 1.00 solutions 0 hist 1.00:166 2.00:1072 3.00:893 4.00:32
+## j1.txt
+z33:5x1+5x9/1+9/1x9 group 9 runs 2116 best 1.89 solutions 0 hist 1.89:5 2.00:3 2.78:9 2.89:169
+## k1.txt
+z4z2:1x8h0+1x1h7 group 8 runs 15 best 10.00 solutions 0 hist 10.00:1 11.00:3 11.50:3 12.00:2
+z4z2:2x4h1+1x1h7 group 8 runs 14 best 10.00 solutions 0 hist 10.00:1 10.50:4 11.00:7 11.50:2
+z4z2:1x4h1+1x4h2+1x1h7 group 8 runs 14 best 10.00 solutions 0 hist 10.00:3 10.50:3 11.00:5 11.50:3
+z4z2:1x4h1+1x4h3+1x1h7 group 8 runs 14 best 10.00 solutions 0 hist 10.00:4 10.50:4 11.00:2 11.50:3
+z4z2:1x4h1+2x2h4+1x1h7 group 8 runs 13 best 9.00 solutions 0 hist 9.00:1 9.50:1 10.50:4 11.00:6
+z4z2:1x4h1+1x2h4+1x2h5+1x1h7 group 8 runs 14 best 9.00 solutions 0 hist 9.00:1 9.50:1 10.00:2 10.50:2
+z4z2:1x4h1+1x2h4+1x2h6+1x1h7 group 8 runs 15 best 9.50 solutions 0 hist 9.50:4 10.00:6 10.50:3 11.00:2
+z4z2:1x4h1+1x2h4+3x1h7 group 8 runs 16 best 8.50 solutions 0 hist 8.50:1 9.00:3 9.50:5 10.00:1
+z4z2:1x4h1+2x2h5+1x1h7 group 8 runs 16 best 9.00 solutions 0 hist 9.00:1 10.00:1 10.50:4 11.00:6
+z4z2:1x4h1+1x2h5+1x2h6+1x1h7 group 8 runs 14 best 9.00 solutions 0 hist 9.00:1 9.50:2 10.00:1 10.50:4
+z4z2:1x4h1+1x2h5+3x1h7 group 8 runs 15 best 9.00 solutions 0 hist 9.00:3 9.50:1 10.00:4 10.50:4
+z4z2:1x4h1+2x2h6+1x1h7 group 8 runs 14 best 9.50 solutions 0 hist 9.50:1 10.00:2 10.50:3 11.00:6
+z4z2:1x4h1+1x2h6+3x1h7 group 8 runs 14 best 9.50 solutions 0 hist 9.50:3 10.00:5 10.50:4 11.00:2
+z4z2:1x4h1+5x1h7 group 8 runs 15 best 9.00 solutions 0 hist 9.00:1 9.50:3 10.00:5 10.50:5
+z4z2:2x4h2+1x1h7 group 8 runs 16 best 10.00 solutions 0 hist 10.00:1 11.00:3 11.50:7 12.00:4
+z4z2:1x4h2+1x4h3+1x1h7 group 8 runs 15 best 10.00 solutions 0 hist 10.00:1 10.50:2 11.00:7 11.50:2
+z4z2:1x4h2+2x2h4+1x1h7 group 8 runs 16 best 8.00 solutions 0 hist 8.00:1 9.00:1 9.50:2 10.00:3
+z4z2:1x4h2+1x2h4+1x2h5+1x1h7 group 8 runs 13 best 8.00 solutions 0 hist 8.00:1 8.50:1 9.00:1 9.50:2
+z4z2:1x4h2+1x2h4+1x2h6+1x1h7 group 8 runs 14 best 8.00 solutions 0 hist 8.00:1 9.00:2 9.50:2 10.00:1
+z4z2:1x4h2+1x2h4+3x1h7 group 8 runs 15 best 8.00 solutions 0 hist 8.00:1 8.50:6 9.00:5 9.50:1
+z4z2:1x4h2+2x2h5+1x1h7 group 8 runs 14 best 8.50 solutions 0 hist 8.50:1 9.50:1 10.00:3 10.50:5
+z4z2:1x4h2+1x2h5+1x2h6+1x1h7 group 8 runs 14 best 9.00 solutions 0 hist 9.00:3 9.50:1 10.00:4 10.50:2
+z4z2:1x4h2+1x2h5+3x1h7 group 8 runs 16 best 7.50 solutions 0 hist 7.50:1 8.50:3 9.00:7 9.50:1
+z4z2:1x4h2+2x2h6+1x1h7 group 8 runs 16 best 9.00 solutions 0 hist 9.00:1 9.50:2 10.00:5 10.50:3
+z4z2:1x4h2+1x2h6+3x1h7 group 8 runs 15 best 8.00 solutions 0 hist 8.00:2 9.00:2 9.50:6 10.00:4
+z4z2:1x4h2+5x1h7 group 8 runs 17 best 9.00 solutions 0 hist 9.00:8 9.50:4 10.00:5
+z4z2:2x4h3+1x1h7 group 8 runs 17 best 10.00 solutions 0 hist 10.00:3 10.50:3 11.00:4 11.50:3
+z4z2:1x4h3+2x2h4+1x1h7 group 8 runs 17 best 9.50 solutions 0 hist 9.50:2 10.00:4 10.50:4 11.00:6
+z4z2:1x4h3+1x2h4+1x2h5+1x1h7 group 8 runs 14 best 8.50 solutions 0 hist 8.50:1 9.00:1 10.00:2 10.50:7
+z4z2:1x4h3+1x2h4+1x2h6+1x1h7 group 8 runs 16 best 9.50 solutions 0 hist 9.50:3 10.00:2 10.50:7 11.00:3
+z4z2:1x4h3+1x2h4+3x1h7 group 8 runs 17 best 7.50 solutions 0 hist 7.50:1 9.00:2 9.50:2 10.00:4
+z4z2:1x4h3+2x2h5+1x1h7 group 8 runs 17 best 9.00 solutions 0 hist 9.00:1 9.50:1 10.50:6 11.00:7
+z4z2:1x4h3+1x2h5+1x2h6+1x1h7 group 8 runs 17 best 9.00 solutions 0 hist 9.00:2 9.50:1 10.00:4 10.50:8
+z4z2:1x4h3+1x2h5+3x1h7 group 8 runs 17 best 8.50 solutions 0 hist 8.50:1 9.00:1 9.50:4 10.00:6
+z4z2:1x4h3+2x2h6+1x1h7 group 8 runs 18 best 9.00 solutions 0 hist 9.00:2 9.50:2 10.50:7 11.00:2
+z4z2:1x4h3+1x2h6+3x1h7 group 8 runs 19 best 8.50 solutions 0 hist 8.50:1 9.00:2 10.00:5 10.50:8
+z4z2:1x4h3+5x1h7 group 8 runs 16 best 9.00 solutions 0 hist 9.00:2 9.50:2 10.00:4 10.50:5
+z4z2:4x2h4+1x1h7 group 8 runs 13 best 9.00 solutions 0 hist 9.00:1 10.00:5 11.00:7
+z4z2:3x2h4+1x2h5+1x1h7 group 8 runs 13 best 8.50 solutions 0 hist 8.50:1 9.00:2 9.50:4 10.00:4
+z4z2:3x2h4+1x2h6+1x1h7 group 8 runs 11 best 9.00 solutions 0 hist 9.00:2 9.50:1 10.00:3 10.50:4
+z4z2:3x2h4+3x1h7 group 8 runs 12 best 10.00 solutions 0 hist 10.00:7 11.00:5
+z4z2:2x2h4+2x2h5+1x1h7 group 8 runs 11 best 9.50 solutions 0 hist 9.50:3 10.00:5 10.50:2 11.00:1
+z4z2:2x2h4+1x2h5+1x2h6+1x1h7 group 8 runs 11 best 8.50 solutions 0 hist 8.50:1 9.50:5 10.00:3 10.50:2
+z4z2:2x2h4+1x2h5+3x1h7 group 8 runs 11 best 9.00 solutions 0 hist 9.00:1 9.50:1 10.00:5 10.50:3
+z4z2:2x2h4+2x2h6+1x1h7 group 8 runs 10 best 9.00 solutions 0 hist 9.00:1 9.50:1 10.00:4 10.50:2
+z4z2:2x2h4+1x2h6+3x1h7 group 8 runs 10 best 10.00 solutions 0 hist 10.00:5 10.50:4 11.00:1
+z4z2:2x2h4+5x1h7 group 8 runs 11 best 10.00 solutions 0 hist 10.00:1 11.00:9 12.00:1
+z4z2:1x2h4+3x2h5+1x1h7 group 8 runs 11 best 10.00 solutions 0 hist 10.00:2 10.50:2 11.00:5 11.50:2
+z4z2:1x2h4+2x2h5+1x2h6+1x1h7 group 8 runs 10 best 9.00 solutions 0 hist 9.00:1 9.50:4 10.00:2 10.50:2
+z4z2:1x2h4+2x2h5+3x1h7 group 8 runs 11 best 10.00 solutions 0 hist 10.00:3 10.50:3 11.00:4 11.50:1
+z4z2:1x2h4+1x2h5+2x2h6+1x1h7 group 8 runs 10 best 9.50 solutions 0 hist 9.50:4 10.00:3 10.50:2 11.00:1
+z4z2:1x2h4+1x2h5+1x2h6+3x1h7 group 8 runs 11 best 9.00 solutions 0 hist 9.00:1 9.50:1 10.00:3 10.50:4
+z4z2:1x2h4+1x2h5+5x1h7 group 8 runs 11 best 10.50 solutions 0 hist 10.50:2 11.00:3 11.50:5 12.00:1
+z4z2:1x2h4+3x2h6+1x1h7 group 8 runs 11 best 10.00 solutions 0 hist 10.00:2 10.50:2 11.00:5 11.50:1
+z4z2:1x2h4+2x2h6+3x1h7 group 8 runs 12 best 9.00 solutions 0 hist 9.00:2 10.50:4 11.00:3 11.50:2
+z4z2:1x2h4+1x2h6+5x1h7 group 8 runs 12 best 10.50 solutions 0 hist 10.50:4 11.00:1 11.50:6 12.00:1
+z4z2:1x2h4+7x1h7 group 8 runs 11 best 11.00 solutions 0 hist 11.00:4 12.00:5 13.00:2
+z4z2:4x2h5+1x1h7 group 8 runs 11 best 12.00 solutions 0 hist 12.00:1 12.50:4 13.00:6
+z4z2:3x2h5+1x2h6+1x1h7 group 8 runs 11 best 10.00 solutions 0 hist 10.00:1 10.50:3 11.00:2 11.50:5
+z4z2:3x2h5+3x1h7 group 8 runs 11 best 9.50 solutions 0 hist 9.50:2 10.00:1 10.50:1 11.00:2
+z4z2:2x2h5+2x2h6+1x1h7 group 8 runs 11 best 9.00 solutions 0 hist 9.00:4 9.50:4 10.00:2 10.50:1
+z4z2:2x2h5+1x2h6+3x1h7 group 8 runs 11 best 9.50 solutions 0 hist 9.50:1 10.00:1 10.50:4 11.00:4
+z4z2:2x2h5+5x1h7 group 8 runs 9 best 11.00 solutions 0 hist 11.00:2 11.50:1 12.00:3 12.50:2
+z4z2:1x2h5+3x2h6+1x1h7 group 8 runs 9 best 10.00 solutions 0 hist 10.00:4 10.50:3 11.00:1 11.50:1
+z4z2:1x2h5+2x2h6+3x1h7 group 8 runs 10 best 9.00 solutions 0 hist 9.00:1 10.00:3 10.50:3 11.00:3
+z4z2:1x2h5+1x2h6+5x1h7 group 8 runs 10 best 11.00 solutions 0 hist 11.00:3 11.50:3 12.00:3 12.50:1
+z4z2:1x2h5+7x1h7 group 8 runs 9 best 12.00 solutions 0 hist 12.00:6 12.50:1 13.00:2
+z4z2:4x2h6+1x1h7 group 8 runs 10 best 12.00 solutions 0 hist 12.00:1 12.50:5 13.00:4
+z4z2:3x2h6+3x1h7 group 8 runs 11 best 9.50 solutions 0 hist 9.50:1 10.50:2 11.00:2 11.50:1
+z4z2:2x2h6+5x1h7 group 8 runs 11 best 11.00 solutions 0 hist 11.00:2 11.50:3 12.00:4 12.50:2
+z4z2:1x2h6+7x1h7 group 8 runs 10 best 11.00 solutions 0 hist 11.00:1 12.00:4 12.50:3 13.00:2
+z4z2:9x1h7 group 8 runs 10 best 12.00 solutions 0 hist 12.00:10
+q8:1x8h0+1x1h5 group 8 runs 10 best 9.00 solutions 0 hist 9.00:2 10.00:4 10.50:2 11.00:2
+q8:2x4h1+1x1h5 group 8 runs 10 best 8.00 solutions 0 hist 8.00:1 9.00:4 10.00:5
+q8:1x4h1+2x2h2+1x1h5 group 8 runs 10 best 8.00 solutions 0 hist 8.00:7 9.00:3
+q8:1x4h1+1x2h2+1x2h3+1x1h5 group 8 runs 10 best 6.00 solutions 0 hist 6.00:2 7.00:2 8.00:1 9.00:5
+q8:1x4h1+1x2h2+1x2h4+1x1h5 group 8 runs 11 best 6.00 solutions 0 hist 6.00:2 7.00:3 8.00:5 9.00:1
+q8:1x4h1+1x2h2+3x1h5 group 8 runs 11 best 6.00 solutions 0 hist 6.00:1 7.00:4 8.00:6
+q8:1x4h1+2x2h3+1x1h5 group 8 runs 11 best 7.00 solutions 0 hist 7.00:1 8.00:7 9.00:1 10.00:2
+q8:1x4h1+1x2h3+1x2h4+1x1h5 group 8 runs 10 best 7.00 solutions 0 hist 7.00:3 8.00:4 9.00:3
+q8:1x4h1+1x2h3+3x1h5 group 8 runs 10 best 6.00 solutions 0 hist 6.00:4 7.00:6
+q8:1x4h1+2x2h4+1x1h5 group 8 runs 10 best 7.00 solutions 0 hist 7.00:2 8.00:3 9.00:5
+q8:1x4h1+1x2h4+3x1h5 group 8 runs 10 best 6.00 solutions 0 hist 6.00:2 7.00:8
+q8:1x4h1+5x1h5 group 8 runs 10 best 7.00 solutions 0 hist 7.00:6 8.00:4
+q8:4x2h2+1x1h5 group 8 runs 10 best 10.00 solutions 0 hist 10.00:2 11.00:7 12.00:1
+q8:3x2h2+1x2h3+1x1h5 group 8 runs 11 best 8.00 solutions 0 hist 8.00:1 9.00:3 10.00:6 11.00:1
+q8:3x2h2+1x2h4+1x1h5 group 8 runs 11 best 8.00 solutions 0 hist 8.00:2 9.00:5 10.00:4
+q8:3x2h2+3x1h5 group 8 runs 10 best 9.00 solutions 0 hist 9.00:1 10.00:4 11.00:4 12.00:1
+q8:2x2h2+2x2h3+1x1h5 group 8 runs 10 best 8.00 solutions 0 hist 8.00:5 9.00:4 10.00:1
+q8:2x2h2+1x2h3+1x2h4+1x1h5 group 8 runs 11 best 7.00 solutions 0 hist 7.00:6 8.00:4 9.00:1
+q8:2x2h2+1x2h3+3x1h5 group 8 runs 12 best 8.00 solutions 0 hist 8.00:2 9.00:7 10.00:3
+q8:2x2h2+2x2h4+1x1h5 group 8 runs 12 best 8.00 solutions 0 hist 8.00:7 9.00:5
+q8:2x2h2+1x2h4+3x1h5 group 8 runs 12 best 9.00 solutions 0 hist 9.00:9 10.00:3
+q8:2x2h2+5x1h5 group 8 runs 12 best 10.00 solutions 0 hist 10.00:2 11.00:10
+q8:1x2h2+3x2h3+1x1h5 group 8 runs 12 best 8.00 solutions 0 hist 8.00:2 9.00:6 10.00:4
+q8:1x2h2+2x2h3+1x2h4+1x1h5 group 8 runs 11 best 7.00 solutions 0 hist 7.00:3 8.00:4 9.00:4
+q8:1x2h2+2x2h3+3x1h5 group 8 runs 11 best 9.00 solutions 0 hist 9.00:7 10.00:4
+q8:1x2h2+1x2h3+2x2h4+1x1h5 group 8 runs 10 best 7.00 solutions 0 hist 7.00:3 8.00:4 9.00:3
+q8:1x2h2+1x2h3+1x2h4+3x1h5 group 8 runs 12 best 7.00 solutions 0 hist 7.00:1 8.00:5 9.00:6
+q8:1x2h2+1x2h3+5x1h5 group 8 runs 11 best 10.00 solutions 0 hist 10.00:4 11.00:7
+q8:1x2h2+3x2h4+1x1h5 group 8 runs 11 best 9.00 solutions 0 hist 9.00:6 10.00:4 11.00:1
+q8:1x2h2+2x2h4+3x1h5 group 8 runs 10 best 9.00 solutions 0 hist 9.00:5 10.00:5
+q8:1x2h2+1x2h4+5x1h5 group 8 runs 11 best 10.00 solutions 0 hist 10.00:4 11.00:7
+q8:1x2h2+7x1h5 group 8 runs 11 best 11.00 solutions 0 hist 11.00:2 12.00:8 13.00:1
+q8:4x2h3+1x1h5 group 8 runs 11 best 10.00 solutions 0 hist 10.00:1 11.00:8 12.00:2
+q8:3x2h3+1x2h4+1x1h5 group 8 runs 11 best 8.00 solutions 0 hist 8.00:1 9.00:6 10.00:4
+q8:3x2h3+3x1h5 group 8 runs 11 best 10.00 solutions 0 hist 10.00:5 11.00:6
+q8:2x2h3+2x2h4+1x1h5 group 8 runs 11 best 8.00 solutions 0 hist 8.00:5 9.00:5 10.00:1
+q8:2x2h3+1x2h4+3x1h5 group 8 runs 11 best 9.00 solutions 0 hist 9.00:6 10.00:5
+q8:2x2h3+5x1h5 group 8 runs 11 best 10.00 solutions 0 hist 10.00:2 11.00:7 12.00:2
+q8:1x2h3+3x2h4+1x1h5 group 8 runs 11 best 8.00 solutions 0 hist 8.00:2 9.00:5 10.00:4
+q8:1x2h3+2x2h4+3x1h5 group 8 runs 10 best 8.00 solutions 0 hist 8.00:1 9.00:5 10.00:4
+q8:1x2h3+1x2h4+5x1h5 group 8 runs 10 best 10.00 solutions 0 hist 10.00:2 11.00:8
+q8:1x2h3+7x1h5 group 8 runs 11 best 11.00 solutions 0 hist 11.00:6 12.00:5
+q8:4x2h4+1x1h5 group 8 runs 11 best 9.00 solutions 0 hist 9.00:1 10.00:1 11.00:7 12.00:2
+q8:3x2h4+3x1h5 group 8 runs 10 best 10.00 solutions 0 hist 10.00:7 11.00:3
+q8:2x2h4+5x1h5 group 8 runs 9 best 10.00 solutions 0 hist 10.00:2 11.00:7
+q8:1x2h4+7x1h5 group 8 runs 9 best 11.00 solutions 0 hist 11.00:4 12.00:2 13.00:3
+q8:9x1h5 group 8 runs 9 best 12.00 solutions 0 hist 12.00:5 13.00:4
+d4:1x8h0+1x1h7 group 8 runs 10 best 13.00 solutions 0 hist 13.00:2 14.00:2 14.50:4 15.00:2
+d4:2x4h1+1x1h7 group 8 runs 10 best 12.50 solutions 0 hist 12.50:2 13.00:3 13.50:3 14.00:2
+d4:1x4h1+1x4h2+1x1h7 group 8 runs 9 best 12.00 solutions 0 hist 12.00:1 12.50:3 13.00:2 13.50:1
+d4:1x4h1+1x4h3+1x1h7 group 8 runs 9 best 12.50 solutions 0 hist 12.50:2 13.00:2 13.50:3 14.00:2
+d4:1x4h1+2x2h4+1x1h7 group 8 runs 9 best 10.00 solutions 0 hist 10.00:1 11.00:2 12.00:1 13.00:2
+d4:1x4h1+1x2h4+1x2h5+1x1h7 group 8 runs 9 best 11.50 solutions 0 hist 11.50:1 12.50:4 13.00:1 13.50:3
+d4:1x4h1+1x2h4+1x2h6+1x1h7 group 8 runs 9 best 11.50 solutions 0 hist 11.50:2 12.00:3 12.50:2 13.00:2
+d4:1x4h1+1x2h4+3x1h7 group 8 runs 8 best 10.50 solutions 0 hist 10.50:1 11.00:1 11.50:2 12.00:2
+d4:1x4h1+2x2h5+1x1h7 group 8 runs 9 best 12.00 solutions 0 hist 12.00:4 12.50:2 13.00:2 13.50:1
+d4:1x4h1+1x2h5+1x2h6+1x1h7 group 8 runs 9 best 11.00 solutions 0 hist 11.00:1 11.50:1 12.00:2 12.50:1
+d4:1x4h1+1x2h5+3x1h7 group 8 runs 10 best 11.00 solutions 0 hist 11.00:2 11.50:1 12.00:5 13.00:2
+d4:1x4h1+2x2h6+1x1h7 group 8 runs 10 best 12.00 solutions 0 hist 12.00:3 12.50:3 13.00:3 13.50:1
+d4:1x4h1+1x2h6+3x1h7 group 8 runs 9 best 10.50 solutions 0 hist 10.50:1 11.00:1 11.50:2 12.00:3
+d4:1x4h1+5x1h7 group 8 runs 8 best 11.50 solutions 0 hist 11.50:2 12.00:4 12.50:2
+d4:2x4h2+1x1h7 group 8 runs 9 best 12.00 solutions 0 hist 12.00:2 13.00:2 13.50:5
+d4:1x4h2+1x4h3+1x1h7 group 8 runs 9 best 11.50 solutions 0 hist 11.50:1 12.50:1 13.00:5 13.50:2
+d4:1x4h2+2x2h4+1x1h7 group 8 runs 9 best 11.50 solutions 0 hist 11.50:3 12.00:2 12.50:2 13.00:2
+d4:1x4h2+1x2h4+1x2h5+1x1h7 group 8 runs 8 best 10.50 solutions 0 hist 10.50:1 11.50:1 12.00:4 13.00:2
+d4:1x4h2+1x2h4+1x2h6+1x1h7 group 8 runs 9 best 11.00 solutions 0 hist 11.00:1 11.50:2 12.00:1 12.50:1
+d4:1x4h2+1x2h4+3x1h7 group 8 runs 9 best 11.00 solutions 0 hist 11.00:1 11.50:1 12.00:4 12.50:3
+d4:1x4h2+2x2h5+1x1h7 group 8 runs 10 best 12.00 solutions 0 hist 12.00:5 12.50:2 13.00:2 13.50:1
+d4:1x4h2+1x2h5+1x2h6+1x1h7 group 8 runs 9 best 11.00 solutions 0 hist 11.00:1 11.50:3 12.00:1 12.50:3
+d4:1x4h2+1x2h5+3x1h7 group 8 runs 9 best 10.50 solutions 0 hist 10.50:1 11.00:1 11.50:2 12.00:1
+d4:1x4h2+2x2h6+1x1h7 group 8 runs 9 best 11.00 solutions 0 hist 11.00:2 11.50:1 12.50:4 13.00:2
+d4:1x4h2+1x2h6+3x1h7 group 8 runs 9 best 11.00 solutions 0 hist 11.00:1 11.50:4 12.00:1 12.50:1
+d4:1x4h2+5x1h7 group 8 runs 9 best 10.50 solutions 0 hist 10.50:1 11.50:1 12.00:4 12.50:1
+d4:2x4h3+1x1h7 group 8 runs 9 best 12.00 solutions 0 hist 12.00:2 12.50:1 13.00:2 13.50:2
+d4:1x4h3+2x2h4+1x1h7 group 8 runs 9 best 11.50 solutions 0 hist 11.50:2 12.00:2 12.50:4 13.50:1
+d4:1x4h3+1x2h4+1x2h5+1x1h7 group 8 runs 9 best 11.50 solutions 0 hist 11.50:2 12.00:2 12.50:3 13.00:2
+d4:1x4h3+1x2h4+1x2h6+1x1h7 group 8 runs 10 best 11.00 solutions 0 hist 11.00:1 12.00:3 12.50:3 13.00:3
+d4:1x4h3+1x2h4+3x1h7 group 8 runs 10 best 9.00 solutions 0 hist 9.00:1 10.00:1 10.50:2 11.00:3
+d4:1x4h3+2x2h5+1x1h7 group 8 runs 9 best 11.00 solutions 0 hist 11.00:1 12.00:2 12.50:4 13.00:1
+d4:1x4h3+1x2h5+1x2h6+1x1h7 group 8 runs 9 best 10.50 solutions 0 hist 10.50:1 11.50:1 12.00:2 12.50:2
+d4:1x4h3+1x2h5+3x1h7 group 8 runs 10 best 11.00 solutions 0 hist 11.00:2 11.50:3 12.00:2 12.50:1
+d4:1x4h3+2x2h6+1x1h7 group 8 runs 10 best 11.00 solutions 0 hist 11.00:1 11.50:1 12.00:3 12.50:5
+d4:1x4h3+1x2h6+3x1h7 group 8 runs 9 best 9.00 solutions 0 hist 9.00:1 10.00:2 11.00:1 11.50:4
+d4:1x4h3+5x1h7 group 8 runs 9 best 11.50 solutions 0 hist 11.50:7 12.00:2
+d4:4x2h4+1x1h7 group 8 runs 9 best 11.50 solutions 0 hist 11.50:3 12.00:2 12.50:3 13.50:1
+d4:3x2h4+1x2h5+1x1h7 group 8 runs 9 best 11.00 solutions 0 hist 11.00:1 11.50:3 12.00:3 12.50:1
+d4:3x2h4+1x2h6+1x1h7 group 8 runs 8 best 11.50 solutions 0 hist 11.50:2 12.00:2 12.50:3 13.00:1
+d4:3x2h4+3x1h7 group 8 runs 9 best 10.50 solutions 0 hist 10.50:1 11.00:2 11.50:1 12.00:4
+d4:2x2h4+2x2h5+1x1h7 group 8 runs 7 best 11.50 solutions 0 hist 11.50:1 12.00:3 12.50:1 13.00:2
+d4:2x2h4+1x2h5+1x2h6+1x1h7 group 8 runs 9 best 10.50 solutions 0 hist 10.50:1 11.00:3 11.50:3 12.00:1
+d4:2x2h4+1x2h5+3x1h7 group 8 runs 8 best 10.50 solutions 0 hist 10.50:1 11.50:1 12.50:6
+d4:2x2h4+2x2h6+1x1h7 group 8 runs 10 best 10.50 solutions 0 hist 10.50:1 11.00:1 11.50:3 12.00:2
+d4:2x2h4+1x2h6+3x1h7 group 8 runs 10 best 10.50 solutions 0 hist 10.50:1 11.00:2 11.50:4 12.00:2
+d4:2x2h4+5x1h7 group 8 runs 9 best 11.00 solutions 0 hist 11.00:5 12.00:3 12.50:1
+d4:1x2h4+3x2h5+1x1h7 group 8 runs 10 best 12.00 solutions 0 hist 12.00:4 12.50:3 13.00:3
+d4:1x2h4+2x2h5+1x2h6+1x1h7 group 8 runs 10 best 11.00 solutions 0 hist 11.00:1 11.50:3 12.00:3 12.50:3
+d4:1x2h4+2x2h5+3x1h7 group 8 runs 9 best 11.50 solutions 0 hist 11.50:2 12.00:1 12.50:3 13.00:3
+d4:1x2h4+1x2h5+2x2h6+1x1h7 group 8 runs 8 best 11.00 solutions 0 hist 11.00:1 11.50:2 12.00:1 12.50:4
+d4:1x2h4+1x2h5+1x2h6+3x1h7 group 8 runs 8 best 10.50 solutions 0 hist 10.50:1 11.00:3 11.50:2 12.00:1
+d4:1x2h4+1x2h5+5x1h7 group 8 runs 9 best 11.00 solutions 0 hist 11.00:1 12.00:1 12.50:4 13.00:3
+d4:1x2h4+3x2h6+1x1h7 group 8 runs 10 best 11.00 solutions 0 hist 11.00:1 11.50:2 12.00:2 12.50:4
+d4:1x2h4+2x2h6+3x1h7 group 8 runs 9 best 11.00 solutions 0 hist 11.00:1 11.50:5 12.00:3
+d4:1x2h4+1x2h6+5x1h7 group 8 runs 9 best 10.50 solutions 0 hist 10.50:1 11.00:2 11.50:1 12.50:4
+d4:1x2h4+7x1h7 group 8 runs 9 best 10.00 solutions 0 hist 10.00:1 11.50:2 12.00:5 12.50:1
+d4:4x2h5+1x1h7 group 8 runs 9 best 13.50 solutions 0 hist 13.50:1 14.00:2 14.50:1 15.00:4
+d4:3x2h5+1x2h6+1x1h7 group 8 runs 9 best 11.00 solutions 0 hist 11.00:1 12.00:1 12.50:2 13.00:3
+d4:3x2h5+3x1h7 group 8 runs 8 best 13.00 solutions 0 hist 13.00:3 14.00:3 14.50:1 15.00:1
+d4:2x2h5+2x2h6+1x1h7 group 8 runs 9 best 12.00 solutions 0 hist 12.00:7 12.50:2
+d4:2x2h5+1x2h6+3x1h7 group 8 runs 10 best 11.00 solutions 0 hist 11.00:1 12.00:6 12.50:2 13.00:1
+d4:2x2h5+5x1h7 group 8 runs 10 best 13.00 solutions 0 hist 13.00:2 13.50:1 14.00:7
+d4:1x2h5+3x2h6+1x1h7 group 8 runs 10 best 11.00 solutions 0 hist 11.00:2 11.50:4 12.00:3 12.50:1
+d4:1x2h5+2x2h6+3x1h7 group 8 runs 10 best 11.00 solutions 0 hist 11.00:3 12.00:5 12.50:1 13.00:1
+d4:1x2h5+1x2h6+5x1h7 group 8 runs 9 best 11.50 solutions 0 hist 11.50:1 12.00:5 12.50:3
+d4:1x2h5+7x1h7 group 8 runs 9 best 13.00 solutions 0 hist 13.00:6 14.00:3
+d4:4x2h6+1x1h7 group 8 runs 9 best 12.00 solutions 0 hist 12.00:2 12.50:5 13.00:1 13.50:1
+d4:3x2h6+3x1h7 group 8 runs 8 best 11.00 solutions 0 hist 11.00:1 11.50:3 12.00:4
+d4:2x2h6+5x1h7 group 8 runs 9 best 11.00 solutions 0 hist 11.00:1 11.50:2 12.00:5 12.50:1
+d4:1x2h6+7x1h7 group 8 runs 9 best 11.00 solutions 0 hist 11.00:1 11.50:1 12.00:3 12.50:4
+d4:9x1h7 group 8 runs 8 best 12.00 solutions 0 hist 12.00:8
+## m1.txt
+off10 K5 B9 runs 3740 solutions 0 time 780 hist 1:204 2:2000 3:1462 4:74
+## m2.txt
+off10 K5 B9 runs 4355 solutions 0 time 600 hist 1:128 2:1763 3:2208 4:256
+## L6511.txt
+z5:6x5/1x1+1x5/6x1+1x5 group 5 runs 11 best 0.00 solutions 3 hist 0.00:3 1.00:7 2.00:1
+z5:6x5/1x1+1x5/11x1 group 5 runs 3 best 0.00 solutions 3 hist 0.00:3
+z5:6x5/6x1/1x1+2x5 group 5 runs 45 best 0.00 solutions 3 hist 0.00:3 1.00:23 2.00:18 3.00:1
+z5:5x1+5x5/1x1+1x5/1x1+2x5 group 5 runs 89 best 0.80 solutions 0 hist 0.80:1 1.00:12 1.60:2 1.80:15
+z15:2x15/2x3/1x1+2x5 group 15 runs 92 best 2.00 solutions 0 hist 2.00:92
+## L6512.txt
+z5:6x5/1x1+1x5/12x1 group 5 runs 32 best 0.00 solutions 3 hist 0.00:3 1.00:13 2.00:15 3.00:1
+z15:2x15/1x1+1x5/4x3 group 15 runs 3 best 0.00 solutions 3 hist 0.00:3
+z20:1x10+1x20/1x1+1x5/3x4 group 20 runs 88 best 1.25 solutions 0 hist 1.25:88
+## P6511.txt
+z5:6x5/1x1+1x5/6x1+1x5 group 5 runs 15 best 0.00 solutions 4 hist 0.00:4 1.00:9 2.00:2
+z5:6x5/1x1+1x5/11x1 group 5 runs 4 best 0.00 solutions 4 hist 0.00:4
+z5:6x5/6x1/1x1+2x5 group 5 runs 37 best 1.00 solutions 0 hist 1.00:27 2.00:10
+z5:5x1+5x5/1x1+1x5/1x1+2x5 group 5 runs 38 best 0.00 solutions 1 hist 0.00:1 1.00:1 1.80:4 2.00:12
+z15:2x15/2x3/1x1+2x5 group 15 runs 38 best 2.00 solutions 0 hist 2.00:38
+z10:3x10/3x2/1x1+1x10 group 10 runs 12 best 0.00 solutions 4 hist 0.00:4 0.50:3 1.00:5
+z10:3x10/3x2/1x1+2x5 group 10 runs 36 best 1.50 solutions 0 hist 1.50:36
+z10:2x5+2x10/1x1+1x5/1x1+5x2 group 10 runs 36 best 0.50 solutions 0 hist 0.50:36
+z10:2x5+2x10/2x1+2x2/1x1+1x10 group 10 runs 39 best 1.00 solutions 0 hist 1.00:9 1.50:13 2.00:16 2.50:1
+z10:6x5/1x1+1x5/4x1+1x2+1x5 group 10 runs 35 best 0.00 solutions 1 hist 0.00:1 0.50:2 1.00:13 1.50:10
+z10:1x1+2x2+1x5+2x10/1x1+1x5/1x1+1x10 group 10 runs 37 best 0.50 solutions 0 hist 0.50:11 1.00:6 1.30:3 1.50:16
+z10:1x1+2x2+3x5+1x10/1x1+1x5/1x1+1x10 group 10 runs 36 best 5.00 solutions 0 hist 5.00:13 5.30:1 5.40:1 5.50:12
+z10:3x1+1x2+1x5+2x10/1x1+1x5/1x1+1x10 group 10 runs 37 best 1.40 solutions 0 hist 1.40:4 1.50:5 1.80:1 1.90:7
+z10:3x1+1x2+3x5+1x10/1x1+1x5/1x1+1x10 group 10 runs 36 best 6.00 solutions 0 hist 6.00:18 7.00:2 7.30:4 7.40:5
+z10:5x1+1x5+2x10/1x1+1x5/1x1+1x10 group 10 runs 38 best 2.80 solutions 0 hist 2.80:2 2.90:17 3.00:1 3.30:3
+z3:10x3/2x3/5x1+2x3 group 3 runs 35 best 2.00 solutions 0 hist 2.00:4 3.00:5 4.00:12 5.00:12
+## P6512.txt
+z5:6x5/1x1+1x5/12x1 group 5 runs 27 best 0.00 solutions 1 hist 0.00:1 1.00:10 2.00:12 3.00:4
+z10:3x10/3x2/1x2+1x10 group 10 runs 27 best 0.00 solutions 1 hist 0.00:1 1.00:1 1.50:7 2.00:9
+z10:3x10/3x2/1x2+2x5 group 10 runs 26 best 2.50 solutions 0 hist 2.50:12 3.50:8 4.50:6
+z10:3x10/3x2/2x1+1x10 group 10 runs 26 best 1.50 solutions 0 hist 1.50:2 2.00:11 2.50:3 3.00:8
+z10:3x10/3x2/2x1+2x5 group 10 runs 27 best 2.50 solutions 0 hist 2.50:12 3.50:10 4.50:5
+z10:3x10/1x1+1x5/6x2 group 10 runs 4 best 0.00 solutions 3 hist 0.00:3 0.50:1
+z10:3x10/2x1+2x2/1x2+1x10 group 10 runs 26 best 1.00 solutions 0 hist 1.00:1 1.50:7 2.00:10 2.50:5
+z10:3x10/4x1+1x2/1x2+1x10 group 10 runs 28 best 0.00 solutions 2 hist 0.00:2 0.50:1 1.00:5 1.50:7
+z10:3x10/6x1/1x2+1x10 group 10 runs 27 best 1.00 solutions 0 hist 1.00:3 1.50:9 2.00:13 2.50:1
+z10:2x5+2x10/3x2/1x2+1x10 group 10 runs 27 best 0.50 solutions 0 hist 0.50:1 1.50:4 2.50:10 3.00:3
+z10:2x5+2x10/1x1+1x5/6x2 group 10 runs 27 best 0.50 solutions 0 hist 0.50:18 1.50:6 2.00:1 2.50:2
+z10:2x5+2x10/1x1+1x5/2x1+5x2 group 10 runs 27 best 0.50 solutions 0 hist 0.50:21 1.50:6
+z10:2x5+2x10/2x1+2x2/1x2+1x10 group 10 runs 24 best 1.50 solutions 0 hist 1.50:5 2.00:2 2.50:10 3.00:3
+z10:2x5+2x10/2x1+2x2/2x1+1x10 group 10 runs 26 best 0.50 solutions 0 hist 0.50:1 1.00:3 1.50:4 2.50:6
+z10:2x5+2x10/4x1+1x2/1x2+1x10 group 10 runs 25 best 1.00 solutions 0 hist 1.00:1 1.50:5 2.00:1 2.50:10
+z10:2x5+2x10/6x1/1x2+1x10 group 10 runs 25 best 1.00 solutions 0 hist 1.00:1 1.50:10 2.50:12 3.00:1
+z10:6x5/1x1+1x5/10x1+1x2 group 10 runs 20 best 0.00 solutions 3 hist 0.00:3 0.50:12 1.00:2 1.50:2
+z10:6x5/6x1/1x2+2x5 group 10 runs 25 best 0.50 solutions 0 hist 0.50:3 1.00:7 1.50:12 2.00:3
+z10:1x1+2x2+1x5+2x10/1x1+1x5/1x2+1x10 group 10 runs 26 best 1.50 solutions 0 hist 1.50:2 2.00:1 2.50:2 3.00:3
+z10:1x1+2x2+3x5+1x10/1x1+1x5/1x2+1x10 group 10 runs 24 best 6.50 solutions 0 hist 6.50:4 7.00:2 7.50:5 8.00:5
+z10:3x1+1x2+1x5+2x10/1x1+1x5/2x1+1x10 group 10 runs 25 best 1.50 solutions 0 hist 1.50:1 3.00:3 3.50:3 4.00:12
+z10:3x1+1x2+3x5+1x10/1x1+1x5/1x2+1x10 group 10 runs 22 best 5.50 solutions 0 hist 5.50:1 7.50:4 8.50:2 9.00:1
+z10:3x1+1x2+3x5+1x10/1x1+1x5/2x1+1x10 group 10 runs 26 best 6.50 solutions 0 hist 6.50:2 7.50:1 8.50:7 9.00:4
+z10:5x1+1x5+2x10/1x1+1x5/1x2+1x10 group 10 runs 25 best 4.50 solutions 0 hist 4.50:4 5.00:4 5.50:6 6.00:5
+z15:2x15/1x1+1x5/4x3 group 15 runs 3 best 0.00 solutions 3 hist 0.00:3
+z20:1x10+1x20/1x1+1x5/3x4 group 20 runs 28 best 1.25 solutions 0 hist 1.25:28
+## P647.txt
+z2:12x2/2x1+2x2/3x1+2x2 group 2 runs 250 best 0.00 solutions 21 hist 0.00:21 2.00:9 3.00:6 4.00:6
+z3:8x3/2x3/1x1+2x3 group 3 runs 208 best 0.00 solutions 25 hist 0.00:25 2.00:6 3.00:7 4.00:14
+z4:6x4/1x2+1x4/1x1+1x2+1x4 group 4 runs 43 best 0.00 solutions 25 hist 0.00:25 2.00:11 3.00:5 4.00:1
+## Q647.txt
+z2:12x2/3x2/1x1+3x2 group 2 runs 22 best 9.50 solutions 0 hist 9.50:1 10.50:3 11.00:7 11.50:5
+z2:12x2/3x2/3x1+2x2 group 2 runs 23 best 10.00 solutions 0 hist 10.00:2 10.50:8 11.00:5 11.50:6
+z2:12x2/3x2/5x1+1x2 group 2 runs 26 best 8.00 solutions 0 hist 8.00:1 9.00:1 9.50:3 10.00:6
+z2:12x2/3x2/7x1 group 2 runs 27 best 9.00 solutions 0 hist 9.00:1 10.00:6 11.00:15 12.00:5
+z2:12x2/2x1+2x2/1x1+3x2 group 2 runs 27 best 9.00 solutions 0 hist 9.00:1 9.50:2 10.00:8 10.50:5
+z2:12x2/2x1+2x2/3x1+2x2 group 2 runs 27 best 0.00 solutions 3 hist 0.00:3 2.00:3 3.00:1 5.00:1
+z2:12x2/4x1+1x2/1x1+3x2 group 2 runs 25 best 7.50 solutions 0 hist 7.50:2 8.00:1 8.50:5 9.00:3
+z2:12x2/6x1/1x1+3x2 group 2 runs 26 best 7.00 solutions 0 hist 7.00:3 8.00:9 9.00:12 10.00:2
+z2:2x1+11x2/2x1+2x2/1x1+3x2 group 2 runs 25 best 8.50 solutions 0 hist 8.50:1 9.50:2 10.00:5 10.50:7
+z2:2x1+11x2/2x1+2x2/3x1+2x2 group 2 runs 24 best 6.00 solutions 0 hist 6.00:1 8.00:3 8.50:2 9.00:4
+z2:2x1+11x2/4x1+1x2/1x1+3x2 group 2 runs 25 best 9.50 solutions 0 hist 9.50:1 10.00:2 10.50:7 11.00:11
+z2:2x1+11x2/6x1/1x1+3x2 group 2 runs 25 best 9.00 solutions 0 hist 9.00:3 10.00:13 11.00:8 12.00:1
+z2:4x1+10x2/2x1+2x2/1x1+3x2 group 2 runs 26 best 9.50 solutions 0 hist 9.50:2 10.00:1 10.50:5 11.00:8
+z2:4x1+10x2/2x1+2x2/3x1+2x2 group 2 runs 27 best 9.50 solutions 0 hist 9.50:1 10.50:5 11.00:4 11.50:5
+z2:4x1+10x2/4x1+1x2/1x1+3x2 group 2 runs 28 best 10.50 solutions 0 hist 10.50:1 11.00:3 11.50:2 12.00:8
+z2:4x1+10x2/6x1/1x1+3x2 group 2 runs 30 best 11.00 solutions 0 hist 11.00:3 11.50:5 12.00:5 12.50:6
+z2:6x1+9x2/2x1+2x2/1x1+3x2 group 2 runs 29 best 9.50 solutions 0 hist 9.50:1 11.00:2 11.50:1 12.00:10
+z2:6x1+9x2/2x1+2x2/3x1+2x2 group 2 runs 30 best 16.00 solutions 0 hist 16.00:1 16.50:3 17.00:8 17.50:9
+z2:6x1+9x2/4x1+1x2/1x1+3x2 group 2 runs 31 best 12.50 solutions 0 hist 12.50:2 13.00:2 13.50:3 14.00:9
+z2:6x1+9x2/6x1/1x1+3x2 group 2 runs 30 best 14.00 solutions 0 hist 14.00:3 14.50:5 15.00:2 15.50:10
+trivial group 1 runs 30 best 16.00 solutions 0 hist 16.00:1 18.00:2 19.00:7 20.00:9
+## ab9411.txt
+z33:0x9+0x3+11/n/0 group 9 runs 21 best 12.00 solutions 0 hist 12.00:21
+z33:0x9+0x3+11/s0/0 group 18 runs 541 best 64.00 solutions 0 hist 64.00:541
+z33:0x9+0x3+11/s0/1 group 18 runs 27 best 50.00 solutions 0 hist 50.00:27
+z33:0x9+0x3+11/s0/2 group 18 runs 25 best 36.00 solutions 0 hist 36.00:25
+z33:0x9+0x3+11/s0/3 group 18 runs 25 best 22.00 solutions 0 hist 22.00:25
+z33:0x9+0x3+11/s0/4 group 18 runs 25 best 8.00 solutions 0 hist 8.00:25
+z33:0x9+0x3+11/s0/5 group 18 runs 23 best 6.00 solutions 0 hist 6.00:23
+z33:0x9+0x3+11/s1/0 group 18 runs 28 best 27.00 solutions 0 hist 27.00:28
+z33:0x9+0x3+11/s1/1 group 18 runs 30 best 22.00 solutions 0 hist 22.00:30
+z33:0x9+0x3+11/s1/2 group 18 runs 29 best 18.00 solutions 0 hist 18.00:29
+z33:0x9+0x3+11/s1/3 group 18 runs 27 best 12.50 solutions 0 hist 12.50:27
+z33:0x9+0x3+11/s1/4 group 18 runs 27 best 8.00 solutions 0 hist 8.00:27
+z33:0x9+0x3+11/s1/5 group 18 runs 27 best 7.50 solutions 0 hist 7.50:27
+z33:0x9+0x3+11/s2/0 group 18 runs 25 best 6.00 solutions 0 hist 6.00:25
+z33:0x9+0x3+11/s2/1 group 18 runs 26 best 6.00 solutions 0 hist 6.00:26
+z33:0x9+0x3+11/s2/2 group 18 runs 26 best 6.00 solutions 0 hist 6.00:26
+z33:0x9+0x3+11/s2/3 group 18 runs 27 best 7.00 solutions 0 hist 7.00:27
+z33:0x9+0x3+11/s2/4 group 18 runs 27 best 8.00 solutions 0 hist 8.00:27
+z33:0x9+0x3+11/s2/5 group 18 runs 27 best 9.00 solutions 0 hist 9.00:27
+z33:0x9+1x30+8/n/0 group 9 runs 26 best 6.00 solutions 0 hist 6.00:26
+z33:0x9+1x30+8/s0/0 group 18 runs 55 best 50.00 solutions 0 hist 50.00:55
+z33:0x9+1x30+8/s0/1 group 18 runs 33 best 36.00 solutions 0 hist 36.00:33
+z33:0x9+1x30+8/s0/2 group 18 runs 30 best 22.00 solutions 0 hist 22.00:30
+z33:0x9+1x30+8/s0/3 group 18 runs 30 best 8.00 solutions 0 hist 8.00:30
+z33:0x9+1x30+8/s0/4 group 18 runs 26 best 6.00 solutions 0 hist 6.00:26
+z33:0x9+1x30+8/s1/0 group 18 runs 37 best 20.00 solutions 0 hist 20.00:37
+z33:0x9+1x30+8/s1/1 group 18 runs 33 best 15.50 solutions 0 hist 15.50:33
+z33:0x9+1x30+8/s1/2 group 18 runs 30 best 11.00 solutions 0 hist 11.00:30
+z33:0x9+1x30+8/s1/3 group 18 runs 28 best 6.50 solutions 0 hist 6.50:28
+z33:0x9+1x30+8/s1/4 group 18 runs 27 best 6.00 solutions 0 hist 6.00:27
+z33:0x9+1x30+8/s2/0 group 18 runs 25 best 3.50 solutions 0 hist 3.50:25
+z33:0x9+1x30+8/s2/1 group 18 runs 25 best 4.00 solutions 0 hist 4.00:25
+z33:0x9+1x30+8/s2/2 group 18 runs 25 best 4.50 solutions 0 hist 4.50:25
+z33:0x9+1x30+8/s2/3 group 18 runs 26 best 5.50 solutions 0 hist 5.50:26
+z33:0x9+1x30+8/s2/4 group 18 runs 23 best 6.50 solutions 0 hist 6.50:23
+z33:0x9+2x300+5/n/0 group 9 runs 21 best 4.00 solutions 0 hist 4.00:2 5.00:15 6.00:4
+z33:0x9+2x300+5/s0/0 group 18 runs 30 best 37.00 solutions 0 hist 37.00:30
+z33:0x9+2x300+5/s0/1 group 18 runs 26 best 23.00 solutions 0 hist 23.00:26
+z33:0x9+2x300+5/s0/2 group 18 runs 25 best 10.00 solutions 0 hist 10.00:25
+z33:0x9+2x300+5/s1/0 group 18 runs 27 best 16.00 solutions 0 hist 16.00:27
+z33:0x9+2x300+5/s1/1 group 18 runs 24 best 11.00 solutions 0 hist 11.00:23 11.50:1
+z33:0x9+2x300+5/s1/2 group 18 runs 22 best 6.50 solutions 0 hist 6.50:20 7.00:2
+z33:0x9+2x300+5/s2/0 group 18 runs 22 best 3.00 solutions 0 hist 3.00:19 3.50:3
+z33:0x9+2x300+5/s2/1 group 18 runs 21 best 3.50 solutions 0 hist 3.50:15 4.00:6
+z33:0x9+2x300+5/s2/2 group 18 runs 21 best 4.50 solutions 0 hist 4.50:19 5.00:2
+z33:0x9+2x301+5/n/0 group 9 runs 20 best 2.00 solutions 0 hist 2.00:6 3.00:14
+z33:0x9+2x301+5/s0/0 group 18 runs 29 best 36.00 solutions 0 hist 36.00:29
+z33:0x9+2x301+5/s0/1 group 18 runs 20 best 22.00 solutions 0 hist 22.00:20
+z33:0x9+2x301+5/s0/2 group 18 runs 19 best 8.00 solutions 0 hist 8.00:19
+z33:0x9+2x301+5/s1/0 group 18 runs 25 best 15.50 solutions 0 hist 15.50:23 16.00:2
+z33:0x9+2x301+5/s1/1 group 18 runs 18 best 10.50 solutions 0 hist 10.50:18
+z33:0x9+2x301+5/s1/2 group 18 runs 22 best 6.00 solutions 0 hist 6.00:22
+z33:0x9+2x301+5/s2/0 group 18 runs 22 best 1.00 solutions 0 hist 1.00:22
+z33:0x9+2x301+5/s2/1 group 18 runs 23 best 2.00 solutions 0 hist 2.00:23
+z33:0x9+2x301+5/s2/2 group 18 runs 23 best 3.00 solutions 0 hist 3.00:23
+z33:0x9+3x3000+2/n/0 group 9 runs 21 best 3.00 solutions 0 hist 3.00:2 4.00:5 5.00:13 6.00:1
+z33:0x9+3x3000+2/s0/0 group 18 runs 28 best 24.00 solutions 0 hist 24.00:28
+z33:0x9+3x3000+2/s0/1 group 18 runs 25 best 12.00 solutions 0 hist 12.00:25
+z33:0x9+3x3000+2/s1/0 group 18 runs 24 best 11.00 solutions 0 hist 11.00:24
+z33:0x9+3x3000+2/s1/1 group 18 runs 21 best 6.50 solutions 0 hist 6.50:21
+z33:0x9+3x3000+2/s2/0 group 18 runs 21 best 3.00 solutions 0 hist 3.00:5 3.50:16
+z33:0x9+3x3000+2/s2/1 group 18 runs 21 best 3.50 solutions 0 hist 3.50:3 4.00:7 4.50:11
+z33:0x9+3x3001+2/n/0 group 9 runs 21 best 2.00 solutions 0 hist 2.00:2 3.00:17 4.00:2
+z33:0x9+3x3001+2/s0/0 group 18 runs 25 best 23.00 solutions 0 hist 23.00:25
+z33:0x9+3x3001+2/s0/1 group 18 runs 24 best 10.00 solutions 0 hist 10.00:24
+z33:0x9+3x3001+2/s1/0 group 18 runs 24 best 10.50 solutions 0 hist 10.50:19 11.00:5
+z33:0x9+3x3001+2/s1/1 group 18 runs 23 best 6.00 solutions 0 hist 6.00:15 6.50:8
+z33:0x9+3x3001+2/s2/0 group 18 runs 23 best 2.00 solutions 0 hist 2.00:20 2.50:3
+z33:0x9+3x3001+2/s2/1 group 18 runs 22 best 3.00 solutions 0 hist 3.00:22
+z33:0x9+3x3011+2/n/0 group 9 runs 25 best 2.00 solutions 0 hist 2.00:2 3.00:13 4.00:10
+z33:0x9+3x3011+2/s0/0 group 18 runs 30 best 23.00 solutions 0 hist 23.00:30
+z33:0x9+3x3011+2/s0/1 group 18 runs 28 best 10.00 solutions 0 hist 10.00:28
+z33:0x9+3x3011+2/s1/0 group 18 runs 27 best 10.50 solutions 0 hist 10.50:20 11.00:7
+z33:0x9+3x3011+2/s1/1 group 18 runs 24 best 6.00 solutions 0 hist 6.00:16 6.50:8
+z33:0x9+3x3011+2/s2/0 group 18 runs 22 best 2.00 solutions 0 hist 2.00:21 2.50:1
+z33:0x9+3x3011+2/s2/1 group 18 runs 22 best 3.00 solutions 0 hist 3.00:22
+z33:0x9+3x3012+2/n/0 group 9 runs 22 best 1.00 solutions 0 hist 1.00:1 2.00:8 3.00:12 4.00:1
+z33:0x9+3x3012+2/s0/0 group 18 runs 28 best 22.00 solutions 0 hist 22.00:28
+z33:0x9+3x3012+2/s0/1 group 18 runs 27 best 8.00 solutions 0 hist 8.00:27
+z33:0x9+3x3012+2/s1/0 group 18 runs 27 best 10.50 solutions 0 hist 10.50:27
+z33:0x9+3x3012+2/s1/1 group 18 runs 25 best 6.00 solutions 0 hist 6.00:23 6.50:2
+z33:0x9+3x3012+2/s2/0 group 18 runs 26 best 2.00 solutions 0 hist 2.00:19 2.50:7
+z33:0x9+3x3012+2/s2/1 group 18 runs 27 best 3.00 solutions 0 hist 3.00:22 3.50:5
+z33:0x9+3x3013+2/n/0 group 9 runs 26 best 2.00 solutions 0 hist 2.00:6 3.00:19 4.00:1
+z33:0x9+3x3013+2/s0/0 group 18 runs 34 best 22.00 solutions 0 hist 22.00:34
+z33:0x9+3x3013+2/s0/1 group 18 runs 31 best 8.00 solutions 0 hist 8.00:31
+z33:0x9+3x3013+2/s1/0 group 18 runs 31 best 10.50 solutions 0 hist 10.50:31
+z33:0x9+3x3013+2/s1/1 group 18 runs 30 best 6.00 solutions 0 hist 6.00:24 6.50:6
+z33:0x9+3x3013+2/s2/0 group 18 runs 29 best 2.00 solutions 0 hist 2.00:23 2.50:6
+z33:0x9+3x3013+2/s2/1 group 18 runs 27 best 3.00 solutions 0 hist 3.00:25 3.50:2
+z33:1x9+0x3+2/n/0 group 9 runs 27 best 3.00 solutions 0 hist 3.00:4 4.00:12 5.00:10 6.00:1
+z33:1x9+0x3+2/s0/0 group 18 runs 29 best 8.00 solutions 0 hist 8.00:29
+z33:1x9+0x3+2/s0/1 group 18 runs 25 best 4.00 solutions 0 hist 4.00:10 4.50:15
+z33:1x9+0x3+2/s1/0 group 18 runs 29 best 5.50 solutions 0 hist 5.50:19 6.00:5 6.50:5
+z33:1x9+0x3+2/s1/1 group 18 runs 25 best 3.50 solutions 0 hist 3.50:1 4.00:15 4.50:8 5.00:1
+z33:1x9+0x3+2/s2/0 group 18 runs 26 best 3.00 solutions 0 hist 3.00:6 3.50:12 4.00:8
+z33:1x9+0x3+2/s2/1 group 18 runs 26 best 4.00 solutions 0 hist 4.00:10 4.50:16
+d9:0x9+0x3+11/s0/0 group 18 runs 664 best 64.00 solutions 0 hist 64.00:664
+d9:0x9+0x3+11/s0/1 group 18 runs 33 best 50.00 solutions 0 hist 50.00:33
+d9:0x9+0x3+11/s0/2 group 18 runs 31 best 36.00 solutions 0 hist 36.00:31
+d9:0x9+0x3+11/s0/3 group 18 runs 30 best 22.00 solutions 0 hist 22.00:30
+d9:0x9+0x3+11/s0/4 group 18 runs 29 best 10.00 solutions 0 hist 10.00:29
+d9:0x9+0x3+11/s0/5 group 18 runs 26 best 6.00 solutions 0 hist 6.00:26
+d9:0x9+0x3+11/s1/0 group 18 runs 30 best 27.00 solutions 0 hist 27.00:30
+d9:0x9+0x3+11/s1/1 group 18 runs 33 best 22.00 solutions 0 hist 22.00:33
+d9:0x9+0x3+11/s1/2 group 18 runs 31 best 18.00 solutions 0 hist 18.00:31
+d9:0x9+0x3+11/s1/3 group 18 runs 31 best 12.50 solutions 0 hist 12.50:31
+d9:0x9+0x3+11/s1/4 group 18 runs 29 best 8.00 solutions 0 hist 8.00:29
+d9:0x9+0x3+11/s1/5 group 18 runs 28 best 7.50 solutions 0 hist 7.50:28
+d9:0x9+0x3+11/s2/0 group 18 runs 26 best 6.00 solutions 0 hist 6.00:26
+d9:0x9+0x3+11/s2/1 group 18 runs 28 best 6.00 solutions 0 hist 6.00:28
+d9:0x9+0x3+11/s2/2 group 18 runs 27 best 6.00 solutions 0 hist 6.00:27
+d9:0x9+0x3+11/s2/3 group 18 runs 27 best 7.00 solutions 0 hist 7.00:27
+d9:0x9+0x3+11/s2/4 group 18 runs 29 best 8.00 solutions 0 hist 8.00:29
+d9:0x9+0x3+11/s2/5 group 18 runs 29 best 9.00 solutions 0 hist 9.00:29
+d9:0x9+1x3+8/s0/0 group 18 runs 59 best 50.00 solutions 0 hist 50.00:59
+d9:0x9+1x3+8/s0/1 group 18 runs 37 best 36.00 solutions 0 hist 36.00:37
+d9:0x9+1x3+8/s0/2 group 18 runs 35 best 22.00 solutions 0 hist 22.00:35
+d9:0x9+1x3+8/s0/3 group 18 runs 34 best 10.00 solutions 0 hist 10.00:34
+d9:0x9+1x3+8/s0/4 group 18 runs 31 best 6.00 solutions 0 hist 6.00:31
+d9:0x9+1x3+8/s1/0 group 18 runs 37 best 20.50 solutions 0 hist 20.50:37
+d9:0x9+1x3+8/s1/1 group 18 runs 33 best 16.00 solutions 0 hist 16.00:33
+d9:0x9+1x3+8/s1/2 group 18 runs 29 best 11.50 solutions 0 hist 11.50:29
+d9:0x9+1x3+8/s1/3 group 18 runs 31 best 7.00 solutions 0 hist 7.00:31
+d9:0x9+1x3+8/s1/4 group 18 runs 28 best 6.50 solutions 0 hist 6.50:28
+d9:0x9+1x3+8/s2/0 group 18 runs 27 best 4.00 solutions 0 hist 4.00:27
+d9:0x9+1x3+8/s2/1 group 18 runs 27 best 4.50 solutions 0 hist 4.50:27
+d9:0x9+1x3+8/s2/2 group 18 runs 27 best 5.00 solutions 0 hist 5.00:27
+d9:0x9+1x3+8/s2/3 group 18 runs 26 best 5.50 solutions 0 hist 5.50:18 6.00:8
+d9:0x9+1x3+8/s2/4 group 18 runs 25 best 6.50 solutions 0 hist 6.50:25
+d9:0x9+2x3+5/s0/0 group 18 runs 34 best 37.00 solutions 0 hist 37.00:34
+d9:0x9+2x3+5/s0/1 group 18 runs 32 best 23.00 solutions 0 hist 23.00:32
+d9:0x9+2x3+5/s0/2 group 18 runs 33 best 11.00 solutions 0 hist 11.00:33
+d9:0x9+2x3+5/s1/0 group 18 runs 38 best 15.50 solutions 0 hist 15.50:38
+d9:0x9+2x3+5/s1/1 group 18 runs 36 best 10.50 solutions 0 hist 10.50:36
+d9:0x9+2x3+5/s1/2 group 18 runs 33 best 6.00 solutions 0 hist 6.00:33
+d9:0x9+2x3+5/s2/0 group 18 runs 31 best 3.00 solutions 0 hist 3.00:20 3.50:11
+d9:0x9+2x3+5/s2/1 group 18 runs 30 best 3.50 solutions 0 hist 3.50:11 4.00:19
+d9:0x9+2x3+5/s2/2 group 18 runs 29 best 4.50 solutions 0 hist 4.50:24 5.00:5
+d9:0x9+3x3+2/s0/0 group 18 runs 37 best 24.00 solutions 0 hist 24.00:37
+d9:0x9+3x3+2/s0/1 group 18 runs 34 best 12.00 solutions 0 hist 12.00:34
+d9:0x9+3x3+2/s1/0 group 18 runs 34 best 10.50 solutions 0 hist 10.50:34
+d9:0x9+3x3+2/s1/1 group 18 runs 30 best 5.50 solutions 0 hist 5.50:21 6.00:9
+d9:0x9+3x3+2/s2/0 group 18 runs 29 best 3.00 solutions 0 hist 3.00:5 3.50:20 4.00:4
+d9:0x9+3x3+2/s2/1 group 18 runs 29 best 3.50 solutions 0 hist 3.50:3 4.00:19 4.50:7
+d9:1x9+0x3+2/s0/0 group 18 runs 34 best 9.50 solutions 0 hist 9.50:32 10.50:2
+d9:1x9+0x3+2/s0/1 group 18 runs 30 best 4.00 solutions 0 hist 4.00:23 4.50:7
+d9:1x9+0x3+2/s1/0 group 18 runs 34 best 5.00 solutions 0 hist 5.00:3 5.50:6 6.00:23 6.50:2
+d9:1x9+0x3+2/s1/1 group 18 runs 30 best 3.50 solutions 0 hist 3.50:2 4.00:11 4.50:17
+d9:1x9+0x3+2/s2/0 group 18 runs 32 best 3.00 solutions 0 hist 3.00:6 3.50:12 4.00:14
+d9:1x9+0x3+2/s2/1 group 18 runs 30 best 4.00 solutions 0 hist 4.00:4 4.50:22 5.00:4
+z18:2x18/1x9/1x1+2x2+1x6 group 18 runs 32 best 3.00 solutions 0 hist 3.00:32
+z18:2x18/1x9/1x1+5x2 group 18 runs 33 best 6.00 solutions 0 hist 6.00:33
+## ctl.txt
+off10 K4 B11 runs 245 solutions 0 time 40 hist 1:6 2:125 3:114
