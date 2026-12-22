@@ -1,0 +1,5 @@
+13_z2_0 bowlers (15, 7) weeks (4, 5) types [2, 1]
+13_z2_1 bowlers (15, 7) weeks (5, 3) types [2, 1]
+13_z2_2 bowlers (16, 5) weeks (4, 5) types [2, 1]
+13_z2_3 bowlers (16, 5) weeks (5, 3) types [2, 1]
+13_z2_4 bowlers (17, 3) weeks (5, 3) types [2, 1]

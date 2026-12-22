@@ -1,0 +1,6 @@
+cfgs/13_z6_0.txt odd 3B INFEASIBLE items 250 rows 54628 commuting 7776 nodes 1 sols 0 0.0s share 1
+cfgs/13_z6_0.txt odd 3A INFEASIBLE items 249 rows 54680 commuting 7776 nodes 1 sols 0 0.0s share 1
+cfgs/13_z6_1.txt odd 3B INFEASIBLE items 264 rows 67352 commuting 7776 nodes 1 sols 0 0.0s share 1
+cfgs/13_z6_1.txt odd 3A INFEASIBLE items 263 rows 67331 commuting 7776 nodes 1 sols 0 0.0s share 1
+cfgs/13_z6_2.txt odd 3B INFEASIBLE items 254 rows 69392 commuting 15552 nodes 1 sols 0 0.0s share 1
+cfgs/13_z6_2.txt odd 3A INFEASIBLE items 253 rows 69381 commuting 15552 nodes 1 sols 0 0.0s share 1
