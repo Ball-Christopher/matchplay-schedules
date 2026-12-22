@@ -63,7 +63,7 @@ Each file lists, per week, the groups with their lane pair (`lane`), bowling ord
 - The general method, counting limits, questions and Astra's answers: [follow-ups-2026-12-02.md](follow-ups-2026-12-02.md).
 - Independent checks of all files and the lane-optimality claims: [contrib/asymmetric-2026-12-02](../../contrib/asymmetric-2026-12-02/README.md) (`check_asym.py`) and [contrib/asymmetric-2026-12-03](../../contrib/asymmetric-2026-12-03/README.md).
 - Open problems and Astra's 3 December answers, including the counting bounds for 23, 29, 30 and 38: [brief-2026-12-03.md](brief-2026-12-03.md).
-- [Nine-week trials and exclusions for 25 and 26, plus bounds at 37 and 38](../../contrib/asymmetric-2026-12-13/README.md). The trials still miss nine and eight pairs respectively. At 25 an exact nine-week draw must [break every nonidentity symmetry of the scored weeks](../../contrib/asymmetric-2026-12-13/involution.md). A [symmetry of the groups alone](../../contrib/asymmetric-2026-12-13/unordered.md) must fix exactly three players and swap eleven pairs.
+- [Nine-week trials and exclusions for 25 and 26, plus bounds at 37 and 38](../../contrib/asymmetric-2026-12-13/README.md). The best trials now miss six and eight pairs respectively. An exact draw can have no symmetry at either size ([25](../../contrib/issues-2026-12-22/32-asym-25/README.md), [26](../../contrib/issues-2026-12-22/33-asym-26/README.md)).
 - Fixed-group lane bound: `python3 hybrid/asymmetric/lane_bound.py <draw> --off K`.
 
 ## Lane limits for the 20- and 23-bowler groups
