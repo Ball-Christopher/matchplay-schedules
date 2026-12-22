@@ -1,0 +1,2 @@
+t 3 UNKNOWN 60.0 s 2536035 branches 108567 conflicts
+t 2 INFEASIBLE 0.2 s 48567 branches 183 conflicts

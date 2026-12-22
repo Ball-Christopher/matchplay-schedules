@@ -1,0 +1,36 @@
+{"id": "M4_K2_B3", "t": 2, "status": "OPTIMAL", "seconds": 0.0, "branches": 1172, "draw": [[[0, 1], [2, 3], [4, 5], [6, 7]], [[2, 6], [0, 4], [3, 7], [1, 5]], [[5, 7], [1, 6], [0, 2], [3, 4]]]}
+{"id": "M5_K2_B4", "t": 3, "status": "OPTIMAL", "seconds": 0.1, "branches": 5300, "draw": [[[0, 1], [2, 3], [4, 5], [6, 7], [8, 9]], [[4, 6], [0, 5], [2, 8], [3, 9], [1, 7]], [[2, 9], [4, 7], [1, 3], [5, 8], [0, 6]], [[7, 8], [1, 6], [0, 9], [2, 4], [3, 5]]]}
+{"id": "M3_K3_B4", "t": 5, "status": "OPTIMAL", "seconds": 0.0, "branches": 4743, "draw": [[[0, 1, 2], [3, 4, 5], [6, 7, 8]], [[3, 4, 6], [0, 7, 8], [1, 2, 5]], [[2, 5, 8], [1, 4, 6], [0, 3, 7]], [[1, 5, 7], [2, 3, 6], [0, 4, 8]]]}
+{"id": "M3_K3_B5", "t": 8, "status": "INFEASIBLE", "seconds": 9.6, "branches": 195421, "draw": null}
+{"id": "M4_K3_B3", "t": 2, "status": "INFEASIBLE", "seconds": 0.0, "branches": 0, "draw": null}
+{"id": "M4_K4_B3", "t": 2, "status": "INFEASIBLE", "seconds": 0.1, "branches": 6221, "draw": null}
+{"id": "M4_K5_B3", "t": 2, "status": "INFEASIBLE", "seconds": 0.1, "branches": 5746, "draw": null}
+{"id": "M5_K3_B4", "t": 3, "status": "INFEASIBLE", "seconds": 4.2, "branches": 114317, "draw": null}
+{"id": "M6_K5_B3", "t": 2, "status": "INFEASIBLE", "seconds": 0.8, "branches": 31448, "draw": null}
+{"id": "M5_K5_B3", "t": 2, "status": "UNKNOWN", "seconds": 60.0, "branches": 826855, "draw": null}
+{"id": "M3_K3_B7", "t": 15, "status": "OPTIMAL", "seconds": 1.6, "branches": 102479, "draw": [[[0, 1, 2], [3, 4, 5], [6, 7, 8]], [[0, 1, 6], [3, 7, 8], [2, 4, 5]], [[1, 4, 8], [2, 5, 6], [0, 3, 7]], [[2, 3, 8], [0, 4, 6], [1, 5, 7]], [[2, 4, 7], [0, 5, 8], [1, 3, 6]], [[5, 6, 7], [1, 3, 4], [0, 2, 8]], [[0, 3, 5], [1, 2, 7], [4, 6, 8]]]}
+{"id": "M3_K4_B4", "t": 5, "status": "INFEASIBLE", "seconds": 0.1, "branches": 8230, "draw": null}
+{"id": "M3_K5_B4", "t": 5, "status": "INFEASIBLE", "seconds": 15.3, "branches": 262712, "draw": null}
+{"id": "M5_K4_B4", "t": 3, "status": "INFEASIBLE", "seconds": 0.2, "branches": 7250, "draw": null}
+{"id": "M4_K2_B3", "t": 2, "gap_and_links": true, "status": "INFEASIBLE", "seconds": 0.0, "branches": 0, "draw": null}
+{"id": "M5_K2_B4", "t": 3, "gap_and_links": true, "status": "INFEASIBLE", "seconds": 18.7, "branches": 205424, "draw": null}
+{"id": "M3_K3_B4", "t": 5, "gap_and_links": true, "status": "OPTIMAL", "seconds": 0.2, "branches": 9388, "draw": [[[0, 1, 2], [3, 4, 5], [6, 7, 8]], [[3, 4, 6], [0, 7, 8], [1, 2, 5]], [[1, 5, 7], [2, 4, 6], [0, 3, 8]], [[2, 5, 8], [1, 3, 6], [0, 4, 7]]]}
+{"id": "M5_K5_B4", "t": 3, "status": "UNKNOWN", "seconds": 60.0, "branches": 1695043, "draw": null}
+{"id": "M10_K3_B3", "t": 1, "status": "UNKNOWN", "seconds": 60.0, "branches": 114317, "draw": null}
+{"id": "M8_K2_B3", "t": 1, "status": "OPTIMAL", "seconds": 1.6, "branches": 21925, "draw": [[[0, 1], [2, 3], [4, 5], [6, 7], [8, 9], [10, 11], [12, 13], [14, 15]], [[4, 8], [5, 10], [9, 14], [0, 2], [3, 12], [6, 15], [7, 11], [1, 13]], [[2, 5], [11, 12], [10, 15], [3, 9], [13, 14], [7, 8], [1, 4], [0, 6]]]}
+{"id": "M6_K3_B3", "t": 2, "status": "OPTIMAL", "seconds": 0.2, "branches": 14242, "draw": [[[0, 1, 2], [3, 4, 5], [6, 7, 8], [9, 10, 11], [12, 13, 14], [15, 16, 17]], [[3, 6, 9], [0, 7, 15], [1, 12, 16], [8, 13, 17], [2, 4, 10], [5, 11, 14]], [[5, 7, 13], [2, 6, 14], [4, 9, 17], [3, 12, 15], [0, 11, 16], [1, 8, 10]]]}
+{"id": "M8_K2_B5", "t": 3, "status": "OPTIMAL", "seconds": 33.7, "branches": 445083, "draw": [[[0, 1], [2, 3], [4, 5], [6, 7], [8, 9], [10, 11], [12, 13], [14, 15]], [[2, 12], [4, 8], [10, 14], [0, 13], [1, 15], [5, 9], [6, 11], [3, 7]], [[9, 14], [7, 10], [6, 13], [11, 15], [0, 3], [2, 8], [1, 5], [4, 12]], [[3, 8], [1, 13], [7, 12], [9, 10], [5, 14], [6, 15], [0, 4], [2, 11]], [[11, 13], [5, 12], [0, 9], [1, 8], [4, 7], [3, 14], [2, 15], [6, 10]]]}
+{"id": "M4_K5_B5", "t": 6, "status": "UNKNOWN", "seconds": 60.0, "branches": 1104530, "draw": null}
+{"id": "M4_K3_B6", "t": 8, "status": "UNKNOWN", "seconds": 60.0, "branches": 1643574, "draw": null}
+{"id": "M4_K4_B6", "t": 9, "status": "UNKNOWN", "seconds": 60.0, "branches": 1682600, "draw": null}
+{"id": "M3_K3_B10", "t": 31, "status": "OPTIMAL", "seconds": 0.8, "branches": 39570, "draw": [[[0, 1, 2], [3, 4, 5], [6, 7, 8]], [[0, 6, 7], [1, 3, 8], [2, 4, 5]], [[4, 5, 7], [0, 3, 8], [1, 2, 6]], [[0, 3, 8], [5, 6, 7], [1, 2, 4]], [[2, 3, 6], [0, 1, 5], [4, 7, 8]], [[1, 4, 7], [2, 3, 6], [0, 5, 8]], [[1, 5, 6], [2, 7, 8], [0, 3, 4]], [[2, 5, 8], [0, 4, 6], [1, 3, 7]], [[4, 6, 8], [0, 2, 7], [1, 3, 5]], [[2, 3, 7], [1, 4, 8], [0, 5, 6]]]}
+{"id": "M3_K3_B11", "t": 38, "status": "OPTIMAL", "seconds": 4.7, "branches": 184561, "draw": [[[0, 1, 2], [3, 4, 5], [6, 7, 8]], [[6, 7, 8], [0, 3, 4], [1, 2, 5]], [[1, 4, 7], [2, 5, 8], [0, 3, 6]], [[2, 5, 8], [3, 6, 7], [0, 1, 4]], [[0, 5, 6], [1, 4, 8], [2, 3, 7]], [[4, 6, 8], [0, 2, 7], [1, 3, 5]], [[2, 3, 4], [1, 7, 8], [0, 5, 6]], [[1, 3, 6], [0, 2, 8], [4, 5, 7]], [[0, 5, 7], [2, 4, 6], [1, 3, 8]], [[2, 3, 7], [1, 5, 6], [0, 4, 8]], [[3, 5, 8], [0, 1, 7], [2, 4, 6]]]}
+{"id": "M3_K3_B7", "t": 15, "gap_and_links": true, "status": "OPTIMAL", "seconds": 5.3, "branches": 33972, "draw": [[[0, 1, 2], [3, 4, 5], [6, 7, 8]], [[3, 6, 7], [0, 4, 8], [1, 2, 5]], [[0, 5, 8], [1, 3, 6], [2, 4, 7]], [[1, 4, 7], [2, 6, 8], [0, 3, 5]], [[2, 3, 8], [1, 5, 7], [0, 4, 6]], [[4, 5, 6], [0, 2, 7], [1, 3, 8]], [[0, 1, 6], [5, 7, 8], [2, 3, 4]]]}
+{"id": "M8_K2_B3", "t": 1, "gap_and_links": true, "status": "UNKNOWN", "seconds": 150.0, "branches": 844472, "draw": null}
+{"id": "M3_K3_B10", "t": 31, "gap_and_links": true, "status": "UNKNOWN", "seconds": 150.0, "branches": 1929065, "draw": null}
+{"id": "M3_K3_B11", "t": 38, "gap_and_links": true, "status": "UNKNOWN", "seconds": 150.0, "branches": 1258382, "draw": null}
+{"id": "M5_K2_B7", "t": 9, "gap_and_links": true, "status": "UNKNOWN", "seconds": 150.0, "branches": 114030, "draw": null}
+{"id": "M8_K2_B5", "t": 3, "gap_and_links": true, "status": "UNKNOWN", "seconds": 150.0, "branches": 358818, "draw": null}
+{"id": "M3_K3_B4", "t": 6, "gap_and_links": true, "follows_and_moves": true, "status": "OPTIMAL", "seconds": 0.2, "branches": 10851, "draw": [[[0, 1, 2], [3, 4, 5], [6, 7, 8]], [[0, 3, 6], [1, 7, 8], [2, 4, 5]], [[1, 4, 8], [2, 3, 6], [0, 5, 7]], [[5, 6, 7], [0, 4, 8], [1, 2, 3]]]}
+{"id": "M3_K3_B4", "t": 5, "gap_and_links": true, "follows_and_moves": true, "status": "INFEASIBLE", "seconds": 0.3, "branches": 11730, "draw": null}
+{"id": "M3_K3_B7", "t": 15, "gap_and_links": true, "follows_and_moves": true, "status": "UNKNOWN", "seconds": 150.0, "branches": 1681116, "draw": null}

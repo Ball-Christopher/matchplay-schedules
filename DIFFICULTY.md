@@ -68,7 +68,7 @@ These look harder than they used to:
 | 5 | 9×5 at 11 · 10×5 at 12 |
 | 4–5 | 10×5 at 10 and 11 · 9×5 at 10 |
 | 4 | 6×5 at 7 · 7×5 at 8 · 8×5 at 9 |
-| 3 | 10×5 at 9 (the groups exist, from RITD(10,2;5) + G(1); lanes are the question) · 9×4 at 11 · 6×4 at 7 · "meet at most twice" at 4×5 at 9, 5×4 at 12, 6×5 at 11 and 12 · takeover questions at six blocks with four per pair (can four pairs reach 3, six reach 2, eight or ten reach 1) · bounds for sharing a pair above the even share, and the four 4-block cases still at 4 · 12 bowlers at 10 blocks with one ordered follow (small enough for an exhaustive search) |
+| 3 | 10×5 at 9 (the groups exist, from RITD(10,2;5) + G(1); lanes are the question) · 9×4 at 11 · 6×4 at 7 · "meet at most twice" at 4×5 at 9, 5×4 at 12, 6×5 at 11 and 12 · takeover questions at six blocks with four per pair (can four pairs reach 3, six reach 2, eight or ten reach 1) · 12 bowlers at 10 blocks with one ordered follow (small enough for an exhaustive search) |
 | 2 | Less walking with takeovers kept, and tighter walking bounds |
 
 A quick check on the "meet at most twice" cases: Delsarte's linear-programming bound for codes doesn't settle any of them. Each bowler's lane pairs form a word, and meeting at most twice means any two words agree in at most two places. The bound allows 28 words where 4×5 at 9 needs 20, 25 where 5×4 at 12 needs 20, and 81 and 72 where 6×5 at 11 and 12 need 30. That stays true even with each lane pair used equally in every block. So those cases need a search or a sharper argument, not this bound.

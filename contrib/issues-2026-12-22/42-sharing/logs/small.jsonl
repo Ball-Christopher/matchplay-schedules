@@ -1,0 +1,75 @@
+{"id": "M5_K5_B3", "t": 2, "free": false, "args": [5, 5, 3, 2, 0, 2, 15, 2, 7, 8], "status": "none", "nodes": 123354}
+{"id": "M8_K2_B3", "t": 1, "free": false, "args": [8, 2, 3, 1, 0, 1, 0, 1, 1, 2], "status": "none", "nodes": 2047603}
+{"id": "M10_K3_B3", "t": 1, "free": false, "args": [10, 3, 3, 1, 0, 1, 0, 1, 2, 2], "status": "stopped", "nodes": 0}
+{"id": "M10_K5_B3", "t": 2, "free": false, "args": [10, 5, 3, 2, 0, 1, 0, 1, 3, 4], "status": "stopped", "nodes": 0}
+{"id": "M3_K3_B4", "t": 5, "free": false, "args": [3, 3, 4, 5, 0, 2, 9, 2], "status": "FOUND", "nodes": 299}
+{"id": "M5_K5_B4", "t": 3, "free": false, "args": [5, 5, 4, 3, 0, 2, 30, 3, 15, 15], "status": "none", "nodes": 1829352}
+{"id": "M6_K4_B4", "t": 3, "free": false, "args": [6, 4, 4, 3, 0, 1, 0, 2, 9, 10], "status": "stopped", "nodes": 0}
+{"id": "M6_K5_B4", "t": 3, "free": false, "args": [6, 5, 4, 3, 0, 2, 6, 3, 11, 14], "status": "stopped", "nodes": 0}
+{"id": "M7_K3_B4", "t": 2, "free": false, "args": [7, 3, 4, 2, 0, 1, 0, 2, 6, 6], "status": "stopped", "nodes": 0}
+{"id": "M7_K4_B4", "t": 2, "free": false, "args": [7, 4, 4, 2, 0, 1, 0, 2, 8, 8], "status": "none", "nodes": 4295597}
+{"id": "M8_K4_B4", "t": 2, "free": false, "args": [8, 4, 4, 2, 0, 1, 0, 2, 6, 7], "status": "stopped", "nodes": 0}
+{"id": "M8_K5_B4", "t": 2, "free": false, "args": [8, 5, 4, 2, 0, 1, 0, 2, 8, 9], "status": "stopped", "nodes": 0}
+{"id": "M9_K3_B4", "t": 2, "free": false, "args": [9, 3, 4, 2, 0, 1, 0, 1, 4, 5], "status": "stopped", "nodes": 0}
+{"id": "M9_K5_B4", "t": 2, "free": false, "args": [9, 5, 4, 2, 0, 1, 0, 2, 7, 8], "status": "stopped", "nodes": 0}
+{"id": "M10_K5_B4", "t": 2, "free": false, "args": [10, 5, 4, 2, 0, 1, 0, 2, 6, 7], "status": "stopped", "nodes": 0}
+{"id": "M4_K5_B5", "t": 6, "free": false, "args": [4, 5, 5, 6, 0, 2, 60, 4], "status": "stopped", "nodes": 0}
+{"id": "M6_K5_B5", "t": 4, "free": false, "args": [6, 5, 5, 4, 0, 2, 22, 3, 20, 20], "status": "stopped", "nodes": 0}
+{"id": "M7_K3_B5", "t": 3, "free": false, "args": [7, 3, 5, 3, 0, 1, 0, 2, 10, 10], "status": "stopped", "nodes": 0}
+{"id": "M8_K2_B5", "t": 3, "free": false, "args": [8, 2, 5, 3, 0, 1, 0, 1, 5, 6], "status": "stopped", "nodes": 0}
+{"id": "M8_K3_B5", "t": 3, "free": false, "args": [8, 3, 5, 3, 0, 1, 0, 2, 8, 9], "status": "stopped", "nodes": 0}
+{"id": "M8_K4_B5", "t": 3, "free": false, "args": [8, 4, 5, 3, 0, 1, 0, 2, 11, 12], "status": "stopped", "nodes": 0}
+{"id": "M8_K5_B5", "t": 3, "free": false, "args": [8, 5, 5, 3, 0, 1, 0, 2, 14, 15], "status": "stopped", "nodes": 0}
+{"id": "M9_K5_B5", "t": 3, "free": false, "args": [9, 5, 5, 3, 0, 1, 0, 2, 12, 13], "status": "not run", "nodes": 0}
+{"id": "M10_K5_B5", "t": 3, "free": false, "args": [10, 5, 5, 3, 0, 1, 0, 2, 11, 12], "status": "not run", "nodes": 0}
+{"id": "M4_K3_B6", "t": 8, "free": false, "args": [4, 3, 6, 8, 0, 2, 7, 2], "status": "stopped", "nodes": 0}
+{"id": "M4_K4_B6", "t": 9, "free": false, "args": [4, 4, 6, 9, 0, 2, 29, 3], "status": "stopped", "nodes": 0}
+{"id": "M4_K5_B6", "t": 9, "free": false, "args": [4, 5, 6, 9, 0, 2, 80, 3], "status": "stopped", "nodes": 0}
+{"id": "M5_K3_B6", "t": 7, "free": false, "args": [5, 3, 6, 7, 0, 2, 1, 3], "status": "stopped", "nodes": 0}
+{"id": "M5_K5_B6", "t": 7, "free": false, "args": [5, 5, 6, 7, 0, 2, 52, 3], "status": "stopped", "nodes": 0}
+{"id": "M7_K2_B6", "t": 5, "free": false, "args": [7, 2, 6, 5, 0, 1, 0, 1, 10, 10], "status": "FOUND", "nodes": 4460246}
+{"id": "M7_K3_B6", "t": 5, "free": false, "args": [7, 3, 6, 5, 0, 1, 0, 2, 15, 15], "status": "stopped", "nodes": 0}
+{"id": "M7_K4_B6", "t": 5, "free": false, "args": [7, 4, 6, 5, 0, 1, 0, 2, 20, 20], "status": "stopped", "nodes": 0}
+{"id": "M7_K5_B6", "t": 5, "free": false, "args": [7, 5, 6, 5, 0, 1, 0, 2, 25, 25], "status": "stopped", "nodes": 0}
+{"id": "M8_K2_B6", "t": 4, "free": false, "args": [8, 2, 6, 4, 0, 1, 0, 1, 8, 9], "status": "not run", "nodes": 0}
+{"id": "M8_K3_B6", "t": 4, "free": false, "args": [8, 3, 6, 4, 0, 1, 0, 2, 12, 13], "status": "not run", "nodes": 0}
+{"id": "M8_K4_B6", "t": 5, "free": false, "args": [8, 4, 6, 5, 0, 1, 0, 2, 16, 18], "status": "not run", "nodes": 0}
+{"id": "M9_K4_B6", "t": 4, "free": false, "args": [9, 4, 6, 4, 0, 1, 0, 2, 15, 15], "status": "not run", "nodes": 0}
+{"id": "M9_K5_B6", "t": 4, "free": false, "args": [9, 5, 6, 4, 0, 1, 0, 3, 18, 19], "status": "not run", "nodes": 0}
+{"id": "M5_K5_B3", "t": 2, "free": false, "args": [5, 5, 3, 2, 0, 2, 15, 2, 7, 8], "status": "none", "nodes": 4002}
+{"id": "M8_K2_B3", "t": 1, "free": false, "args": [8, 2, 3, 1, 0, 1, 0, 1, 1, 2], "status": "none", "nodes": 272395}
+{"id": "M10_K3_B3", "t": 1, "free": false, "args": [10, 3, 3, 1, 0, 1, 0, 1, 2, 2], "status": "stopped", "nodes": 0}
+{"id": "M10_K5_B3", "t": 2, "free": false, "args": [10, 5, 3, 2, 0, 1, 0, 1, 3, 4], "status": "stopped", "nodes": 0}
+{"id": "M3_K3_B4", "t": 5, "free": false, "args": [3, 3, 4, 5, 0, 2, 9, 2], "status": "FOUND", "nodes": 65}
+{"id": "M5_K5_B4", "t": 3, "free": false, "args": [5, 5, 4, 3, 0, 2, 30, 3, 15, 15], "status": "none", "nodes": 171789}
+{"id": "M6_K4_B4", "t": 3, "free": false, "args": [6, 4, 4, 3, 0, 1, 0, 2, 9, 10], "status": "none", "nodes": 4440688}
+{"id": "M6_K5_B4", "t": 3, "free": false, "args": [6, 5, 4, 3, 0, 2, 6, 3, 11, 14], "status": "stopped", "nodes": 0}
+{"id": "M7_K3_B4", "t": 2, "free": false, "args": [7, 3, 4, 2, 0, 1, 0, 2, 6, 6], "status": "none", "nodes": 880557}
+{"id": "M7_K4_B4", "t": 2, "free": false, "args": [7, 4, 4, 2, 0, 1, 0, 2, 8, 8], "status": "none", "nodes": 183740}
+{"id": "M8_K4_B4", "t": 2, "free": false, "args": [8, 4, 4, 2, 0, 1, 0, 2, 6, 7], "status": "stopped", "nodes": 0}
+{"id": "M8_K5_B4", "t": 2, "free": false, "args": [8, 5, 4, 2, 0, 1, 0, 2, 8, 9], "status": "stopped", "nodes": 0}
+{"id": "M9_K3_B4", "t": 2, "free": false, "args": [9, 3, 4, 2, 0, 1, 0, 1, 4, 5], "status": "stopped", "nodes": 0}
+{"id": "M9_K5_B4", "t": 2, "free": false, "args": [9, 5, 4, 2, 0, 1, 0, 2, 7, 8], "status": "stopped", "nodes": 0}
+{"id": "M10_K5_B4", "t": 2, "free": false, "args": [10, 5, 4, 2, 0, 1, 0, 2, 6, 7], "status": "stopped", "nodes": 0}
+{"id": "M4_K5_B5", "t": 6, "free": false, "args": [4, 5, 5, 6, 0, 2, 60, 4], "status": "FOUND", "nodes": 7370207}
+{"id": "M6_K5_B5", "t": 4, "free": false, "args": [6, 5, 5, 4, 0, 2, 22, 3, 20, 20], "status": "stopped", "nodes": 0}
+{"id": "M7_K3_B5", "t": 3, "free": false, "args": [7, 3, 5, 3, 0, 1, 0, 2, 10, 10], "status": "none", "nodes": 3374401}
+{"id": "M8_K2_B5", "t": 3, "free": false, "args": [8, 2, 5, 3, 0, 1, 0, 1, 5, 6], "status": "FOUND", "nodes": 9464154}
+{"id": "M8_K3_B5", "t": 3, "free": false, "args": [8, 3, 5, 3, 0, 1, 0, 2, 8, 9], "status": "stopped", "nodes": 0}
+{"id": "M8_K4_B5", "t": 3, "free": false, "args": [8, 4, 5, 3, 0, 1, 0, 2, 11, 12], "status": "stopped", "nodes": 0}
+{"id": "M8_K5_B5", "t": 3, "free": false, "args": [8, 5, 5, 3, 0, 1, 0, 2, 14, 15], "status": "stopped", "nodes": 0}
+{"id": "M9_K5_B5", "t": 3, "free": false, "args": [9, 5, 5, 3, 0, 1, 0, 2, 12, 13], "status": "stopped", "nodes": 0}
+{"id": "M10_K5_B5", "t": 3, "free": false, "args": [10, 5, 5, 3, 0, 1, 0, 2, 11, 12], "status": "not run", "nodes": 0}
+{"id": "M4_K3_B6", "t": 8, "free": false, "args": [4, 3, 6, 8, 0, 2, 7, 2], "status": "none", "nodes": 69686814}
+{"id": "M4_K4_B6", "t": 9, "free": false, "args": [4, 4, 6, 9, 0, 2, 29, 3], "status": "stopped", "nodes": 0}
+{"id": "M4_K5_B6", "t": 9, "free": false, "args": [4, 5, 6, 9, 0, 2, 80, 3], "status": "stopped", "nodes": 0}
+{"id": "M5_K3_B6", "t": 7, "free": false, "args": [5, 3, 6, 7, 0, 2, 1, 3], "status": "stopped", "nodes": 0}
+{"id": "M5_K5_B6", "t": 7, "free": false, "args": [5, 5, 6, 7, 0, 2, 52, 3], "status": "stopped", "nodes": 0}
+{"id": "M7_K3_B6", "t": 5, "free": false, "args": [7, 3, 6, 5, 0, 1, 0, 2, 15, 15], "status": "stopped", "nodes": 0}
+{"id": "M7_K4_B6", "t": 5, "free": false, "args": [7, 4, 6, 5, 0, 1, 0, 2, 20, 20], "status": "stopped", "nodes": 0}
+{"id": "M7_K5_B6", "t": 5, "free": false, "args": [7, 5, 6, 5, 0, 1, 0, 2, 25, 25], "status": "stopped", "nodes": 0}
+{"id": "M8_K2_B6", "t": 4, "free": false, "args": [8, 2, 6, 4, 0, 1, 0, 1, 8, 9], "status": "not run", "nodes": 0}
+{"id": "M8_K3_B6", "t": 4, "free": false, "args": [8, 3, 6, 4, 0, 1, 0, 2, 12, 13], "status": "not run", "nodes": 0}
+{"id": "M8_K4_B6", "t": 5, "free": false, "args": [8, 4, 6, 5, 0, 1, 0, 2, 16, 18], "status": "not run", "nodes": 0}
+{"id": "M9_K4_B6", "t": 4, "free": false, "args": [9, 4, 6, 4, 0, 1, 0, 2, 15, 15], "status": "not run", "nodes": 0}
+{"id": "M9_K5_B6", "t": 4, "free": false, "args": [9, 5, 6, 4, 0, 1, 0, 3, 18, 19], "status": "not run", "nodes": 0}

@@ -1,0 +1,7 @@
+384 schemes
+384 schemes checked, 0 mismatches
+verify exit 0
+check_walk exit 0
+384 schemes: scores, balance and walking verified; 4 walk less than the archived draws, 289 have better takeover balance, 162 share pairs more evenly, 91 have better links; nested 32- and 50-bowler draws verified
+files 48 picked 48 not picked [] other draws changed []
+type changes [('M6_K3_B3', 'rule', 'draw')] optimal flags lost []

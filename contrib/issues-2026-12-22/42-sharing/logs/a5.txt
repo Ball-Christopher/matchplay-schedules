@@ -1,0 +1,161 @@
+M6_K4_B10
+   even
+   16
+   fails 3
+   (-24, 0, 5, 18, 392, 15, 19.697) -> [0, 0, 5, 17, 482, 14] faults 2 no
+M5_K4_B12
+   even
+   27
+   fails 3
+M5_K3_B12
+   even
+   27
+   fails 0
+   (-15, 0, 4, 30, 139, 33, 12.0) -> [0, 0, 4, 28, 171, 27] whole SAVED
+   at bound
+M5_K3_B7
+   even
+   9
+   fails 3
+   (-15, 0, 4, 11, 119, 10, 12.0) -> [0, 0, 4, 10, 121, 8] whole SAVED
+M4_K5_B6
+   even
+   8
+   fails 3
+M4_K5_B10
+   even
+   23
+   fails 3
+M10_K5_B12
+   even
+   14
+   fails 3
+   (-50, 0, 5, 16, 1982, 79, 36.399) -> [0, 0, 5, 15, 2004, 90] seat SAVED
+M4_K4_B6
+   even
+   8
+   fails 3
+M9_K5_B12
+   even
+   15
+   fails 3
+M9_K4_B12
+   even
+   15
+   fails 3
+M8_K5_B11
+   even
+   14
+   fails 3
+M8_K3_B12
+   even
+   17
+   fails 3
+M7_K5_B11
+   even
+   16
+   fails 3
+M7_K4_B12
+   even
+   20
+   fails 3
+M7_K3_B12
+   even
+   20
+   fails 3
+M6_K5_B9
+   even
+   13
+   fails 3
+M6_K5_B7
+   even
+   8
+   fails 3
+M6_K5_B4
+   even
+   3
+   fails 3
+M6_K4_B9
+   even
+   13
+   fails 3
+M6_K4_B11
+   even
+   19
+   fails 3
+   (-24, 0, 5, 21, 416, 24, 21.0) -> [0, 0, 5, 20, 492, 25] faults 1 no
+   (-24, 0, 5, 21, 416, 24, 21.0) -> [0, 0, 5, 20, 466, 25] faults 1 no
+M6_K3_B11
+   even
+   19
+   fails 3
+M5_K5_B9
+   even
+   15
+   fails 3
+M5_K5_B4
+   even
+   3
+   fails 3
+M5_K5_B11
+   even
+   23
+   fails 3
+M5_K4_B7
+   even
+   9
+   fails 3
+M5_K3_B9
+   even
+   15
+   fails 3
+M5_K3_B6
+   even
+   7
+   fails 3
+M5_K2_B11
+   even
+   23
+   fails 0
+   (-10, 0, 2, 24, 40, 4, 10.0) -> [0, 0, 1, 23, 40, 0] cp SAVED
+   at bound
+M4_K5_B5
+   even
+   6
+   fails 3
+   (-20, 0, 4, 7, 152, 10, 10.491) -> [0, 0, 2, 6, 120, 0] faults 6 no
+   (-20, 0, 4, 7, 152, 10, 10.491) -> [0, 0, 2, 6, 120, 0] faults 4 no
+M4_K4_B9
+   even
+   19
+   fails 3
+M4_K3_B7
+   even
+   11
+   fails 3
+M4_K3_B10
+   even
+   24
+   fails 0
+   (-12, 0, 3, 25, 68, 1, 12.0) -> [0, 0, 3, 24, 78, 0] whole SAVED
+   at bound
+M3_K5_B7
+   even
+   15
+   fails 0
+   (-15, 0, 4, 16, 108, 7, 15.0) -> [0, 0, 4, 15, 130, 0] seat SAVED
+   at bound
+M3_K5_B10
+   even
+   31
+   fails 3
+M3_K4_B11
+   even
+   38
+   fails 3
+   (-12, 0, 4, 39, 94, 6, 12.0) -> [0, 0, 4, 38, 70, 0] faults 28 no
+   (-12, 0, 4, 39, 94, 6, 12.0) -> [0, 0, 3, 38, 66, 0] faults 28 no
+M3_K3_B4
+   even
+   5
+   fails 3

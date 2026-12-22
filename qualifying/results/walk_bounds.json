@@ -529,6 +529,16 @@
 "total_walk": 724,
 "worst_walk": 15
 },
+"M10_K5_B12_r167_s11": {
+"key": [
+19,
+16,
+780
+],
+"longest_move": 3,
+"total_walk": 780,
+"worst_walk": 16
+},
 "M10_K5_B12_r168_s12": {
 "key": [
 19,
@@ -938,6 +948,16 @@
 "longest_move": 2,
 "total_walk": 32,
 "worst_walk": 4
+},
+"M3_K3_B6_r20_s7": {
+"key": [
+8,
+6,
+46
+],
+"longest_move": 2,
+"total_walk": 46,
+"worst_walk": 6
 },
 "M3_K3_B6_r27_s15": {
 "key": [
@@ -1459,6 +1479,16 @@
 "total_walk": 100,
 "worst_walk": 7
 },
+"M3_K5_B8_r135_s24": {
+"key": [
+9,
+7,
+92
+],
+"longest_move": 2,
+"total_walk": 92,
+"worst_walk": 7
+},
 "M3_K5_B8_r135_s25": {
 "key": [
 8,
@@ -1758,6 +1788,16 @@
 "longest_move": 2,
 "total_walk": 74,
 "worst_walk": 10
+},
+"M4_K3_B10_r54_s10": {
+"key": [
+11,
+9,
+106
+],
+"longest_move": 2,
+"total_walk": 106,
+"worst_walk": 9
 },
 "M4_K3_B10_r54_s13": {
 "key": [
@@ -2197,6 +2237,16 @@
 ],
 "longest_move": 2,
 "total_walk": 92,
+"worst_walk": 6
+},
+"M4_K4_B7_r49_s12": {
+"key": [
+8,
+6,
+96
+],
+"longest_move": 2,
+"total_walk": 96,
 "worst_walk": 6
 },
 "M4_K4_B7_r50_s14": {
@@ -2729,6 +2779,16 @@
 "total_walk": 88,
 "worst_walk": 9
 },
+"M5_K2_B7_r0_s5": {
+"key": [
+10,
+8,
+76
+],
+"longest_move": 2,
+"total_walk": 76,
+"worst_walk": 8
+},
 "M5_K2_B7_r0_s8": {
 "key": [
 9,
@@ -2748,6 +2808,16 @@
 "longest_move": 2,
 "total_walk": 104,
 "worst_walk": 11
+},
+"M5_K2_B8_r0_s5": {
+"key": [
+12,
+10,
+92
+],
+"longest_move": 2,
+"total_walk": 92,
+"worst_walk": 10
 },
 "M5_K2_B8_r0_s7": {
 "key": [
@@ -2859,6 +2929,16 @@
 "total_walk": 152,
 "worst_walk": 11
 },
+"M5_K3_B12_r75_s16": {
+"key": [
+14,
+12,
+166
+],
+"longest_move": 2,
+"total_walk": 166,
+"worst_walk": 12
+},
 "M5_K3_B12_r90_s12": {
 "key": [
 14,
@@ -2958,6 +3038,16 @@
 "longest_move": 3,
 "total_walk": 122,
 "worst_walk": 9
+},
+"M5_K3_B7_r5_s2": {
+"key": [
+13,
+10,
+150
+],
+"longest_move": 3,
+"total_walk": 150,
+"worst_walk": 10
 },
 "M5_K3_B7_r5_s4": {
 "key": [
@@ -3077,6 +3167,16 @@
 ],
 "longest_move": 2,
 "total_walk": 230,
+"worst_walk": 12
+},
+"M5_K4_B12_r170_s13": {
+"key": [
+14,
+12,
+238
+],
+"longest_move": 2,
+"total_walk": 238,
 "worst_walk": 12
 },
 "M5_K4_B12_r170_s14": {
@@ -3459,6 +3559,16 @@
 "total_walk": 196,
 "worst_walk": 8
 },
+"M5_K5_B8_r111_s13": {
+"key": [
+10,
+8,
+194
+],
+"longest_move": 2,
+"total_walk": 194,
+"worst_walk": 8
+},
 "M5_K5_B8_r111_s15": {
 "key": [
 10,
@@ -3678,6 +3788,16 @@
 "longest_move": 2,
 "total_walk": 100,
 "worst_walk": 9
+},
+"M6_K2_B9_r0_s2": {
+"key": [
+13,
+11,
+122
+],
+"longest_move": 2,
+"total_walk": 122,
+"worst_walk": 11
 },
 "M6_K2_B9_r0_s5": {
 "key": [
@@ -4129,6 +4249,16 @@
 "total_walk": 210,
 "worst_walk": 9
 },
+"M6_K4_B8_r33_s6": {
+"key": [
+14,
+11,
+244
+],
+"longest_move": 3,
+"total_walk": 244,
+"worst_walk": 11
+},
 "M6_K4_B8_r34_s10": {
 "key": [
 13,
@@ -4237,6 +4367,16 @@
 ],
 "longest_move": 2,
 "total_walk": 312,
+"worst_walk": 11
+},
+"M6_K5_B11_r228_s20": {
+"key": [
+13,
+11,
+308
+],
+"longest_move": 2,
+"total_walk": 308,
 "worst_walk": 11
 },
 "M6_K5_B11_r228_s21": {
@@ -4518,6 +4658,16 @@
 "longest_move": 2,
 "total_walk": 168,
 "worst_walk": 12
+},
+"M7_K2_B12_r0_s12": {
+"key": [
+15,
+13,
+172
+],
+"longest_move": 2,
+"total_walk": 172,
+"worst_walk": 13
 },
 "M7_K2_B12_r0_s13": {
 "key": [
@@ -4968,6 +5118,16 @@
 "longest_move": 2,
 "total_walk": 338,
 "worst_walk": 13
+},
+"M7_K4_B11_r91_s14": {
+"key": [
+14,
+12,
+334
+],
+"longest_move": 2,
+"total_walk": 334,
+"worst_walk": 12
 },
 "M7_K4_B11_r91_s16": {
 "key": [
@@ -5889,6 +6049,16 @@
 "total_walk": 488,
 "worst_walk": 13
 },
+"M8_K5_B12_r228_s16": {
+"key": [
+16,
+14,
+524
+],
+"longest_move": 2,
+"total_walk": 524,
+"worst_walk": 14
+},
 "M8_K5_B12_r228_s17": {
 "key": [
 15,
@@ -6399,6 +6569,16 @@
 "total_walk": 490,
 "worst_walk": 14
 },
+"M9_K4_B11_r47_s9": {
+"key": [
+18,
+15,
+518
+],
+"longest_move": 3,
+"total_walk": 518,
+"worst_walk": 15
+},
 "M9_K4_B12_r59_s12": {
 "key": [
 19,
@@ -6509,6 +6689,16 @@
 "total_walk": 640,
 "worst_walk": 18
 },
+"M9_K5_B10_r119_s2": {
+"key": [
+17,
+14,
+614
+],
+"longest_move": 3,
+"total_walk": 614,
+"worst_walk": 14
+},
 "M9_K5_B10_r119_s4": {
 "key": [
 17,
@@ -6597,6 +6787,16 @@
 ],
 "longest_move": 2,
 "total_walk": 668,
+"worst_walk": 15
+},
+"M9_K5_B12_r186_s13": {
+"key": [
+17,
+15,
+672
+],
+"longest_move": 2,
+"total_walk": 664,
 "worst_walk": 15
 },
 "M9_K5_B12_r186_s15": {

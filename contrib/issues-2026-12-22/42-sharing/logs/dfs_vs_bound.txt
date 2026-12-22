@@ -1,0 +1,10 @@
+7x3 3 blocks sharing <= 1 meet 0-1 repeats <= 0 gap <= 99 links -1-99: none, 210 words, 107 nodes
+8x3 3 blocks sharing <= 1 meet 0-1 repeats <= 0 gap <= 99 links -1-99: none, 336 words, 1151 nodes
+9x3 3 blocks sharing <= 1 meet 0-1 repeats <= 0 gap <= 99 links -1-99: none, 504 words, 22532 nodes
+7x5 3 blocks sharing <= 1 meet 0-1 repeats <= 0 gap <= 99 links -1-99: none, 210 words, 43 nodes
+3x4 5 blocks sharing <= 7 meet 0-2 repeats <= 36 gap <= 99 links -1-99: none, 90 words, 285 nodes
+3x5 5 blocks sharing <= 7 meet 0-2 repeats <= 60 gap <= 99 links -1-99: none, 90 words, 199 nodes
+4x2 6 blocks sharing <= 8 meet 0-1 repeats <= 0 gap <= 99 links -1-99: none, 1080 words, 482137 nodes
+7x4 5 blocks sharing <= 3 meet 0-1 repeats <= 0 gap <= 99 links -1-99: none, 2520 words, 4899919 nodes
+3x3 6 blocks sharing <= 11 meet 0-2 repeats <= 27 gap <= 99 links -1-99: FOUND, 90 words, 20 nodes
+001122 010212 022011 201210 102201 120120 121002 210021 212100

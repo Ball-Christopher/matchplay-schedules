@@ -1,0 +1,5 @@
+48 new draws, 0 rejected; all published numbers reproduced
+worst sharing above the even share, before [(0, 139), (1, 171), (2, 38), (3, 4)] after [(0, 153), (1, 175), (2, 24)]
+first field to change {'share_max': 20, 'succ_max': 4, 'succ_sum': 7, 'ten': 6, 'link_spread': 1, 'min_link': 10}
+moved {'lambda2 down': 15, 'lambda2 up': 19, 'link_spread down': 11, 'longest_move up': 3, 'min_link up': 10, 'quick_returns down': 12, 'quick_returns up': 5, 'share_max down': 35, 'share_over down': 35, 'share_over up': 11, 'stays down': 12, 'stays up': 10, 'succ_max down': 10, 'succ_sum down': 28, 'succ_sum up': 16, 'total_walk down': 23, 'total_walk up': 21, 'worst_walk down': 12, 'worst_walk up': 15}
+totals over the new draws {'groups': (48, 48), 'unlinked': (0, 0), 'min_link': (784, 803), 'link_spread': (50, 13), 'succ_max': (144, 133), 'share_max': (558, 522), 'succ_sum': (19901, 19339), 'share_over': (2012, 1652), 'lambda2': (673.2399999999999, 677.7320000000001), 'worst_walk': (906, 911), 'longest_move': (276, 280), 'total_walk': (21158, 21370), 'stays': (272, 280), 'quick_returns': (271, 272)}

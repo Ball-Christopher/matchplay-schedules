@@ -1,0 +1,112 @@
+controls (must be FOUND)
+4x2 3 blocks sharing <= 2 meet 0-1 repeats <= 0 gap <= 99 links -1-99: FOUND, 24 words, 9 nodes
+012 021 213 302 231 103 130 320
+   dfs2 4 2 3 2 0 1 0 | exit 0
+5x2 4 blocks sharing <= 3 meet 0-1 repeats <= 0 gap <= 99 links -1-99: FOUND, 120 words, 26 nodes
+0123 0214 2104 1320 4312 2043 1432 3240 3401 4031
+   dfs2 5 2 4 3 0 1 0 | exit 0
+3x3 4 blocks sharing <= 5 meet 0-2 repeats <= 9 gap <= 2 links -1-99: FOUND, 36 words, 65 nodes
+0012 1202 2102 2201 1021 2010 1120 0121 0210
+   dfs2 3 3 4 5 0 2 9 2 | exit 0
+6x3 3 blocks sharing <= 2 meet 0-1 repeats <= 0 gap <= 99 links -1-99: FOUND, 120 words, 93 nodes
+012 021 034 213 310 123 453 324 401 435 105 245 502 254 530 541 150 342
+   dfs2 6 3 3 2 0 1 0 | exit 0
+8x2 3 blocks sharing <= 1 meet 0-1 repeats <= 0 gap <= 1 links -1-99: FOUND, 336 words, 40 nodes
+012 132 234 245 025 627 710 751 546 406 470 603 357 163 374 561
+   dfs2 8 2 3 1 0 1 0 1 | exit 0
+5x3 4 blocks sharing <= 4 meet 0-1 repeats <= 0 gap <= 99 links -1-99: FOUND, 120 words, 208 nodes
+0123 0214 0341 1203 4230 2043 3140 2134 1432 3401 2410 4302 4021 1324 3012
+   dfs2 5 3 4 4 0 1 0 | exit 0
+3x3 5 blocks sharing <= 9 meet 0-2 repeats <= 12 gap <= 99 links -1-99: FOUND, 90 words, 317 nodes
+00112 01022 11202 21010 02211 10220 22100 20121 12001
+   dfs2 3 3 5 9 0 2 12 | exit 0
+6x5 3 blocks sharing <= 3 meet 0-1 repeats <= 0 gap <= 2 links 6-6: FOUND, 120 words, 35 nodes
+012 021 034 045 053 210 314 415 513 103 243 423 124 325 520 254 504 135 205 231 532 541 430 140 152 342 350 301 402 451
+   dfs2 6 5 3 3 0 1 0 2 6 6 | exit 0
+5x5 3 blocks sharing <= 3 meet 0-2 repeats <= 15 gap <= 2 links 7-8: FOUND, 60 words, 45511047 nodes
+012 013 021 034 041 120 123 324 420 231 301 431 142 243 340 342 203 403 104 132 214 230 402 410 314
+   dfs2 5 5 3 3 0 2 15 2 7 8 | exit 0
+   dfs2 7 4 4 3 0 1 0 2 8 8 | exit 143
+   dfs2 7 3 4 3 0 1 0 2 6 6 | exit 143
+5x4 4 blocks sharing <= 4 meet 0-1 repeats <= 0 gap <= 99 links -1-99: FOUND, 120 words, 56 nodes
+0123 0214 0342 0431 2134 3140 4102 1032 4230 3412 3024 3201 4013 2041 2310 2403 1243 1304 1420 4321
+   dfs2 5 4 4 4 0 1 0 | exit 0
+7x5 4 blocks sharing <= 3 meet 0-1 repeats <= 0 gap <= 99 links -1-99: FOUND, 840 words, 16328299 nodes
+0123 0214 0341 0435 0562 1503 2013 4263 5643 3206 5231 6245 2546 3042 3510 6524 3421 3654 2601 6051 6130 1632 4036 4620 6412 5316 1025 1456 5104 5460 1364 2165 2350 4152 4305
+   dfs2 7 5 4 3 0 1 0 | exit 0
+questions, whatever the links and takeover gap
+4x3 3 blocks sharing <= 2 meet 0-1 repeats <= 0 gap <= 99 links -1-99: none, 24 words, 6 nodes
+   dfs2 4 3 3 2 0 1 0 | exit 0
+4x3 3 blocks sharing <= 2 meet 0-1 repeats <= 0 gap <= 99 links -1-99: none, 24 words, 9 nodes
+   dfs 4 3 3 2 0 1 0 | exit 0
+4x4 3 blocks sharing <= 2 meet 0-2 repeats <= 12 gap <= 99 links -1-99: none, 24 words, 6 nodes
+   dfs2 4 4 3 2 0 2 12 | exit 0
+4x4 3 blocks sharing <= 2 meet 0-2 repeats <= 12 gap <= 99 links -1-99: none, 24 words, 16 nodes
+   dfs 4 4 3 2 0 2 12 | exit 0
+4x5 3 blocks sharing <= 2 meet 0-2 repeats <= 24 gap <= 99 links -1-99: none, 24 words, 3 nodes
+   dfs2 4 5 3 2 0 2 24 | exit 0
+4x5 3 blocks sharing <= 2 meet 0-2 repeats <= 24 gap <= 99 links -1-99: none, 24 words, 7 nodes
+   dfs 4 5 3 2 0 2 24 | exit 0
+6x5 3 blocks sharing <= 2 meet 0-1 repeats <= 0 gap <= 99 links -1-99: none, 120 words, 3504 nodes
+   dfs2 6 5 3 2 0 1 0 | exit 0
+6x5 3 blocks sharing <= 2 meet 0-1 repeats <= 0 gap <= 99 links -1-99: none, 120 words, 21230 nodes
+   dfs 6 5 3 2 0 1 0 | exit 0
+3x4 4 blocks sharing <= 5 meet 0-2 repeats <= 24 gap <= 99 links -1-99: none, 36 words, 118 nodes
+   dfs2 3 4 4 5 0 2 24 | exit 0
+3x4 4 blocks sharing <= 5 meet 0-2 repeats <= 24 gap <= 99 links -1-99: none, 36 words, 672 nodes
+   dfs 3 4 4 5 0 2 24 | exit 0
+3x5 4 blocks sharing <= 5 meet 0-3 repeats <= 34 gap <= 99 links -1-99: none, 36 words, 1494 nodes
+   dfs2 3 5 4 5 0 3 34 | exit 0
+3x5 4 blocks sharing <= 5 meet 0-3 repeats <= 34 gap <= 99 links -1-99: none, 36 words, 8295 nodes
+   dfs 3 5 4 5 0 3 34 | exit 0
+5x3 4 blocks sharing <= 3 meet 0-1 repeats <= 0 gap <= 99 links -1-99: none, 120 words, 1566 nodes
+   dfs2 5 3 4 3 0 1 0 | exit 0
+5x3 4 blocks sharing <= 3 meet 0-1 repeats <= 0 gap <= 99 links -1-99: none, 120 words, 5523 nodes
+   dfs 5 3 4 3 0 1 0 | exit 0
+5x4 4 blocks sharing <= 3 meet 0-1 repeats <= 0 gap <= 99 links -1-99: none, 120 words, 54 nodes
+   dfs2 5 4 4 3 0 1 0 | exit 0
+5x4 4 blocks sharing <= 3 meet 0-1 repeats <= 0 gap <= 99 links -1-99: none, 120 words, 102 nodes
+   dfs 5 4 4 3 0 1 0 | exit 0
+3x3 5 blocks sharing <= 8 meet 0-2 repeats <= 12 gap <= 99 links -1-99: none, 90 words, 24060 nodes
+   dfs2 3 3 5 8 0 2 12 | exit 0
+3x3 5 blocks sharing <= 8 meet 0-2 repeats <= 12 gap <= 99 links -1-99: none, 90 words, 124152 nodes
+   dfs 3 3 5 8 0 2 12 | exit 0
+7x5 4 blocks sharing <= 2 meet 0-1 repeats <= 0 gap <= 99 links -1-99: none, 840 words, 17918 nodes
+   dfs2 7 5 4 2 0 1 0 | exit 0
+7x5 4 blocks sharing <= 2 meet 0-1 repeats <= 0 gap <= 99 links -1-99: none, 840 words, 199061 nodes
+   dfs 7 5 4 2 0 1 0 | exit 0
+questions with the takeover gap (and links) no worse
+4x2 3 blocks sharing <= 2 meet 0-1 repeats <= 0 gap <= 1 links -1-99: none, 24 words, 6 nodes
+   dfs2 4 2 3 2 0 1 0 1 | exit 0
+4x2 3 blocks sharing <= 2 meet 0-1 repeats <= 0 gap <= 1 links -1-99: none, 24 words, 8 nodes
+   dfs 4 2 3 2 0 1 0 1 | exit 0
+5x2 4 blocks sharing <= 3 meet 0-1 repeats <= 0 gap <= 1 links -1-99: none, 120 words, 489 nodes
+   dfs2 5 2 4 3 0 1 0 1 | exit 0
+5x2 4 blocks sharing <= 3 meet 0-1 repeats <= 0 gap <= 1 links -1-99: none, 120 words, 1735 nodes
+   dfs 5 2 4 3 0 1 0 1 | exit 0
+5x5 3 blocks sharing <= 2 meet 0-2 repeats <= 15 gap <= 2 links 7-8: none, 60 words, 4002 nodes
+   dfs2 5 5 3 2 0 2 15 2 7 8 | exit 0
+5x5 3 blocks sharing <= 2 meet 0-2 repeats <= 15 gap <= 2 links 7-8: none, 60 words, 123354 nodes
+   dfs 5 5 3 2 0 2 15 2 7 8 | exit 0
+8x2 3 blocks sharing <= 1 meet 0-1 repeats <= 0 gap <= 1 links 1-2: none, 336 words, 272395 nodes
+   dfs2 8 2 3 1 0 1 0 1 1 2 | exit 0
+8x2 3 blocks sharing <= 1 meet 0-1 repeats <= 0 gap <= 1 links 1-2: none, 336 words, 2047603 nodes
+   dfs 8 2 3 1 0 1 0 1 1 2 | exit 0
+5x5 4 blocks sharing <= 3 meet 0-2 repeats <= 30 gap <= 3 links 15-15: none, 120 words, 171789 nodes
+   dfs2 5 5 4 3 0 2 30 3 15 15 | exit 0
+5x5 4 blocks sharing <= 3 meet 0-2 repeats <= 30 gap <= 3 links 15-15: none, 120 words, 1829352 nodes
+   dfs 5 5 4 3 0 2 30 3 15 15 | exit 0
+7x4 4 blocks sharing <= 2 meet 0-1 repeats <= 0 gap <= 2 links 8-8: none, 840 words, 183740 nodes
+   dfs2 7 4 4 2 0 1 0 2 8 8 | exit 0
+7x4 4 blocks sharing <= 2 meet 0-1 repeats <= 0 gap <= 2 links 8-8: none, 840 words, 4295597 nodes
+   dfs 7 4 4 2 0 1 0 2 8 8 | exit 0
+7x3 4 blocks sharing <= 2 meet 0-1 repeats <= 0 gap <= 2 links 6-6: none, 840 words, 880557 nodes
+   dfs2 7 3 4 2 0 1 0 2 6 6 | exit 0
+7x3 4 blocks sharing <= 2 meet 0-1 repeats <= 0 gap <= 2 links 6-6: none, 840 words, 48319491 nodes
+   dfs 7 3 4 2 0 1 0 2 6 6 | exit 0
+6x4 4 blocks sharing <= 3 meet 0-1 repeats <= 0 gap <= 2 links 9-10: none, 360 words, 4440688 nodes
+   dfs2 6 4 4 3 0 1 0 2 9 10 | exit 0
+7x3 5 blocks sharing <= 3 meet 0-1 repeats <= 0 gap <= 2 links 10-10: none, 2520 words, 3374401 nodes
+   dfs2 7 3 5 3 0 1 0 2 10 10 | exit 0
+4x3 6 blocks sharing <= 8 meet 0-2 repeats <= 7 gap <= 2 links -1-99: none, 1080 words, 69686814 nodes
+   dfs2 4 3 6 8 0 2 7 2 | exit 0

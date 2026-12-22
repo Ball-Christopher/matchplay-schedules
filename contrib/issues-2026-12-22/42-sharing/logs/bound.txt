@@ -1,0 +1,80 @@
+M3_K2_B2 even 1 bound 2 now 2 OPTIMAL
+M4_K2_B2 even 1 bound 2 now 2 OPTIMAL
+M4_K2_B6 even 8 bound 9 now 9 OPTIMAL
+M3_K3_B2 even 1 bound 2 now 2 OPTIMAL
+M3_K3_B5 even 7 bound 8 now 9 
+M3_K3_B6 even 11 bound 12 now 12 OPTIMAL
+M4_K3_B2 even 1 bound 2 now 2 OPTIMAL
+M4_K3_B9 even 19 bound 20 now 20 OPTIMAL
+M5_K3_B2 even 1 bound 2 now 2 OPTIMAL
+M5_K3_B11 even 23 bound 24 now 24 OPTIMAL
+M5_K3_B12 even 27 bound 28 now 28 OPTIMAL
+M6_K3_B2 even 1 bound 2 now 2 OPTIMAL
+M6_K3_B8 even 10 bound 11 now 12 
+M6_K3_B12 even 23 bound 24 now 24 OPTIMAL
+M7_K3_B3 even 1 bound 2 now 2 OPTIMAL
+M8_K3_B3 even 1 bound 2 now 2 OPTIMAL
+M8_K3_B12 even 17 bound 18 now 19 
+M9_K3_B3 even 1 bound 2 now 2 OPTIMAL
+M9_K3_B12 even 15 bound 16 now 16 OPTIMAL
+M3_K4_B2 even 1 bound 2 now 2 OPTIMAL
+M3_K4_B5 even 7 bound 8 now 8 OPTIMAL
+M3_K4_B6 even 11 bound 12 now 12 OPTIMAL
+M3_K4_B12 even 45 bound 46 now 46 OPTIMAL
+M4_K4_B2 even 1 bound 2 now 2 OPTIMAL
+M4_K4_B7 even 11 bound 12 now 13 
+M4_K4_B10 even 23 bound 24 now 24 OPTIMAL
+M4_K4_B11 even 28 bound 29 now 29 OPTIMAL
+M4_K4_B12 even 34 bound 35 now 35 OPTIMAL
+M5_K4_B2 even 1 bound 2 now 2 OPTIMAL
+M5_K4_B9 even 15 bound 16 now 16 OPTIMAL
+M6_K4_B2 even 1 bound 2 now 2 OPTIMAL
+M6_K4_B11 even 19 bound 20 now 21 
+M6_K4_B12 even 23 bound 24 now 24 OPTIMAL
+M7_K4_B2 even 1 bound 2 now 2 OPTIMAL
+M7_K4_B3 even 1 bound 2 now 2 OPTIMAL
+M7_K4_B5 even 3 bound 4 now 4 OPTIMAL
+M7_K4_B9 even 11 bound 12 now 12 OPTIMAL
+M7_K4_B11 even 16 bound 17 now 18 
+M8_K4_B2 even 1 bound 2 now 2 OPTIMAL
+M8_K4_B3 even 1 bound 2 now 2 OPTIMAL
+M8_K4_B6 even 4 bound 5 now 6 
+M8_K4_B10 even 12 bound 13 now 13 OPTIMAL
+M8_K4_B11 even 14 bound 15 now 16 
+M8_K4_B12 even 17 bound 18 now 19 
+M9_K4_B3 even 1 bound 2 now 2 OPTIMAL
+M9_K4_B12 even 15 bound 16 now 17 
+M10_K4_B3 even 1 bound 2 now 2 OPTIMAL
+M10_K4_B8 even 6 bound 7 now 7 OPTIMAL
+M3_K5_B2 even 1 bound 2 now 2 OPTIMAL
+M3_K5_B5 even 7 bound 8 now 8 OPTIMAL
+M3_K5_B6 even 11 bound 12 now 12 OPTIMAL
+M3_K5_B8 even 19 bound 20 now 20 OPTIMAL
+M3_K5_B9 even 25 bound 27 now 27 OPTIMAL
+M3_K5_B12 even 45 bound 46 now 46 OPTIMAL
+M4_K5_B2 even 1 bound 2 now 2 OPTIMAL
+M4_K5_B7 even 11 bound 12 now 12 OPTIMAL
+M4_K5_B8 even 15 bound 16 now 16 OPTIMAL
+M4_K5_B11 even 28 bound 29 now 30 
+M4_K5_B12 even 34 bound 36 now 36 OPTIMAL
+M5_K5_B2 even 1 bound 2 now 2 OPTIMAL
+M5_K5_B12 even 27 bound 28 now 28 OPTIMAL
+M6_K5_B2 even 1 bound 2 now 2 OPTIMAL
+M6_K5_B11 even 19 bound 20 now 20 OPTIMAL
+M6_K5_B12 even 23 bound 24 now 24 OPTIMAL
+M7_K5_B2 even 1 bound 2 now 2 OPTIMAL
+M7_K5_B3 even 1 bound 2 now 2 OPTIMAL
+M7_K5_B5 even 3 bound 4 now 4 OPTIMAL
+M7_K5_B11 even 16 bound 17 now 18 
+M8_K5_B2 even 1 bound 2 now 2 OPTIMAL
+M8_K5_B3 even 1 bound 2 now 2 OPTIMAL
+M8_K5_B6 even 4 bound 5 now 5 OPTIMAL
+M8_K5_B11 even 14 bound 15 now 16 
+M9_K5_B2 even 1 bound 2 now 2 OPTIMAL
+M9_K5_B3 even 1 bound 2 now 2 OPTIMAL
+M9_K5_B7 even 5 bound 6 now 6 OPTIMAL
+M9_K5_B12 even 15 bound 16 now 17 
+M10_K5_B2 even 1 bound 2 now 2 OPTIMAL
+M10_K5_B3 even 1 bound 2 now 3 
+M10_K5_B8 even 6 bound 7 now 8 
+above the bound: [(0, 213), (1, 132), (2, 7)]

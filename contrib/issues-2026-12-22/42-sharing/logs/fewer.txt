@@ -1,0 +1,4 @@
+M3_K3_B6 repeats <= 19 sharing <= 12 moves limit in INFEASIBLE 12.4 s 228057
+M3_K3_B6 repeats <= 19 sharing <= 12 moves limit out INFEASIBLE 1.5 s 63803
+M3_K3_B6 repeats <= 20 sharing <= 12 moves limit in OPTIMAL 0.1 s 10255
+  seated, side and place spread [3, 3] ((0, 2, 1, 20, 0, 2, 20, 0, 2, 3), ((1, 0, -9, 0), (4, 12, 42, 2), -7.0, (9, 7, 48))) False
