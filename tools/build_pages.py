@@ -216,6 +216,8 @@ def analyse_hybrid(path):
     variant = re.search(r"_(\d+)lanes", path.stem)   # the same mix on fewer or more lane pairs
     clash = mixed and not variant and (path.parent / f"v{v}_{'-'.join(map(str, mix))}.json").exists()
     sid = f"hy{v}-" + "-".join(map(str, mix)) + (f"-{n}lanes" if variant else "-mixed" if clash else "")
+    if path.stem.endswith("_mixed_even"):   # the same mix with lane visits spread more evenly
+        sid += "-even"
     words = [f"{a} week{'s' if a > 1 else ''} {s}-way" for s, a in ((3, mix[1]), (4, mix[2]), (2, mix[0])) if a]
     wrapped = sum(len(x) == 2 and len(x[0]) == 2 for wk in W for x in wk)
     empty = sum(not x for wk in W for x in wk)
@@ -256,7 +258,10 @@ HYBRID_NOTES = {
     "hy20-4-0-5": ["9 weeks is the shortest possible for 20 bowlers with one format a week. hy20-1-3-4 takes 8 by mixing group sizes."],
     "hy24-0-1-7": ["Exact lanes are impossible for this mix on 8 lane pairs: each lane pair gets 3 + 4x visits, never the 24 needed. "
                    "hy24-0-1-7-mixed is closer, on 7 lane pairs."],
-    "hy24-0-1-7-mixed": ["7 is the fewest lane pairs that can hold this mix."],
+    "hy24-0-1-7-mixed": ["7 is the fewest lane pairs that can hold this mix, and 6 bowlers off is the fewest possible on them. "
+                         "One bowler stays on the same lane pair all eight weeks; hy24-0-1-7-mixed-even avoids that, with 8 bowlers off."],
+    "hy24-0-1-7-mixed-even": ["Nobody bowls on any lane pair more than 3 times, and bowlers seldom stay on one two weeks running. "
+                              "8 bowlers are off lane balance, against 6 in hy24-0-1-7-mixed, where one bowler never leaves their lane pair."],
     "hy24-2-0-7": ["This mix needs weeks that mix group sizes. With one format a week it is impossible (<a href='https://github.com/Ball-Christopher/packing24'>proven</a>)."],
     "hy24-2-0-7-6lanes": ["The same mix as hy24-2-0-7 on one lane pair fewer, with more shared lane pairs."],
     "hy27-0-1-8": ["9 weeks, the shortest possible: the 28-bowler one-meeting round with one bowler removed (Astra)."],

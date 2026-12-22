@@ -67,11 +67,12 @@ For leagues scoring individual head-to-head comparisons within a foursome, the [
 | 23 | 4 / 3 / 4 | 11 | 9 | exact | 7 | mixed |  | `v23_4-3-4_mixed` |
 | 23 | 4 / 9 / 0 | 13 | 10 | exact |  | mixed |  | `v23_4-9-0_mixed` |
 | 24 | 0 / 1 / 7 | 8 | 8 | **12 off** |  | uniform | optimal for these groups. [11 off with other groups](tools/uniform/check017/packing24/v24_0-1-7.json) | `v24_0-1-7` |
-| 24 | 0 / 1 / 7 | 8 | 7 | **6 off** |  | mixed | fewest lane pairs for this mix | `v24_0-1-7_mixed` |
+| 24 | 0 / 1 / 7 | 8 | 7 | **6 off** |  | mixed | fewest lane pairs for this mix; 6 off is the fewest possible on 7 | `v24_0-1-7_mixed` |
+| 24 | 0 / 1 / 7 | 8 | 7 | **8 off** |  | mixed | nobody on a lane pair more than 3 times | `v24_0-1-7_mixed_even` |
 | 24 | 0 / 4 / 5 | 9 | 8 | exact |  | uniform |  | `v24_0-4-5` |
 | 24 | 2 / 0 / 7 | 9 | 7 | exact | 6 | mixed | impossible with uniform weeks ([proof](https://github.com/Ball-Christopher/packing24)) | `v24_2-0-7_mixed` |
 | 24 | 2 / 0 / 7 | 9 | 6 | exact | 12 | mixed | one lane pair fewer | `v24_2-0-7_mixed_6lanes` |
-| 24 | 0 / 7 / 3 | 10 | 8 | **1 off** |  | uniform |  | `v24_0-7-3` |
+| 24 | 0 / 7 / 3 | 10 | 8 | exact |  | uniform |  | `v24_0-7-3` |
 | 24 | 1 / 5 / 4 | 10 | 8 | exact | 4 | uniform |  | `v24_1-5-4` |
 | 24 | 2 / 3 / 5 | 10 | 8 | exact | 10 | uniform |  | `v24_2-3-5` |
 | 24 | 3 / 1 / 6 | 10 | 8 | exact | 14 | uniform |  | `v24_3-1-6` |
@@ -133,7 +134,9 @@ For leagues scoring individual head-to-head comparisons within a foursome, the [
 | 36 | 2 / 0 / 11 | 13 | 9 | exact | 18 | uniform |  | `v36_2-0-11` |
 | 36 | 1 / 2 / 10 | 13 | 11 | **3 off** | 7 | mixed |  | `v36_1-2-10_mixed` |
 | 36 | 0 / 7 / 7 | 14 | 12 | **6 off** |  | uniform |  | `v36_0-7-7` |
+| 36 | 0 / 7 / 7 | 14 | 11 | exact |  | mixed | fewest lane pairs for this mix | `v36_0-7-7_mixed` |
 | 36 | 1 / 5 / 8 | 14 | 12 | **4 off** | 6 | uniform |  | `v36_1-5-8` |
+| 36 | 1 / 5 / 8 | 14 | 11 | exact | 7 | mixed | fewest lane pairs for this mix | `v36_1-5-8_mixed` |
 | 36 | 2 / 3 / 9 | 14 | 12 | **3 off** | 12 | uniform |  | `v36_2-3-9` |
 | 36 | 3 / 1 / 10 | 14 | 12 | exact | 18 | uniform |  | `v36_3-1-10` |
 | 36 | 2 / 3 / 9 | 14 | 11 | exact | 15 | mixed |  | `v36_2-3-9_mixed` |

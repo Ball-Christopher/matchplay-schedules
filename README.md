@@ -272,10 +272,11 @@ A `-vacant` schedule is for N−1 bowlers. The table is written by `tools/build_
 | `hy23-12-9-12-x3` | 23 | 33 | 3× | exact | 9 weeks 3-way, 12 weeks 4-way, 12 weeks 2-way; patterns 11+11+11 | [hybrid/seasons/v23_33w_12-9-12.json](hybrid/seasons/v23_33w_12-9-12.json) |
 | `hy24-0-1-7` | 24 | 8 | 1× | 12 bowler(s) off | 1 week 3-way, 7 weeks 4-way | [hybrid/files/v24_0-1-7.json](hybrid/files/v24_0-1-7.json) |
 | `hy24-0-1-7-mixed` | 24 | 8 | 1× | 6 bowler(s) off | 1 week 3-way, 7 weeks 4-way | [hybrid/files/v24_0-1-7_mixed.json](hybrid/files/v24_0-1-7_mixed.json) |
+| `hy24-0-1-7-mixed-even` | 24 | 8 | 1× | 8 bowler(s) off | 1 week 3-way, 7 weeks 4-way | [hybrid/files/v24_0-1-7_mixed_even.json](hybrid/files/v24_0-1-7_mixed_even.json) |
 | `hy24-0-4-5` | 24 | 9 | 1× | exact | 4 weeks 3-way, 5 weeks 4-way | [hybrid/files/v24_0-4-5.json](hybrid/files/v24_0-4-5.json) |
 | `hy24-2-0-7` | 24 | 9 | 1× | exact | 7 weeks 4-way, 2 weeks 2-way | [hybrid/files/v24_2-0-7_mixed.json](hybrid/files/v24_2-0-7_mixed.json) |
 | `hy24-2-0-7-6lanes` | 24 | 9 | 1× | exact | 7 weeks 4-way, 2 weeks 2-way | [hybrid/files/v24_2-0-7_mixed_6lanes.json](hybrid/files/v24_2-0-7_mixed_6lanes.json) |
-| `hy24-0-7-3` | 24 | 10 | 1× | 1 bowler(s) off | 7 weeks 3-way, 3 weeks 4-way | [hybrid/files/v24_0-7-3.json](hybrid/files/v24_0-7-3.json) |
+| `hy24-0-7-3` | 24 | 10 | 1× | exact | 7 weeks 3-way, 3 weeks 4-way | [hybrid/files/v24_0-7-3.json](hybrid/files/v24_0-7-3.json) |
 | `hy24-1-5-4` | 24 | 10 | 1× | exact | 5 weeks 3-way, 4 weeks 4-way, 1 week 2-way | [hybrid/files/v24_1-5-4.json](hybrid/files/v24_1-5-4.json) |
 | `hy24-2-3-5` | 24 | 10 | 1× | exact | 3 weeks 3-way, 5 weeks 4-way, 2 weeks 2-way | [hybrid/files/v24_2-3-5.json](hybrid/files/v24_2-3-5.json) |
 | `hy24-3-1-6` | 24 | 10 | 1× | exact | 1 week 3-way, 6 weeks 4-way, 3 weeks 2-way | [hybrid/files/v24_3-1-6.json](hybrid/files/v24_3-1-6.json) |
@@ -364,6 +365,8 @@ A `-vacant` schedule is for N−1 bowlers. The table is written by `tools/build_
 | `hy36-1-5-8` | 36 | 14 | 1× | 4 bowler(s) off | 5 weeks 3-way, 8 weeks 4-way, 1 week 2-way | [hybrid/files/v36_1-5-8.json](hybrid/files/v36_1-5-8.json) |
 | `hy36-2-3-9` | 36 | 14 | 1× | 3 bowler(s) off | 3 weeks 3-way, 9 weeks 4-way, 2 weeks 2-way | [hybrid/files/v36_2-3-9.json](hybrid/files/v36_2-3-9.json) |
 | `hy36-3-1-10` | 36 | 14 | 1× | exact | 1 week 3-way, 10 weeks 4-way, 3 weeks 2-way | [hybrid/files/v36_3-1-10.json](hybrid/files/v36_3-1-10.json) |
+| `hy36-0-7-7-mixed` | 36 | 14 | 1× | exact | 7 weeks 3-way, 7 weeks 4-way | [hybrid/files/v36_0-7-7_mixed.json](hybrid/files/v36_0-7-7_mixed.json) |
+| `hy36-1-5-8-mixed` | 36 | 14 | 1× | exact | 5 weeks 3-way, 8 weeks 4-way, 1 week 2-way | [hybrid/files/v36_1-5-8_mixed.json](hybrid/files/v36_1-5-8_mixed.json) |
 | `hy36-2-3-9-mixed` | 36 | 14 | 1× | exact | 3 weeks 3-way, 9 weeks 4-way, 2 weeks 2-way | [hybrid/files/v36_2-3-9_mixed.json](hybrid/files/v36_2-3-9_mixed.json) |
 | `hy36-1-17-0` | 36 | 18 | 1× | exact | 17 weeks 3-way, 1 week 2-way | [hybrid/files/v36_1-17-0.json](hybrid/files/v36_1-17-0.json) |
 | `hy36-0-2-22-x2` | 36 | 24 | 2× | 17 bowler(s) off | 2 weeks 3-way, 22 weeks 4-way; patterns 12+12 | [hybrid/seasons/v36_24w_0-2-22.json](hybrid/seasons/v36_24w_0-2-22.json) |

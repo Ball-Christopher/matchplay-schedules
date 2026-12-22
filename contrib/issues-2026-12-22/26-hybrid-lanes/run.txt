@@ -1,0 +1,15 @@
+Build:  for p in lan z9 z7 z3x10 polish col all24 col16 walk10; do clang++ -O3 -march=native -std=c++17 -o $p $p.cpp; done
+        for p in z3sts refill; same.   Scratch goes in tmp/, z/, zm/, r8/, r10/, r13/, r158/, r12/, r077/ (make them first).
+
+36 in 14, 0/7/7:  ./z9 11 3 8 A 0 2 5 14 10000000 .42 .38 z/x            (seed 5, 26th run, 11 s)   -> z/k077.txt, .out
+                  finish.py z/k077.txt z/k077.txt.out v36_14w_0-7-7_11lanes.json "method"
+36 in 14, 1/5/8:  MANY=400 ./z9 11 6 4 B 1 1 11 150 300000 .6 .3 zm/e158 1   (seed 11, run 2474, 34 s; 400 more lane layouts)
+                  ./polish zm/e158_11_1_m1.txt zm/e158_11_1_m1.txt.out 1 4 500000 4 12 .9 .2 OUT     -> z/k158.txt, .out
+24 in 10:         ./z3x10 51 900 3000000 .45 .38                          (2nd set of groups, run 4328, 505 s) -> z/k073.txt, .out
+                  ./polish z/k073.txt z/k073.txt.out 1 60 1000000 4 5 .9 .2 z/k073.p
+(keep/ has conf16.json, g18.txt, pts24 and the two 24-in-8 seasons s0.txt, s1.txt)
+24 in 8 proof:    python leave24.py  (needs pynauty);  ./col r8/s0.txt 5;  ./col r8/s1.txt 5
+                  ./z3sts 1 1 30 > tmp/s1; ./z3sts 4 1 30 > tmp/s4; sts.py tmp/sts.json 80 tmp/s1 tmp/s4; orbpts.py tmp/sts.json tmp/pts24; ./all24 tmp/pts24 5
+16 in 7 proof:    python conf.py tmp/conf16.json 16;  python res16.py;  python j16.py 1 120;  ./col16 tmp/g18.txt 1   (g18 = configuration 18 as "size members")
+36, fixed groups: python gen.py season.json G r13/a N seed [D];  screen.sh r13 4 40000000;  long.sh list 1500000000 1 seed
+z9.cpp tries more lane layouts per set of groups than when the two seasons were found, so a rerun gives the same groups but may lay the lanes differently.

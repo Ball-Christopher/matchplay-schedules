@@ -57,5 +57,7 @@
 | `3w18-oil-x2`, `3w24-oil-x2`, `3w30-oil-x2`, `3w36-oil-x2` | same names in `3way/` | rebuilt on the new round 1s: lane visits off within patterns 128, 199, 339, 977 → 0; round-1 trios in round 2 3, 12, 12, 21 → 0; same lane next week 46, 19, 30, 55 → 2, 1, 1, 1 | oil patterns 5 → 6 |
 | `4w32-oil-x2` | `4way/v32_oil_x2` | rebuilt on the new `4w32-oil`: lane visits off within patterns 1054 → 336; same lane next week 120 → 29; couples in consecutive weeks 14 → 11 | walking 5280 → 5554 |
 | `4w32`, `4w32-x2`, `4w32-vacant` | same names in `4way/` | now the same round as the oil files: same lane next week 58, 114, 58 → 20, 29, 18; lane gap 4 → 3 in one round, 5 → 3 in two | couples in consecutive weeks 6 → 7 (one round) and 5 → 6 (31 bowlers); walking about 3–4% more |
+| `hy24-0-7-3` | [draw](hybrid/files/v24_0-7-3.json) | new groups: bowlers off lane balance 1 → 0; same lane next week 6 → 3 | nothing scored |
+| `hy24-0-1-7-mixed` | [draw](hybrid/files/v24_0-1-7_mixed.json) | same lane next week 19 → 14 | nothing scored |
 
 Season lanes (except where the table says better), positions and couple counts are unchanged, and no file needs more oil patterns. [Proofs and checks](../../contrib/issues-2026-12-22/10-same-lane-12/README.md)
