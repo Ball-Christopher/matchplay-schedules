@@ -45,7 +45,7 @@ Each round is one oil pattern, so two meetings need only two patterns and three 
 |---|---|---|
 | Exact lanes, two meetings | 37 regular in 34 weeks is 4 off. Regular 24 in 16 and 36 in 24 can't be exact on 8 and 12 lane pairs (proven). | `contrib/issues-2026-12-22/16-lanes-two-meeting/` |
 | Exact lanes, three meetings | Exact everywhere except regular 24 in 24 weeks on 8 lane pairs, where it is [proved impossible](contrib/issues-2026-12-22/17-lanes-three-meeting/README.md): 6 off in the library, 2 off found (two bowlers who never play one lane pair). Seven lane pairs is exact. | Whether 8 lane pairs can reach 1 off |
-| Shorter regular seasons, two meetings | 17 in 15 weeks, 23 in 17 and 26 in 19 pass the counting conditions and have not been searched. 37 and 38 can be rebuilt from the new 14- and 16-week rounds: 28 weeks for 37 (now 34) and 32 for 38. | `f-multi-round/joint.py`, `build_season.py` |
+| Shorter regular seasons, two meetings | Now 28 weeks for 37, 30 for 38, 19 for 23 and 18 for 17. Still open: 17 in 16 or 17 weeks (15 is ruled out by a computer search), 23 in 17 or 18, and 26 in 19. Some symmetries are ruled out for 23 and 26. | [What was tried](contrib/issues-2026-12-22/18-short-two-meeting/README.md), `race.py` there |
 | Regular 13 in 19 weeks, three meetings | Nine sets of week shapes annealed, none solved | `f-multi-round/joint.cpp` |
 
 ## Lane-exact one-meeting fours (λ = 1)
@@ -94,6 +94,7 @@ Full results and proofs: [hybrid/README.md](hybrid/README.md).
 
 ## Settled on 22 December 2026
 
+- **Shorter two-meeting seasons:** 37 in 28 weeks (was 34), 38 in 30 (or 32 with no shared lane pairs), 23 in 19 (was 22) and 17 in 18. 17 in 15 weeks is impossible by a complete computer search, not yet repeated with a second program. [Method](contrib/issues-2026-12-22/18-short-two-meeting/README.md)
 - **Wrapped lanes at 26 and 30:** 26 in 10 weeks now has exact lanes on 8 lane pairs with no wraps, and 30 in 11 weeks has exact lanes on 9. [Method](contrib/issues-2026-12-22/25-wraps-26-30/README.md)
 - **Exact lanes in three-meeting seasons:** 13, 14, regular 20, 23, asymmetric 24, 25, 26, 37 and 38 are now exact, and regular 24 has an exact version on 7 lane pairs. [Method](contrib/issues-2026-12-22/17-lanes-three-meeting/README.md)
 - **Lane balance within each pattern, trios:** 18, 24, 30 and 36 now have designs with lanes even within every pattern and exact over the season (the main `-oil` files). For 12, 27 visits off is proved the best with exact season lanes; that draw is in the folder. [Method and proof](contrib/issues-2026-12-22/05-pattern-lanes-trios/README.md)
