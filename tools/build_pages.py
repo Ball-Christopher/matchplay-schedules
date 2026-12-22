@@ -296,6 +296,8 @@ HYBRID_NOTES = {
     "hy36-0-1-11-mixed-fewoff": ["3 bowlers are off lane balance, against 5 in hy36-0-1-11-mixed, but those 3 are further off: 12 visits out in total against 7. "
                                  "One bowler stays on the same lane pair two weeks running, once.",
                                  "10 is the fewest lane pairs that can hold this mix."],
+    "hy36-1-2-10-mixed": ["hy36-1-2-10-10lanes is the same mix on 10 lane pairs."],
+    "hy36-1-2-10-10lanes": ["10 is the fewest lane pairs that can hold this mix."],
     "hy32-1-0-10": ["11 weeks, the shortest possible for 32 bowlers."],
 }
 

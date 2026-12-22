@@ -1,0 +1,11 @@
+Build (from this folder):  mkdir -p tmp ; for p in g12 z12 pt; do clang++ -O3 -march=native -std=c++17 -o tmp/$p $p.cpp; done
+        cc -O3 -march=native -o tmp/walk ../../issues-2026-12-22/21-hybrid-37-lanes/walk.c -lm        (week order and lane-pair names; finish.py and kept.py call it)
+Groups and symmetric lanes:  GRP=1 ./tmp/g12 31 1000 500 3000000 .75 .32 tmp/L 900      (sixth set of groups: the eleven-pair file; GRP=0 seed 33, second set: the ten-pair file)
+        or straight from the saved base weeks:  READ=keep/base_weeks_dicyclic.txt GRP=1 ./tmp/g12 31 1 1 1 1 1 tmp/A 900 ;  READ=keep/base_weeks_cyclic.txt GRP=0 ./tmp/g12 33 1 1 1 1 1 tmp/A 900
+Kept week:   CAP=250 python3 kept.py 3 0 tmp/k11 tmp/A_11L1_31_6_12.lan ;  CAP=300 python3 kept.py 2 0 tmp/k10 tmp/A_10L0_33_2_14.lan      (first number: shared lane pairs)
+Files:       python3 finish.py keep/lanes11.lan v36_1-2-10_mixed_11lanes.json 40 9 "method" ;  the same with lanes10
+Checks:      python3 ../../../hybrid/verify.py FILES ;  python3 check.py --damage FILES ;  python3 count.py keep/base_weeks_dicyclic.txt 1 1 6311
+Fewer shared pairs:   uv run --with ortools python wraps.py in.lan out.lan 3 10 ;  uv run --with ortools python lns.py in.lan out.lan 1 6
+Counting estimates:   python3 model.py keep/library_groups.txt tmp/A.mod ; ./tmp/pt tmp/A.mod 11 260 .26 3 36 1 -1 0 1       (control: brute.py, then model.py and pt with .5 3 16 on its season)
+Ten pairs, all doubles in one week:   GRP=0 ./tmp/z12 1 60 10 2000000 .8 .3 tmp/z12 ; python3 model.py tmp/z12_0_1_1.txt tmp/za1.mod ; ./tmp/pt tmp/za1.mod 1 100 .3 .5 5 1 0 .9 > sol ; python3 expand.py
+.lan files: "bowlers lane_pairs weeks", then one line per lane pair, week by week: "size members", two groups on a shared pair, 0 when empty. Bowlers from 0.

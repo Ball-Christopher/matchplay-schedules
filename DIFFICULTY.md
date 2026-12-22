@@ -55,7 +55,7 @@ These look harder than they used to:
 |:-:|---|
 | 4–5 | Asymmetric 25 and 26 in 9 weeks |
 | 4 | Asymmetric 37 in 13 weeks · regular hybrid 31 in 11 |
-| 3 | exact lanes in two- and three-meeting seasons · lane gap 2 all season at 20 with 4 oil patterns (new groups) · a 24 round with 4 patterns, gap 2 and no repeated foursome · trios oil round 2s with no repeated trio, or a proof · an exact-lane round 2 for `3w36-oil-x2` · better hybrid and asymmetric lanes (36 at 12–14 weeks, 24 at 8, new coverings for 20, 23 and 24) · 16 in 6 weeks on 4 lane pairs · 20 in 8 with no wraps on 7 lane pairs · same-lane-pair bounds once groups are free · better within-pattern counts and the season-lanes trade-off curve · within-round lanes for multi-meeting seasons |
+| 3 | exact lanes in two- and three-meeting seasons · lane gap 2 all season at 20 with 4 oil patterns (new groups) · a 24 round with 4 patterns, gap 2 and no repeated foursome · trios oil round 2s with no repeated trio, or a proof · an exact-lane round 2 for `3w36-oil-x2` · better hybrid and asymmetric lanes (36 at 12 and 14 weeks, 24 at 8, new coverings for 20, 23 and 24) · 16 in 6 weeks on 4 lane pairs · 20 in 8 with no wraps on 7 lane pairs · same-lane-pair bounds once groups are free · better within-pattern counts and the season-lanes trade-off curve · within-round lanes for multi-meeting seasons |
 | 2 | Hybrid 26 in 12 weeks (barely searched) · shorter two-meeting seasons (17 in 15, 23 in 17, 26 in 19: not searched) · fewer wrapped lanes at 26 and 30 · a same-lane-pair bound with fixed groups (small exhaustive search) · oil patterns and positions in the two-round files · regrouping the files left as they were · joint search of prefix order and lanes |
 | 1 | Vacancy and two-round files for 24 |
 
