@@ -486,8 +486,10 @@ def methods_html():
 def qualifying_entries():
     """The recommended qualifying draws, trimmed to what the picker shows."""
     src = json.loads((ROOT / "qualifying" / "schemes.json").read_text())
+    options = json.loads((ROOT / "qualifying" / "options.json").read_text())["schemes"]
+    names = {q["option_of"]: q["main_name"] for q in options} | {q["id"]: q["option_name"] for q in options}
     fields, out = src["score_fields"], []
-    for q in src["schemes"]:
+    for q in src["schemes"] + options:
         e = {"id": q["id"], "M": q["M"], "K": q["K"], "B": q["B"], "type": q["type"],
              "score": [q["score"][f] for f in fields], "lb": q["lower_bound"],
              "proven": q["proven_fields"], "optimal": q["optimal"],
@@ -499,6 +501,8 @@ def qualifying_entries():
              "links": [q["links"][f] for f in ("groups", "unlinked", "min_link", "max_link")]}
         if q["type"] == "rule":
             e["rule"] = q["rule"]["words"]
+        if q["id"] in names:      # two versions of this draw (qualifying/build_options.py), recommended one first
+            e["version"] = names[q["id"]]
         out.append(e)
     return sorted(out, key=lambda e: (e["M"], e["K"], e["B"]))
 

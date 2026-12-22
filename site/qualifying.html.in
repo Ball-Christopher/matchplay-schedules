@@ -171,6 +171,7 @@
     <a href="https://bowling.collapse.nz/tournaments/">Tournaments</a>
     <a href="https://bowling.collapse.nz/rankings/">Rankings</a>
     <a href="https://bowling.collapse.nz/schedules/" aria-current="page">Schedules</a>
+    <a href="https://bowling.collapse.nz/archive/">Archive</a>
   </nav>
   <button class="theme-switch" type="button" id="theme" aria-label="Colour theme"></button>
 </header>
@@ -196,6 +197,10 @@
     <label class="label" for="b" style="display:block">Blocks</label>
     <select id="b"></select>
   </div>
+  <fieldset id="vbox" hidden>
+    <legend>Draw</legend>
+    <div class="seg" id="vseg"></div>
+  </fieldset>
   <div>
     <label class="label" for="lane" style="display:block">First lane</label>
     <input type="number" id="lane" min="1" max="99" value="1">
@@ -280,6 +285,7 @@ let cur = null, picked = null;
 // ---- choosing --------------------------------------------------------------
 const uniq = a => [...new Set(a)].sort((x, y) => x - y);
 const find = (M, K, B) => DATA.find(e => e.M === M && e.K === K && e.B === B);
+const versions = e => DATA.filter(x => x.M === e.M && x.K === e.K && x.B === e.B);   // recommended draw first
 const games = B => B === 1 ? "1–2 games" : `${2 * B - 1}–${2 * B} games`;
 function fill(M, K, B) {
   const Ms = uniq(DATA.map(e => e.M));
@@ -295,6 +301,9 @@ function fill(M, K, B) {
 }
 function select(e) {
   cur = e; picked = null;
+  const vs = versions(e);
+  $("#vbox").hidden = vs.length < 2;
+  $("#vseg").innerHTML = vs.length < 2 ? "" : vs.map(v => `<label><input type="radio" name="v" value="${v.id}"${v === e ? " checked" : ""}><span>${esc(v.version)}</span></label>`).join("");
   history.replaceState(null, "", `#${e.id}` + (lane() !== 1 ? `&lane=${lane()}` : ""));
   render();
 }
@@ -346,6 +355,7 @@ function render() {
   ];
   $("#summary").innerHTML = tiles.map(([a, b, w]) => `<div class="tile"><div class="k">${a}</div><div class="v${w ? " warn" : ""}">${b}</div></div>`).join("");
   const notes = [];
+  for (const o of versions(e)) if (o !== e) notes.push(`There are two draws for this size, equal on meetings, following, sides and positions. ${esc(e.version)} (this one): every two pairs share ${e.links[2]}–${e.links[3]} bowlers, the worst takeover gap is ${e.succ[0]}, and takeovers are ${e.succ[1]} out over all couples. ${esc(o.version)}: ${o.links[2]}–${o.links[3]} bowlers, ${o.succ[0]}, and ${o.succ[1]}.`);
   if (e.rule) notes.push(`This draw is a movement rule, so it can be run from memory: ${esc(e.rule)}. Pairs wrap round (left from pair 1 is pair ${M}).`);
   if (!e.optimal) notes.push(`▲ marks a figure above the best proven possible; it may still be the true best (see the write-up's open cases).`);
   if (B > 1 && links[1]) notes.push(`Linking the lane pairs: ${links[1]} couple${links[1] > 1 ? "s" : ""} of pairs have nobody who bowls on both. In ${B} blocks each bowler links only one couple of pairs, and ${N} bowlers can't cover all ${M * (M - 1) / 2}. The squad is still one field: everyone is connected through the people they meet.`);
@@ -419,9 +429,10 @@ document.addEventListener("click", ev => {
 $("#m").onchange = () => fill(+$("#m").value, cur.K, cur.B);
 $("#kseg").onchange = ev => fill(cur.M, +ev.target.value, cur.B);
 $("#b").onchange = () => select(find(cur.M, cur.K, +$("#b").value));
+$("#vseg").onchange = ev => select(DATA.find(e => e.id === ev.target.value));
 $("#lane").oninput = () => { history.replaceState(null, "", `#${cur.id}` + (lane() !== 1 ? `&lane=${lane()}` : "")); render(); };
 $("#names").oninput = () => { store.set("qualifying-names", $("#names").value); render(); };
-window.addEventListener("hashchange", () => { const e = DATA.find(x => x.id === location.hash.slice(1).split("&")[0]); if (e && e !== cur) fill(e.M, e.K, e.B); });
+window.addEventListener("hashchange", () => { const e = DATA.find(x => x.id === location.hash.slice(1).split("&")[0]); if (e && e !== cur) { fill(e.M, e.K, e.B); if (e !== cur) select(e); } });
 
 (function start() {
   $("#names").value = store.get("qualifying-names") || "";
@@ -430,6 +441,7 @@ window.addEventListener("hashchange", () => { const e = DATA.find(x => x.id === 
   const ln = parseInt(h.get("lane"), 10); if (ln > 0) $("#lane").value = ln;
   const e = DATA.find(x => x.id === h.get("id")) || find(6, 4, 4) || DATA[0];
   fill(e.M, e.K, e.B);
+  if (e !== cur) select(e);
 })();
 </script>
 </body>

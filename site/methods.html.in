@@ -55,6 +55,7 @@
     <a href="https://bowling.collapse.nz/tournaments/">Tournaments</a>
     <a href="https://bowling.collapse.nz/rankings/">Rankings</a>
     <a href="https://bowling.collapse.nz/schedules/" aria-current="page">Schedules</a>
+    <a href="https://bowling.collapse.nz/archive/">Archive</a>
   </nav>
   <button class="theme-switch" type="button" id="theme" aria-label="Colour theme"></button>
 </header>

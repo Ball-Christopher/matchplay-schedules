@@ -1009,6 +1009,8 @@ Tuple = (pair_spread, max_meet, max_follow, repeats, follow_repeats, max_ufollow
   K < M.
 * `baselines.py`: NZ rule, move-pairs, single-lane and NZ-without-wrap, all
   scored (`results/baselines.json`).
+* `build_options.py` writes `options.json`: second versions of draws where the choice is a real trade-off, from `results/options/`.
+  The page offers both. So far there is one, 8 × 4 at 6 blocks: evener takeovers (recommended) or evener links.
 * `build_schemes.py` writes `schemes.json` (the recommended scheme for every
   (M, K, B) with explicit draw, rule parameters if it is a rule, score, lower
   bounds and the NZ score). `report.py` writes the tables above
@@ -1058,7 +1060,7 @@ python3 exact.py 3,3,3 4,4,4 ... --timeout 90  # z3 bounds + designs for small /
 # takeover-balanced draws: see contrib/succession-2026-12-14/README.md (writes results/succession/)
 # sharing a pair: see contrib/sharing-2026-12-15/README.md (writes results/sharing/)
 # links, no separate subgroups: see contrib/qualifying-subgroups-2026-12-20/README.md (writes results/links/)
-uv run --with ortools python build_schemes.py && python3 verify.py && python3 report.py > results/tables.md && python3 sync_readme.py
+uv run --with ortools python build_schemes.py && python3 verify.py && uv run --with numpy python build_options.py && python3 verify.py options.json && python3 report.py > results/tables.md && python3 sync_readme.py
 python3 test_walk.py && python3 check_walk.py
 ```
 

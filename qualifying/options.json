@@ -1,0 +1,480 @@
+{
+ "description": "Second versions of some draws in schemes.json (build_options.py).",
+ "score_fields": [
+  "pair_spread",
+  "max_meet",
+  "max_follow",
+  "repeats",
+  "follow_repeats",
+  "max_ufollow",
+  "ufollow_repeats",
+  "neg_min_meet",
+  "side_spread",
+  "pos_spread"
+ ],
+ "walk_fields": [
+  "worst_walk",
+  "longest_move",
+  "total_walk"
+ ],
+ "succession_fields": [
+  "succ_max",
+  "succ_sum"
+ ],
+ "sharing_fields": [
+  "share_max",
+  "share_over"
+ ],
+ "links_fields": [
+  "groups",
+  "unlinked",
+  "min_link",
+  "link_spread",
+  "lambda2"
+ ],
+ "links_convention": "after the ten fields and before takeovers and sharing: fewest separate groups of bowlers who never meet, then fewest couples of pairs no bowler bowls on both, then the most bowlers linking the worst-linked two pairs, then the most even links (model.links_key). The algebraic connectivity of the meeting graph (lambda2, higher is better) comes after takeovers and sharing and before walking (model.full_key)",
+ "sharing_convention": "a couple share a pair once for every earlier block in which one bowled on a pair the other bowls on later: a over b plus b over a. share_target is the even spread, ceil(total / couples), and no draw can have share_max below it; share_over adds max(0, count - share_target) over couples. Draws with equal scores compare on (succ_max, share_max, succ_sum, share_over) before walking, except the nested draws.",
+ "succession_convention": "a takes over from b once for every earlier block in which b bowled on a pair that a bowls on later (any number of blocks earlier). succ_max is the largest |a over b - b over a| over couples and succ_sum their total; succ_odd couples have an odd total and cannot split evenly in this layout. Since 15 Dec 2026 draws with equal scores compare on takeovers and sharing together (see sharing_convention) before walking, except the nested draws listed in build_schemes.NESTED.",
+ "walk_convention": "lane pairs stand in a line: a move from pair p to pair q walks |p - q| pairs, never wrapping round. Draws with equal scores compare on worst_walk + longest_move, then worst_walk, then total_walk (model.walk_key). walk_lower_bound holds for draws with no more repeated meetings and no more stays (same pair two blocks running).",
+ "follow_convention": "lane cycle 1,3,5,..,2,4,..: each bowler bowls straight after the previous bowler in this cycle, on both lanes",
+ "rule_convention": "after each block the bowler in (pair p, position t) moves to (pair p + d[t] mod M, position pi[t]+1); t, pi 0-based. 'rule' is set when a rule scores the same as the draw on all ten fields; if type is 'draw' the rule walks further, and rule.draw is the rule's own draw (moves wrap round from pair M to pair 1).",
+ "schemes": [
+  {
+   "id": "M8_K4_B6_links",
+   "M": 8,
+   "K": 4,
+   "B": 6,
+   "games_g1": 6,
+   "games_g2": [
+    11,
+    12
+   ],
+   "type": "draw",
+   "score": {
+    "pair_spread": 1,
+    "max_meet": 1,
+    "max_follow": 1,
+    "repeats": 0,
+    "follow_repeats": 0,
+    "max_ufollow": 1,
+    "ufollow_repeats": 0,
+    "neg_min_meet": 0,
+    "side_spread": 0,
+    "pos_spread": 1
+   },
+   "extra": {
+    "min_meet": 0,
+    "never_met": 208,
+    "min_distinct_followed": 6,
+    "min_distinct_followers": 6
+   },
+   "lower_bound": [
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "proven_fields": 10,
+   "optimal": true,
+   "mixing_optimal": true,
+   "sgp_rounds_known": 10,
+   "sgp_rounds_max": 10,
+   "rule": null,
+   "best_rule": {
+    "d": [
+     6,
+     3,
+     2,
+     1
+    ],
+    "pi": [
+     1,
+     2,
+     3,
+     0
+    ],
+    "words": "1st (left lane): move 2 pairs left, bowl 2nd (right lane); 2nd (right lane): move 3 pairs right, bowl 3rd (left lane); 3rd (left lane): move 2 pairs right, bowl 4th (right lane); 4th (right lane): move 1 pair right, bowl 1st (left lane)",
+    "score": [
+     1,
+     2,
+     2,
+     96,
+     64,
+     2,
+     64,
+     0,
+     0,
+     1
+    ],
+    "never_meet_ever": 304,
+    "ties_best": false,
+    "ties_best_mixing": false
+   },
+   "nz_score": [
+    1,
+    6,
+    6,
+    144,
+    112,
+    6,
+    112,
+    0,
+    6,
+    6
+   ],
+   "unconstrained_mixing": [
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "balance_costs_mixing": false,
+   "walk": {
+    "worst_walk": 19,
+    "longest_move": 7,
+    "total_walk": 452,
+    "stays": 0,
+    "quick_returns": 0
+   },
+   "succession": {
+    "succ_max": 3,
+    "succ_sum": 448,
+    "succ_odd": 232
+   },
+   "sharing": {
+    "share_max": 6,
+    "share_over": 88,
+    "share_target": 4
+   },
+   "links": {
+    "groups": 1,
+    "unlinked": 0,
+    "min_link": 17,
+    "max_link": 18,
+    "link_spread": 1,
+    "far": 0,
+    "lambda2": 13.76
+   },
+   "draw": [
+    [
+     [
+      1,
+      2,
+      3,
+      4
+     ],
+     [
+      5,
+      6,
+      7,
+      8
+     ],
+     [
+      9,
+      10,
+      11,
+      12
+     ],
+     [
+      13,
+      14,
+      15,
+      16
+     ],
+     [
+      17,
+      18,
+      19,
+      20
+     ],
+     [
+      21,
+      22,
+      23,
+      24
+     ],
+     [
+      25,
+      26,
+      27,
+      28
+     ],
+     [
+      29,
+      30,
+      31,
+      32
+     ]
+    ],
+    [
+     [
+      15,
+      9,
+      20,
+      26
+     ],
+     [
+      22,
+      32,
+      12,
+      19
+     ],
+     [
+      24,
+      5,
+      1,
+      31
+     ],
+     [
+      27,
+      29,
+      10,
+      6
+     ],
+     [
+      7,
+      28,
+      4,
+      14
+     ],
+     [
+      3,
+      30,
+      18,
+      25
+     ],
+     [
+      21,
+      8,
+      11,
+      13
+     ],
+     [
+      16,
+      23,
+      17,
+      2
+     ]
+    ],
+    [
+     [
+      31,
+      19,
+      14,
+      23
+     ],
+     [
+      28,
+      13,
+      9,
+      24
+     ],
+     [
+      27,
+      22,
+      2,
+      7
+     ],
+     [
+      4,
+      25,
+      32,
+      11
+     ],
+     [
+      8,
+      1,
+      30,
+      15
+     ],
+     [
+      26,
+      17,
+      5,
+      29
+     ],
+     [
+      10,
+      20,
+      16,
+      3
+     ],
+     [
+      18,
+      21,
+      6,
+      12
+     ]
+    ],
+    [
+     [
+      32,
+      27,
+      24,
+      17
+     ],
+     [
+      14,
+      26,
+      30,
+      11
+     ],
+     [
+      6,
+      13,
+      25,
+      19
+     ],
+     [
+      20,
+      1,
+      28,
+      21
+     ],
+     [
+      23,
+      29,
+      9,
+      3
+     ],
+     [
+      12,
+      7,
+      31,
+      16
+     ],
+     [
+      2,
+      18,
+      15,
+      5
+     ],
+     [
+      8,
+      4,
+      22,
+      10
+     ]
+    ],
+    [
+     [
+      30,
+      21,
+      10,
+      7
+     ],
+     [
+      1,
+      16,
+      18,
+      27
+     ],
+     [
+      28,
+      32,
+      23,
+      15
+     ],
+     [
+      12,
+      3,
+      17,
+      8
+     ],
+     [
+      26,
+      31,
+      13,
+      22
+     ],
+     [
+      11,
+      2,
+      20,
+      6
+     ],
+     [
+      19,
+      24,
+      29,
+      4
+     ],
+     [
+      25,
+      5,
+      14,
+      9
+     ]
+    ],
+    [
+     [
+      16,
+      11,
+      5,
+      28
+     ],
+     [
+      4,
+      17,
+      21,
+      31
+     ],
+     [
+      29,
+      14,
+      8,
+      20
+     ],
+     [
+      7,
+      23,
+      26,
+      18
+     ],
+     [
+      24,
+      12,
+      2,
+      25
+     ],
+     [
+      32,
+      10,
+      13,
+      1
+     ],
+     [
+      22,
+      9,
+      6,
+      30
+     ],
+     [
+      3,
+      15,
+      19,
+      27
+     ]
+    ]
+   ],
+   "walk_lower_bound": {
+    "worst_walk": 12,
+    "longest_move": 4,
+    "total_walk": 360
+   },
+   "walk_optimal": false,
+   "option_of": "M8_K4_B6",
+   "option_name": "Evener links",
+   "main_name": "Evener takeovers"
+  }
+ ]
+}
