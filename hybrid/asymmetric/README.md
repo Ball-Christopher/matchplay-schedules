@@ -23,11 +23,11 @@ They're on the web page under **Asymmetric** (bowling.collapse.nz/schedules). Th
 | 19 | 7 | 0/3/4 | 5 | exact | [v19_7w_0-3-4](draws/v19_7w_0-3-4.json) | shortest possible; no one-opponent nights (Claude) |
 | 19 | 7 | 1/1/5 | 5 | exact | [v19_7w_1-1-5](draws/v19_7w_1-1-5.json) | shortest possible (Claude) |
 | 20 | 7 | 1/0/6 | 5 | exact | [v20_7w_1-0-6](draws/v20_7w_1-0-6.json) | shortest possible; all foursomes (Claude) |
-| 20 | 7 | 0/2/5 | 5 | 4 off | [v20_7w_0-2-5](draws/v20_7w_0-2-5.json) | no one-opponent nights (Astra), optimal lanes for these groups |
+| 20 | 7 | 0/2/5 | 5 | 3 off | [v20_7w_0-2-5](draws/v20_7w_0-2-5.json) | no one-opponent nights; new foursomes, optimal lanes for them ([method](../../contrib/issues-2026-12-22/38-asym-lanes/README.md)) |
 | 22 | 8 | 0/3/5 | 7 | exact | [v22_8w_0-3-5](draws/v22_8w_0-3-5.json) | shortest possible (Astra) |
-| 23 | 8 | 0/2/6 | 6 | 2 off | [v23_8w_0-2-6](draws/v23_8w_0-2-6.json) | shortest possible; foursomes by Astra, rearranged into new weeks (Claude) |
+| 23 | 8 | 0/2/6 | 6 | 2 off | [v23_8w_0-2-6](draws/v23_8w_0-2-6.json) | shortest possible; from a second 24-bowler covering, nobody misses by more than one visit ([method](../../contrib/issues-2026-12-22/38-asym-lanes/README.md)) |
 | 23 | 9 | 1/3/5 | 6 | exact | [v23_9w_1-3-5](draws/v23_9w_1-3-5.json) | 24 in 9 minus 1 (Astra) |
-| 24 | 8 | 0/1/7 | 6 | 3 off | [v24_8w_0-1-7](draws/v24_8w_0-1-7.json) | shortest possible; all foursomes, by Astra, rearranged into new weeks; 3 off is optimal for these foursomes (Claude) |
+| 24 | 8 | 0/1/7 | 6 | 3 off | [v24_8w_0-1-7](draws/v24_8w_0-1-7.json) | shortest possible; all foursomes, by Astra, rearranged into new weeks; 3 off is optimal for these foursomes, and nobody misses by more than one visit ([method](../../contrib/issues-2026-12-22/38-asym-lanes/README.md)) |
 | 24 | 9 | 1/2/6 | 6 | exact | [v24_9w_1-2-6](draws/v24_9w_1-2-6.json) | same lanes as 2/0/7; see [v24.md](v24.md) (Astra) |
 | 24 | 9 | 2/0/7 | 6 | exact | [v24_9w_2-0-7](draws/v24_9w_2-0-7.json) | see [v24.md](v24.md) (Astra) |
 | 25 | 10 | 1/4/5 | 7 | exact | [v25_10w_1-4-5](draws/v25_10w_1-4-5.json) | 28-bowler round minus 3 (Astra) |

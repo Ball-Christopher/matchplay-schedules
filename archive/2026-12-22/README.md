@@ -66,5 +66,8 @@
 | `4w36`, `4w36-oil`, `4w36-x2`, `4w36-oil-x2`, `4w36-vacant` | same names in `4way/` | new round with nothing off within oil patterns (216 before); same lane next week 5 → 0, consecutive meetings 9 → 0; two rounds on 7 patterns (was 8) | patterns 9, 9, 9, 8 → 11, 11, 11, 2; weeks at spread 2 16 → 19; walk 3.05 → 3.25. The old round stays as `4w36-oil-9wk` |
 | `4w36-oil-x2-7pat` | `4way/v36_oil_x2_7pat` | retired: `4w36-oil-x2` now has 7 patterns, 0 visits off (162) and no same-lane weeks (10) | walk 3.21 → 3.29 |
 | `4w24-oil`, `4w24-oil-x2` | same names in `4way/` | new round: visits off within patterns 306 → 213, same lane next week 32 → 22, no repeated foursome (3) | weeks at spread 2 9 → 10; walk 2.18 → 2.20 |
+| `as20-0-2-5` | [draw](hybrid/asymmetric/draws/v20_7w_0-2-5.json) | new foursomes: bowlers off 4 → 3, visits out 13 → 4, same lane next week 9 → 4 | mean walk 1.78 → 1.90 |
+| `as23-0-2-6` | [draw](hybrid/asymmetric/draws/v23_8w_0-2-6.json) | new groups: visits out 15 → 2, most visits to one lane pair 8 → 3, same lane next week 11 → 5 | nothing |
+| `as24-0-1-7` | [draw](hybrid/asymmetric/draws/v24_8w_0-1-7.json) | same foursomes: visits out 19 → 3, most visits to one lane pair 8 → 2, same lane next week 25 → 9 | mean walk 1.93 → 2.12 |
 
 Season lanes (except where the table says better), positions and couple counts are unchanged, and no file needs more oil patterns. [Proofs and checks](../../contrib/issues-2026-12-22/10-same-lane-12/README.md)
