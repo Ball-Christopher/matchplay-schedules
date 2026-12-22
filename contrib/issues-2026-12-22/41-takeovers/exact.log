@@ -1,0 +1,39 @@
+== controls: must find draws
+work/g/9_c9x1 h 9 orbits 6720 legal 1224 compatible 0.0068 need 4 | nodes 6427 deepest 4 solutions 24 complete
+work/g/9_c3x3 roots 64 finished 64 nodes 1336191 deepest 12 solutions 18
+work/g/6_r6x1 h 6 orbits 112 legal 96 compatible 0.5989 need 4 | nodes 13709 deepest 4 solutions 6532 complete
+== 8 pairs, gap 1: every symmetry of order two
+work/g/8_c2x1 h 2 orbits 10440 legal 720 compatible 0.5744 need 16 | nodes 1 deepest 0 solutions 0 complete
+work/g/8_c2x2 h 2 orbits 10080 legal 0 compatible 0.0000 need 16 | nodes 1 deepest 0 solutions 0 complete
+work/g/8_c2x3 roots 56 finished 56 nodes 5892 deepest 6 solutions 0
+work/g/8_c2x4 roots 38 finished 38 nodes 7878413 deepest 8 solutions 0
+work/g/8_r2x1 roots 7 finished 7 nodes 22483 deepest 7 solutions 0
+work/g/8_r2x2 roots 38 finished 38 nodes 179867 deepest 7 solutions 0
+work/g/8_r2x3 roots 46 finished 46 nodes 132806 deepest 7 solutions 0
+work/g/8_r2x4 roots 15 finished 15 nodes 204872 deepest 8 solutions 0
+one root only: work/g/8_R roots 1 finished 1 nodes 236058 deepest 7 solutions 0
+== 10 pairs, gap 1
+work/g/10_c10x1 h 10 orbits 15120 legal 3592 compatible 0.0053 need 4 | nodes 38297 deepest 3 solutions 0 complete
+work/g/10_d5 h 10 orbits 15120 legal 7000 compatible 0.0072 need 4 | nodes 193861 deepest 3 solutions 0 complete
+work/g/10_d5r h 10 orbits 14880 legal 0 compatible 0.0000 need 4 | nodes 1 deepest 0 solutions 0 complete
+work/g/10_z10r h 10 orbits 15072 legal 760 compatible 0.0052 need 4 | nodes 1398 deepest 2 solutions 0 complete
+work/g/10_r10x1 h 10 orbits 15072 legal 760 compatible 0.0052 need 4 | nodes 1434 deepest 2 solutions 0 complete
+work/g/10_f20 h 20 orbits 7560 legal 0 compatible 0.0000 need 2 | nodes 1 deepest 0 solutions 0 complete
+work/g/10_f20r h 20 orbits 7560 legal 0 compatible 0.0000 need 2 | nodes 1 deepest 0 solutions 0 complete
+work/g/10_c5x1 roots 0 finished 0 nodes 0 deepest 0 solutions 0
+work/g/10_c5x2 roots 184 finished 184 nodes 280081 deepest 6 solutions 0
+work/g/10_c4x2 roots 355 finished 355 nodes 203027 deepest 6 solutions 0
+work/g/10_r4x2 roots 322 finished 322 nodes 486691 deepest 6 solutions 0
+work/g/10_c2x3 roots 56 finished 56 nodes 5895 deepest 5 solutions 0
+== 6 pairs, gap 2, at most 17 repeats
+work/g/6_c3x1 h 3 orbits 240 legal 0 compatible 0.0000 need 8 | nodes 1 deepest 0 solutions 0 complete
+work/g/6_c3x2 h 3 orbits 240 legal 240 compatible 0.7374 need 8 | nodes 329921 deepest 6 solutions 0 complete
+work/g/6_c4x1 h 4 orbits 180 legal 180 compatible 0.6834 need 6 | nodes 611 deepest 2 solutions 0 complete
+work/g/6_c6x1 h 6 orbits 120 legal 118 compatible 0.3850 need 4 | nodes 2777 deepest 2 solutions 0 complete
+work/g/6_r4x1 h 4 orbits 180 legal 172 compatible 0.6880 need 6 | nodes 3813 deepest 4 solutions 0 complete
+work/g/6_r6x1 h 6 orbits 112 legal 96 compatible 0.4300 need 4 | nodes 847 deepest 2 solutions 0 complete
+work/g/6_c2x2R h 4 orbits 180 legal 160 compatible 0.6626 need 6 | nodes 1600 deepest 4 solutions 0 complete
+work/g/6_c2x3R h 4 orbits 168 legal 168 compatible 0.6364 need 6 | nodes 13300 deepest 4 solutions 0 complete
+== 6 pairs, gap 3: control on the same limits
+work/g/6_c2x3 roots 11 finished 8 nodes 10794076 deepest 10 solutions 0
+work/g/6_r2x3 roots 11 finished 6 nodes 16158046 deepest 13 solutions 0

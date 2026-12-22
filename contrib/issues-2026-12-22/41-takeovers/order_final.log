@@ -1,0 +1,249 @@
+M3_K2_B5 start 1 12 -> 1 12 walk 8 6 24 nodes 87 all | 0 1 2 3 4 -
+M3_K2_B6 start 1 12 -> 1 12 walk 9 7 32 nodes 356 all | 0 1 2 3 4 5 -
+M3_K2_B7 start 1 12 -> 1 12 walk 9 7 36 nodes 473 all | 0 1 2 3 4 5 6 -
+M3_K2_B8 start 1 6 -> 1 6 walk 10 8 42 nodes 4060 all | 0 1 2 3 4 5 6 7 -
+M3_K2_B9 start 1 12 -> 1 12 walk 13 11 50 nodes 26649 all | 0 1 2 3 4 5 6 7 8 -
+M3_K2_B10 start 1 12 -> 1 12 walk 12 10 48 nodes 240932 all | 0 1 2 3 4 5 6 7 8 9 -
+M3_K2_B11 start 0 0 -> 0 0 walk 12 10 56 nodes 805472 all | 0 1 2 3 4 5 6 7 8 9 10 -
+M4_K2_B5 start 1 16 -> 1 16 walk 9 6 44 nodes 49 all | 0 1 2 3 4 -
+M4_K2_B6 start 1 8 -> 1 8 walk 10 7 48 nodes 221 all | 0 1 2 3 4 5 -
+M4_K2_B7 start 1 24 -> 1 24 walk 13 10 68 nodes 833 all | 0 1 2 3 4 5 6 -
+M4_K2_B8 start 3 30 -> 3 30 walk 15 12 84 nodes 2952 all | 0 1 2 3 4 5 6 7 -
+M4_K2_B9 start 1 24 -> 1 24 walk 16 13 96 nodes 16709 all | 0 1 2 3 4 5 6 7 8 -
+M4_K2_B10 start 0 0 -> 0 0 walk 16 13 92 nodes 22041 all | 0 1 2 3 4 5 6 7 8 9 -
+M4_K2_B11 start 2 18 -> 2 18 walk 17 14 102 nodes 693487 all | 0 1 2 3 4 5 6 7 8 9 10 -
+M3_K2_B12 start 1 6 -> 1 6 walk 14 12 66 nodes 8408298 all | 0 1 2 3 4 5 6 7 8 9 10 11 -
+M5_K2_B5 start 1 20 -> 1 20 walk 13 9 72 nodes 161 all | 0 1 2 3 4 -
+M5_K2_B6 start 1 20 -> 1 20 walk 14 10 80 nodes 188 all | 0 1 2 3 4 5 -
+M5_K2_B7 start 1 20 -> 1 20 walk 16 12 112 nodes 241 all | 0 1 2 3 4 5 6 -
+M5_K2_B8 start 2 48 -> 2 48 walk 19 15 132 nodes 2959 all | 0 1 2 3 4 5 6 7 -
+M5_K2_B9 start 3 60 -> 3 60 walk 20 16 140 nodes 1949 all | 0 1 2 3 4 5 6 7 8 -
+M5_K2_B10 start 3 46 -> 3 46 walk 23 19 166 nodes 301805 all | 0 1 2 3 4 5 6 7 8 9 -
+M5_K2_B11 start 2 40 -> 2 40 walk 24 20 168 nodes 662446 all | 0 1 2 3 4 5 6 7 8 9 10 -
+M5_K2_B12 start 1 26 -> 1 26 walk 27 23 200 nodes 1214860 all | 0 1 2 3 4 5 6 7 8 9 10 11 -
+M6_K2_B5 start 1 24 -> 1 24 walk 16 11 104 nodes 66 all | 0 1 2 3 4 -
+M6_K2_B6 start 2 40 -> 2 40 walk 17 12 126 nodes 365 all | 0 1 2 3 4 5 -
+M6_K2_B7 start 1 36 -> 1 36 walk 19 14 148 nodes 524 all | 0 1 2 3 4 5 6 -
+M4_K2_B12 start 2 16 -> 2 16 walk 21 18 118 nodes 10260661 all | 0 1 2 3 4 5 6 7 8 9 10 11 -
+M6_K2_B8 start 1 24 -> 1 24 walk 22 17 180 nodes 1258 all | 0 1 2 3 4 5 6 7 -
+M6_K2_B9 start 2 40 -> 2 40 walk 23 18 190 nodes 7197 all | 0 1 2 3 4 5 6 7 8 -
+M6_K2_B10 start 2 36 -> 2 36 walk 27 22 236 nodes 103827 all | 0 1 2 3 4 5 6 7 8 9 -
+M6_K2_B11 start 3 80 -> 3 80 walk 30 25 256 nodes 151679 all | 0 1 2 3 4 5 6 7 8 9 10 -
+M7_K2_B5 start 1 36 -> 1 36 walk 18 12 140 nodes 27 all | 0 1 2 3 4 -
+M7_K2_B6 start 1 42 -> 1 42 walk 16 12 152 nodes 771 all | 0 1 2 3 4 5 -
+M7_K2_B7 start 1 42 -> 1 42 walk 19 15 192 nodes 5333 all | 0 1 2 3 4 5 6 -
+M7_K2_B8 start 1 42 -> 1 42 walk 24 18 242 nodes 735 all | 0 1 2 3 4 5 6 7 -
+M7_K2_B9 start 2 62 -> 2 62 walk 28 22 252 nodes 9574 all | 0 1 2 3 4 5 6 7 8 -
+M7_K2_B10 start 2 82 -> 2 82 walk 32 26 320 nodes 25042 all | 0 1 2 3 4 5 6 7 8 9 -
+M7_K2_B11 start 3 110 -> 3 110 walk 34 28 348 nodes 410244 all | 0 1 2 3 4 5 6 7 8 9 10 -
+M7_K2_B12 start 3 110 -> 3 110 walk 36 30 376 nodes 4580716 all | 0 1 2 3 4 5 6 7 8 9 10 11 -
+M8_K2_B5 start 1 48 -> 1 48 walk 19 12 164 nodes 34 all | 0 1 2 3 4 -
+M8_K2_B6 start 1 16 -> 1 16 walk 21 15 218 nodes 91 all | 0 1 2 3 4 5 -
+M8_K2_B7 start 1 48 -> 1 48 walk 24 17 232 nodes 807 all | 0 1 2 3 4 5 6 -
+M8_K2_B8 start 1 64 -> 1 64 walk 28 21 308 nodes 3741 all | 0 1 2 3 4 5 6 7 -
+M8_K2_B9 start 1 64 -> 1 64 walk 33 26 368 nodes 8425 all | 0 1 2 3 4 5 6 7 8 -
+M8_K2_B10 start 1 32 -> 1 32 walk 32 25 342 nodes 26893 all | 0 1 2 3 4 5 6 7 8 9 -
+M8_K2_B11 start 1 64 -> 1 64 walk 37 30 404 nodes 89524 all | 0 1 2 3 4 5 6 7 8 9 10 -
+M8_K2_B12 start 1 96 -> 1 96 walk 38 31 452 nodes 1406465 all | 0 1 2 3 4 5 6 7 8 9 10 11 -
+M9_K2_B5 start 1 54 -> 1 54 walk 23 15 216 nodes 34 all | 0 1 2 3 4 -
+M9_K2_B6 start 1 24 -> 1 24 walk 24 16 248 nodes 75 all | 0 1 2 3 4 5 -
+M9_K2_B7 start 1 60 -> 1 60 walk 26 19 280 nodes 332 all | 0 1 2 3 4 5 6 -
+M9_K2_B8 start 1 72 -> 1 72 walk 22 16 264 nodes 29553 all | 0 1 2 3 4 5 6 7 -
+M9_K2_B9 start 1 72 -> 1 72 walk 26 20 304 nodes 264581 all | 0 1 2 3 4 5 6 7 8 -
+M9_K2_B10 start 2 84 -> 2 84 walk 41 33 520 nodes 68571 all | 0 1 2 3 4 5 6 7 8 9 -
+M9_K2_B11 start 2 144 -> 2 144 walk 40 32 494 nodes 220033 all | 0 1 2 3 4 5 6 7 8 9 10 -
+M9_K2_B12 start 2 96 -> 2 96 walk 47 39 592 nodes 3760138 all | 0 1 2 3 4 5 6 7 8 9 10 11 -
+M10_K2_B5 start 1 40 -> 1 40 walk 24 16 266 nodes 27 all | 0 1 2 3 4 -
+M10_K2_B6 start 1 80 -> 1 80 walk 29 20 334 nodes 71 all | 0 1 2 3 4 5 -
+M10_K2_B7 start 1 100 -> 1 100 walk 33 24 392 nodes 198 all | 0 1 2 3 4 5 6 -
+M10_K2_B8 start 1 60 -> 1 60 walk 35 27 440 nodes 2105 all | 0 1 2 3 4 5 6 7 -
+M10_K2_B9 start 1 80 -> 1 80 walk 36 27 528 nodes 18069 all | 0 1 2 3 4 5 6 7 8 -
+M10_K2_B10 start 1 100 -> 1 100 walk 44 35 634 nodes 91375 all | 0 1 2 3 4 5 6 7 8 9 -
+M6_K2_B12 start 3 74 -> 3 74 walk 30 25 256 nodes 20644523 all | 0 1 2 3 4 5 6 7 8 9 10 11 -
+M10_K2_B11 start 1 110 -> 1 110 walk 46 37 660 nodes 238720 all | 0 1 2 3 4 5 6 7 8 9 10 -
+M3_K3_B5 start 3 36 -> 3 36 walk 8 6 36 nodes 70 all | 0 1 2 3 4 -
+M3_K3_B6 start 2 30 -> 2 30 walk 9 7 48 nodes 543 all | 0 1 2 3 4 5 -
+M3_K3_B7 start 2 34 -> 2 34 walk 10 8 58 nodes 751 all | 0 1 2 3 4 5 6 -
+M3_K3_B8 start 3 43 -> 3 43 walk 11 9 64 nodes 5349 all | 0 1 2 3 4 5 6 7 -
+M3_K3_B9 start 3 35 -> 3 35 walk 12 10 80 nodes 65284 all | 0 1 2 3 4 5 6 7 8 -
+M3_K3_B10 start 1 17 -> 1 17 walk 14 12 86 nodes 77761 all | 0 1 2 3 4 5 6 7 8 9 -
+M3_K3_B11 start 3 38 -> 3 38 walk 14 12 88 nodes 1678232 all | 0 1 2 3 4 5 6 7 8 9 10 -
+M10_K2_B12 start 2 100 -> 2 100 walk 50 41 724 nodes 2812838 all | 0 1 2 3 4 5 6 7 8 9 10 11 -
+M4_K3_B5 start 1 48 -> 1 48 walk 10 7 70 nodes 88 all | 0 1 2 3 4 -
+M4_K3_B6 start 2 40 -> 2 40 walk 12 9 86 nodes 224 all | 0 1 2 3 4 5 -
+M4_K3_B7 start 3 60 -> 3 60 walk 14 11 108 nodes 862 all | 0 1 2 3 4 5 6 -
+M4_K3_B8 start 2 42 -> 2 42 walk 15 12 116 nodes 5258 all | 0 1 2 3 4 5 6 7 -
+M4_K3_B9 start 3 50 -> 3 50 walk 16 13 144 nodes 15267 all | 0 1 2 3 4 5 6 7 8 -
+M4_K3_B10 start 3 68 -> 3 68 walk 19 16 160 nodes 159770 all | 0 1 2 3 4 5 6 7 8 9 -
+M4_K3_B11 start 3 80 -> 3 80 walk 20 17 170 nodes 1054037 all | 0 1 2 3 4 5 6 7 8 9 10 -
+M3_K3_B12 start 3 44 -> 3 44 walk 15 13 104 nodes 26806381 all | 0 1 2 3 4 5 6 7 8 9 10 11 -
+M5_K3_B5 start 2 70 -> 2 70 walk 14 10 116 nodes 161 all | 0 1 2 3 4 -
+M5_K3_B6 start 3 90 -> 3 90 walk 15 11 134 nodes 386 all | 0 1 2 3 4 5 -
+M5_K3_B7 start 4 119 -> 4 119 walk 16 12 162 nodes 800 all | 0 1 2 3 4 5 6 -
+M5_K3_B8 start 3 115 -> 3 115 walk 20 16 186 nodes 4703 all | 0 1 2 3 4 5 6 7 -
+M5_K3_B9 start 3 128 -> 3 128 walk 21 17 212 nodes 32384 all | 0 1 2 3 4 5 6 7 8 -
+M5_K3_B10 start 3 134 -> 3 134 walk 24 20 256 nodes 263965 all | 0 1 2 3 4 5 6 7 8 9 -
+M5_K3_B11 start 4 152 -> 4 152 walk 25 21 264 nodes 2189533 all | 0 1 2 3 4 5 6 7 8 9 10 -
+M5_K3_B12 start 4 139 -> 4 139 walk 27 23 290 nodes 10138445 all | 0 1 2 3 4 5 6 7 8 9 10 11 -
+M6_K3_B5 start 2 108 -> 2 108 walk 16 11 166 nodes 81 all | 0 1 2 3 4 -
+M6_K3_B6 start 2 156 -> 2 156 walk 18 13 208 nodes 711 all | 0 1 2 3 4 5 -
+M6_K3_B7 start 3 132 -> 3 132 walk 20 15 232 nodes 772 all | 0 1 2 3 4 5 6 -
+M6_K3_B8 start 2 138 -> 2 138 walk 22 17 258 nodes 2241 all | 0 1 2 3 4 5 6 7 -
+M6_K3_B9 start 4 186 -> 4 186 walk 26 21 296 nodes 44265 all | 0 1 2 3 4 5 6 7 8 -
+M4_K3_B12 start 4 66 -> 4 66 walk 19 16 170 nodes 31259540 all | 0 1 2 3 4 5 6 7 8 9 10 11 -
+M6_K3_B10 start 3 192 -> 3 192 walk 28 23 360 nodes 104980 all | 0 1 2 3 4 5 6 7 8 9 -
+M6_K3_B11 start 4 218 -> 4 218 walk 30 25 384 nodes 1298999 all | 0 1 2 3 4 5 6 7 8 9 10 -
+M7_K3_B5 start 2 126 -> 2 126 walk 19 13 224 nodes 61 all | 0 1 2 3 4 -
+M7_K3_B6 start 2 147 -> 2 147 walk 21 15 280 nodes 442 all | 0 1 2 3 4 5 -
+M7_K3_B7 start 2 147 -> 2 147 walk 25 19 336 nodes 3023 all | 0 1 2 3 4 5 6 -
+M7_K3_B8 start 4 225 -> 4 225 walk 27 21 356 nodes 19526 all | 0 1 2 3 4 5 6 7 -
+M7_K3_B9 start 4 270 -> 4 270 walk 29 23 416 nodes 8137 all | 0 1 2 3 4 5 6 7 8 -
+M7_K3_B10 start 3 292 -> 3 292 walk 32 26 466 nodes 67111 all | 0 1 2 3 4 5 6 7 8 9 -
+M6_K3_B12 start 0 0 -> 0 0 walk 32 27 444 nodes 3460369 all | 0 1 2 3 4 5 6 7 8 9 10 11 -
+M7_K3_B11 start 4 303 -> 4 303 walk 33 27 504 nodes 1299340 all | 0 1 2 3 4 5 6 7 8 9 10 -
+M8_K3_B5 start 2 152 -> 2 152 walk 22 15 274 nodes 34 all | 0 1 2 3 4 -
+M8_K3_B6 start 2 152 -> 2 152 walk 25 18 344 nodes 213 all | 0 1 2 3 4 5 -
+M8_K3_B7 start 2 176 -> 2 176 walk 28 21 416 nodes 1006 all | 0 1 2 3 4 5 6 -
+M8_K3_B8 start 1 192 -> 1 192 walk 26 20 432 nodes 14071 all | 0 1 2 3 4 5 6 7 -
+M8_K3_B9 start 3 256 -> 3 256 walk 32 25 544 nodes 36759 all | 0 1 2 3 4 5 6 7 8 -
+M8_K3_B10 start 4 342 -> 4 342 walk 37 30 596 nodes 34327 all | 0 1 2 3 4 5 6 7 8 9 -
+M8_K3_B11 start 4 412 -> 4 412 walk 39 32 682 nodes 245005 all | 0 1 2 3 4 5 6 7 8 9 10 -
+M7_K3_B12 start 4 323 -> 4 323 walk 38 32 576 nodes 2835581 all | 0 1 2 3 4 5 6 7 8 9 10 11 -
+M9_K3_B5 start 2 180 -> 2 180 walk 25 17 348 nodes 37 all | 0 1 2 3 4 -
+M9_K3_B6 start 2 225 -> 2 225 walk 27 19 420 nodes 171 all | 0 1 2 3 4 5 -
+M9_K3_B7 start 2 243 -> 2 243 walk 32 24 524 nodes 687 all | 0 1 2 3 4 5 6 -
+M9_K3_B8 start 2 180 -> 2 180 walk 33 25 612 nodes 6727 all | 0 1 2 3 4 5 6 7 -
+M9_K3_B9 start 3 486 -> 3 486 walk 39 31 700 nodes 175761 all | 0 1 2 3 4 5 6 7 8 -
+M9_K3_B10 start 2 180 -> 2 180 walk 39 31 732 nodes 54434 all | 0 1 2 3 4 5 6 7 8 9 -
+M9_K3_B11 start 2 217 -> 2 217 walk 45 37 860 nodes 107283 all | 0 1 2 3 4 5 6 7 8 9 10 -
+M9_K3_B12 start 3 301 -> 3 301 walk 48 40 968 nodes 636361 all | 0 1 2 3 4 5 6 7 8 9 10 11 -
+M10_K3_B5 start 2 170 -> 2 170 walk 28 19 420 nodes 36 all | 0 1 2 3 4 -
+M10_K3_B6 start 2 280 -> 2 280 walk 29 20 496 nodes 208 all | 0 1 2 3 4 5 -
+M10_K3_B7 start 3 340 -> 3 340 walk 34 25 608 nodes 1591 all | 0 1 2 3 4 5 6 -
+M10_K3_B8 start 2 310 -> 2 310 walk 37 28 770 nodes 3687 all | 0 1 2 3 4 5 6 7 -
+M10_K3_B9 start 2 320 -> 2 320 walk 42 33 840 nodes 25984 all | 0 1 2 3 4 5 6 7 8 -
+M10_K3_B10 start 2 420 -> 2 420 walk 44 35 934 nodes 140585 all | 0 1 2 3 4 5 6 7 8 9 -
+M10_K3_B11 start 5 648 -> 5 648 walk 48 39 1008 nodes 22124 all | 0 1 2 3 4 5 6 7 8 9 10 -
+M10_K3_B12 start 4 516 -> 4 516 walk 53 44 1160 nodes 5889231 all | 0 1 2 3 4 5 6 7 8 9 10 11 -
+M3_K4_B5 start 4 66 -> 4 66 walk 8 6 48 nodes 127 all | 0 1 2 3 4 -
+M3_K4_B6 start 2 60 -> 2 60 walk 10 8 72 nodes 275 all | 0 1 2 3 4 5 -
+M3_K4_B7 start 3 62 -> 3 62 walk 10 8 78 nodes 1710 all | 0 1 2 3 4 5 6 -
+M3_K4_B8 start 2 32 -> 2 32 walk 12 10 92 nodes 4180 all | 0 1 2 3 4 5 6 7 -
+M3_K4_B9 start 4 108 -> 4 108 walk 12 10 102 nodes 72583 all | 0 1 2 3 4 5 6 7 8 -
+M3_K4_B10 start 3 88 -> 3 88 walk 14 12 114 nodes 219515 all | 0 1 2 3 4 5 6 7 8 9 -
+M3_K4_B11 start 4 94 -> 4 94 walk 14 12 116 nodes 2046994 all | 0 1 2 3 4 5 6 7 8 9 10 -
+M8_K3_B12 start 5 430 -> 5 430 walk 42 35 732 nodes 13835695 all | 0 1 2 3 4 5 6 7 8 9 10 11 -
+M4_K4_B5 start 2 96 -> 2 96 walk 11 8 108 nodes 39 all | 0 1 2 3 4 -
+M4_K4_B6 start 3 110 -> 3 110 walk 12 9 114 nodes 306 all | 0 1 2 3 4 5 -
+M4_K4_B7 start 4 136 -> 4 136 walk 14 11 144 nodes 1773 all | 0 1 2 3 4 5 6 -
+M4_K4_B8 start 3 80 -> 3 80 walk 14 11 164 nodes 10948 all | 0 1 2 3 4 5 6 7 -
+M4_K4_B9 start 2 64 -> 2 64 walk 17 14 166 nodes 13566 all | 0 1 2 3 4 5 6 7 8 -
+M4_K4_B10 start 4 176 -> 4 176 walk 18 15 200 nodes 218085 all | 0 1 2 3 4 5 6 7 8 9 -
+M4_K4_B11 start 4 164 -> 4 164 walk 20 17 222 nodes 1670060 all | 0 1 2 3 4 5 6 7 8 9 10 -
+M3_K4_B12 start 3 86 -> 3 86 walk 16 14 136 nodes 16420523 all | 0 1 2 3 4 5 6 7 8 9 10 11 -
+M5_K4_B5 start 2 120 -> 2 120 walk 14 10 160 nodes 161 all | 0 1 2 3 4 -
+M5_K4_B6 start 2 120 -> 2 120 walk 15 11 184 nodes 523 all | 0 1 2 3 4 5 -
+M5_K4_B7 start 3 134 -> 3 134 walk 17 13 214 nodes 583 all | 0 1 2 3 4 5 6 -
+M5_K4_B8 start 4 218 -> 4 218 walk 19 15 250 nodes 9890 all | 0 1 2 3 4 5 6 7 -
+M5_K4_B9 start 4 286 -> 4 286 walk 21 17 300 nodes 18815 all | 0 1 2 3 4 5 6 7 8 -
+M5_K4_B10 start 4 192 -> 4 192 walk 24 20 342 nodes 485076 all | 0 1 2 3 4 5 6 7 8 9 -
+M5_K4_B11 start 3 190 -> 3 190 walk 25 21 382 nodes 61001 all | 0 1 2 3 4 5 6 7 8 9 10 -
+M5_K4_B12 start 4 326 -> 4 326 walk 28 24 400 nodes 6695467 all | 0 1 2 3 4 5 6 7 8 9 10 11 -
+M6_K4_B5 start 2 252 -> 2 252 walk 17 12 216 nodes 99 all | 0 1 2 3 4 -
+M6_K4_B6 start 3 254 -> 3 254 walk 19 14 268 nodes 657 all | 0 1 2 3 4 5 -
+M6_K4_B7 start 4 318 -> 4 318 walk 21 16 316 nodes 1530 all | 0 1 2 3 4 5 6 -
+M6_K4_B8 start 4 346 -> 4 346 walk 24 19 366 nodes 7953 all | 0 1 2 3 4 5 6 7 -
+M6_K4_B9 start 4 422 -> 4 422 walk 25 20 398 nodes 13517 all | 0 1 2 3 4 5 6 7 8 -
+M4_K4_B12 start 4 170 -> 4 170 walk 22 19 258 nodes 19595675 all | 0 1 2 3 4 5 6 7 8 9 10 11 -
+M6_K4_B10 start 5 392 -> 5 392 walk 29 24 460 nodes 572322 all | 0 1 2 3 4 5 6 7 8 9 -
+M6_K4_B12 start 3 344 -> 3 344 walk 32 27 586 nodes 113214 all | 0 1 2 3 4 5 6 7 8 9 10 11 -
+M7_K4_B5 start 2 322 -> 2 322 walk 20 14 284 nodes 104 all | 0 1 2 3 4 -
+M7_K4_B6 start 2 308 -> 2 308 walk 20 14 328 nodes 713 all | 0 1 2 3 4 5 -
+M7_K4_B7 start 2 308 -> 2 308 walk 23 17 400 nodes 4955 all | 0 1 2 3 4 5 6 -
+M7_K4_B8 start 4 454 -> 4 454 walk 27 21 482 nodes 24468 all | 0 1 2 3 4 5 6 7 -
+M7_K4_B9 start 4 494 -> 4 494 walk 30 24 534 nodes 24944 all | 0 1 2 3 4 5 6 7 8 -
+M7_K4_B10 start 4 584 -> 4 584 walk 33 27 640 nodes 109580 all | 0 1 2 3 4 5 6 7 8 9 -
+M6_K4_B11 start 5 416 -> 5 416 walk 30 25 504 nodes 3646642 all | 0 1 2 3 4 5 6 7 8 9 10 -
+M7_K4_B11 start 5 614 -> 5 614 walk 35 29 678 nodes 1271996 all | 0 1 2 3 4 5 6 7 8 9 10 -
+M8_K4_B5 start 2 360 -> 2 360 walk 22 15 386 nodes 56 all | 0 1 2 3 4 -
+M8_K4_B6 start 3 448 -> 3 448 walk 26 19 452 nodes 477 all | 0 1 2 3 4 5 -
+M8_K4_B7 start 3 512 -> 3 512 walk 26 19 528 nodes 6803 all | 0 1 2 3 4 5 6 -
+M8_K4_B8 start 3 448 -> 3 448 walk 27 20 560 nodes 24059 all | 0 1 2 3 4 5 6 7 -
+M8_K4_B9 start 3 448 -> 3 448 walk 29 22 618 nodes 47439 all | 0 1 2 3 4 5 6 7 8 -
+M9_K4_B5 start 2 558 -> 2 558 walk 25 17 444 nodes 69 all | 0 1 2 3 4 -
+M9_K4_B6 start 2 558 -> 2 558 walk 28 20 584 nodes 177 all | 0 1 2 3 4 5 -
+M9_K4_B7 start 3 468 -> 3 468 walk 33 25 706 nodes 1168 all | 0 1 2 3 4 5 6 -
+M9_K4_B8 start 2 288 -> 2 288 walk 33 25 816 nodes 6727 all | 0 1 2 3 4 5 6 7 -
+M9_K4_B9 start 3 756 -> 3 756 walk 39 31 960 nodes 168885 all | 0 1 2 3 4 5 6 7 8 -
+M9_K4_B10 start 4 668 -> 4 668 walk 40 32 992 nodes 495009 all | 0 1 2 3 4 5 6 7 8 9 -
+M9_K4_B11 start 5 934 -> 5 934 walk 45 37 1154 nodes 1313196 all | 0 1 2 3 4 5 6 7 8 9 10 -
+M7_K4_B12 start 5 638 -> 5 638 walk 37 31 754 nodes 10299471 all | 0 1 2 3 4 5 6 7 8 9 10 11 -
+M10_K4_B5 start 2 500 -> 2 500 walk 28 19 562 nodes 60 all | 0 1 2 3 4 -
+M10_K4_B6 start 2 570 -> 2 570 walk 32 23 726 nodes 175 all | 0 1 2 3 4 5 -
+M10_K4_B7 start 3 610 -> 3 610 walk 35 26 852 nodes 1367 all | 0 1 2 3 4 5 6 -
+M10_K4_B8 start 2 680 -> 2 680 walk 39 30 968 nodes 2857 all | 0 1 2 3 4 5 6 7 -
+M10_K4_B9 start 3 740 -> 3 740 walk 44 35 1106 nodes 75972 all | 0 1 2 3 4 5 6 7 8 -
+M9_K4_B12 start 5 1094 -> 5 1094 walk 48 40 1200 nodes 11007212 all | 0 1 2 3 4 5 6 7 8 9 10 11 -
+M3_K5_B5 start 4 96 -> 4 96 walk 8 6 64 nodes 121 all | 0 1 2 3 4 -
+M3_K5_B6 start 4 96 -> 4 96 walk 9 7 80 nodes 711 all | 0 1 2 3 4 5 -
+M3_K5_B7 start 4 108 -> 4 108 walk 10 8 92 nodes 2683 all | 0 1 2 3 4 5 6 -
+M10_K4_B12 start 5 1114 -> 5 1114 walk 53 44 1534 nodes 4836838 all | 0 1 2 3 4 5 6 7 8 9 10 11 -
+M3_K5_B8 start 4 125 -> 4 125 walk 11 9 112 nodes 9708 all | 0 1 2 3 4 5 6 7 -
+M3_K5_B9 start 4 125 -> 4 125 walk 12 10 128 nodes 103496 all | 0 1 2 3 4 5 6 7 8 -
+M3_K5_B10 start 3 137 -> 3 137 walk 13 11 146 nodes 150590 all | 0 1 2 3 4 5 6 7 8 9 -
+M3_K5_B11 start 4 120 -> 4 120 walk 15 13 164 nodes 1767057 all | 0 1 2 3 4 5 6 7 8 9 10 -
+M4_K5_B5 start 4 152 -> 4 152 walk 11 8 118 nodes 80 all | 0 1 2 3 4 -
+M4_K5_B6 start 3 180 -> 3 180 walk 13 10 146 nodes 237 all | 0 1 2 3 4 5 -
+M4_K5_B7 start 2 160 -> 2 160 walk 14 11 178 nodes 953 all | 0 1 2 3 4 5 6 -
+M4_K5_B8 start 2 160 -> 2 160 walk 15 12 210 nodes 4719 all | 0 1 2 3 4 5 6 7 -
+M4_K5_B9 start 3 224 -> 3 224 walk 18 15 246 nodes 18472 all | 0 1 2 3 4 5 6 7 8 -
+M4_K5_B10 start 3 226 -> 3 226 walk 19 16 266 nodes 80803 all | 0 1 2 3 4 5 6 7 8 9 -
+M4_K5_B11 start 5 300 -> 5 300 walk 20 17 286 nodes 2859762 all | 0 1 2 3 4 5 6 7 8 9 10 -
+M3_K5_B12 start 4 162 -> 4 162 walk 17 15 172 nodes 19398394 all | 0 1 2 3 4 5 6 7 8 9 10 11 -
+M5_K5_B5 start 3 220 -> 3 220 walk 14 10 184 nodes 126 all | 0 1 2 3 4 -
+M5_K5_B6 start 3 292 -> 3 292 walk 15 11 232 nodes 307 all | 0 1 2 3 4 5 -
+M5_K5_B7 start 4 341 -> 4 341 walk 17 13 272 nodes 1334 all | 0 1 2 3 4 5 6 -
+M5_K5_B8 start 4 441 -> 4 441 walk 20 16 314 nodes 6512 all | 0 1 2 3 4 5 6 7 -
+M5_K5_B9 start 4 438 -> 4 438 walk 21 17 360 nodes 40864 all | 0 1 2 3 4 5 6 7 8 -
+M5_K5_B10 start 4 348 -> 4 348 walk 24 20 408 nodes 404254 all | 0 1 2 3 4 5 6 7 8 9 -
+M5_K5_B11 start 4 320 -> 4 320 walk 25 21 420 nodes 3637813 all | 0 1 2 3 4 5 6 7 8 9 10 -
+M4_K5_B12 start 5 396 -> 5 396 walk 20 17 292 nodes 18792314 all | 0 1 2 3 4 5 6 7 8 9 10 11 -
+M6_K5_B5 start 3 400 -> 3 400 walk 17 12 272 nodes 112 all | 0 1 2 3 4 -
+M6_K5_B6 start 3 406 -> 3 406 walk 20 15 334 nodes 657 all | 0 1 2 3 4 5 -
+M6_K5_B7 start 3 494 -> 3 494 walk 21 16 404 nodes 1016 all | 0 1 2 3 4 5 6 -
+M6_K5_B8 start 4 562 -> 4 562 walk 24 19 450 nodes 4735 all | 0 1 2 3 4 5 6 7 -
+M6_K5_B9 start 5 592 -> 5 592 walk 27 22 512 nodes 80351 all | 0 1 2 3 4 5 6 7 8 -
+M6_K5_B10 start 5 666 -> 5 666 walk 28 23 578 nodes 193332 all | 0 1 2 3 4 5 6 7 8 9 -
+M6_K5_B11 start 5 724 -> 5 724 walk 31 26 630 nodes 2862008 all | 0 1 2 3 4 5 6 7 8 9 10 -
+M5_K5_B12 start 4 355 -> 4 355 walk 26 22 460 nodes 14341868 all | 0 1 2 3 4 5 6 7 8 9 10 11 -
+M7_K5_B5 start 2 518 -> 2 518 walk 20 14 356 nodes 116 all | 0 1 2 3 4 -
+M7_K5_B6 start 2 553 -> 2 553 walk 22 16 462 nodes 717 all | 0 1 2 3 4 5 -
+M7_K5_B7 start 2 553 -> 2 553 walk 24 18 548 nodes 4955 all | 0 1 2 3 4 5 6 -
+M7_K5_B8 start 2 553 -> 2 553 walk 26 20 608 nodes 7666 all | 0 1 2 3 4 5 6 7 -
+M7_K5_B9 start 3 654 -> 3 654 walk 30 24 688 nodes 25655 all | 0 1 2 3 4 5 6 7 8 -
+M7_K5_B10 start 5 916 -> 5 916 walk 32 26 760 nodes 287314 all | 0 1 2 3 4 5 6 7 8 9 -
+M7_K5_B11 start 2 315 -> 2 315 walk 37 31 914 nodes 808908 all | 0 1 2 3 4 5 6 7 8 9 10 -
+M7_K5_B12 start 1 147 -> 1 147 walk 39 33 1014 nodes 3100863 all | 0 1 2 3 4 5 6 7 8 9 10 11 -
+M8_K5_B5 start 2 680 -> 2 680 walk 22 15 464 nodes 60 all | 0 1 2 3 4 -
+M8_K5_B6 start 3 680 -> 3 680 walk 25 18 580 nodes 452 all | 0 1 2 3 4 5 -
+M8_K5_B7 start 3 832 -> 3 832 walk 26 19 672 nodes 5035 all | 0 1 2 3 4 5 6 -
+M8_K5_B8 start 3 832 -> 3 832 walk 29 22 744 nodes 39987 all | 0 1 2 3 4 5 6 7 -
+M8_K5_B9 start 4 998 -> 4 998 walk 34 27 950 nodes 28452 all | 0 1 2 3 4 5 6 7 8 -
+M8_K5_B10 start 5 1126 -> 5 1126 walk 38 31 1016 nodes 313309 all | 0 1 2 3 4 5 6 7 8 9 -
+M8_K5_B11 start 5 1346 -> 5 1346 walk 40 33 1096 nodes 1337720 all | 0 1 2 3 4 5 6 7 8 9 10 -
+M6_K5_B12 start 5 694 -> 5 694 walk 34 29 722 nodes 35818263 all | 0 1 2 3 4 5 6 7 8 9 10 11 -
+M9_K5_B5 start 2 792 -> 2 792 walk 26 18 576 nodes 69 all | 0 1 2 3 4 -
+M9_K5_B6 start 3 801 -> 3 801 walk 29 21 716 nodes 417 all | 0 1 2 3 4 5 -
+M9_K5_B7 start 3 981 -> 3 981 walk 33 25 872 nodes 2833 all | 0 1 2 3 4 5 6 -
+M9_K5_B8 start 3 972 -> 3 972 walk 35 27 992 nodes 18643 all | 0 1 2 3 4 5 6 7 -
+M9_K5_B9 start 3 1188 -> 3 1188 walk 39 31 1180 nodes 174465 all | 0 1 2 3 4 5 6 7 8 -
+M9_K5_B10 start 4 1208 -> 4 1208 walk 42 34 1294 nodes 179663 all | 0 1 2 3 4 5 6 7 8 9 -
+M9_K5_B11 start 5 1505 -> 5 1505 walk 45 37 1426 nodes 2262504 all | 0 1 2 3 4 5 6 7 8 9 10 -
+M8_K5_B12 start 6 1336 -> 6 1336 walk 44 37 1232 nodes 23300937 all | 0 1 2 3 4 5 6 7 8 9 10 11 -
+M10_K5_B5 start 2 980 -> 2 980 walk 28 19 700 nodes 70 all | 0 1 2 3 4 -
+M10_K5_B6 start 3 1050 -> 3 1050 walk 32 23 896 nodes 439 all | 0 1 2 3 4 5 -
+M10_K5_B9 start 3 1280 -> 3 1280 walk 43 34 1424 nodes 77382 all | 0 1 2 3 4 5 6 7 8 -
+M10_K5_B10 start 4 1538 -> 4 1538 walk 47 38 1582 nodes 873787 all | 0 1 2 3 4 5 6 7 8 9 -
+M10_K5_B11 start 4 1490 -> 4 1490 walk 51 42 1798 nodes 2059664 all | 0 1 2 3 4 5 6 7 8 9 10 -
+M9_K5_B12 start 6 1639 -> 6 1639 walk 49 41 1568 nodes 17311099 all | 0 1 2 3 4 5 6 7 8 9 10 11 -
+M10_K5_B12 start 5 1982 -> 5 1982 walk 54 45 1904 nodes 12210051 all | 0 1 2 3 4 5 6 7 8 9 10 11 -

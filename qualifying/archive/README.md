@@ -508,3 +508,5 @@ order in which draws are compared.
 On 22 December 2026, 3×4 at 10 blocks was replaced by a draw with no repeated follow ([method](../../contrib/issues-2026-12-22/39-qual-12x10/README.md)).
 
 The same day, 24 draws at two to four blocks were replaced by ones with better takeovers, sharing, connectivity or walking ([field by field](../../contrib/issues-2026-12-22/44-links/README.md)).
+
+Later on 22 December 2026, 166 draws at five to twelve blocks were replaced by ones with better links, takeovers or sharing ([field by field](../../contrib/issues-2026-12-22/41-takeovers/table.md)). `schemes-2026-12-22.json` is the library just before that. The 8×4 draw at 6 blocks in that table was left as it was: one more linking bowler would have cost a worst gap of 3 instead of 2 and a takeover total of 448 instead of 320.
